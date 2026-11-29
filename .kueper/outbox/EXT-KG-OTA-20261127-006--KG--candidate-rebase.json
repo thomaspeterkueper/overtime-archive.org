@@ -1,0 +1,10 @@
+{
+  "target": "KG",
+  "title": "RES-20260917-CAE06395 auf aktuellen OTA-Stand (RED-0017 v1.3, SCI-0013 v1.3) rebasen",
+  "reason": "OTA hat EXT-KG-OTA-20261127-006 umgesetzt: Der kanonische Teilnehmernenner ist 34 Nominierte → 30 Teilnehmer (OTA-FND-0007); die 150/146-Zahlen in OTA-SCI-0013 3.2 und OTA-RED-0016 sind als überholte Archivstände gekennzeichnet, die Signifikanzaussage in OTA-RED-0017 3.2 ist als In-World-Behauptung [F/W] gefasst (KN-03). Der Candidate rechnet noch mit 4/150 und pinnt einen älteren RED-0017-Blob.",
+  "requested_change": "Den Research Candidate RES-20260917-CAE06395 auf die aktuellen Blobs von OTA-RED-0017-2091-DE (v1.3) und OTA-SCI-0013-2025-DE (v1.3) rebasen und die statistische Kritik auf den kanonischen Nenner 4/34 (bzw. 4/30) umstellen; Status non-canonical beibehalten.",
+  "expected_result": "Der Candidate pinnt die aktuellen OTA-Blobs, nennt 4/34 (11,8 %, Wilson-95-% etwa 4,7–26,6 %) statt 4/150 und verweist auf EXT-KG-OTA-20261127-006 als umgesetzt.",
+  "priority": "low",
+  "parent_task": "EXT-KG-OTA-20261127-006",
+  "depth": 2
+}
