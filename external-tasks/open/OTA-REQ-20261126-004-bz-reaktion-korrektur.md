@@ -5,7 +5,8 @@ Datum: 2026-11-26
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-26-OTA-SCI-0063-2026-DE.md`
 Zuordnung: Teile nach KUE – I (ohne Leitsatz), II 2.1–2.2 (ohne den Absatz „Das Motiv: …“), III, IV, 5.1 und die Zeilen 2–3 von IX sind werkneutraler Realteil; Werkbezug liegt im Leitsatz von I, im Motiv-Absatz von 2.2, in 5.2, VI, VII, VIII, IX Zeile 1 und XI. Neues KUE-Dokument „Belousov-Zhabotinsky-Reaktion“ per `kueper.com/external-tasks/open/EXT-OTA-KUE-20261126-004.md`.
-Voraussetzung: Punkt A sofort umsetzbar. Punkt B erst, wenn das KUE-Dokument aus EXT-OTA-KUE-20261126-004 in `kueper.com/main` gemergt ist (Signatur dort vergeben, im Folgenden `KUE-SCI-NNNN`). Punkt C wartet auf Thomas.
+Voraussetzung: Punkt A sofort umsetzbar. Punkt B erst, wenn das KUE-Dokument aus EXT-OTA-KUE-20261126-004 in `kueper.com/main` gemergt ist (Signatur dort vergeben: `KUE-SCI-0228-2026-DE`, im Folgenden `KUE-SCI-NNNN`). Punkt C wartet auf Thomas.
+Claude-Status: wartet auf Thomas (nur Punkt C – Motiv „kein Ursprung“ in 8.2/8.3)
 Erfasst den Eintrag zu OTA-SCI-0063 aus `OTA-REQ-20261106-quellenpruefung.md` (2 fehlerhafte Angaben).
 
 ## Anlass
@@ -51,3 +52,13 @@ C. **Claude-Status: wartet auf Thomas** – Setzung und Kuratornotizen stützen 
 - `kueper.com`: EXT-OTA-KUE-20261126-004 (neues KUE-Dokument Belousov-Zhabotinsky-Reaktion).
 - `OTA-NAR-0004-2026-DE` (§3.3 „Ordnung ohne Zentrum“) und `OTA-FND-0023-2026-DE` (Kap. 22–27, Motivtabelle) nutzen das BZ-Motiv; bei ihrer nächsten Begutachtung mit Punkt C abgleichen.
 - `OTA-SCI-0062-2026-DE` (Mpemba) hat mit `KUE-SCI-0203` bereits ein KUE-Gegenstück; Querverweis im neuen KUE-Dokument.
+
+## Umgesetzt
+
+2026-11-30, Claude (Ökosystem-Kreislauf), auf Anstoß von `EXT-KUE-OTA-20261127-005`:
+
+- **Punkt A** vollständig: OTA-SCI-0063 v1.1 (A1–A16, Revisionsverlauf neu angelegt, da das Dokument bisher keinen hatte).
+- **Punkt B** vollständig mit `KUE-SCI-0228-2026-DE`: OTA-SCI-0063 v1.2; I (ohne Leitsatz), II bis vor „Das Motiv“, III, IV, 5.1, IX Zeilen 2–3, Kopftabelle und X wie vorgegeben gekürzt; Überschriften I–V, Leitsatz, Motiv-Absatz, 5.2, VI, VII, VIII und XI unverändert. Zusätzlich die Frontmatter-`summary` auf Kurzfassung und Werkbezüge umgestellt.
+- Hinweis aus EXT-KUE-OTA-20261127-005 zu Huang et al. 2004 (*Journal of Neuroscience* 24(44), 9897–9902 statt *Neuron*): In OTA-Dokumenten ist Huang et al. 2004 nicht zitiert; die Zeile zu Spiralwellen im Hirngewebe verweist jetzt auf KUE-SCI-0228, wo die korrekte Angabe steht. Nichts weiter zu ändern.
+- **Punkt C** offen, wartet auf Thomas.
+
