@@ -1,6 +1,7 @@
 # OTA-REQ-20261117-002 – OTA-TEC-0126-2026-DE (Verteilte Robotik und MiniNode): Realanker nach KUE auslagern
 
-Status: open
+Status: done
+Erledigt: 2026-11-30 – Punkte A–D umgesetzt in OTA-TEC-0126 v1.1 durch die Begutachtung (ECO-ARC-0038 §3b; KUE-SCI-0232-2026-DE v0.1 in `kueper.com/main`, `KUE-SCI-NNNN` = KUE-SCI-0232). In §9 (bisher §15) die Zeile „schwere autonome Erdbewegung“ auf [R-D] mit „Gravis kommerziell nach Firmenangaben“ gesetzt, damit sie nicht stärker ist als KUE-SCI-0232 ([R], R-O nicht unabhängig belegt). `relatedDocuments` um KUE-SCI-0232 ergänzt (Punkt D). Signaturnachtrag aus EXT-KUE-OTA-20261130-001.
 Datum: 2026-11-17
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-17-OTA-TEC-0126-2026-DE.md`
