@@ -1,6 +1,6 @@
 # OTA-REQ-20261128-001 – OTA-SCI-0084-2163-EN (The Microbiome-Temenon Paradox): reale Referenzen korrigieren und vervollständigen
 
-Status: open
+Status: done
 Datum: 2026-11-28
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-28-OTA-SCI-0084-2163-EN.md`
@@ -35,3 +35,15 @@ A. **REFERENCES, nur [R]-Einträge (sofort umsetzbar).** Zusatz „(historical r
 
 - `OTA-SCI-0085-2164-EN` (Folgestudie) hat laut Quellenprüfung ebenfalls eine fehlerhafte [R]-Angabe; bei seiner Begutachtung dieselbe Referenzliste abgleichen.
 - `status/ota-kue-zuordnung.md` (kueper-ecosystem): Zeile OTA-SCI-0084-2163-EN ergänzt.
+
+## Erledigt
+
+2026-11-30 – Ökosystem-Kreislauf (Claude), Branch `claude/OTA-REQ-20261128-001`.
+
+## Umgesetzt
+
+- A: [R]-Referenzen 4, 7, 8, 11–15, 17 in `OTA-SCI-0084-2163-EN` mit Originaltitel und Fundstelle ersetzt; Zusatz „(historical reference …)“ und Marker [R] beibehalten.
+- Nr. 11: Stefka et al. 2014 → Wymore Brand et al. 2015 (*ILAR J* 56(2):169–178, PMC4554250); Nr. 12: Shin, Whon & Bae 2015 (*Trends Biotechnol* 33(9):496–503, PMID 26210164), Rizzatti et al. 2017 als „See also“ ergänzt.
+- Titel und Zeitschrift von Nr. 11, 12, 15, 17 online bestätigt (PMC/PubMed/Nature); Band und Seiten der übrigen nach Standardzitat, unverändert gegenüber dem Vorschlag.
+- Revisionsverlauf ergänzt, kein Versionssprung (nur Referenzliste geändert). Fiktive Referenzen, Manuskripttext und Temenon-Aussagen unverändert.
+- Offen außerhalb dieses Requests: `OTA-SCI-0085-2164-EN` (Folgestudie) bei seiner Begutachtung abgleichen; `kueper-ecosystem/status/ota-kue-zuordnung.md` dort pflegen.
