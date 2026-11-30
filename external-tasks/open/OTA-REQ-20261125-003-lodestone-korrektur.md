@@ -5,7 +5,8 @@ Datum: 2026-11-25
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-25-OTA-SCI-0119-2026-DE.md`
 Zuordnung: Teile nach KUE – I, II, III, 4.1–4.2, 6.1–6.2 und 7.1–7.2 sind werkneutraler Realteil. Werkbezug: 4.3 (letzter Absatz, Halsband/Mittelhirn), 6.3 (Satz zum „Hör-Stein“, [T→F]), V („Die drei Sauerland-Magnetit-Träger“) vollständig, 7.3 („[R-Anker für F]“), in VIII die Zeilen zu Kette, Sediment und Sauerland, außerdem der Dreier-Cluster in der Vorbemerkung. Neues KUE-Dokument „Lodestone“ per `kueper.com/external-tasks/open/EXT-OTA-KUE-20261125-002.md`.
-Voraussetzung: Punkt A sofort umsetzbar. Punkt B erst, wenn das KUE-Dokument aus EXT-OTA-KUE-20261125-002 in `kueper.com/main` gemergt ist (Signatur dort vergeben, im Folgenden `KUE-SCI-NNNN`). Punkt C wartet auf Thomas.
+Voraussetzung: Punkt A sofort umsetzbar. Punkt B erst, wenn das KUE-Dokument aus EXT-OTA-KUE-20261125-002 in `kueper.com/main` gemergt ist (Signatur dort vergeben: `KUE-SCI-0226-2026-DE`, im Folgenden `KUE-SCI-NNNN`). Punkt C wartet auf Thomas.
+Claude-Status: wartet auf Thomas (nur Punkt C – Lodestone-Träger in V)
 Erfasst den Eintrag zu OTA-SCI-0119 aus `OTA-REQ-20261106-quellenpruefung.md` (fehlerhaft, nicht auffindbar, zu ungenau).
 
 ## Anlass
@@ -47,3 +48,12 @@ C. **Claude-Status: wartet auf Thomas** – V („Die drei Sauerland-Magnetit-Tr
 - `kueper.com`: EXT-OTA-KUE-20261125-002 (neues KUE-Dokument Lodestone).
 - `OTA-TEC-0123-2026-DE` (Hör-Stein), `OTA-TEC-0124-2026-DE`, `OTA-TEC-0035-2026-DE` nutzen die Kennwerte; bei ihrer nächsten Begutachtung den KUE-Anker mitprüfen.
 - `status/ota-kue-zuordnung.md` (kueper-ecosystem): Zeile OTA-SCI-0119 ergänzt.
+
+## Umgesetzt
+
+2026-11-30, Claude (Ökosystem-Kreislauf), auf Anstoß von `EXT-KUE-OTA-20261127-002`:
+
+- **Punkt A** vollständig: OTA-SCI-0119 v1.4 (Quellen Wasilewski 1976/1977/1979/1999 mit DOI, Carporzen et al. 2012 statt „Kletetschka 2013“, Banfield verwiesen, Pockels-Fundstelle offen, Ramirez 2015 und CIGRE TB 549 ergänzt, Blitzstrom und Feld, Thermik, Fundorte, Sauerland-Erze nach Schmitt et al. 2024, Kompassgeschichte, EEG-Satz).
+- **Punkt B** vollständig mit `KUE-SCI-0226-2026-DE`: OTA-SCI-0119 v1.5, Abschnitte I–III, 4.1–4.2, 6.1–6.2 und 7.1–7.2 auf die Kurzfassungen gekürzt, Vorbemerkung und Quellen angepasst; Überschriften I–VIII bleiben. Abweichung: Quellen behalten neben Wasilewski & Kletetschka 1999 auch Schmitt et al. 2024, weil 6.3 (bleibt) daraus zitiert. In VIII ist die REM-Zeile von `[R]` auf `[OFFEN]` gesetzt, weil KUE-SCI-0226 den REM-Bereich der Lodestones bis zur Volltextprüfung nicht übernimmt (Hinweis aus EXT-KUE-OTA-20261127-002: nicht stärker kennzeichnen als KUE); V und VIII sonst wörtlich.
+- **Punkt C** offen, wartet auf Thomas.
+
