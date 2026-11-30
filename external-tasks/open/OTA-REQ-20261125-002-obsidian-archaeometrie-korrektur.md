@@ -6,6 +6,7 @@ Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-25-OTA-SCI-0118-2026-DE.md`
 Zuordnung: Teile nach KUE – 1.1–1.3, 2.1–2.3, 3.1, 3.2, 3.3 (erster Absatz) und 3.4 (erster Absatz) sind werkneutraler Realteil. Werkbezug: 1.4 „Die Bilsteinhöhle-Achse [T→F]“, 2.4 „Für Antons Fachgebiet [R-Anker→F]“, Sauerland-Satz in 3.1, 3.3 zweiter Absatz, 3.4 Absätze 2–3, IV „Antons Analyseprofil“, V. Realteil geht in das gemeinsame KUE-Dokument „Obsidian“ (EXT-OTA-KUE-20261125-001).
 Voraussetzung: Punkt A sofort umsetzbar. Punkt B erst, wenn das KUE-Dokument aus EXT-OTA-KUE-20261125-001 in `kueper.com/main` gemergt ist (Signatur dort vergeben, im Folgenden `KUE-SCI-NNNN`). Punkt C wartet auf Thomas.
+Teilweise erledigt: 2026-11-30 – Punkte A und B umgesetzt in OTA-SCI-0118 v1.2/v1.3 (Ökosystem-Kreislauf, Claude; KUE-SCI-0227-2026-DE v0.1 in `kueper.com/main`, `KUE-SCI-NNNN` = KUE-SCI-0227). In V die Zeile zu John Dees Spiegel an KUE-SCI-0227 §X angeglichen. Offen: C (wartet auf Thomas).
 Erfasst den Eintrag zu OTA-SCI-0118 aus `OTA-REQ-20261106-quellenpruefung.md` (3 fehlerhaft, 1 zu ungenau).
 
 ## Anlass
