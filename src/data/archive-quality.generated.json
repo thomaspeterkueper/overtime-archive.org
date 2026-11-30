@@ -1,26 +1,22 @@
 {
-  "generatedAt": "2026-11-27T17:50:55.387Z",
+  "generatedAt": "2026-11-30T14:56:32.689Z",
   "summary": {
     "documents": 341,
     "substantial": 192,
     "short": 105,
     "fragments": 44,
-    "genericTitles": 69,
+    "genericTitles": 68,
     "genericSummaries": 41,
-    "relationGaps": 264,
+    "relationGaps": 269,
     "withoutVisuals": 335,
     "titleReviewA": 0,
     "titleReviewB": 3,
-    "titleReviewC": 66,
-    "titleReviewOK": 272,
+    "titleReviewC": 65,
+    "titleReviewOK": 273,
     "safeTitleCandidates": 0,
     "summaryCandidates": 19,
-    "relationCandidates": 1099,
-    "safeRelationCandidates": 52,
-    "explicitRelationCandidates": 52,
-    "documentsWithExplicitRelationCandidates": 22,
-    "bibliographyRelationCandidates": 3,
-    "documentsWithBibliographyRelationCandidates": 3
+    "relationCandidates": 1114,
+    "safeRelationCandidates": 0
   },
   "documents": [
     {
@@ -1013,10 +1009,8 @@
         "relations": [
           {
             "target": "OTA-RED-0016-2160-EN",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-RED-0016-2160-EN"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-RED-0025-2155-EN",
@@ -1592,6 +1586,66 @@
       }
     },
     {
+      "file": "OTA-RED-0016-2091-DE.md",
+      "signature": "OTA-RED-0016-2091-DE",
+      "series": "RED",
+      "year": "2091",
+      "language": "DE",
+      "canonical": {
+        "title": "Das 432-FREQ-ECHO-Signal — Unidentifizierte Transmission an Lena Kowalski",
+        "summary": "Klassifiziertes Dokument 2091 — NOXIA-Universum Stufe 3.",
+        "relatedCount": 4
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "+-----------------------------------------------------------------------+ | **▓▓ KLASSIFIZIERT ▓▓** | | | | Freigabestufe: [EXTENDED] | +-----------------------------------------------------------------------+"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": {
+          "value": "+-----------------------------------------------------------------------+ | **▓▓ KLASSIFIZIERT ▓▓** | | | | Freigabestufe: [EXTENDED] | +-----------------------------------------------------------------------+",
+          "evidence": "first-substantive-paragraph",
+          "safe": false
+        },
+        "relations": [
+          {
+            "target": "OTA-FND-0007-2025-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 2
+      },
+      "metrics": {
+        "words": 680,
+        "headings": 0,
+        "images": 0,
+        "tables": 1,
+        "inlineReferenceTargets": 5
+      },
+      "quality": {
+        "substance": "KURZ",
+        "genericTitle": false,
+        "genericSummary": true,
+        "relationGap": true,
+        "flags": [
+          "GENERIC_SUMMARY",
+          "RELATION_GAP",
+          "NO_VISUAL",
+          "NO_HEADINGS"
+        ],
+        "priority": 8
+      }
+    },
+    {
       "file": "OTA-RED-0018-2091-DE.md",
       "signature": "OTA-RED-0018-2091-DE",
       "series": "RED",
@@ -1676,10 +1730,8 @@
         "relations": [
           {
             "target": "OTA-TEC-0003-2087-DE",
-            "evidence": "explicit-basis-label",
-            "safe": true,
-            "suggestedRelation": "basis",
-            "context": "Quelle: OTA-TEC-0003-2087-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-TEC-0005-2085-DE",
@@ -3183,10 +3235,8 @@
           },
           {
             "target": "OTA-BIO-0023-2025-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-BIO-0023-2025-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-BIO-XXXX-2025-DE",
@@ -3453,17 +3503,13 @@
         "relations": [
           {
             "target": "OTA-MON-0002-2142-DE",
-            "evidence": "explicit-basis-label",
-            "safe": true,
-            "suggestedRelation": "basis",
-            "context": "Quelle: OTA-MON-0002-2142-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-TEC-0023-2089-DE",
-            "evidence": "explicit-basis-label",
-            "safe": true,
-            "suggestedRelation": "basis",
-            "context": "Quelle: OTA-TEC-0023-2089-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-SCI-0059",
@@ -3818,7 +3864,7 @@
         "count": 5
       },
       "metrics": {
-        "words": 1444,
+        "words": 1557,
         "headings": 0,
         "images": 0,
         "tables": 1,
@@ -4161,10 +4207,8 @@
         "relations": [
           {
             "target": "OTA-RED-0016-2160-EN",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-RED-0016-2160-EN"
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
         "count": 1
@@ -4649,67 +4693,6 @@
       },
       "quality": {
         "substance": "SUBSTANZIELL",
-        "genericTitle": true,
-        "genericSummary": false,
-        "relationGap": true,
-        "flags": [
-          "GENERIC_TITLE",
-          "RELATION_GAP",
-          "NO_VISUAL",
-          "NO_HEADINGS"
-        ],
-        "priority": 7
-      }
-    },
-    {
-      "file": "OTA-SCI-0059-2026-DE.md",
-      "signature": "OTA-SCI-0059-2026-DE",
-      "series": "SCI",
-      "year": "2026",
-      "language": "DE",
-      "canonical": {
-        "title": "OTA-SCI-0059-2026-DE",
-        "summary": "Meteoritisches Eisen: Herkunft, Zusammensetzung und archäometallurgische Nutzung in der Bronzezeit.",
-        "relatedCount": 2
-      },
-      "extracted": {
-        "title": null,
-        "author": null,
-        "classification": null,
-        "excerpt": "| **Dokumenttyp:** | Scientific Publication · Wissenschaftliche Grundlage | | --- | --- | | **Signatur:** | OTA-SCI-0059-2026-DE | | **Arbeitsbezeichnung:** | OTA-SCI-HSS-A (Huter-der-Schwellen) | | **Temporaler Marker:** | 2026 | | **Epistemol. Marker:** | [R] Real · [T] Theoretisch · [S] Spekulativ | | **Version:** | 1.0 -- Erstarchivierung | | **Status…"
-      },
-      "titleReview": {
-        "tier": "C",
-        "candidate": null,
-        "evidence": "editorial-decision-required"
-      },
-      "candidates": {
-        "title": null,
-        "derivedTitle": null,
-        "summary": null,
-        "relations": [
-          {
-            "target": "OTA-SCI-HSS-A",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-TEC-0035",
-            "evidence": "inline-reference",
-            "safe": false
-          }
-        ],
-        "count": 2
-      },
-      "metrics": {
-        "words": 1107,
-        "headings": 0,
-        "images": 0,
-        "tables": 1,
-        "inlineReferenceTargets": 2
-      },
-      "quality": {
-        "substance": "KURZ",
         "genericTitle": true,
         "genericSummary": false,
         "relationGap": true,
@@ -5890,24 +5873,18 @@
           },
           {
             "target": "OTA-OBS-0006-2026-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-OBS-0006-2026-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-FND-0018-4000BCE-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-FND-0018-4000BCE-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-HIS-0008-3500BCE-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-HIS-0008-3500BCE-DE"
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
         "count": 9
@@ -5990,21 +5967,21 @@
       }
     },
     {
-      "file": "OTA-RED-0016-2091-DE.md",
-      "signature": "OTA-RED-0016-2091-DE",
+      "file": "OTA-RED-0017-2091-DE.md",
+      "signature": "OTA-RED-0017-2091-DE",
       "series": "RED",
       "year": "2091",
       "language": "DE",
       "canonical": {
-        "title": "Das 432-FREQ-ECHO-Signal — Unidentifizierte Transmission an Lena Kowalski",
-        "summary": "Klassifiziertes Dokument 2091 — NOXIA-Universum Stufe 3.",
+        "title": "Die vier Ausfälle — Untersuchungsbericht zum Solar Student Exchange Program 2091",
+        "summary": "Klassifiziertes Dokument 2091 — NOXIA-Universum.",
         "relatedCount": 4
       },
       "extracted": {
         "title": null,
         "author": null,
         "classification": null,
-        "excerpt": "+-----------------------------------------------------------------------+ | **▓▓ KLASSIFIZIERT ▓▓** | | | | Freigabestufe: [EXTENDED] | +-----------------------------------------------------------------------+"
+        "excerpt": "+-----------------------------------------------------------------------+ | **▓▓ KLASSIFIZIERT ▓▓** | | | | Freigabestufe: [CURATOR] | +-----------------------------------------------------------------------+"
       },
       "titleReview": {
         "tier": "OK",
@@ -6015,27 +5992,34 @@
         "title": null,
         "derivedTitle": null,
         "summary": {
-          "value": "+-----------------------------------------------------------------------+ | **▓▓ KLASSIFIZIERT ▓▓** | | | | Freigabestufe: [EXTENDED] | +-----------------------------------------------------------------------+",
+          "value": "+-----------------------------------------------------------------------+ | **▓▓ KLASSIFIZIERT ▓▓** | | | | Freigabestufe: [CURATOR] | +-----------------------------------------------------------------------+",
           "evidence": "first-substantive-paragraph",
           "safe": false
         },
-        "relations": [],
-        "count": 1
+        "relations": [
+          {
+            "target": "OTA-FND-0007-2025-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 2
       },
       "metrics": {
-        "words": 614,
+        "words": 962,
         "headings": 0,
         "images": 0,
         "tables": 1,
-        "inlineReferenceTargets": 4
+        "inlineReferenceTargets": 5
       },
       "quality": {
         "substance": "KURZ",
         "genericTitle": false,
         "genericSummary": true,
-        "relationGap": false,
+        "relationGap": true,
         "flags": [
           "GENERIC_SUMMARY",
+          "RELATION_GAP",
           "NO_VISUAL",
           "NO_HEADINGS"
         ],
@@ -6073,19 +6057,24 @@
             "target": "OTA-RED-0018-2091-DE",
             "evidence": "inline-reference",
             "safe": false
+          },
+          {
+            "target": "OTA-FND-0007-2025-DE",
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
-        "count": 1
+        "count": 2
       },
       "metrics": {
-        "words": 1155,
+        "words": 1507,
         "headings": 0,
         "images": 0,
         "tables": 1,
-        "inlineReferenceTargets": 5
+        "inlineReferenceTargets": 6
       },
       "quality": {
-        "substance": "KURZ",
+        "substance": "SUBSTANZIELL",
         "genericTitle": false,
         "genericSummary": true,
         "relationGap": true,
@@ -6257,10 +6246,8 @@
           },
           {
             "target": "OTA-SCI-0019-2025-DE",
-            "evidence": "bibliography-section",
-            "safe": false,
-            "suggestedRelation": "references",
-            "context": "Listed in bibliography/source section: OTA-SCI-0019-2025-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-REQ-20261122-001",
@@ -8385,10 +8372,8 @@
         "relations": [
           {
             "target": "OTA-ORG-0001-2079-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-ORG-0001-2079-DE"
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
         "count": 1
@@ -8446,10 +8431,8 @@
         "relations": [
           {
             "target": "OTA-FND-0019-2025-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-FND-0019-2025-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-FND-0020-2026-DE",
@@ -9829,59 +9812,6 @@
       }
     },
     {
-      "file": "OTA-RED-0017-2091-DE.md",
-      "signature": "OTA-RED-0017-2091-DE",
-      "series": "RED",
-      "year": "2091",
-      "language": "DE",
-      "canonical": {
-        "title": "Die vier Ausfälle — Untersuchungsbericht zum Solar Student Exchange Program 2091",
-        "summary": "Klassifiziertes Dokument 2091 — NOXIA-Universum.",
-        "relatedCount": 4
-      },
-      "extracted": {
-        "title": null,
-        "author": null,
-        "classification": null,
-        "excerpt": "+-----------------------------------------------------------------------+ | **▓▓ KLASSIFIZIERT ▓▓** | | | | Freigabestufe: [CURATOR] | +-----------------------------------------------------------------------+"
-      },
-      "titleReview": {
-        "tier": "OK",
-        "candidate": null,
-        "evidence": "canonical-title"
-      },
-      "candidates": {
-        "title": null,
-        "derivedTitle": null,
-        "summary": {
-          "value": "+-----------------------------------------------------------------------+ | **▓▓ KLASSIFIZIERT ▓▓** | | | | Freigabestufe: [CURATOR] | +-----------------------------------------------------------------------+",
-          "evidence": "first-substantive-paragraph",
-          "safe": false
-        },
-        "relations": [],
-        "count": 1
-      },
-      "metrics": {
-        "words": 718,
-        "headings": 0,
-        "images": 0,
-        "tables": 1,
-        "inlineReferenceTargets": 4
-      },
-      "quality": {
-        "substance": "KURZ",
-        "genericTitle": false,
-        "genericSummary": true,
-        "relationGap": false,
-        "flags": [
-          "GENERIC_SUMMARY",
-          "NO_VISUAL",
-          "NO_HEADINGS"
-        ],
-        "priority": 4
-      }
-    },
-    {
       "file": "OTA-SCI-0022-2025-DE.md",
       "signature": "OTA-SCI-0022-2025-DE",
       "series": "SCI",
@@ -10055,6 +9985,60 @@
         "images": 0,
         "tables": 0,
         "inlineReferenceTargets": 5
+      },
+      "quality": {
+        "substance": "KURZ",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 4
+      }
+    },
+    {
+      "file": "OTA-SCI-0090-2026-DE.md",
+      "signature": "OTA-SCI-0090-2026-DE",
+      "series": "SCI",
+      "year": "2026",
+      "language": "DE",
+      "canonical": {
+        "title": "Utopia Planitia — Subsurface Ice and Settlement Potential",
+        "summary": "Wissenschaftliche Grundlage für einen späteren NOXIA-Siedlungskorridor in westlicher Utopia Planitia. Trennt beobachtete Eisvorkommen und reale Missionsdaten von fiktionaler Standortwahl und späterer Nutzung.",
+        "relatedCount": 6
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "**Version:** 1.1 **Stand:** 30. November 2026 **Status:** wissenschaftlicher Grundlagenentwurf"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-REQ-20261127-004",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 1
+      },
+      "metrics": {
+        "words": 500,
+        "headings": 13,
+        "images": 0,
+        "tables": 1,
+        "inlineReferenceTargets": 2
       },
       "quality": {
         "substance": "KURZ",
@@ -10273,6 +10257,65 @@
         "images": 0,
         "tables": 1,
         "inlineReferenceTargets": 8
+      },
+      "quality": {
+        "substance": "KURZ",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 4
+      }
+    },
+    {
+      "file": "OTA-SCI-0110-2026-DE.md",
+      "signature": "OTA-SCI-0110-2026-DE",
+      "series": "SCI",
+      "year": "2026",
+      "language": "DE",
+      "canonical": {
+        "title": "Adaptive Fertigung und Physical AI: Digitale Zwillinge, industrielle KI und autonome Robotik",
+        "summary": "Brückendokument: NOXIA-Ableitungen, Autoritätsstufen A0–A5 (OTA-Arbeitsmodell) und Archivregel für adaptive Fabriken; Realteil (Digital Twins, industrielle KI, Physical AI 2026) in KUE-SCI-0229-2026-DE.",
+        "relatedCount": 2
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "**Stand:** 28. November 2026 **Status:** wissenschaftlich-technisches Evidenzdossier **Anlass:** `EXT-NOXIA-OTA-20260925-adaptive-factory-physical-ai-dossier`"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-SCI-0109",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-REQ-20261116-002",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 2
+      },
+      "metrics": {
+        "words": 450,
+        "headings": 14,
+        "images": 0,
+        "tables": 1,
+        "inlineReferenceTargets": 3
       },
       "quality": {
         "substance": "KURZ",
@@ -11539,10 +11582,8 @@
           },
           {
             "target": "OTA-ORG-0001-2079-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-ORG-0001-2079-DE"
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
         "count": 2
@@ -11806,24 +11847,18 @@
         "relations": [
           {
             "target": "OTA-OBS-0006-2026-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-OBS-0006-2026-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-HIS-0008-3500BCE-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-HIS-0008-3500BCE-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-HIS-0009-1200BCE-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-HIS-0009-1200BCE-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-KARTE-0003",
@@ -11832,17 +11867,13 @@
           },
           {
             "target": "OTA-OBS-0004-2026-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-OBS-0004-2026-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-HIS-0007-1200BCE-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-HIS-0007-1200BCE-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-FND-0001",
@@ -11976,17 +12007,13 @@
         "relations": [
           {
             "target": "OTA-OBS-0006-2026-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-OBS-0006-2026-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-OBS-0004-2026-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-OBS-0004-2026-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-HIS-0006-9500BCE-DE",
@@ -12000,10 +12027,8 @@
           },
           {
             "target": "OTA-HIS-0009-1200BCE-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-HIS-0009-1200BCE-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-OBS-0004",
@@ -12017,10 +12042,8 @@
           },
           {
             "target": "OTA-HIS-0007-1200BCE-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-HIS-0007-1200BCE-DE"
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
         "count": 8
@@ -12074,17 +12097,13 @@
         "relations": [
           {
             "target": "OTA-HIS-0008-3500BCE-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-HIS-0008-3500BCE-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-HIS-0007-1200BCE-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-HIS-0007-1200BCE-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-KARTE-0003",
@@ -12098,10 +12117,8 @@
           },
           {
             "target": "OTA-OBS-0006-2026-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-OBS-0006-2026-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-HIS-0007",
@@ -12115,10 +12132,8 @@
           },
           {
             "target": "OTA-HIS-0006-9500BCE-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-HIS-0006-9500BCE-DE"
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
         "count": 8
@@ -12410,31 +12425,23 @@
         "relations": [
           {
             "target": "OTA-HIS-0008-3500BCE-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-HIS-0008-3500BCE-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-HIS-0009-1200BCE-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-HIS-0009-1200BCE-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-CUL-0001-2025-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-CUL-0001-2025-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-ART-0001-2087-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-ART-0001-2087-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-KARTE-0003",
@@ -12443,10 +12450,8 @@
           },
           {
             "target": "OTA-FND-0018-4000BCE-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-FND-0018-4000BCE-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-CUL-0001",
@@ -12460,10 +12465,8 @@
           },
           {
             "target": "OTA-META-0001-2026-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-META-0001-2026-DE"
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
         "count": 9
@@ -13190,6 +13193,66 @@
       }
     },
     {
+      "file": "OTA-SCI-0059-2026-DE.md",
+      "signature": "OTA-SCI-0059-2026-DE",
+      "series": "SCI",
+      "year": "2026",
+      "language": "DE",
+      "canonical": {
+        "title": "Meteoritisches Eisen",
+        "summary": "Meteoritisches Eisen: Herkunft, Zusammensetzung und archäometallurgische Nutzung in der Bronzezeit.",
+        "relatedCount": 2
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "| **Dokumenttyp:** | Scientific Publication · Wissenschaftliche Grundlage | | --- | --- | | **Signatur:** | OTA-SCI-0059-2026-DE | | **Arbeitsbezeichnung:** | OTA-SCI-HSS-A (Huter-der-Schwellen) | | **Temporaler Marker:** | 2026 | | **Epistemol. Marker:** | [R] Real · [T] Theoretisch · [S] Spekulativ | | **Version:** | 1.0 -- Erstarchivierung | | **Status…"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-SCI-HSS-A",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-TEC-0035",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 2
+      },
+      "metrics": {
+        "words": 1106,
+        "headings": 0,
+        "images": 0,
+        "tables": 1,
+        "inlineReferenceTargets": 2
+      },
+      "quality": {
+        "substance": "KURZ",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL",
+          "NO_HEADINGS"
+        ],
+        "priority": 3
+      }
+    },
+    {
       "file": "OTA-TEC-0016-2063-DE.md",
       "signature": "OTA-TEC-0016-2063-DE",
       "series": "TEC",
@@ -13583,10 +13646,8 @@
         "relations": [
           {
             "target": "OTA-ORG-0004-2075-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-ORG-0004-2075-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-ORG-0007",
@@ -13728,10 +13789,8 @@
         "relations": [
           {
             "target": "OTA-FND-0002-2025-DE",
-            "evidence": "bibliography-section",
-            "safe": false,
-            "suggestedRelation": "references",
-            "context": "Listed in bibliography/source section: OTA-FND-0002-2025-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-FND-0001-",
@@ -14119,10 +14178,8 @@
         "relations": [
           {
             "target": "OTA-FND-0017-2026-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-FND-0017-2026-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-FND-0017",
@@ -14141,10 +14198,8 @@
           },
           {
             "target": "OTA-CUL-0016-MULTI-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-CUL-0016-MULTI-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-HIS-0010",
@@ -14494,31 +14549,23 @@
         "relations": [
           {
             "target": "OTA-BIO-0012-2087-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-BIO-0012-2087-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-FND-0002-2025-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-FND-0002-2025-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-SCI-0014-2025-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-SCI-0014-2025-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-RED-0018-2091-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-RED-0018-2091-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-TIMELINE-ABGLEICH",
@@ -15031,10 +15078,8 @@
           },
           {
             "target": "OTA-FND-0016-2026-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-FND-0016-2026-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-FND-0005",
@@ -15778,17 +15823,13 @@
           },
           {
             "target": "OTA-SCI-0012-2188-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-SCI-0012-2188-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-BIO-0003-2195-EN",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-BIO-0003-2195-EN"
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
         "count": 4
@@ -16004,38 +16045,28 @@
           },
           {
             "target": "OTA-SCI-0036-2026-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-SCI-0036-2026-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-SCI-0037-2026-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-SCI-0037-2026-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-FND-0005-2025-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-FND-0005-2025-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-FND-0008-2025-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-FND-0008-2025-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-OBS-0001-2025-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-OBS-0001-2025-DE"
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
         "count": 6
@@ -16332,10 +16363,8 @@
           },
           {
             "target": "OTA-BIO-0010-2025-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-BIO-0010-2025-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-REQ-20261119-002",
@@ -16415,8 +16444,8 @@
         "count": 4
       },
       "metrics": {
-        "words": 2854,
-        "headings": 29,
+        "words": 1751,
+        "headings": 28,
         "images": 0,
         "tables": 1,
         "inlineReferenceTargets": 6
@@ -16698,10 +16727,8 @@
           },
           {
             "target": "OTA-SCI-0019-2025-DE",
-            "evidence": "bibliography-section",
-            "safe": false,
-            "suggestedRelation": "references",
-            "context": "Listed in bibliography/source section: OTA-SCI-0019-2025-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-SCI-0007-2026-",
@@ -16764,10 +16791,8 @@
         "relations": [
           {
             "target": "OTA-SCI-0032-2024-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-SCI-0032-2024-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-SCI-0007-2026-",
@@ -17069,6 +17094,60 @@
         "images": 0,
         "tables": 1,
         "inlineReferenceTargets": 10
+      },
+      "quality": {
+        "substance": "SUBSTANZIELL",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 2
+      }
+    },
+    {
+      "file": "OTA-SCI-0038-2026-EN.md",
+      "signature": "OTA-SCI-0038-2026-EN",
+      "series": "SCI",
+      "year": "2026",
+      "language": "EN",
+      "canonical": {
+        "title": "Quantum-Geometric Portals in Loop Quantum Gravity: A Testable Framework for Macroscopic Correlations",
+        "summary": "Working paper proposing a falsifiable extension of Loop Quantum Gravity predicting weak correlations between spatially separated spacetime regions. Primary predictions: correlated clock-rate deviations in global atomic clock networks (Δν/ν ~ 10⁻¹⁹) and harmonic patterns in gravitational wave detectors. Explicit falsification criteria provided.",
+        "relatedCount": 0
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "# Quantum-Geometric Portals in Loop Quantum Gravity: A Testable Framework for Macroscopic Correlations"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-REQ-20261106-",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 1
+      },
+      "metrics": {
+        "words": 5440,
+        "headings": 54,
+        "images": 0,
+        "tables": 1,
+        "inlineReferenceTargets": 1
       },
       "quality": {
         "substance": "SUBSTANZIELL",
@@ -17648,7 +17727,7 @@
       "language": "DE",
       "canonical": {
         "title": "Die Belousov-Zhabotinsky-Reaktion: Selbstorganisierte Dynamik, Nichtgleichgewicht und Systeme ohne Zentrum",
-        "summary": "Wissenschaftliche Analyse der BZ-Reaktion: Oregonator-Modell, Turing-artige Musterbildung, Nichtgleichgewichts-Thermodynamik und Bedeutung als Modellsystem für selbstorganisierte Komplexität.",
+        "summary": "Kurzfassung der BZ-Reaktion (Realgrundlage: DOC:KUE:KUE-SCI-0228-2026-DE) mit Werkbezügen: Ablehnung als Muster, Systeme ohne Zentrum, Vergleich mit OTA-Systemen und Übertragung auf den OTJIZE-Roman.",
         "relatedCount": 1
       },
       "extracted": {
@@ -17686,16 +17765,21 @@
             "target": "OTA-SCI-0062",
             "evidence": "inline-reference",
             "safe": false
+          },
+          {
+            "target": "OTA-REQ-20261126-004",
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
-        "count": 4
+        "count": 5
       },
       "metrics": {
-        "words": 1926,
-        "headings": 28,
+        "words": 1353,
+        "headings": 21,
         "images": 0,
         "tables": 1,
-        "inlineReferenceTargets": 5
+        "inlineReferenceTargets": 6
       },
       "quality": {
         "substance": "SUBSTANZIELL",
@@ -18031,16 +18115,26 @@
             "target": "OTA-FND-0025",
             "evidence": "inline-reference",
             "safe": false
+          },
+          {
+            "target": "OTA-SCI-0084-2164-EN",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-REQ-20261128-001",
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
-        "count": 2
+        "count": 4
       },
       "metrics": {
-        "words": 4138,
+        "words": 4312,
         "headings": 35,
         "images": 0,
         "tables": 1,
-        "inlineReferenceTargets": 5
+        "inlineReferenceTargets": 7
       },
       "quality": {
         "substance": "SUBSTANZIELL",
@@ -18385,53 +18479,6 @@
       }
     },
     {
-      "file": "OTA-SCI-0090-2026-DE.md",
-      "signature": "OTA-SCI-0090-2026-DE",
-      "series": "SCI",
-      "year": "2026",
-      "language": "DE",
-      "canonical": {
-        "title": "Utopia Planitia — Subsurface Ice and Settlement Potential",
-        "summary": "Wissenschaftliche Grundlage für einen späteren NOXIA-Siedlungskorridor in westlicher Utopia Planitia. Trennt beobachtete Eisvorkommen und reale Missionsdaten von fiktionaler Standortwahl und späterer Nutzung.",
-        "relatedCount": 4
-      },
-      "extracted": {
-        "title": null,
-        "author": null,
-        "classification": null,
-        "excerpt": "**Version:** 1.0 **Stand:** 11. September 2026 **Status:** wissenschaftlicher Grundlagenentwurf"
-      },
-      "titleReview": {
-        "tier": "OK",
-        "candidate": null,
-        "evidence": "canonical-title"
-      },
-      "candidates": {
-        "title": null,
-        "derivedTitle": null,
-        "summary": null,
-        "relations": [],
-        "count": 0
-      },
-      "metrics": {
-        "words": 578,
-        "headings": 13,
-        "images": 0,
-        "tables": 0,
-        "inlineReferenceTargets": 1
-      },
-      "quality": {
-        "substance": "KURZ",
-        "genericTitle": false,
-        "genericSummary": false,
-        "relationGap": false,
-        "flags": [
-          "NO_VISUAL"
-        ],
-        "priority": 2
-      }
-    },
-    {
       "file": "OTA-SCI-0091-2026-DE.md",
       "signature": "OTA-SCI-0091-2026-DE",
       "series": "SCI",
@@ -18686,60 +18733,6 @@
       }
     },
     {
-      "file": "OTA-SCI-0110-2026-DE.md",
-      "signature": "OTA-SCI-0110-2026-DE",
-      "series": "SCI",
-      "year": "2026",
-      "language": "DE",
-      "canonical": {
-        "title": "Adaptive Fertigung und Physical AI: Digitale Zwillinge, industrielle KI und autonome Robotik",
-        "summary": "Evidenzdossier zu adaptiver Fertigung, Industrial AI und Physical AI: reale Digital-Twin-, Robotik- und Edge-AI-Befunde werden von Herstellerclaims und NOXIA-Extrapolation getrennt; Schwerpunkt auf Closed-Loop-Betrieb, Sicherheit, Human Authority, Modellgültigkeit und Sim-to-real-Grenzen.",
-        "relatedCount": 2
-      },
-      "extracted": {
-        "title": null,
-        "author": null,
-        "classification": null,
-        "excerpt": "**Stand:** 18. Oktober 2026 **Status:** wissenschaftlich-technisches Evidenzdossier **Anlass:** `EXT-NOXIA-OTA-20260925-adaptive-factory-physical-ai-dossier`"
-      },
-      "titleReview": {
-        "tier": "OK",
-        "candidate": null,
-        "evidence": "canonical-title"
-      },
-      "candidates": {
-        "title": null,
-        "derivedTitle": null,
-        "summary": null,
-        "relations": [
-          {
-            "target": "OTA-SCI-0109",
-            "evidence": "inline-reference",
-            "safe": false
-          }
-        ],
-        "count": 1
-      },
-      "metrics": {
-        "words": 2237,
-        "headings": 55,
-        "images": 0,
-        "tables": 1,
-        "inlineReferenceTargets": 2
-      },
-      "quality": {
-        "substance": "SUBSTANZIELL",
-        "genericTitle": false,
-        "genericSummary": false,
-        "relationGap": true,
-        "flags": [
-          "RELATION_GAP",
-          "NO_VISUAL"
-        ],
-        "priority": 2
-      }
-    },
-    {
       "file": "OTA-SCI-0117-2026-DE.md",
       "signature": "OTA-SCI-0117-2026-DE",
       "series": "SCI",
@@ -18805,16 +18798,21 @@
             "target": "OTA-SCI-0083",
             "evidence": "inline-reference",
             "safe": false
+          },
+          {
+            "target": "OTA-REQ-20261125-001",
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
-        "count": 8
+        "count": 9
       },
       "metrics": {
-        "words": 1350,
-        "headings": 32,
+        "words": 1393,
+        "headings": 18,
         "images": 0,
         "tables": 1,
-        "inlineReferenceTargets": 8
+        "inlineReferenceTargets": 9
       },
       "quality": {
         "substance": "SUBSTANZIELL",
@@ -18889,16 +18887,21 @@
             "target": "OTA-SCI-0084",
             "evidence": "inline-reference",
             "safe": false
+          },
+          {
+            "target": "OTA-REQ-20261106-",
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
-        "count": 7
+        "count": 8
       },
       "metrics": {
-        "words": 1696,
+        "words": 1789,
         "headings": 22,
         "images": 0,
         "tables": 1,
-        "inlineReferenceTargets": 7
+        "inlineReferenceTargets": 8
       },
       "quality": {
         "substance": "SUBSTANZIELL",
@@ -18920,7 +18923,7 @@
       "language": "DE",
       "canonical": {
         "title": "Lodestone: Magnetit-Eisenstein — Natürlicher Permanentmagnet, Physik, Chemie, Entstehung, Vorkommen",
-        "summary": "Realwissenschaftliche Materialbasis für Lodestone (Magnetit-Eisenstein) als natürlichen Permanentmagneten: Maghemit-Mikrostruktur, REM-Ratio, Blitz-Magnetisierung, Domänenphysik, Feldstärken, Drei-Träger-Vergleich des Sauerland-Clusters, Vorkommen und historische Nutzung. SCI-Basis des Hör-Steins (OTA-TEC-0123).",
+        "summary": "Kurzfassung der Lodestone-Physik (Realgrundlage: DOC:KUE:KUE-SCI-0226-2026-DE) mit Werkbezügen: Außenfeld eines Lodestones, Drei-Träger-Vergleich des Sauerland-Clusters, Sauerland-Vorkommen und kulturelle Bedeutung. SCI-Basis des Hör-Steins (OTA-TEC-0123).",
         "relatedCount": 6
       },
       "extracted": {
@@ -18988,16 +18991,21 @@
             "target": "OTA-SCI-0085-2164-EN",
             "evidence": "inline-reference",
             "safe": false
+          },
+          {
+            "target": "OTA-REQ-20261125-003",
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
-        "count": 10
+        "count": 11
       },
       "metrics": {
-        "words": 2133,
-        "headings": 31,
+        "words": 1323,
+        "headings": 20,
         "images": 0,
         "tables": 1,
-        "inlineReferenceTargets": 10
+        "inlineReferenceTargets": 11
       },
       "quality": {
         "substance": "SUBSTANZIELL",
@@ -19216,31 +19224,23 @@
           },
           {
             "target": "OTA-TEC-0016-2063-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-TEC-0016-2063-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-TEC-0022-2025-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-TEC-0022-2025-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-SCI-0027-2025-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-SCI-0027-2025-DE"
+            "evidence": "inline-reference",
+            "safe": false
           },
           {
             "target": "OTA-SCI-0028-2025-DE",
-            "evidence": "explicit-related-section",
-            "safe": true,
-            "suggestedRelation": "related",
-            "context": "Explicitly listed under related/cross-reference section: OTA-SCI-0028-2025-DE"
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
         "count": 5
@@ -19739,8 +19739,8 @@
         "count": 3
       },
       "metrics": {
-        "words": 2220,
-        "headings": 41,
+        "words": 2393,
+        "headings": 42,
         "images": 0,
         "tables": 0,
         "inlineReferenceTargets": 3
@@ -20180,6 +20180,16 @@
             "safe": false
           },
           {
+            "target": "OTA-REQ-20261128-002",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-KUE-20261128-001",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
             "target": "OTA-TEC-0082",
             "evidence": "inline-reference",
             "safe": false
@@ -20190,14 +20200,14 @@
             "safe": false
           }
         ],
-        "count": 6
+        "count": 8
       },
       "metrics": {
-        "words": 1480,
+        "words": 1630,
         "headings": 26,
         "images": 0,
         "tables": 0,
-        "inlineReferenceTargets": 6
+        "inlineReferenceTargets": 8
       },
       "quality": {
         "substance": "SUBSTANZIELL",
@@ -21171,6 +21181,60 @@
         "images": 0,
         "tables": 1,
         "inlineReferenceTargets": 9
+      },
+      "quality": {
+        "substance": "SUBSTANZIELL",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 2
+      }
+    },
+    {
+      "file": "OTA-TEC-0126-2026-DE.md",
+      "signature": "OTA-TEC-0126-2026-DE",
+      "series": "TEC",
+      "year": "2026",
+      "language": "DE",
+      "canonical": {
+        "title": "Verteilte Robotik und MiniNode: Evidenzbasis für heterogene Roboterschwärme",
+        "summary": "Brückendokument: Bewertung der MiniNode-Architektur (ENG-SYS-MININODE-0001) gegen den realen Stand verteilter Robotik – Anschlüsse, Evidenzmatrix und Reifeweg; Realanker in KUE-SCI-0232.",
+        "relatedCount": 1
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "**Stand:** 30. November 2026 **Engineering-Bezug:** `ENG-SYS-MININODE-0001` / `ENG-MININODE-SWARM-r1`"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-REQ-20261117-002",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 1
+      },
+      "metrics": {
+        "words": 1112,
+        "headings": 17,
+        "images": 0,
+        "tables": 1,
+        "inlineReferenceTargets": 1
       },
       "quality": {
         "substance": "SUBSTANZIELL",
@@ -22227,53 +22291,6 @@
       }
     },
     {
-      "file": "OTA-SCI-0038-2026-EN.md",
-      "signature": "OTA-SCI-0038-2026-EN",
-      "series": "SCI",
-      "year": "2026",
-      "language": "EN",
-      "canonical": {
-        "title": "Quantum-Geometric Portals in Loop Quantum Gravity: A Testable Framework for Macroscopic Correlations",
-        "summary": "Working paper proposing a falsifiable extension of Loop Quantum Gravity predicting weak correlations between spatially separated spacetime regions. Primary predictions: correlated clock-rate deviations in global atomic clock networks (Δν/ν ~ 10⁻¹⁹) and harmonic patterns in gravitational wave detectors. Explicit falsification criteria provided.",
-        "relatedCount": 0
-      },
-      "extracted": {
-        "title": null,
-        "author": null,
-        "classification": null,
-        "excerpt": "# Quantum-Geometric Portals in Loop Quantum Gravity: A Testable Framework for Macroscopic Correlations"
-      },
-      "titleReview": {
-        "tier": "OK",
-        "candidate": null,
-        "evidence": "canonical-title"
-      },
-      "candidates": {
-        "title": null,
-        "derivedTitle": null,
-        "summary": null,
-        "relations": [],
-        "count": 0
-      },
-      "metrics": {
-        "words": 5217,
-        "headings": 54,
-        "images": 0,
-        "tables": 1,
-        "inlineReferenceTargets": 0
-      },
-      "quality": {
-        "substance": "SUBSTANZIELL",
-        "genericTitle": false,
-        "genericSummary": false,
-        "relationGap": false,
-        "flags": [
-          "NO_VISUAL"
-        ],
-        "priority": 0
-      }
-    },
-    {
       "file": "OTA-SCI-0061-2026-DE.md",
       "signature": "OTA-SCI-0061-2026-DE",
       "series": "SCI",
@@ -22423,7 +22440,7 @@
       "canonical": {
         "title": "Magnetobiologie künstlicher Habitate — Hypomagnetfeld, Mitochondrien, ROS und Evidenzgrenzen",
         "summary": "Evidenzdossier zu experimentellen Effekten hypomagnetischer und veränderter statischer Magnetfelder auf mitochondriale Physiologie und ROS in Modellorganismen. Trennt Befund, Mechanismushypothese und Raumfahrt-/Habitatextrapolation strikt.",
-        "relatedCount": 0
+        "relatedCount": 1
       },
       "extracted": {
         "title": null,
@@ -22507,65 +22524,6 @@
         ],
         "priority": 0
       }
-    },
-    {
-      "file": "OTA-TEC-0126-2026-DE.md",
-      "signature": "OTA-TEC-0126-2026-DE",
-      "series": "TEC",
-      "year": "2026",
-      "language": "DE",
-      "canonical": {
-        "title": "Verteilte Robotik und MiniNode: Evidenzbasis für heterogene Roboterschwärme",
-        "summary": "Evidenzorientierte technische Grundlage für das MiniNode-Konzept. Trennt real demonstrierte Schwarm- und Multi-Robot-Fähigkeiten von prototypischen Integrationen und der KUEPER-Engineering-Architektur ENG-SYS-MININODE-0001.",
-        "relatedCount": 0
-      },
-      "extracted": {
-        "title": null,
-        "author": null,
-        "classification": null,
-        "excerpt": "**Stand:** 18. Oktober 2026 **Engineering-Bezug:** `ENG-SYS-MININODE-0001` / `ENG-MININODE-SWARM-r1`"
-      },
-      "titleReview": {
-        "tier": "OK",
-        "candidate": null,
-        "evidence": "canonical-title"
-      },
-      "candidates": {
-        "title": null,
-        "derivedTitle": null,
-        "summary": null,
-        "relations": [],
-        "count": 0
-      },
-      "metrics": {
-        "words": 1734,
-        "headings": 26,
-        "images": 0,
-        "tables": 1,
-        "inlineReferenceTargets": 0
-      },
-      "quality": {
-        "substance": "SUBSTANZIELL",
-        "genericTitle": false,
-        "genericSummary": false,
-        "relationGap": false,
-        "flags": [
-          "NO_VISUAL"
-        ],
-        "priority": 0
-      }
     }
-  ],
-  "relationAnalysis": {
-    "mode": "context-aware-evidence",
-    "safeEvidence": [
-      "explicit-basis-label",
-      "explicit-related-section"
-    ],
-    "reviewOnlyEvidence": [
-      "bibliography-section",
-      "inline-reference"
-    ],
-    "note": "safe=true means safe for editorial review/curation, not automatic canonical mutation; bibliography references remain review-only."
-  }
+  ]
 }

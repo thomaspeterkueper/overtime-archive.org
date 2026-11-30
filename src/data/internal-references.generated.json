@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T17:50:54.853Z",
+  "generatedAt": "2026-11-30T14:56:32.215Z",
   "documents": [
     {
       "signature": "OTA-ART-0001-2087-DE",
@@ -1263,7 +1263,7 @@
     },
     {
       "signature": "OTA-SCI-0059-2026-DE",
-      "title": "OTA-SCI-0059-2026-DE",
+      "title": "Meteoritisches Eisen",
       "summary": "Meteoritisches Eisen: Herkunft, Zusammensetzung und archäometallurgische Nutzung in der Bronzezeit.",
       "file": "src/content/documents/OTA-SCI-0059-2026-DE.md"
     },
@@ -1288,7 +1288,7 @@
     {
       "signature": "OTA-SCI-0063-2026-DE",
       "title": "Die Belousov-Zhabotinsky-Reaktion: Selbstorganisierte Dynamik, Nichtgleichgewicht und Systeme ohne Zentrum",
-      "summary": "Wissenschaftliche Analyse der BZ-Reaktion: Oregonator-Modell, Turing-artige Musterbildung, Nichtgleichgewichts-Thermodynamik und Bedeutung als Modellsystem für selbstorganisierte Komplexität.",
+      "summary": "Kurzfassung der BZ-Reaktion (Realgrundlage: DOC:KUE:KUE-SCI-0228-2026-DE) mit Werkbezügen: Ablehnung als Muster, Systeme ohne Zentrum, Vergleich mit OTA-Systemen und Übertragung auf den OTJIZE-Roman.",
       "file": "src/content/documents/OTA-SCI-0063-2026-DE.md"
     },
     {
@@ -1498,7 +1498,7 @@
     {
       "signature": "OTA-SCI-0110-2026-DE",
       "title": "Adaptive Fertigung und Physical AI: Digitale Zwillinge, industrielle KI und autonome Robotik",
-      "summary": "Evidenzdossier zu adaptiver Fertigung, Industrial AI und Physical AI: reale Digital-Twin-, Robotik- und Edge-AI-Befunde werden von Herstellerclaims und NOXIA-Extrapolation getrennt; Schwerpunkt auf Closed-Loop-Betrieb, Sicherheit, Human Authority, Modellgültigkeit und Sim-to-real-Grenzen.",
+      "summary": "Brückendokument: NOXIA-Ableitungen, Autoritätsstufen A0–A5 (OTA-Arbeitsmodell) und Archivregel für adaptive Fabriken; Realteil (Digital Twins, industrielle KI, Physical AI 2026) in KUE-SCI-0229-2026-DE.",
       "file": "src/content/documents/OTA-SCI-0110-2026-DE.md"
     },
     {
@@ -1552,7 +1552,7 @@
     {
       "signature": "OTA-SCI-0119-2026-DE",
       "title": "Lodestone: Magnetit-Eisenstein — Natürlicher Permanentmagnet, Physik, Chemie, Entstehung, Vorkommen",
-      "summary": "Realwissenschaftliche Materialbasis für Lodestone (Magnetit-Eisenstein) als natürlichen Permanentmagneten: Maghemit-Mikrostruktur, REM-Ratio, Blitz-Magnetisierung, Domänenphysik, Feldstärken, Drei-Träger-Vergleich des Sauerland-Clusters, Vorkommen und historische Nutzung. SCI-Basis des Hör-Steins (OTA-TEC-0123).",
+      "summary": "Kurzfassung der Lodestone-Physik (Realgrundlage: DOC:KUE:KUE-SCI-0226-2026-DE) mit Werkbezügen: Außenfeld eines Lodestones, Drei-Träger-Vergleich des Sauerland-Clusters, Sauerland-Vorkommen und kulturelle Bedeutung. SCI-Basis des Hör-Steins (OTA-TEC-0123).",
       "file": "src/content/documents/OTA-SCI-0119-2026-DE.md"
     },
     {
@@ -2038,7 +2038,7 @@
     {
       "signature": "OTA-TEC-0126-2026-DE",
       "title": "Verteilte Robotik und MiniNode: Evidenzbasis für heterogene Roboterschwärme",
-      "summary": "Evidenzorientierte technische Grundlage für das MiniNode-Konzept. Trennt real demonstrierte Schwarm- und Multi-Robot-Fähigkeiten von prototypischen Integrationen und der KUEPER-Engineering-Architektur ENG-SYS-MININODE-0001.",
+      "summary": "Brückendokument: Bewertung der MiniNode-Architektur (ENG-SYS-MININODE-0001) gegen den realen Stand verteilter Robotik – Anschlüsse, Evidenzmatrix und Reifeweg; Realanker in KUE-SCI-0232.",
       "file": "src/content/documents/OTA-TEC-0126-2026-DE.md"
     },
     {
@@ -2049,7 +2049,7 @@
     }
   ],
   "summary": {
-    "referenceCount": 1723,
+    "referenceCount": 1728,
     "openReferenceCount": 242,
     "openTargetCount": 127,
     "classifications": {
@@ -5209,7 +5209,7 @@
       "source": "OTA-KOM-0002-2026-DE",
       "target": "OTA-CUL-0020",
       "contexts": [
-        "sch **Verbundene Dok.:** OTA-KOM-0003-2026-DE (Nongs Lied) · OTA-CUL-0019 · OTA-CUL-0020 **Version:** 1.2 --- Stimmbesetzung kanonisch verankert **Freigabestufe:** \\[EXTENDED\\] ------------------------ ----------"
+        "sch **Verbundene Dok.:** OTA-KOM-0003-2026-DE (Nongs Lied) · OTA-CUL-0019 · OTA-CUL-0020 **Version:** 1.3 --- Stimmbesetzung kanonisch verankert; \\[R-Anker\\] Harmonik präzisiert **Freigabestufe"
       ],
       "status": "unresolved",
       "classification": "missing",
@@ -6728,8 +6728,7 @@
       "source": "OTA-SCI-0084-2163-EN",
       "target": "OTA-SCI-0084-2164-EN",
       "contexts": [
-        "e\", \"Eigenzeit\", \"Holobiont\", \"Kalethra\"] relatedDocuments: [\"OTA-MON-0002-2142-DE\", \"OTA-FND-0025-2026-DE\", \"OTA-SCI-0084-2164-EN\"] summary: \"Fiktiver Fachartikel im Temenon-Universum. Ramirez et al. (2163) weisen nach, dass prokaryotische Zellen nicht an Temenon-Felder koppeln",
-        "bundene Dokumente:** | OTA-MON-0002-2142-DE (FTB-Grundgleichung) · OTA-FND-0025-2026-DE (Temenon-Taxonomie) · OTA-SCI-0084-2164-EN (Folgestudie, Muller et al. 2164) | Kurator: **Thomas Peter Küper** · Frankfurt am Main · 2026 --- ## Anmerkung des Kurators > **[KN-0.1]** > > *"
+        "gy* | | 2026 | Archivierung als OTA-SCI-0084-2163-EN | | 2026-11-28 | Verweis auf die Folgestudie korrigiert: OTA-SCI-0084-2164-EN → OTA-SCI-0085-2164-EN (Frontmatter und Kopf; Begutachtung nach ECO-ARC-0037, Link-/Metadatenkorrektur ohne Versionssprung). | | 2026-11-30 | Reale R"
       ],
       "status": "unresolved",
       "classification": "temporal-ambiguous",
@@ -7991,7 +7990,7 @@
       "target": "OTA-BIO-0001-2025-DE",
       "contexts": [
         "nter den verwandten Dokumenten bzw. Querverweisen aufgeführt.\" descriptionStatus: \"explicit\" - target: \"OTA-BIO-0001-2025-DE\" relation: \"related\" context: \"Im Dokument ausdrücklich unter den verwandten Dokumenten bzw. Querverweisen aufgeführt.\" descriptionStatus",
-        "s involved in biological effects of SO2.\" *European Journal of Pharmacology*. **Verwandte OTA-Dokumente:** - OTA-BIO-0001-2025-DE: Kaia Mousley — Profil (Kapitel 7: \"Die Quellen\") - OTA-SCI-0019-2025-DE: Die fünf Epochen des Gehirns (Epoche II-Vulnerabilität) - OTA-FND-0010-2025",
+        ". --- ## VI. QUELLENNACHWEIS Realgrundlage: `DOC:KUE:KUE-SCI-0231-2026-DE` **Verwandte OTA-Dokumente:** - OTA-BIO-0001-2025-DE: Kaia Mousley — Profil (Kapitel 7: \"Die Quellen\") - OTA-SCI-0019-2025-DE: Die fünf Epochen des Gehirns (Epoche II-Vulnerabilität) - OTA-FND-0010-2025",
         "ktivierung) --- ## VERWANDTE DOKUMENTE | Signatur | Titel | Relevanz | |----------|-------|----------| | **OTA-BIO-0001-2025-DE** | Kaia Mousley — Profil | Kapitel 7: \"Die Quellen\" (Primärszene) | | **OTA-SCI-0019-2025-DE** | Die fünf Epochen des Gehirns | Epoche II-Vulnerabil"
       ],
       "status": "resolved",
@@ -11311,7 +11310,7 @@
       "source": "OTA-KOM-0002-2026-DE",
       "target": "OTA-CUL-0019",
       "contexts": [
-        "schrift) · Deutsch **Verbundene Dok.:** OTA-KOM-0003-2026-DE (Nongs Lied) · OTA-CUL-0019 · OTA-CUL-0020 **Version:** 1.2 --- Stimmbesetzung kanonisch verankert **Freigabestufe:** \\[EXTENDED\\] --------------------"
+        "schrift) · Deutsch **Verbundene Dok.:** OTA-KOM-0003-2026-DE (Nongs Lied) · OTA-CUL-0019 · OTA-CUL-0020 **Version:** 1.3 --- Stimmbesetzung kanonisch verankert; \\[R-Anker\\] Harmonik präzisiert"
       ],
       "status": "resolved-base-id",
       "classification": "base-id-resolved",
@@ -12143,7 +12142,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-FND-0007-2025-DE",
-      "sourceCount": 8,
+      "sourceCount": 11,
       "priority": 0,
       "title": "noχ¹ᐃ: GENERATION MARS — Serienkonzept der Junior-Saga",
       "description": "noχ¹ᐃ: GENERATION MARS — SSEP 2091 Teilnehmerliste, kanonische 15 Personen.",
@@ -12161,7 +12160,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-FND-0007-2025-DE",
-      "sourceCount": 8,
+      "sourceCount": 11,
       "priority": 0,
       "title": "noχ¹ᐃ: GENERATION MARS — Serienkonzept der Junior-Saga",
       "description": "noχ¹ᐃ: GENERATION MARS — SSEP 2091 Teilnehmerliste, kanonische 15 Personen.",
@@ -12178,7 +12177,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-FND-0007-2025-DE",
-      "sourceCount": 8,
+      "sourceCount": 11,
       "priority": 0,
       "title": "noχ¹ᐃ: GENERATION MARS — Serienkonzept der Junior-Saga",
       "description": "noχ¹ᐃ: GENERATION MARS — SSEP 2091 Teilnehmerliste, kanonische 15 Personen.",
@@ -12196,7 +12195,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-FND-0007-2025-DE",
-      "sourceCount": 8,
+      "sourceCount": 11,
       "priority": 0,
       "title": "noχ¹ᐃ: GENERATION MARS — Serienkonzept der Junior-Saga",
       "description": "noχ¹ᐃ: GENERATION MARS — SSEP 2091 Teilnehmerliste, kanonische 15 Personen.",
@@ -12213,7 +12212,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-FND-0007-2025-DE",
-      "sourceCount": 8,
+      "sourceCount": 11,
       "priority": 0,
       "title": "noχ¹ᐃ: GENERATION MARS — Serienkonzept der Junior-Saga",
       "description": "noχ¹ᐃ: GENERATION MARS — SSEP 2091 Teilnehmerliste, kanonische 15 Personen.",
@@ -12231,7 +12230,58 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-FND-0007-2025-DE",
-      "sourceCount": 8,
+      "sourceCount": 11,
+      "priority": 0,
+      "title": "noχ¹ᐃ: GENERATION MARS — Serienkonzept der Junior-Saga",
+      "description": "noχ¹ᐃ: GENERATION MARS — SSEP 2091 Teilnehmerliste, kanonische 15 Personen.",
+      "descriptionStatus": "canonical",
+      "targetFile": "src/content/documents/OTA-FND-0007-2025-DE.md"
+    },
+    {
+      "source": "OTA-RED-0016-2091-DE",
+      "target": "OTA-FND-0007-2025-DE",
+      "contexts": [
+        "samt 146) ist ein überholter Archivstand und bleibt als > Inhalt der Nachricht erhalten. Kanonisch ist nach > OTA-FND-0007-2025-DE und OTA-RED-0017-2091-DE v1.1: 34 Nominierte, > davon 4 entfernt, 30 Teilnehmer (15+15).* II\\. Audio-Analyse 2.1 Primärfrequenz Die angehängte Aud"
+      ],
+      "status": "resolved",
+      "classification": "existing",
+      "candidates": [],
+      "resolvedTarget": "OTA-FND-0007-2025-DE",
+      "sourceCount": 11,
+      "priority": 0,
+      "title": "noχ¹ᐃ: GENERATION MARS — Serienkonzept der Junior-Saga",
+      "description": "noχ¹ᐃ: GENERATION MARS — SSEP 2091 Teilnehmerliste, kanonische 15 Personen.",
+      "descriptionStatus": "canonical",
+      "targetFile": "src/content/documents/OTA-FND-0007-2025-DE.md"
+    },
+    {
+      "source": "OTA-RED-0017-2091-DE",
+      "target": "OTA-FND-0007-2025-DE",
+      "contexts": [
+        "ericht > nennt weder Test noch Signifikanzniveau noch Kontrollkohorte. Nenner > ist der kanonische Stand nach OTA-FND-0007-2025-DE: 34 Nominierte, > davon 4 entfernt, 30 Teilnehmer (15+15). 4 von 34 entsprechen > 11,8 % (Wilson-95-%-Intervall etwa 4,7–26,6 %); ohne Vergleichsgrup"
+      ],
+      "status": "resolved",
+      "classification": "existing",
+      "candidates": [],
+      "resolvedTarget": "OTA-FND-0007-2025-DE",
+      "sourceCount": 11,
+      "priority": 0,
+      "title": "noχ¹ᐃ: GENERATION MARS — Serienkonzept der Junior-Saga",
+      "description": "noχ¹ᐃ: GENERATION MARS — SSEP 2091 Teilnehmerliste, kanonische 15 Personen.",
+      "descriptionStatus": "canonical",
+      "targetFile": "src/content/documents/OTA-FND-0007-2025-DE.md"
+    },
+    {
+      "source": "OTA-SCI-0013-2025-DE",
+      "target": "OTA-FND-0007-2025-DE",
+      "contexts": [
+        "uratornotiz (2026): Die 150 Kandidaten dieser Tabelle > sind ein überholter Archivstand. Kanonisch ist nach > OTA-FND-0007-2025-DE und OTA-RED-0017-2091-DE v1.1: 34 Nominierte, > davon 4 entfernt, 30 Teilnehmer (15+15). Die Zahlen und Prozente > bleiben als historischer Stand erh"
+      ],
+      "status": "resolved",
+      "classification": "existing",
+      "candidates": [],
+      "resolvedTarget": "OTA-FND-0007-2025-DE",
+      "sourceCount": 11,
       "priority": 0,
       "title": "noχ¹ᐃ: GENERATION MARS — Serienkonzept der Junior-Saga",
       "description": "noχ¹ᐃ: GENERATION MARS — SSEP 2091 Teilnehmerliste, kanonische 15 Personen.",
@@ -12249,7 +12299,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-FND-0007-2025-DE",
-      "sourceCount": 8,
+      "sourceCount": 11,
       "priority": 0,
       "title": "noχ¹ᐃ: GENERATION MARS — Serienkonzept der Junior-Saga",
       "description": "noχ¹ᐃ: GENERATION MARS — SSEP 2091 Teilnehmerliste, kanonische 15 Personen.",
@@ -12267,7 +12317,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-FND-0007-2025-DE",
-      "sourceCount": 8,
+      "sourceCount": 11,
       "priority": 0,
       "title": "noχ¹ᐃ: GENERATION MARS — Serienkonzept der Junior-Saga",
       "description": "noχ¹ᐃ: GENERATION MARS — SSEP 2091 Teilnehmerliste, kanonische 15 Personen.",
@@ -13617,7 +13667,7 @@
       "source": "OTA-SCI-0063-2026-DE",
       "target": "OTA-FND-0023-2026-DE",
       "contexts": [
-        "mente:** | OTA-SCI-0062-2026-DE (Mpemba) · OTA-SCI-0057-2026-DE (Otjize) · OTA-SCI-0058-2026-DE (Triclosan) · OTA-FND-0023-2026-DE (OTJIZE: Serienkonzept) | **Kurator:** Thomas Peter Küper · Frankfurt am Main · April 2026 --- ## I. ZUSAMMENFASSUNG Die **Belousov–Zhabotinsky-R"
+        "mente:** | OTA-SCI-0062-2026-DE (Mpemba) · OTA-SCI-0057-2026-DE (Otjize) · OTA-SCI-0058-2026-DE (Triclosan) · OTA-FND-0023-2026-DE (OTJIZE: Serienkonzept) | **Kurator:** Thomas Peter Küper · Frankfurt am Main · April 2026 --- ## I. ZUSAMMENFASSUNG Die Belousov-Zhabotinsky-Rea"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -13926,8 +13976,8 @@
       "source": "OTA-SCI-0084-2163-EN",
       "target": "OTA-FND-0025-2026-DE",
       "contexts": [
-        "\", \"Mikrobiom\", \"Dysbiose\", \"Eigenzeit\", \"Holobiont\", \"Kalethra\"] relatedDocuments: [\"OTA-MON-0002-2142-DE\", \"OTA-FND-0025-2026-DE\", \"OTA-SCI-0084-2164-EN\"] summary: \"Fiktiver Fachartikel im Temenon-Universum. Ramirez et al. (2163) weisen nach, dass prokaryotische Zellen nicht an",
-        "erung | | **Status:** | Kanonisch | | **Verbundene Dokumente:** | OTA-MON-0002-2142-DE (FTB-Grundgleichung) · OTA-FND-0025-2026-DE (Temenon-Taxonomie) · OTA-SCI-0084-2164-EN (Folgestudie, Muller et al. 2164) | Kurator: **Thomas Peter Küper** · Frankfurt am Main · 2026 --- ## A"
+        "\", \"Mikrobiom\", \"Dysbiose\", \"Eigenzeit\", \"Holobiont\", \"Kalethra\"] relatedDocuments: [\"OTA-MON-0002-2142-DE\", \"OTA-FND-0025-2026-DE\", \"OTA-SCI-0085-2164-EN\"] summary: \"Fiktiver Fachartikel im Temenon-Universum. Ramirez et al. (2163) weisen nach, dass prokaryotische Zellen nicht an",
+        "erung | | **Status:** | Kanonisch | | **Verbundene Dokumente:** | OTA-MON-0002-2142-DE (FTB-Grundgleichung) · OTA-FND-0025-2026-DE (Temenon-Taxonomie) · OTA-SCI-0085-2164-EN (Folgestudie, Muller et al. 2164) | Kurator: **Thomas Peter Küper** · Frankfurt am Main · 2026 --- ## A"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -14560,7 +14610,7 @@
       "source": "OTA-SCI-0090-2026-DE",
       "target": "OTA-HIS-0004-2021-DE",
       "contexts": [
-        ", \"ISRU\", \"Siedlungsplanung\", \"China\", \"Zhurong\"] relatedDocuments: [\"OTA-TEC-0034\", \"OTA-TEC-0089-2026-DE\", \"OTA-HIS-0004-2021-DE\", \"OTA-META-0004-2076-DE\"] summary: \"Wissenschaftliche Grundlage für einen späteren NOXIA-Siedlungskorridor in westlicher Utopia Planitia. Trennt beo"
+        ", \"ISRU\", \"Siedlungsplanung\", \"China\", \"Zhurong\"] relatedDocuments: [\"OTA-TEC-0034\", \"OTA-TEC-0089-2026-DE\", \"OTA-HIS-0004-2021-DE\", \"OTA-META-0004-2076-DE\", \"DOC:KUE:KUE-SCI-0202-2026-DE\", \"DOC:KUE:KUE-SCI-0233-2026-DE\"] summary: \"Wissenschaftliche Grundlage für einen späteren N"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -16309,7 +16359,7 @@
       "source": "OTA-KOM-0002-2026-DE",
       "target": "OTA-KOM-0003-2026-DE",
       "contexts": [
-        "h · Thai (Transliteration & Originalschrift) · Deutsch **Verbundene Dok.:** OTA-KOM-0003-2026-DE (Nongs Lied) · OTA-CUL-0019 · OTA-CUL-0020 **Version:** 1.2 --- Stimmbesetzung kanonisch verankert **Fre"
+        "h · Thai (Transliteration & Originalschrift) · Deutsch **Verbundene Dok.:** OTA-KOM-0003-2026-DE (Nongs Lied) · OTA-CUL-0019 · OTA-CUL-0020 **Version:** 1.3 --- Stimmbesetzung kanonisch verankert;"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -17592,8 +17642,8 @@
       "source": "OTA-SCI-0090-2026-DE",
       "target": "OTA-META-0004-2076-DE",
       "contexts": [
-        "ung\", \"China\", \"Zhurong\"] relatedDocuments: [\"OTA-TEC-0034\", \"OTA-TEC-0089-2026-DE\", \"OTA-HIS-0004-2021-DE\", \"OTA-META-0004-2076-DE\"] summary: \"Wissenschaftliche Grundlage für einen späteren NOXIA-Siedlungskorridor in westlicher Utopia Planitia. Trennt beobachtete Eisvorkommen und",
-        "und typografische Ausgestaltung abgeleiteter Kaiwu-Bezeichnungen; der Stadtname **Kaiwu (开物)** selbst ist in `OTA-META-0004-2076-DE` kanonisch festgelegt. ## 9. Quellen - Gao, X. et al. (2022): *Geomorphic contexts and science focus of the Zhurong landing site on Mars*, Nature A"
+        "ung\", \"China\", \"Zhurong\"] relatedDocuments: [\"OTA-TEC-0034\", \"OTA-TEC-0089-2026-DE\", \"OTA-HIS-0004-2021-DE\", \"OTA-META-0004-2076-DE\", \"DOC:KUE:KUE-SCI-0202-2026-DE\", \"DOC:KUE:KUE-SCI-0233-2026-DE\"] summary: \"Wissenschaftliche Grundlage für einen späteren NOXIA-Siedlungskorridor in",
+        "und typografische Ausgestaltung abgeleiteter Kaiwu-Bezeichnungen; der Stadtname **Kaiwu (开物)** selbst ist in `OTA-META-0004-2076-DE` kanonisch festgelegt. ## 8. Quellen - Realgrundlage: `DOC:KUE:KUE-SCI-0202-2026-DE`, `DOC:KUE:KUE-SCI-0233-2026-DE`. ## 9. Kanonregel Dieses Dok"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -18046,9 +18096,9 @@
       "source": "OTA-SCI-0084-2163-EN",
       "target": "OTA-MON-0002-2142-DE",
       "contexts": [
-        "\"FTB\", \"Hayashi-Okonkwo\", \"Mikrobiom\", \"Dysbiose\", \"Eigenzeit\", \"Holobiont\", \"Kalethra\"] relatedDocuments: [\"OTA-MON-0002-2142-DE\", \"OTA-FND-0025-2026-DE\", \"OTA-SCI-0084-2164-EN\"] summary: \"Fiktiver Fachartikel im Temenon-Universum. Ramirez et al. (2163) weisen nach, dass prokar",
-        "prache) | | **Version:** | 1.0 — Erstarchivierung | | **Status:** | Kanonisch | | **Verbundene Dokumente:** | OTA-MON-0002-2142-DE (FTB-Grundgleichung) · OTA-FND-0025-2026-DE (Temenon-Taxonomie) · OTA-SCI-0084-2164-EN (Folgestudie, Muller et al. 2164) | Kurator: **Thomas Peter K",
-        "menon: A Theory of Local Eigentime Homogenization*. Ceres Institute Press. DOI: 10.2142/avi.temenon.v1 — vgl. OTA-MON-0002-2142-DE 3. Hayashi-Okonkwo Y. (2142). Mitochondrial synchronization mechanisms in Temenon coupling. In: *Temenon*, Chapter 2.3. 4. Sender R et al. (2016)."
+        "\"FTB\", \"Hayashi-Okonkwo\", \"Mikrobiom\", \"Dysbiose\", \"Eigenzeit\", \"Holobiont\", \"Kalethra\"] relatedDocuments: [\"OTA-MON-0002-2142-DE\", \"OTA-FND-0025-2026-DE\", \"OTA-SCI-0085-2164-EN\"] summary: \"Fiktiver Fachartikel im Temenon-Universum. Ramirez et al. (2163) weisen nach, dass prokar",
+        "prache) | | **Version:** | 1.0 — Erstarchivierung | | **Status:** | Kanonisch | | **Verbundene Dokumente:** | OTA-MON-0002-2142-DE (FTB-Grundgleichung) · OTA-FND-0025-2026-DE (Temenon-Taxonomie) · OTA-SCI-0085-2164-EN (Folgestudie, Muller et al. 2164) | Kurator: **Thomas Peter K",
+        "menon: A Theory of Local Eigentime Homogenization*. Ceres Institute Press. DOI: 10.2142/avi.temenon.v1 — vgl. OTA-MON-0002-2142-DE 3. Hayashi-Okonkwo Y. (2142). Mitochondrial synchronization mechanisms in Temenon coupling. In: *Temenon*, Chapter 2.3. 4. Sender R, Fuchs S, Milo"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -21154,6 +21204,7 @@
       "target": "OTA-RED-0016-2091-DE",
       "contexts": [
         "nter den verwandten Dokumenten bzw. Querverweisen aufgeführt.\" descriptionStatus: \"explicit\" - target: \"OTA-RED-0016-2091-DE\" relation: \"related\" context: \"Im Dokument ausdrücklich unter den verwandten Dokumenten bzw. Querverweisen aufgeführt.\" descriptionStatus",
+        "e > lässt sich daraus keine „signifikante Erhöhung“ ableiten \\[OFFEN\\]. > Die in OTA-SCI-0013-2025-DE 3.2 und OTA-RED-0016-2091-DE genannten > 150 bzw. 146 Teilnehmer sind überholte Archivstände.* > *\\[KN-01\\] Kuratornotiz: Lena Kowalski wurde nicht aus dem Programm > entfernt,",
         "**Status** OTA-BIO-0006-2025-DE Lena Kowalski --- Profil Kanonisch OTA-RED-0016-2091-DE Das 432-FREQ-ECHO-Signal Kanonisch OTA-SCI-0013-2025-DE Frequenz-Sensitivität bei *Ausstehend* Mar"
       ],
       "status": "resolved",
@@ -21324,6 +21375,7 @@
       "target": "OTA-RED-0017-2091-DE",
       "contexts": [
         "nter den verwandten Dokumenten bzw. Querverweisen aufgeführt.\" descriptionStatus: \"explicit\" - target: \"OTA-RED-0017-2091-DE\" relation: \"related\" context: \"Im Dokument ausdrücklich unter den verwandten Dokumenten bzw. Querverweisen aufgeführt.\" descriptionStatus",
+        "ter Archivstand und bleibt als > Inhalt der Nachricht erhalten. Kanonisch ist nach > OTA-FND-0007-2025-DE und OTA-RED-0017-2091-DE v1.1: 34 Nominierte, > davon 4 entfernt, 30 Teilnehmer (15+15).* II\\. Audio-Analyse 2.1 Primärfrequenz Die angehängte Audiodatei (AUDIO_432.wav, 3",
         "n die Nacht Kanonisch OTA-BIO-0006-2025-DE Lena Kowalski --- Profil Kanonisch OTA-RED-0017-2091-DE Die vier Ausfälle Archiviert ---------------------- ---------------------------------- -------------- ━━━━━━━━━━━━━━━━━━━━━━━━━"
       ],
       "status": "resolved",
@@ -21360,7 +21412,8 @@
       "target": "OTA-RED-0017-2091-DE",
       "contexts": [
         "quenz-Sensitivit\\u00e4t\", \"Lambda\", \"Haplogruppe\", \"Biomedizin\", \"Omnizedenz\"] relatedDocuments: - target: \"OTA-RED-0017-2091-DE\" relation: \"related\" context: \"Im Dokument ausdrücklich unter den verwandten Dokumenten bzw. Querverweisen aufgeführt.\" descriptionStatus",
-        "] Kuratornotiz: Die 4 Teilnehmer mit stark erweitertem > Hörbereich wurden aus dem Programm entfernt (siehe > OTA-RED-0017-2091-DE). Lena Kowalski (22--23 kHz) wurde nicht > entfernt, da sie gelernt hatte, mit ihrer Sensitivität umzugehen.* IV\\. Die χ-Feld-Hypothese *\\[F\\] Fikt",
+        "] Kuratornotiz: Die 4 Teilnehmer mit stark erweitertem > Hörbereich wurden aus dem Programm entfernt (siehe > OTA-RED-0017-2091-DE). Lena Kowalski (22--23 kHz) wurde nicht > entfernt, da sie gelernt hatte, mit ihrer Sensitivität umzugehen.* > *\\[KN-05\\] Kuratornotiz (2026): Die",
+        "50 Kandidaten dieser Tabelle > sind ein überholter Archivstand. Kanonisch ist nach > OTA-FND-0007-2025-DE und OTA-RED-0017-2091-DE v1.1: 34 Nominierte, > davon 4 entfernt, 30 Teilnehmer (15+15). Die Zahlen und Prozente > bleiben als historischer Stand erhalten; auf den kanonische",
         "**Status** OTA-BIO-0006-2025-DE Lena Kowalski --- Profil Kanonisch OTA-RED-0017-2091-DE Die vier Ausfälle Archiviert OTA-SCI-0009-2025-DE Planetare Schumann-Resonanzen Kanonisch OTA-SCI-0008-2096-DE Stim"
       ],
       "status": "resolved",
@@ -22510,7 +22563,7 @@
       "source": "OTA-RED-0017-2091-DE",
       "target": "OTA-SCI-0012-2188-DE",
       "contexts": [
-        "3 epistemicStatus: [\"F\", \"W\"] tags: [\"Klassifiziert\", \"2091\", \"NOXIA\", \"RED\"] relatedDocuments: - target: \"OTA-SCI-0012-2188-DE\" relation: \"related\" context: \"Im Dokument ausdrücklich unter den verwandten Dokumenten bzw. Querverweisen aufgeführt.\" descriptionStatus",
+        "atus: [\"F\", \"W\", \"R\", \"OFFEN\"] tags: [\"Klassifiziert\", \"2091\", \"NOXIA\", \"RED\"] relatedDocuments: - target: \"OTA-SCI-0012-2188-DE\" relation: \"related\" context: \"Im Dokument ausdrücklich unter den verwandten Dokumenten bzw. Querverweisen aufgeführt.\" descriptionStatus",
         "rn außer Musik und Mathematik. > *Tatsächlicher Befund: Die gezeichneten Muster entsprechen Strukturen > aus OTA-SCI-0012-2188-DE (Polare Kohärenz). Unmöglich, da dieses > Dokument erst 2188 veröffentlicht wird.* 2.4 Fall D: ███████████ ------------------- ------------------",
         "equenz-Sensitivität bei *Ausstehend* Mars-Kindern OTA-SCI-0012-2188-DE Polare Kohärenz im χ-Feld Archiviert ---------------------- ---------------------------------- -------------- ━━━━━━━━━━━━━━━━━━━━━━━━━"
       ],
@@ -22567,6 +22620,7 @@
       "target": "OTA-SCI-0013-2025-DE",
       "contexts": [
         "nter den verwandten Dokumenten bzw. Querverweisen aufgeführt.\" descriptionStatus: \"explicit\" - target: \"OTA-SCI-0013-2025-DE\" relation: \"related\" context: \"Im Dokument ausdrücklich unter den verwandten Dokumenten bzw. Querverweisen aufgeführt.\" descriptionStatus",
+        "26,6 %); ohne Vergleichsgruppe > lässt sich daraus keine „signifikante Erhöhung“ ableiten \\[OFFEN\\]. > Die in OTA-SCI-0013-2025-DE 3.2 und OTA-RED-0016-2091-DE genannten > 150 bzw. 146 Teilnehmer sind überholte Archivstände.* > *\\[KN-01\\] Kuratornotiz: Lena Kowalski wurde nicht",
         "lski --- Profil Kanonisch OTA-RED-0016-2091-DE Das 432-FREQ-ECHO-Signal Kanonisch OTA-SCI-0013-2025-DE Frequenz-Sensitivität bei *Ausstehend* Mars-Kindern OTA-SCI-0012-2188-DE Polare Kohär"
       ],
       "status": "resolved",
@@ -23476,7 +23530,7 @@
       "contexts": [
         "nline-Liste des Ausgangsdokuments als relatedDocuments hinterlegt; beim Encoding-Pass erhalten.\" - target: \"OTA-SCI-0019-2025-DE\" relation: \"related\" context: \"Im Dokument ausdrücklich unter den verwandten Dokumenten bzw. Querverweisen aufgeführt.\" descriptionStatus",
         "e Quelle gleichermaßen eingebunden sind. --- ### 3.4 Epoche-II-Vulnerabilität von Kaia **[I] Verbindung zu OTA-SCI-0019-2025-DE** Nach Mousley befindet sich Kaia mit 31 Jahren am Übergang zwischen **Epoche II und III**, dem stärksten topologischen Wendepunkt des Gehirns. **E",
-        "gy*. **Verwandte OTA-Dokumente:** - OTA-BIO-0001-2025-DE: Kaia Mousley — Profil (Kapitel 7: \"Die Quellen\") - OTA-SCI-0019-2025-DE: Die fünf Epochen des Gehirns (Epoche II-Vulnerabilität) - OTA-FND-0010-2025-DE: Grundlagen der Sehnsucht (DMN-Aktivierung) --- ## VERWANDTE DOKUME",
+        "-DE` **Verwandte OTA-Dokumente:** - OTA-BIO-0001-2025-DE: Kaia Mousley — Profil (Kapitel 7: \"Die Quellen\") - OTA-SCI-0019-2025-DE: Die fünf Epochen des Gehirns (Epoche II-Vulnerabilität) - OTA-FND-0010-2025-DE: Grundlagen der Sehnsucht (DMN-Aktivierung) --- ## VERWANDTE DOKUME",
         "----------| | **OTA-BIO-0001-2025-DE** | Kaia Mousley — Profil | Kapitel 7: \"Die Quellen\" (Primärszene) | | **OTA-SCI-0019-2025-DE** | Die fünf Epochen des Gehirns | Epoche II-Vulnerabilität (Wendepunkt 2) | | **OTA-FND-0010-2025-DE** | Grundlagen der Sehnsucht | DMN-Aktivierung,"
       ],
       "status": "resolved",
@@ -26738,7 +26792,7 @@
       "source": "OTA-SCI-0063-2026-DE",
       "target": "OTA-SCI-0057-2026-DE",
       "contexts": [
-        "m-Status:** | Publikationsfähig (Abschnitte I–VII) | | **Bezug-Dokumente:** | OTA-SCI-0062-2026-DE (Mpemba) · OTA-SCI-0057-2026-DE (Otjize) · OTA-SCI-0058-2026-DE (Triclosan) · OTA-FND-0023-2026-DE (OTJIZE: Serienkonzept) | **Kurator:** Thomas Peter Küper · Frankfurt am Main · A"
+        "*Realgrundlage:** | `DOC:KUE:KUE-SCI-0228-2026-DE` | | **Bezug-Dokumente:** | OTA-SCI-0062-2026-DE (Mpemba) · OTA-SCI-0057-2026-DE (Otjize) · OTA-SCI-0058-2026-DE (Triclosan) · OTA-FND-0023-2026-DE (OTJIZE: Serienkonzept) | **Kurator:** Thomas Peter Küper · Frankfurt am Main · A"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -26889,7 +26943,7 @@
       "source": "OTA-SCI-0063-2026-DE",
       "target": "OTA-SCI-0058-2026-DE",
       "contexts": [
-        "(Abschnitte I–VII) | | **Bezug-Dokumente:** | OTA-SCI-0062-2026-DE (Mpemba) · OTA-SCI-0057-2026-DE (Otjize) · OTA-SCI-0058-2026-DE (Triclosan) · OTA-FND-0023-2026-DE (OTJIZE: Serienkonzept) | **Kurator:** Thomas Peter Küper · Frankfurt am Main · April 2026 --- ## I. ZUSAMMENFA"
+        "-SCI-0228-2026-DE` | | **Bezug-Dokumente:** | OTA-SCI-0062-2026-DE (Mpemba) · OTA-SCI-0057-2026-DE (Otjize) · OTA-SCI-0058-2026-DE (Triclosan) · OTA-FND-0023-2026-DE (OTJIZE: Serienkonzept) | **Kurator:** Thomas Peter Küper · Frankfurt am Main · April 2026 --- ## I. ZUSAMMENFA"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -26933,14 +26987,14 @@
       "candidates": [
         {
           "signature": "OTA-SCI-0059-2026-DE",
-          "title": "OTA-SCI-0059-2026-DE",
+          "title": "Meteoritisches Eisen",
           "file": "src/content/documents/OTA-SCI-0059-2026-DE.md"
         }
       ],
       "resolvedTarget": "OTA-SCI-0059-2026-DE",
       "sourceCount": 10,
       "priority": 0,
-      "title": "OTA-SCI-0059-2026-DE",
+      "title": "Meteoritisches Eisen",
       "description": "Meteoritisches Eisen: Herkunft, Zusammensetzung und archäometallurgische Nutzung in der Bronzezeit.",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0059-2026-DE.md"
@@ -26956,14 +27010,14 @@
       "candidates": [
         {
           "signature": "OTA-SCI-0059-2026-DE",
-          "title": "OTA-SCI-0059-2026-DE",
+          "title": "Meteoritisches Eisen",
           "file": "src/content/documents/OTA-SCI-0059-2026-DE.md"
         }
       ],
       "resolvedTarget": "OTA-SCI-0059-2026-DE",
       "sourceCount": 10,
       "priority": 0,
-      "title": "OTA-SCI-0059-2026-DE",
+      "title": "Meteoritisches Eisen",
       "description": "Meteoritisches Eisen: Herkunft, Zusammensetzung und archäometallurgische Nutzung in der Bronzezeit.",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0059-2026-DE.md"
@@ -26980,14 +27034,14 @@
       "candidates": [
         {
           "signature": "OTA-SCI-0059-2026-DE",
-          "title": "OTA-SCI-0059-2026-DE",
+          "title": "Meteoritisches Eisen",
           "file": "src/content/documents/OTA-SCI-0059-2026-DE.md"
         }
       ],
       "resolvedTarget": "OTA-SCI-0059-2026-DE",
       "sourceCount": 10,
       "priority": 0,
-      "title": "OTA-SCI-0059-2026-DE",
+      "title": "Meteoritisches Eisen",
       "description": "Meteoritisches Eisen: Herkunft, Zusammensetzung und archäometallurgische Nutzung in der Bronzezeit.",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0059-2026-DE.md"
@@ -27004,14 +27058,14 @@
       "candidates": [
         {
           "signature": "OTA-SCI-0059-2026-DE",
-          "title": "OTA-SCI-0059-2026-DE",
+          "title": "Meteoritisches Eisen",
           "file": "src/content/documents/OTA-SCI-0059-2026-DE.md"
         }
       ],
       "resolvedTarget": "OTA-SCI-0059-2026-DE",
       "sourceCount": 10,
       "priority": 0,
-      "title": "OTA-SCI-0059-2026-DE",
+      "title": "Meteoritisches Eisen",
       "description": "Meteoritisches Eisen: Herkunft, Zusammensetzung und archäometallurgische Nutzung in der Bronzezeit.",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0059-2026-DE.md"
@@ -27027,14 +27081,14 @@
       "candidates": [
         {
           "signature": "OTA-SCI-0059-2026-DE",
-          "title": "OTA-SCI-0059-2026-DE",
+          "title": "Meteoritisches Eisen",
           "file": "src/content/documents/OTA-SCI-0059-2026-DE.md"
         }
       ],
       "resolvedTarget": "OTA-SCI-0059-2026-DE",
       "sourceCount": 10,
       "priority": 0,
-      "title": "OTA-SCI-0059-2026-DE",
+      "title": "Meteoritisches Eisen",
       "description": "Meteoritisches Eisen: Herkunft, Zusammensetzung und archäometallurgische Nutzung in der Bronzezeit.",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0059-2026-DE.md"
@@ -27044,21 +27098,21 @@
       "target": "OTA-SCI-0059",
       "contexts": [
         "chaft ## Vulkanisches Glas — Mineralogie, Magnetismus, Optik, Physik **Serie:** SCI **Verwandte Dokumente:** OTA-SCI-0059 (Meteoritisches Eisen/Kamacit) · OTA-SCI-0060 (Biogenes Magnetit) · OTA-SCI-0118 (Obsidian: Archäometrie) · OTA-TEC-0124 (Splitterlupe) **Verfasst vo",
-        "matrix als Einbettungsmedium `[R]` Der entscheidende Unterschied zu kristallinem Magnetit (wie in der Kette, OTA-SCI-0059): In Obsidian sind Magnetit-Kristalle in einer **amorphen Glasmatrix** eingebettet, die beim Abkühlen erstarrt ist. Die Kristalle können sich nach d"
+        "mänenphysik und Quellen: `DOC:KUE:KUE-SCI-0227-2026-DE`. Anders als kristalliner Magnetit (wie in der Kette, OTA-SCI-0059) ist der Magnetit in Obsidian in eine amorphe Glasmatrix eingebettet. --- ## III. OPTISCHE EIGENSCHAFTEN `[R]` Polierter Obsidian reflektiert bei"
       ],
       "status": "resolved-base-id",
       "classification": "base-id-resolved",
       "candidates": [
         {
           "signature": "OTA-SCI-0059-2026-DE",
-          "title": "OTA-SCI-0059-2026-DE",
+          "title": "Meteoritisches Eisen",
           "file": "src/content/documents/OTA-SCI-0059-2026-DE.md"
         }
       ],
       "resolvedTarget": "OTA-SCI-0059-2026-DE",
       "sourceCount": 10,
       "priority": 0,
-      "title": "OTA-SCI-0059-2026-DE",
+      "title": "Meteoritisches Eisen",
       "description": "Meteoritisches Eisen: Herkunft, Zusammensetzung und archäometallurgische Nutzung in der Bronzezeit.",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0059-2026-DE.md"
@@ -27074,14 +27128,14 @@
       "candidates": [
         {
           "signature": "OTA-SCI-0059-2026-DE",
-          "title": "OTA-SCI-0059-2026-DE",
+          "title": "Meteoritisches Eisen",
           "file": "src/content/documents/OTA-SCI-0059-2026-DE.md"
         }
       ],
       "resolvedTarget": "OTA-SCI-0059-2026-DE",
       "sourceCount": 10,
       "priority": 0,
-      "title": "OTA-SCI-0059-2026-DE",
+      "title": "Meteoritisches Eisen",
       "description": "Meteoritisches Eisen: Herkunft, Zusammensetzung und archäometallurgische Nutzung in der Bronzezeit.",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0059-2026-DE.md"
@@ -27091,21 +27145,21 @@
       "target": "OTA-SCI-0059",
       "contexts": [
         "t — Physik, Chemie, Entstehung, Vorkommen **Serie:** SCI **Verwandte Dokumente:** OTA-TEC-0123 (Hör-Stein) · OTA-SCI-0059 (Meteoritisches Eisen) · OTA-SCI-0117 (Obsidian) · OTA-SCI-0060 (Biogenes Magnetit) **Verfasst von:** Thomas Peter Küper · 2026 --- ## VORBEMERKUNG",
-        "tmagneten. Es dient als SCI-Fundament für OTA-TEC-0123 (Hör-Stein). Zusammen mit OTA-SCI-0117 (Obsidian) und OTA-SCI-0059 (Meteoritisches Eisen) bildet es das Dreier-Cluster der Sauerland-Artefakt-Physik: alle drei Objekte tragen denselben magnetischen Grundstoff (Fe₃O₄"
+        "zusammen. Es dient als SCI-Fundament für OTA-TEC-0123 (Hör-Stein). Zusammen mit OTA-SCI-0117 (Obsidian) und OTA-SCI-0059 (Meteoritisches Eisen) bildet es das Dreier-Cluster der Sauerland-Artefakt-Physik: alle drei Objekte tragen denselben magnetischen Grundstoff (Fe₃O₄"
       ],
       "status": "resolved-base-id",
       "classification": "base-id-resolved",
       "candidates": [
         {
           "signature": "OTA-SCI-0059-2026-DE",
-          "title": "OTA-SCI-0059-2026-DE",
+          "title": "Meteoritisches Eisen",
           "file": "src/content/documents/OTA-SCI-0059-2026-DE.md"
         }
       ],
       "resolvedTarget": "OTA-SCI-0059-2026-DE",
       "sourceCount": 10,
       "priority": 0,
-      "title": "OTA-SCI-0059-2026-DE",
+      "title": "Meteoritisches Eisen",
       "description": "Meteoritisches Eisen: Herkunft, Zusammensetzung und archäometallurgische Nutzung in der Bronzezeit.",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0059-2026-DE.md"
@@ -27122,14 +27176,14 @@
       "candidates": [
         {
           "signature": "OTA-SCI-0059-2026-DE",
-          "title": "OTA-SCI-0059-2026-DE",
+          "title": "Meteoritisches Eisen",
           "file": "src/content/documents/OTA-SCI-0059-2026-DE.md"
         }
       ],
       "resolvedTarget": "OTA-SCI-0059-2026-DE",
       "sourceCount": 10,
       "priority": 0,
-      "title": "OTA-SCI-0059-2026-DE",
+      "title": "Meteoritisches Eisen",
       "description": "Meteoritisches Eisen: Herkunft, Zusammensetzung und archäometallurgische Nutzung in der Bronzezeit.",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0059-2026-DE.md"
@@ -27147,14 +27201,14 @@
       "candidates": [
         {
           "signature": "OTA-SCI-0059-2026-DE",
-          "title": "OTA-SCI-0059-2026-DE",
+          "title": "Meteoritisches Eisen",
           "file": "src/content/documents/OTA-SCI-0059-2026-DE.md"
         }
       ],
       "resolvedTarget": "OTA-SCI-0059-2026-DE",
       "sourceCount": 10,
       "priority": 0,
-      "title": "OTA-SCI-0059-2026-DE",
+      "title": "Meteoritisches Eisen",
       "description": "Meteoritisches Eisen: Herkunft, Zusammensetzung und archäometallurgische Nutzung in der Bronzezeit.",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0059-2026-DE.md"
@@ -27171,7 +27225,7 @@
       "resolvedTarget": "OTA-SCI-0059-2026-DE",
       "sourceCount": 6,
       "priority": 0,
-      "title": "OTA-SCI-0059-2026-DE",
+      "title": "Meteoritisches Eisen",
       "description": "Meteoritisches Eisen: Herkunft, Zusammensetzung und archäometallurgische Nutzung in der Bronzezeit.",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0059-2026-DE.md"
@@ -27188,7 +27242,7 @@
       "resolvedTarget": "OTA-SCI-0059-2026-DE",
       "sourceCount": 6,
       "priority": 0,
-      "title": "OTA-SCI-0059-2026-DE",
+      "title": "Meteoritisches Eisen",
       "description": "Meteoritisches Eisen: Herkunft, Zusammensetzung und archäometallurgische Nutzung in der Bronzezeit.",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0059-2026-DE.md"
@@ -27205,7 +27259,7 @@
       "resolvedTarget": "OTA-SCI-0059-2026-DE",
       "sourceCount": 6,
       "priority": 0,
-      "title": "OTA-SCI-0059-2026-DE",
+      "title": "Meteoritisches Eisen",
       "description": "Meteoritisches Eisen: Herkunft, Zusammensetzung und archäometallurgische Nutzung in der Bronzezeit.",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0059-2026-DE.md"
@@ -27222,7 +27276,7 @@
       "resolvedTarget": "OTA-SCI-0059-2026-DE",
       "sourceCount": 6,
       "priority": 0,
-      "title": "OTA-SCI-0059-2026-DE",
+      "title": "Meteoritisches Eisen",
       "description": "Meteoritisches Eisen: Herkunft, Zusammensetzung und archäometallurgische Nutzung in der Bronzezeit.",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0059-2026-DE.md"
@@ -27239,7 +27293,7 @@
       "resolvedTarget": "OTA-SCI-0059-2026-DE",
       "sourceCount": 6,
       "priority": 0,
-      "title": "OTA-SCI-0059-2026-DE",
+      "title": "Meteoritisches Eisen",
       "description": "Meteoritisches Eisen: Herkunft, Zusammensetzung und archäometallurgische Nutzung in der Bronzezeit.",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0059-2026-DE.md"
@@ -27256,7 +27310,7 @@
       "resolvedTarget": "OTA-SCI-0059-2026-DE",
       "sourceCount": 6,
       "priority": 0,
-      "title": "OTA-SCI-0059-2026-DE",
+      "title": "Meteoritisches Eisen",
       "description": "Meteoritisches Eisen: Herkunft, Zusammensetzung und archäometallurgische Nutzung in der Bronzezeit.",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0059-2026-DE.md"
@@ -27429,9 +27483,10 @@
       "source": "OTA-SCI-0119-2026-DE",
       "target": "OTA-SCI-0060",
       "contexts": [
-        "andte Dokumente:** OTA-TEC-0123 (Hör-Stein) · OTA-SCI-0059 (Meteoritisches Eisen) · OTA-SCI-0117 (Obsidian) · OTA-SCI-0060 (Biogenes Magnetit) **Verfasst von:** Thomas Peter Küper · 2026 --- ## VORBEMERKUNG Dieses Dokument erfasst die realwissenschaftliche Materialbasi",
+        "andte Dokumente:** OTA-TEC-0123 (Hör-Stein) · OTA-SCI-0059 (Meteoritisches Eisen) · OTA-SCI-0117 (Obsidian) · OTA-SCI-0060 (Biogenes Magnetit) **Verfasst von:** Thomas Peter Küper · 2026 --- ## VORBEMERKUNG Dieses Dokument fasst die realwissenschaftliche Materialbasis",
         "T.P.K. | | **2026-05** | v1.2: Pockels Initial J.C. → F. (Friedrich Pockels) korrigiert. Banfield-Zitat nach OTA-SCI-0060 verwiesen. REM-Obergrenze Lodestone präzisiert (~0,5, nicht 0,7). — T.P.K. | | **2026-05** | v1.3: Werkentscheidung Hör-Stein geologisch. VIII-Tabell",
-        "nannte v1.0, Revisionsverlauf v1.3 – hier v1.3. Text sonst unverändert (der v1.2-Vermerk „Banfield-Zitat nach OTA-SCI-0060 verwiesen“ ist im Quellenteil nicht umgesetzt; 1.2/3.2 nennen weiter REM bis 0,7). | --- **ENDE DOKUMENT** *Für das OverTime Archive* **Signatur:"
+        "nannte v1.0, Revisionsverlauf v1.3 – hier v1.3. Text sonst unverändert (der v1.2-Vermerk „Banfield-Zitat nach OTA-SCI-0060 verwiesen“ ist im Quellenteil nicht umgesetzt; 1.2/3.2 nennen weiter REM bis 0,7). | | **2026-11-30** | v1.4: Quellen (Wasilewski 1976/1977/1979, Car",
+        "26-11-30** | v1.4: Quellen (Wasilewski 1976/1977/1979, Carporzen 2012) und Realteil korrigiert, Banfield nach OTA-SCI-0060 verwiesen, Thermik, Sauerland-Erze und Kompassgeschichte präzisiert (OTA-REQ-20261125-003 A). — Claude | | **2026-11-30** | v1.5: Realteil nach DOC:K"
       ],
       "status": "resolved-base-id",
       "classification": "base-id-resolved",
@@ -27693,8 +27748,8 @@
       "source": "OTA-SCI-0063-2026-DE",
       "target": "OTA-SCI-0062-2026-DE",
       "contexts": [
-        "y\", \"Selbstorganisation\", \"Nichtgleichgewicht\", \"Reaktionsdiffusion\", \"Komplexit\\u00e4t\"] relatedDocuments: [\"OTA-SCI-0062-2026-DE\"] summary: \"Wissenschaftliche Analyse der BZ-Reaktion: Oregonator-Modell, Turing-artige Musterbildung, Nichtgleichgewichts-Thermodynamik und Bedeutun",
-        "turell gesichert | | **kueper.com-Status:** | Publikationsfähig (Abschnitte I–VII) | | **Bezug-Dokumente:** | OTA-SCI-0062-2026-DE (Mpemba) · OTA-SCI-0057-2026-DE (Otjize) · OTA-SCI-0058-2026-DE (Triclosan) · OTA-FND-0023-2026-DE (OTJIZE: Serienkonzept) | **Kurator:** Thomas Pet"
+        "y\", \"Selbstorganisation\", \"Nichtgleichgewicht\", \"Reaktionsdiffusion\", \"Komplexit\\u00e4t\"] relatedDocuments: [\"OTA-SCI-0062-2026-DE\"] summary: \"Kurzfassung der BZ-Reaktion (Realgrundlage: DOC:KUE:KUE-SCI-0228-2026-DE) mit Werkbezügen: Ablehnung als Muster, Systeme ohne Zentrum, Ve",
+        "emisch/kulturell gesichert | | **Realgrundlage:** | `DOC:KUE:KUE-SCI-0228-2026-DE` | | **Bezug-Dokumente:** | OTA-SCI-0062-2026-DE (Mpemba) · OTA-SCI-0057-2026-DE (Otjize) · OTA-SCI-0058-2026-DE (Triclosan) · OTA-FND-0023-2026-DE (OTJIZE: Serienkonzept) | **Kurator:** Thomas Pet"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -27726,7 +27781,7 @@
       "sourceCount": 1,
       "priority": 0,
       "title": "Die Belousov-Zhabotinsky-Reaktion: Selbstorganisierte Dynamik, Nichtgleichgewicht und Systeme ohne Zentrum",
-      "description": "Wissenschaftliche Analyse der BZ-Reaktion: Oregonator-Modell, Turing-artige Musterbildung, Nichtgleichgewichts-Thermodynamik und Bedeutung als Modellsystem für selbstorganisierte Komplexität.",
+      "description": "Kurzfassung der BZ-Reaktion (Realgrundlage: DOC:KUE:KUE-SCI-0228-2026-DE) mit Werkbezügen: Ablehnung als Muster, Systeme ohne Zentrum, Vergleich mit OTA-Systemen und Übertragung auf den OTJIZE-Roman.",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0063-2026-DE.md"
     },
@@ -27743,7 +27798,7 @@
       "sourceCount": 1,
       "priority": 0,
       "title": "Die Belousov-Zhabotinsky-Reaktion: Selbstorganisierte Dynamik, Nichtgleichgewicht und Systeme ohne Zentrum",
-      "description": "Wissenschaftliche Analyse der BZ-Reaktion: Oregonator-Modell, Turing-artige Musterbildung, Nichtgleichgewichts-Thermodynamik und Bedeutung als Modellsystem für selbstorganisierte Komplexität.",
+      "description": "Kurzfassung der BZ-Reaktion (Realgrundlage: DOC:KUE:KUE-SCI-0228-2026-DE) mit Werkbezügen: Ablehnung als Muster, Systeme ohne Zentrum, Vergleich mit OTA-Systemen und Übertragung auf den OTJIZE-Roman.",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0063-2026-DE.md"
     },
@@ -28310,7 +28365,26 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-SCI-0085-2164-EN",
-      "sourceCount": 2,
+      "sourceCount": 3,
+      "priority": 0,
+      "title": "Oral Pathobiont Translocation and Microglial Activation Under Chronic Temenon Exposure: Evidence for a Gut/Oral-Brain Inflammatory Axis",
+      "description": "Fiktiver Fachartikel im Temenon-Universum, direkte Folgestudie zu OTA-SCI-0084 (Ramirez et al. 2163). Mueller et al. (2164) weisen einen translokations-abhaengigen Gut/Oral-Hirn-Entzuendungspfad nach: orale Pathobionten (P. gingivalis) gelangen ins Hirngewebe, aktivieren Mikroglia ueber eine neu beschriebene perivaskulaere Immunzellpopulation (TAPC) und korrelieren mit frueher Tau-/Alpha-Synuclein-Pathologie. Sequenzielle Mediationsanalyse: ~31% des Gesamteffekts von Temenon-Exposition auf Tau-Phosphorylierung ueber diesen Pfad erklaert.",
+      "descriptionStatus": "canonical",
+      "targetFile": "src/content/documents/OTA-SCI-0085-2164-EN.md"
+    },
+    {
+      "source": "OTA-SCI-0084-2163-EN",
+      "target": "OTA-SCI-0085-2164-EN",
+      "contexts": [
+        "e\", \"Eigenzeit\", \"Holobiont\", \"Kalethra\"] relatedDocuments: [\"OTA-MON-0002-2142-DE\", \"OTA-FND-0025-2026-DE\", \"OTA-SCI-0085-2164-EN\"] summary: \"Fiktiver Fachartikel im Temenon-Universum. Ramirez et al. (2163) weisen nach, dass prokaryotische Zellen nicht an Temenon-Felder koppeln",
+        "bundene Dokumente:** | OTA-MON-0002-2142-DE (FTB-Grundgleichung) · OTA-FND-0025-2026-DE (Temenon-Taxonomie) · OTA-SCI-0085-2164-EN (Folgestudie, Muller et al. 2164) | Kurator: **Thomas Peter Küper** · Frankfurt am Main · 2026 --- ## Anmerkung des Kurators > **[KN-0.1]** > > *",
+        "rung als OTA-SCI-0084-2163-EN | | 2026-11-28 | Verweis auf die Folgestudie korrigiert: OTA-SCI-0084-2164-EN → OTA-SCI-0085-2164-EN (Frontmatter und Kopf; Begutachtung nach ECO-ARC-0037, Link-/Metadatenkorrektur ohne Versionssprung). | | 2026-11-30 | Reale Referenzen 4, 7, 8, 11–1"
+      ],
+      "status": "resolved",
+      "classification": "existing",
+      "candidates": [],
+      "resolvedTarget": "OTA-SCI-0085-2164-EN",
+      "sourceCount": 3,
       "priority": 0,
       "title": "Oral Pathobiont Translocation and Microglial Activation Under Chronic Temenon Exposure: Evidence for a Gut/Oral-Brain Inflammatory Axis",
       "description": "Fiktiver Fachartikel im Temenon-Universum, direkte Folgestudie zu OTA-SCI-0084 (Ramirez et al. 2163). Mueller et al. (2164) weisen einen translokations-abhaengigen Gut/Oral-Hirn-Entzuendungspfad nach: orale Pathobionten (P. gingivalis) gelangen ins Hirngewebe, aktivieren Mikroglia ueber eine neu beschriebene perivaskulaere Immunzellpopulation (TAPC) und korrelieren mit frueher Tau-/Alpha-Synuclein-Pathologie. Sequenzielle Mediationsanalyse: ~31% des Gesamteffekts von Temenon-Exposition auf Tau-Phosphorylierung ueber diesen Pfad erklaert.",
@@ -28328,7 +28402,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-SCI-0085-2164-EN",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "priority": 0,
       "title": "Oral Pathobiont Translocation and Microglial Activation Under Chronic Temenon Exposure: Evidence for a Gut/Oral-Brain Inflammatory Axis",
       "description": "Fiktiver Fachartikel im Temenon-Universum, direkte Folgestudie zu OTA-SCI-0084 (Ramirez et al. 2163). Mueller et al. (2164) weisen einen translokations-abhaengigen Gut/Oral-Hirn-Entzuendungspfad nach: orale Pathobionten (P. gingivalis) gelangen ins Hirngewebe, aktivieren Mikroglia ueber eine neu beschriebene perivaskulaere Immunzellpopulation (TAPC) und korrelieren mit frueher Tau-/Alpha-Synuclein-Pathologie. Sequenzielle Mediationsanalyse: ~31% des Gesamteffekts von Temenon-Exposition auf Tau-Phosphorylierung ueber diesen Pfad erklaert.",
@@ -29146,6 +29220,23 @@
       "targetFile": "src/content/documents/OTA-SCI-0102-2026-DE.md"
     },
     {
+      "source": "OTA-SCI-0096-2026-DE",
+      "target": "OTA-SCI-0102-2026-DE",
+      "contexts": [
+        "phila\", \"Planarien\", \"Radikalpaarmechanismus\", \"Raumfahrt\", \"Habitatbiologie\"] relatedDocuments: - target: \"OTA-SCI-0102-2026-DE\" relation: \"related\" context: \"Anschluss an mitochondriale Physiologie und ROS; Autophagie/Mitophagie im menschlichen Altern.\" descriptio"
+      ],
+      "status": "resolved",
+      "classification": "existing",
+      "candidates": [],
+      "resolvedTarget": "OTA-SCI-0102-2026-DE",
+      "sourceCount": 2,
+      "priority": 0,
+      "title": "Autophagie im menschlichen Altern — Flux, Zelltyp, Geschlecht und zelluläre Wartung",
+      "description": "Brückendokument: Autophagie-Flux im menschlichen Altern als Grundlagenknoten für den OTA-Strang Longitudinal Brain Health (OTA-SCI-0103); Realteil in KUE-SCI-0204.",
+      "descriptionStatus": "canonical",
+      "targetFile": "src/content/documents/OTA-SCI-0102-2026-DE.md"
+    },
+    {
       "source": "OTA-SCI-0103-2026-DE",
       "target": "OTA-SCI-0102-2026-DE",
       "contexts": [
@@ -29156,7 +29247,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-SCI-0102-2026-DE",
-      "sourceCount": 1,
+      "sourceCount": 2,
       "priority": 0,
       "title": "Autophagie im menschlichen Altern — Flux, Zelltyp, Geschlecht und zelluläre Wartung",
       "description": "Brückendokument: Autophagie-Flux im menschlichen Altern als Grundlagenknoten für den OTA-Strang Longitudinal Brain Health (OTA-SCI-0103); Realteil in KUE-SCI-0204.",
@@ -29326,8 +29417,7 @@
       "source": "OTA-SCI-0110-2026-DE",
       "target": "OTA-SCI-0109",
       "contexts": [
-        "artungszustand × Personal/Robotik × Zeit × Sicherheitsfreigabe ``` Damit schließt dieses Dossier direkt an **OTA-SCI-0109** an: Produktionsoptimierung ist nur innerhalb verfügbarer Energie- und Netzkapazität sinnvoll. --- ## 8. Human Authority und Sicherheit ### 8.1 H",
-        "n Produktionsagent darf keine verfügbare Energie „erfinden“. Die physische Anschluss- und Netzkapazität aus **OTA-SCI-0109** bleibt harte Randbedingung. --- ## 12. Distributed Robotics / MiniNodes **OTA-TEC-0126-2026-DE** beschreibt verteilte Robotik und MiniNodes als"
+        "artungszustand × Personal/Robotik × Zeit × Sicherheitsfreigabe ``` Damit schließt dieses Dossier direkt an **OTA-SCI-0109** an: Produktionsoptimierung ist nur innerhalb verfügbarer Energie- und Netzkapazität sinnvoll. --- ## 3. Autoritätsstufen Für OTA/NOXIA ist folge"
       ],
       "status": "resolved-base-id",
       "classification": "base-id-resolved",
@@ -29493,9 +29583,8 @@
       "target": "OTA-SCI-0117",
       "contexts": [
         "location) vergeben. Migration am 2026-11-06 auf Anweisung von Thomas (EXT-ECO-OTA-20261106-001); zusammen mit OTA-SCI-0117 (vormals 0083) und OTA-SCI-0118 (vormals 0084) fortlaufend nummeriert.\" --- # OTA-SCI-0119 — Lodestone: Magnetit-Eisenstein ## Natürlicher Permanent",
-        "men **Serie:** SCI **Verwandte Dokumente:** OTA-TEC-0123 (Hör-Stein) · OTA-SCI-0059 (Meteoritisches Eisen) · OTA-SCI-0117 (Obsidian) · OTA-SCI-0060 (Biogenes Magnetit) **Verfasst von:** Thomas Peter Küper · 2026 --- ## VORBEMERKUNG Dieses Dokument erfasst die realwiss",
-        "in) als natürlichen Permanentmagneten. Es dient als SCI-Fundament für OTA-TEC-0123 (Hör-Stein). Zusammen mit OTA-SCI-0117 (Obsidian) und OTA-SCI-0059 (Meteoritisches Eisen) bildet es das Dreier-Cluster der Sauerland-Artefakt-Physik: alle drei Objekte tragen denselben mag",
-        "e **Pseudo-Single-Domain (PSD)** Magnetit-Körner — dieselbe Korngrößen-Kategorie, die stabile TRM trägt (vgl. OTA-SCI-0117, Abschnitt 2.2–2.3). `[R]` Die Maghemit-Einschlüsse erhöhen die Koerzitivität durch Domänenwand-Pinning: Die Wände können sich nicht frei bewegen →"
+        "men **Serie:** SCI **Verwandte Dokumente:** OTA-TEC-0123 (Hör-Stein) · OTA-SCI-0059 (Meteoritisches Eisen) · OTA-SCI-0117 (Obsidian) · OTA-SCI-0060 (Biogenes Magnetit) **Verfasst von:** Thomas Peter Küper · 2026 --- ## VORBEMERKUNG Dieses Dokument fasst die realwissen",
+        "ichen Permanentmagneten kurz zusammen. Es dient als SCI-Fundament für OTA-TEC-0123 (Hör-Stein). Zusammen mit OTA-SCI-0117 (Obsidian) und OTA-SCI-0059 (Meteoritisches Eisen) bildet es das Dreier-Cluster der Sauerland-Artefakt-Physik: alle drei Objekte tragen denselben mag"
       ],
       "status": "resolved-base-id",
       "classification": "base-id-resolved",
@@ -29695,9 +29784,8 @@
       "contexts": [
         "tomuhren) vergeben. Migration am 2026-11-06 auf Anweisung von Thomas (EXT-ECO-OTA-20261106-001); zusammen mit OTA-SCI-0118 (vormals 0084) und OTA-SCI-0119 (vormals 0085) fortlaufend nummeriert.\" --- # OTA-SCI-0117 — Obsidian: Materialwissenschaft ## Vulkanisches Glas — M",
         "SCI **Verwandte Dokumente:** OTA-SCI-0059 (Meteoritisches Eisen/Kamacit) · OTA-SCI-0060 (Biogenes Magnetit) · OTA-SCI-0118 (Obsidian: Archäometrie) · OTA-TEC-0124 (Splitterlupe) **Verfasst von:** Thomas Peter Küper · 2026 --- ## VORBEMERKUNG Dieses Dokument erfasst die",
-        "enschaften (Reflexion, Brechung, Spiegel-Optik). Archäometrie (XRF-Provenienz, Hydratationsdatierung) wird in OTA-SCI-0118 behandelt. Dieses Dokument enthält ausschließlich realwissenschaftlichen Inhalt. Narrative Verbindungen zur Splitterlupe oder anderen Saga-Objekten",
-        "mit Ort und Zeit der Vulkaneruption - Das ermöglicht paläomagnetische Datierung und Quellenidentifikation (→ OTA-SCI-0118) `[R]` für TRM als physikalisches Phänomen und Datierungsmethode --- ## III. OPTISCHE EIGENSCHAFTEN `[R]` ### 3.1 Reflexion und Transparenz | Ei",
-        "Pantelleria) wuerde eher auf juengere, historisch-mittelalterliche Importpfade deuten. Dieser Befund wird in OTA-SCI-0118 (Archaeometrie) behandelt. — entweder prähistorisch gehandelt oder in historischer Zeit dorthin gelangt. `[R]` Nächste bekannte Quellen für prähisto",
+        "enschaften (Reflexion, Brechung, Spiegel-Optik). Archäometrie (XRF-Provenienz, Hydratationsdatierung) wird in OTA-SCI-0118 behandelt. Der realwissenschaftliche Teil liegt in `DOC:KUE:KUE-SCI-0227-2026-DE`; dieses Dokument hält die Kurzfassung und die Werkbezüge. Narrativ",
+        "Pantelleria) wuerde eher auf juengere, historisch-mittelalterliche Importpfade deuten. Dieser Befund wird in OTA-SCI-0118 (Archaeometrie) behandelt. Nächste bekannte Quellen für prähistorischen Obsidian-Handel in Mitteleuropa: `[R]` - **Karpathischer Typ 1** (Tokaj, Ung",
         "| Karpathische vs. mediterrane Herkunft des Bilsteinhöhlen-Obsidians | `[OFFEN]` — XRF-Analyse ausstehend (→ OTA-SCI-0118) | ### Zeitliche Konvergenz: 16. Jahrhundert `[OFFEN — narrativer Freiheitsgrad, kein [R]/[T]-Status]` > Die offenen Fragen zur zeitlichen Konverge",
         "äomagnetismus, Optik, physikalische Eigenschaften, Vorkommen. Archäometrie ausgelagert in OTA-SCI-0084 (heute OTA-SCI-0118). — T.P.K. | | **2026-05** | v1.1: Externe Review integriert. Fe-Ti-Oxide/Ilmenit (2.1). Fe-Speziation FeO/Fe₂O₃ (1.2). SP/TRM-Trennung explizit (2.4"
       ],
@@ -29842,7 +29930,7 @@
       "sourceCount": 5,
       "priority": 0,
       "title": "Lodestone: Magnetit-Eisenstein — Natürlicher Permanentmagnet, Physik, Chemie, Entstehung, Vorkommen",
-      "description": "Realwissenschaftliche Materialbasis für Lodestone (Magnetit-Eisenstein) als natürlichen Permanentmagneten: Maghemit-Mikrostruktur, REM-Ratio, Blitz-Magnetisierung, Domänenphysik, Feldstärken, Drei-Träger-Vergleich des Sauerland-Clusters, Vorkommen und historische Nutzung. SCI-Basis des Hör-Steins (OTA-TEC-0123).",
+      "description": "Kurzfassung der Lodestone-Physik (Realgrundlage: DOC:KUE:KUE-SCI-0226-2026-DE) mit Werkbezügen: Außenfeld eines Lodestones, Drei-Träger-Vergleich des Sauerland-Clusters, Sauerland-Vorkommen und kulturelle Bedeutung. SCI-Basis des Hör-Steins (OTA-TEC-0123).",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0119-2026-DE.md"
     },
@@ -29865,7 +29953,7 @@
       "sourceCount": 5,
       "priority": 0,
       "title": "Lodestone: Magnetit-Eisenstein — Natürlicher Permanentmagnet, Physik, Chemie, Entstehung, Vorkommen",
-      "description": "Realwissenschaftliche Materialbasis für Lodestone (Magnetit-Eisenstein) als natürlichen Permanentmagneten: Maghemit-Mikrostruktur, REM-Ratio, Blitz-Magnetisierung, Domänenphysik, Feldstärken, Drei-Träger-Vergleich des Sauerland-Clusters, Vorkommen und historische Nutzung. SCI-Basis des Hör-Steins (OTA-TEC-0123).",
+      "description": "Kurzfassung der Lodestone-Physik (Realgrundlage: DOC:KUE:KUE-SCI-0226-2026-DE) mit Werkbezügen: Außenfeld eines Lodestones, Drei-Träger-Vergleich des Sauerland-Clusters, Sauerland-Vorkommen und kulturelle Bedeutung. SCI-Basis des Hör-Steins (OTA-TEC-0123).",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0119-2026-DE.md"
     },
@@ -29889,7 +29977,7 @@
       "sourceCount": 5,
       "priority": 0,
       "title": "Lodestone: Magnetit-Eisenstein — Natürlicher Permanentmagnet, Physik, Chemie, Entstehung, Vorkommen",
-      "description": "Realwissenschaftliche Materialbasis für Lodestone (Magnetit-Eisenstein) als natürlichen Permanentmagneten: Maghemit-Mikrostruktur, REM-Ratio, Blitz-Magnetisierung, Domänenphysik, Feldstärken, Drei-Träger-Vergleich des Sauerland-Clusters, Vorkommen und historische Nutzung. SCI-Basis des Hör-Steins (OTA-TEC-0123).",
+      "description": "Kurzfassung der Lodestone-Physik (Realgrundlage: DOC:KUE:KUE-SCI-0226-2026-DE) mit Werkbezügen: Außenfeld eines Lodestones, Drei-Träger-Vergleich des Sauerland-Clusters, Sauerland-Vorkommen und kulturelle Bedeutung. SCI-Basis des Hör-Steins (OTA-TEC-0123).",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0119-2026-DE.md"
     },
@@ -29913,7 +30001,7 @@
       "sourceCount": 5,
       "priority": 0,
       "title": "Lodestone: Magnetit-Eisenstein — Natürlicher Permanentmagnet, Physik, Chemie, Entstehung, Vorkommen",
-      "description": "Realwissenschaftliche Materialbasis für Lodestone (Magnetit-Eisenstein) als natürlichen Permanentmagneten: Maghemit-Mikrostruktur, REM-Ratio, Blitz-Magnetisierung, Domänenphysik, Feldstärken, Drei-Träger-Vergleich des Sauerland-Clusters, Vorkommen und historische Nutzung. SCI-Basis des Hör-Steins (OTA-TEC-0123).",
+      "description": "Kurzfassung der Lodestone-Physik (Realgrundlage: DOC:KUE:KUE-SCI-0226-2026-DE) mit Werkbezügen: Außenfeld eines Lodestones, Drei-Träger-Vergleich des Sauerland-Clusters, Sauerland-Vorkommen und kulturelle Bedeutung. SCI-Basis des Hör-Steins (OTA-TEC-0123).",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0119-2026-DE.md"
     },
@@ -29937,7 +30025,7 @@
       "sourceCount": 5,
       "priority": 0,
       "title": "Lodestone: Magnetit-Eisenstein — Natürlicher Permanentmagnet, Physik, Chemie, Entstehung, Vorkommen",
-      "description": "Realwissenschaftliche Materialbasis für Lodestone (Magnetit-Eisenstein) als natürlichen Permanentmagneten: Maghemit-Mikrostruktur, REM-Ratio, Blitz-Magnetisierung, Domänenphysik, Feldstärken, Drei-Träger-Vergleich des Sauerland-Clusters, Vorkommen und historische Nutzung. SCI-Basis des Hör-Steins (OTA-TEC-0123).",
+      "description": "Kurzfassung der Lodestone-Physik (Realgrundlage: DOC:KUE:KUE-SCI-0226-2026-DE) mit Werkbezügen: Außenfeld eines Lodestones, Drei-Träger-Vergleich des Sauerland-Clusters, Sauerland-Vorkommen und kulturelle Bedeutung. SCI-Basis des Hör-Steins (OTA-TEC-0123).",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0119-2026-DE.md"
     },
@@ -29954,7 +30042,7 @@
       "sourceCount": 4,
       "priority": 0,
       "title": "Lodestone: Magnetit-Eisenstein — Natürlicher Permanentmagnet, Physik, Chemie, Entstehung, Vorkommen",
-      "description": "Realwissenschaftliche Materialbasis für Lodestone (Magnetit-Eisenstein) als natürlichen Permanentmagneten: Maghemit-Mikrostruktur, REM-Ratio, Blitz-Magnetisierung, Domänenphysik, Feldstärken, Drei-Träger-Vergleich des Sauerland-Clusters, Vorkommen und historische Nutzung. SCI-Basis des Hör-Steins (OTA-TEC-0123).",
+      "description": "Kurzfassung der Lodestone-Physik (Realgrundlage: DOC:KUE:KUE-SCI-0226-2026-DE) mit Werkbezügen: Außenfeld eines Lodestones, Drei-Träger-Vergleich des Sauerland-Clusters, Sauerland-Vorkommen und kulturelle Bedeutung. SCI-Basis des Hör-Steins (OTA-TEC-0123).",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0119-2026-DE.md"
     },
@@ -29971,7 +30059,7 @@
       "sourceCount": 4,
       "priority": 0,
       "title": "Lodestone: Magnetit-Eisenstein — Natürlicher Permanentmagnet, Physik, Chemie, Entstehung, Vorkommen",
-      "description": "Realwissenschaftliche Materialbasis für Lodestone (Magnetit-Eisenstein) als natürlichen Permanentmagneten: Maghemit-Mikrostruktur, REM-Ratio, Blitz-Magnetisierung, Domänenphysik, Feldstärken, Drei-Träger-Vergleich des Sauerland-Clusters, Vorkommen und historische Nutzung. SCI-Basis des Hör-Steins (OTA-TEC-0123).",
+      "description": "Kurzfassung der Lodestone-Physik (Realgrundlage: DOC:KUE:KUE-SCI-0226-2026-DE) mit Werkbezügen: Außenfeld eines Lodestones, Drei-Träger-Vergleich des Sauerland-Clusters, Sauerland-Vorkommen und kulturelle Bedeutung. SCI-Basis des Hör-Steins (OTA-TEC-0123).",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0119-2026-DE.md"
     },
@@ -29988,7 +30076,7 @@
       "sourceCount": 4,
       "priority": 0,
       "title": "Lodestone: Magnetit-Eisenstein — Natürlicher Permanentmagnet, Physik, Chemie, Entstehung, Vorkommen",
-      "description": "Realwissenschaftliche Materialbasis für Lodestone (Magnetit-Eisenstein) als natürlichen Permanentmagneten: Maghemit-Mikrostruktur, REM-Ratio, Blitz-Magnetisierung, Domänenphysik, Feldstärken, Drei-Träger-Vergleich des Sauerland-Clusters, Vorkommen und historische Nutzung. SCI-Basis des Hör-Steins (OTA-TEC-0123).",
+      "description": "Kurzfassung der Lodestone-Physik (Realgrundlage: DOC:KUE:KUE-SCI-0226-2026-DE) mit Werkbezügen: Außenfeld eines Lodestones, Drei-Träger-Vergleich des Sauerland-Clusters, Sauerland-Vorkommen und kulturelle Bedeutung. SCI-Basis des Hör-Steins (OTA-TEC-0123).",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0119-2026-DE.md"
     },
@@ -30005,7 +30093,7 @@
       "sourceCount": 4,
       "priority": 0,
       "title": "Lodestone: Magnetit-Eisenstein — Natürlicher Permanentmagnet, Physik, Chemie, Entstehung, Vorkommen",
-      "description": "Realwissenschaftliche Materialbasis für Lodestone (Magnetit-Eisenstein) als natürlichen Permanentmagneten: Maghemit-Mikrostruktur, REM-Ratio, Blitz-Magnetisierung, Domänenphysik, Feldstärken, Drei-Träger-Vergleich des Sauerland-Clusters, Vorkommen und historische Nutzung. SCI-Basis des Hör-Steins (OTA-TEC-0123).",
+      "description": "Kurzfassung der Lodestone-Physik (Realgrundlage: DOC:KUE:KUE-SCI-0226-2026-DE) mit Werkbezügen: Außenfeld eines Lodestones, Drei-Träger-Vergleich des Sauerland-Clusters, Sauerland-Vorkommen und kulturelle Bedeutung. SCI-Basis des Hör-Steins (OTA-TEC-0123).",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0119-2026-DE.md"
     },
@@ -32078,7 +32166,7 @@
       "source": "OTA-SCI-0090-2026-DE",
       "target": "OTA-TEC-0034",
       "contexts": [
-        "\"Utopia Planitia\", \"Wassereis\", \"SHARAD\", \"ISRU\", \"Siedlungsplanung\", \"China\", \"Zhurong\"] relatedDocuments: [\"OTA-TEC-0034\", \"OTA-TEC-0089-2026-DE\", \"OTA-HIS-0004-2021-DE\", \"OTA-META-0004-2076-DE\"] summary: \"Wissenschaftliche Grundlage für einen späteren NOXIA-Siedlungsko"
+        "\"Utopia Planitia\", \"Wassereis\", \"SHARAD\", \"ISRU\", \"Siedlungsplanung\", \"China\", \"Zhurong\"] relatedDocuments: [\"OTA-TEC-0034\", \"OTA-TEC-0089-2026-DE\", \"OTA-HIS-0004-2021-DE\", \"OTA-META-0004-2076-DE\", \"DOC:KUE:KUE-SCI-0202-2026-DE\", \"DOC:KUE:KUE-SCI-0233-2026-DE\"] summary: \""
       ],
       "status": "resolved-base-id",
       "classification": "base-id-resolved",
@@ -33659,7 +33747,7 @@
       "source": "OTA-TEC-0084-2026-DE",
       "target": "OTA-TEC-0084",
       "contexts": [
-        "id: \"KD:SPACE-LANDING-SYSTEMS:N2\" level: \"N2\" - id: \"KD:SPACE-REGOLITH:N1\" level: \"N1\" --- # OTA-TEC-0084 — PELICAN Lunar Shuttle ## Lunar Surface Access Vehicle — „Pelikane“ / „Landvögel“ / „Schmutzfresser“ > **Evidenzregel:** Landephysik ohne Atmosphä"
+        "kung und PSI-Auswertungen stehen bevor; das Fahrzeugdossier selbst ist stabil.\" abgeschlossen: false --- # OTA-TEC-0084 — PELICAN Lunar Shuttle ## Lunar Surface Access Vehicle — „Pelikane“ / „Landvögel“ / „Schmutzfresser“ > **Evidenzregel:** Landephysik ohne Atmosphä"
       ],
       "status": "resolved-base-id",
       "classification": "base-id-resolved",
@@ -34519,7 +34607,7 @@
       "source": "OTA-SCI-0090-2026-DE",
       "target": "OTA-TEC-0089-2026-DE",
       "contexts": [
-        "\", \"Wassereis\", \"SHARAD\", \"ISRU\", \"Siedlungsplanung\", \"China\", \"Zhurong\"] relatedDocuments: [\"OTA-TEC-0034\", \"OTA-TEC-0089-2026-DE\", \"OTA-HIS-0004-2021-DE\", \"OTA-META-0004-2076-DE\"] summary: \"Wissenschaftliche Grundlage für einen späteren NOXIA-Siedlungskorridor in westlicher Uto"
+        "\", \"Wassereis\", \"SHARAD\", \"ISRU\", \"Siedlungsplanung\", \"China\", \"Zhurong\"] relatedDocuments: [\"OTA-TEC-0034\", \"OTA-TEC-0089-2026-DE\", \"OTA-HIS-0004-2021-DE\", \"OTA-META-0004-2076-DE\", \"DOC:KUE:KUE-SCI-0202-2026-DE\", \"DOC:KUE:KUE-SCI-0233-2026-DE\"] summary: \"Wissenschaftliche Grundl"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -36070,10 +36158,10 @@
       "source": "OTA-SCI-0119-2026-DE",
       "target": "OTA-TEC-0123",
       "contexts": [
-        "n, Drei-Träger-Vergleich des Sauerland-Clusters, Vorkommen und historische Nutzung. SCI-Basis des Hör-Steins (OTA-TEC-0123).\" kg: schema: KXF-0.2 master: kueper-knowledge-graph documentId: \"OTA-SCI-0119-2026-DE\" graphId: \"DOC:OTA:OTA-SCI-0119-2026-DE\" system: SY",
+        "ger-Vergleich des Sauerland-Clusters, Sauerland-Vorkommen und kulturelle Bedeutung. SCI-Basis des Hör-Steins (OTA-TEC-0123).\" kg: schema: KXF-0.2 master: kueper-knowledge-graph documentId: \"OTA-SCI-0119-2026-DE\" graphId: \"DOC:OTA:OTA-SCI-0119-2026-DE\" system: SY",
         "Natürlicher Permanentmagnet — Physik, Chemie, Entstehung, Vorkommen **Serie:** SCI **Verwandte Dokumente:** OTA-TEC-0123 (Hör-Stein) · OTA-SCI-0059 (Meteoritisches Eisen) · OTA-SCI-0117 (Obsidian) · OTA-SCI-0060 (Biogenes Magnetit) **Verfasst von:** Thomas Peter Küper ·",
-        "sis für **Lodestone** (Magnetit-Eisenstein) als natürlichen Permanentmagneten. Es dient als SCI-Fundament für OTA-TEC-0123 (Hör-Stein). Zusammen mit OTA-SCI-0117 (Obsidian) und OTA-SCI-0059 (Meteoritisches Eisen) bildet es das Dreier-Cluster der Sauerland-Artefakt-Physik",
-        "ment enthält ausschließlich realwissenschaftlichen Inhalt. Narrative Verbindungen zum Hör-Stein erscheinen in OTA-TEC-0123. --- ## I. DEFINITION UND KLASSIFIKATION `[R]` ### 1.1 Was Lodestone ist **Lodestone** (auch: Magnetit-Eisenstein, Magnetstein) ist eine spezifis",
+        "stone** (Magnetit-Eisenstein) als natürlichen Permanentmagneten kurz zusammen. Es dient als SCI-Fundament für OTA-TEC-0123 (Hör-Stein). Zusammen mit OTA-SCI-0117 (Obsidian) und OTA-SCI-0059 (Meteoritisches Eisen) bildet es das Dreier-Cluster der Sauerland-Artefakt-Physik",
+        "2026-DE`; dieses Dokument hält Kurzfassung und Werkbezüge. Narrative Verbindungen zum Hör-Stein erscheinen in OTA-TEC-0123. --- ## I. DEFINITION UND KLASSIFIKATION `[R]` Lodestone ist natürlich stark remanent magnetisierter Magnetit (Fe₃O₄); seine Koerzitivfeldstärke v",
         ". VERGLEICH: DIE DREI SAUERLAND-MAGNETIT-TRÄGER `[R/T/F]` Alle drei Sauerland-Cluster-Objekte (OTA-TEC-0035, OTA-TEC-0123, OTA-TEC-0124) tragen Fe₃O₄ als magnetischen Grundstoff — in drei strukturell verschiedenen Trägern: | Eigenschaft | Meteoritisches Eisen (Kette) |",
         "zu fernen Orten. Diese kulturelle Aufladung ist der `[R-Anker]` für die narrative Funktion des Hör-Steins in OTA-TEC-0123 — nicht als Beweis, sondern als Plausibilitäts-Brücke: Lodestone-Objekte wurden historisch intensiv und rituell genutzt — das ist der `[R-Anker]` für",
         "h (Kette/Hör-Stein/Splitterlupe), Sauerland-Vorkommen, historische Nutzung. SCI-Basis für OTA-TEC-0036 (heute OTA-TEC-0123). — T.P.K. | | **2026-05** | v1.1: Externe Reviews integriert. Absolutheit abgemildert. Maghemit empirisch. REM-Overlap erklärt (Lodestone typisch ~0"
@@ -36265,7 +36353,7 @@
       "contexts": [
         "sik (SD/PSD/MD/SP), Superparamagnetismus, TRM/Paläomagnetismus, Optik, Vorkommen. SCI-Basis der Splitterlupe (OTA-TEC-0124).\" kg: schema: KXF-0.2 master: kueper-knowledge-graph documentId: \"OTA-SCI-0117-2026-DE\" graphId: \"DOC:OTA:OTA-SCI-0117-2026-DE\" system: SY",
         "9 (Meteoritisches Eisen/Kamacit) · OTA-SCI-0060 (Biogenes Magnetit) · OTA-SCI-0118 (Obsidian: Archäometrie) · OTA-TEC-0124 (Splitterlupe) **Verfasst von:** Thomas Peter Küper · 2026 --- ## VORBEMERKUNG Dieses Dokument erfasst die realwissenschaftliche Materialbasis für",
-        "alwissenschaftlichen Inhalt. Narrative Verbindungen zur Splitterlupe oder anderen Saga-Objekten erscheinen in OTA-TEC-0124. --- ## I. FORMATION UND KLASSIFIKATION `[R]` ### 1.1 Entstehung Obsidian ist vulkanisches Glas, das entsteht, wenn siliziumreiche Lava an der Er",
+        "zfassung und die Werkbezüge. Narrative Verbindungen zur Splitterlupe oder anderen Saga-Objekten erscheinen in OTA-TEC-0124. --- ## I. FORMATION UND KLASSIFIKATION `[R]` Obsidian ist rasch erstarrtes, SiO₂-reiches (meist rhyolithisches) vulkanisches Glas ohne kristallin",
         "iert. Mikrozittern der Hand, Atemrhythmus, minimale Relativbewegung genuegen theoretisch. Dieser Hook wird in OTA-TEC-0124 konkretisiert. `[T→F]` **Einschraenkungen:** `[T]` - SP-Fluktuationen raeumlich extrem lokal (~nm-Skala) — makroskopische Wirkung haengt von Kopplun",
         "beide Dokumente einander. Einzutragen nach Fertigstellung von TEC-0124. --- ## IX. WORLDBUILDING-HOOKS FUER OTA-TEC-0124 (SPLITTERLUPE) *Aus der externen Review abgeleitet. Diese Hooks sind `[S→F]` — sie nutzen das realwissenschaftliche Fundament von Abschnitt 2–5, ohn"
       ],
@@ -36550,7 +36638,7 @@
       "sourceCount": 1,
       "priority": 0,
       "title": "Verteilte Robotik und MiniNode: Evidenzbasis für heterogene Roboterschwärme",
-      "description": "Evidenzorientierte technische Grundlage für das MiniNode-Konzept. Trennt real demonstrierte Schwarm- und Multi-Robot-Fähigkeiten von prototypischen Integrationen und der KUEPER-Engineering-Architektur ENG-SYS-MININODE-0001.",
+      "description": "Brückendokument: Bewertung der MiniNode-Architektur (ENG-SYS-MININODE-0001) gegen den realen Stand verteilter Robotik – Anschlüsse, Evidenzmatrix und Reifeweg; Realanker in KUE-SCI-0232.",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-TEC-0126-2026-DE.md"
     },
@@ -36559,7 +36647,7 @@
       "target": "OTA-TEC-0126-2026-DE",
       "contexts": [
         "Virtual Commissioning\", \"Human-in-the-loop\", \"Sim-to-real\", \"Siemens\", \"NIST\"] relatedDocuments: - target: \"OTA-TEC-0126-2026-DE\" relation: \"related\" context: \"Verteilte Robotik und MiniNodes als möglicher dezentraler Ausführungspfad.\" descriptionStatus: \"explicit\"",
-        "tzkapazität aus **OTA-SCI-0109** bleibt harte Randbedingung. --- ## 12. Distributed Robotics / MiniNodes **OTA-TEC-0126-2026-DE** beschreibt verteilte Robotik und MiniNodes als separates technisches Dossier. Die Verbindung zu adaptiver Fertigung ist plausibel: ```text zentra"
+        "Die Tabelle ist ein OTA-Arbeitsmodell, keine etablierte Norm. --- ## 4. Distributed Robotics / MiniNodes **OTA-TEC-0126-2026-DE** beschreibt verteilte Robotik und MiniNodes als separates technisches Dossier. Die Verbindung zu adaptiver Fertigung ist plausibel: ```text zentra"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -36568,7 +36656,7 @@
       "sourceCount": 2,
       "priority": 0,
       "title": "Verteilte Robotik und MiniNode: Evidenzbasis für heterogene Roboterschwärme",
-      "description": "Evidenzorientierte technische Grundlage für das MiniNode-Konzept. Trennt real demonstrierte Schwarm- und Multi-Robot-Fähigkeiten von prototypischen Integrationen und der KUEPER-Engineering-Architektur ENG-SYS-MININODE-0001.",
+      "description": "Brückendokument: Bewertung der MiniNode-Architektur (ENG-SYS-MININODE-0001) gegen den realen Stand verteilter Robotik – Anschlüsse, Evidenzmatrix und Reifeweg; Realanker in KUE-SCI-0232.",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-TEC-0126-2026-DE.md"
     },
@@ -36585,7 +36673,7 @@
       "sourceCount": 2,
       "priority": 0,
       "title": "Verteilte Robotik und MiniNode: Evidenzbasis für heterogene Roboterschwärme",
-      "description": "Evidenzorientierte technische Grundlage für das MiniNode-Konzept. Trennt real demonstrierte Schwarm- und Multi-Robot-Fähigkeiten von prototypischen Integrationen und der KUEPER-Engineering-Architektur ENG-SYS-MININODE-0001.",
+      "description": "Brückendokument: Bewertung der MiniNode-Architektur (ENG-SYS-MININODE-0001) gegen den realen Stand verteilter Robotik – Anschlüsse, Evidenzmatrix und Reifeweg; Realanker in KUE-SCI-0232.",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-TEC-0126-2026-DE.md"
     },
