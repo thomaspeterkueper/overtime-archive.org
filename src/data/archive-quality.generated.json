@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-11-30T14:56:32.689Z",
+  "generatedAt": "2026-12-01T14:48:12.517Z",
   "summary": {
     "documents": 341,
     "substantial": 192,
-    "short": 105,
-    "fragments": 44,
+    "short": 106,
+    "fragments": 43,
     "genericTitles": 68,
     "genericSummaries": 41,
-    "relationGaps": 269,
+    "relationGaps": 270,
     "withoutVisuals": 335,
     "titleReviewA": 0,
-    "titleReviewB": 3,
-    "titleReviewC": 65,
+    "titleReviewB": 4,
+    "titleReviewC": 64,
     "titleReviewOK": 273,
     "safeTitleCandidates": 0,
     "summaryCandidates": 19,
-    "relationCandidates": 1114,
+    "relationCandidates": 1121,
     "safeRelationCandidates": 0
   },
   "documents": [
@@ -5647,13 +5647,17 @@
         "excerpt": "Das körperweite biophysikalische Netzwerk · Mechanotransduktion und UPE Habitatlicht-Design · Λ-Resonanz-Klinik"
       },
       "titleReview": {
-        "tier": "C",
-        "candidate": null,
-        "evidence": "editorial-decision-required"
+        "tier": "B",
+        "candidate": "QUELLEN",
+        "evidence": "first-non-structural-heading"
       },
       "candidates": {
         "title": null,
-        "derivedTitle": null,
+        "derivedTitle": {
+          "value": "QUELLEN",
+          "evidence": "first-non-structural-heading",
+          "safe": false
+        },
         "summary": null,
         "relations": [
           {
@@ -5700,16 +5704,21 @@
             "target": "OTA-SCI-0045",
             "evidence": "inline-reference",
             "safe": false
+          },
+          {
+            "target": "OTA-REQ-20261101-003",
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
-        "count": 9
+        "count": 11
       },
       "metrics": {
-        "words": 1688,
-        "headings": 21,
+        "words": 2082,
+        "headings": 22,
         "images": 0,
         "tables": 1,
-        "inlineReferenceTargets": 9
+        "inlineReferenceTargets": 10
       },
       "quality": {
         "substance": "SUBSTANZIELL",
@@ -7549,61 +7558,6 @@
       }
     },
     {
-      "file": "OTA-TEC-0109-2026-DE.md",
-      "signature": "OTA-TEC-0109-2026-DE",
-      "series": "TEC",
-      "year": "2026",
-      "language": "DE",
-      "canonical": {
-        "title": "Solarfeld — Photovoltaische Energieerzeugung und Feldbetrieb",
-        "summary": "Generisches technisches Objektdossier für modulare Photovoltaikfelder einschließlich Leistungsaufbereitung, Feldüberwachung und Umweltdegradation.",
-        "relatedCount": 0
-      },
-      "extracted": {
-        "title": null,
-        "author": null,
-        "classification": null,
-        "excerpt": "## Funktion und Systemgrenze Ein Solarfeld wandelt einfallende Strahlungsleistung über verteilte Photovoltaikmodule in elektrische Energie und speist diese über Leistungsaufbereitung in ein lokales Netz oder Speichersystem ein. Das Dossier beschreibt die technische Klasse und keine feste elektrische Nennleistung."
-      },
-      "titleReview": {
-        "tier": "OK",
-        "candidate": null,
-        "evidence": "canonical-title"
-      },
-      "candidates": {
-        "title": null,
-        "derivedTitle": null,
-        "summary": null,
-        "relations": [
-          {
-            "target": "OTA-TEC-0094-2026-DE",
-            "evidence": "inline-reference",
-            "safe": false
-          }
-        ],
-        "count": 1
-      },
-      "metrics": {
-        "words": 222,
-        "headings": 9,
-        "images": 0,
-        "tables": 0,
-        "inlineReferenceTargets": 1
-      },
-      "quality": {
-        "substance": "FRAGMENT",
-        "genericTitle": false,
-        "genericSummary": false,
-        "relationGap": true,
-        "flags": [
-          "RELATION_GAP",
-          "NO_VISUAL",
-          "LOW_SUBSTANCE"
-        ],
-        "priority": 6
-      }
-    },
-    {
       "file": "OTA-TEC-0112-2026-DE.md",
       "signature": "OTA-TEC-0112-2026-DE",
       "series": "TEC",
@@ -8221,71 +8175,6 @@
           "LOW_SUBSTANCE"
         ],
         "priority": 6
-      }
-    },
-    {
-      "file": "OTA-BIO-0003-2195-EN.md",
-      "signature": "OTA-BIO-0003-2195-EN",
-      "series": "BIO",
-      "year": "2195",
-      "language": "EN",
-      "canonical": {
-        "title": "The Resonance Marriage — A Biographical Note on Dr. Yuki Hayashi-Okonkwo",
-        "summary": "Biographical fragment: Dr. Yuki Hayashi-Okonkwo — The Resonance Marriage. Festschrift contribution on the occasion of her 70th birthday, 2195.",
-        "relatedCount": 1
-      },
-      "extracted": {
-        "title": null,
-        "author": null,
-        "classification": null,
-        "excerpt": "---------------------- ------------------------------------------------ **Document Type:** Biographical Fragment"
-      },
-      "titleReview": {
-        "tier": "OK",
-        "candidate": null,
-        "evidence": "canonical-title"
-      },
-      "candidates": {
-        "title": null,
-        "derivedTitle": null,
-        "summary": null,
-        "relations": [
-          {
-            "target": "OTA-SCI-0012-2188",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-BIO-0001",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-BIO-0002",
-            "evidence": "inline-reference",
-            "safe": false
-          }
-        ],
-        "count": 3
-      },
-      "metrics": {
-        "words": 699,
-        "headings": 0,
-        "images": 0,
-        "tables": 0,
-        "inlineReferenceTargets": 3
-      },
-      "quality": {
-        "substance": "KURZ",
-        "genericTitle": false,
-        "genericSummary": false,
-        "relationGap": true,
-        "flags": [
-          "RELATION_GAP",
-          "NO_VISUAL",
-          "NO_HEADINGS"
-        ],
-        "priority": 5
       }
     },
     {
@@ -11059,6 +10948,65 @@
       }
     },
     {
+      "file": "OTA-TEC-0109-2026-DE.md",
+      "signature": "OTA-TEC-0109-2026-DE",
+      "series": "TEC",
+      "year": "2026",
+      "language": "DE",
+      "canonical": {
+        "title": "Solarfeld — Photovoltaische Energieerzeugung und Feldbetrieb",
+        "summary": "Generisches technisches Objektdossier für modulare Photovoltaikfelder einschließlich Leistungsaufbereitung, Feldüberwachung und Umweltdegradation.",
+        "relatedCount": 0
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "## Funktion und Systemgrenze Ein Solarfeld wandelt einfallende Strahlungsleistung über verteilte Photovoltaikmodule in elektrische Energie und speist diese über Leistungsaufbereitung in ein lokales Netz oder Speichersystem ein. Das Dossier beschreibt die technische Klasse und keine feste elektrische Nennleistung."
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-TEC-0117-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-TEC-0094-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 2
+      },
+      "metrics": {
+        "words": 453,
+        "headings": 10,
+        "images": 0,
+        "tables": 0,
+        "inlineReferenceTargets": 2
+      },
+      "quality": {
+        "substance": "KURZ",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 4
+      }
+    },
+    {
       "file": "OTA-TEC-0110-2026-DE.md",
       "signature": "OTA-TEC-0110-2026-DE",
       "series": "TEC",
@@ -11272,6 +11220,71 @@
         "relationGap": true,
         "flags": [
           "RELATION_GAP",
+          "NO_HEADINGS"
+        ],
+        "priority": 3
+      }
+    },
+    {
+      "file": "OTA-BIO-0003-2195-EN.md",
+      "signature": "OTA-BIO-0003-2195-EN",
+      "series": "BIO",
+      "year": "2195",
+      "language": "EN",
+      "canonical": {
+        "title": "The Resonance Marriage — A Biographical Note on Dr. Yuki Hayashi-Okonkwo",
+        "summary": "Biographical fragment: Dr. Yuki Hayashi-Okonkwo — The Resonance Marriage. Festschrift contribution on the occasion of her 70th birthday, 2195.",
+        "relatedCount": 1
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "---------------------- ------------------------------------------------ **Document Type:** Biographical Fragment"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-SCI-0012-2188",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-BIO-0001",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-BIO-0002",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 3
+      },
+      "metrics": {
+        "words": 958,
+        "headings": 0,
+        "images": 0,
+        "tables": 1,
+        "inlineReferenceTargets": 3
+      },
+      "quality": {
+        "substance": "KURZ",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL",
           "NO_HEADINGS"
         ],
         "priority": 3
@@ -12532,7 +12545,7 @@
         "count": 2
       },
       "metrics": {
-        "words": 942,
+        "words": 1093,
         "headings": 0,
         "images": 0,
         "tables": 0,
@@ -16557,16 +16570,21 @@
             "target": "OTA-SCI-0029-2025-DE",
             "evidence": "inline-reference",
             "safe": false
+          },
+          {
+            "target": "OTA-REQ-20261125-004",
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
-        "count": 2
+        "count": 3
       },
       "metrics": {
-        "words": 843,
+        "words": 1062,
         "headings": 26,
         "images": 0,
         "tables": 1,
-        "inlineReferenceTargets": 4
+        "inlineReferenceTargets": 5
       },
       "quality": {
         "substance": "SUBSTANZIELL",
@@ -16616,16 +16634,21 @@
             "target": "OTA-SCI-0029-2025-DE",
             "evidence": "inline-reference",
             "safe": false
+          },
+          {
+            "target": "OTA-REQ-20261126-002",
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
-        "count": 2
+        "count": 3
       },
       "metrics": {
-        "words": 1451,
+        "words": 1325,
         "headings": 28,
         "images": 0,
         "tables": 1,
-        "inlineReferenceTargets": 4
+        "inlineReferenceTargets": 5
       },
       "quality": {
         "substance": "SUBSTANZIELL",
@@ -18592,6 +18615,60 @@
       }
     },
     {
+      "file": "OTA-SCI-0096-2026-DE.md",
+      "signature": "OTA-SCI-0096-2026-DE",
+      "series": "SCI",
+      "year": "2026",
+      "language": "DE",
+      "canonical": {
+        "title": "Magnetobiologie künstlicher Habitate — Hypomagnetfeld, Mitochondrien, ROS und Evidenzgrenzen",
+        "summary": "Evidenzdossier zu experimentellen Effekten hypomagnetischer und veränderter statischer Magnetfelder auf mitochondriale Physiologie und ROS in Modellorganismen. Trennt Befund, Mechanismushypothese und Raumfahrt-/Habitatextrapolation strikt.",
+        "relatedCount": 1
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "**Version:** 1.0.1 **Stand:** 1. Dezember 2026 **Status:** wissenschaftlicher Grundlagenentwurf"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-REQ-20261130-003",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 1
+      },
+      "metrics": {
+        "words": 932,
+        "headings": 13,
+        "images": 0,
+        "tables": 0,
+        "inlineReferenceTargets": 1
+      },
+      "quality": {
+        "substance": "SUBSTANZIELL",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 2
+      }
+    },
+    {
       "file": "OTA-SCI-0097-2026-DE.md",
       "signature": "OTA-SCI-0097-2026-DE",
       "series": "SCI",
@@ -18892,16 +18969,21 @@
             "target": "OTA-REQ-20261106-",
             "evidence": "inline-reference",
             "safe": false
+          },
+          {
+            "target": "OTA-REQ-20261125-002",
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
-        "count": 8
+        "count": 9
       },
       "metrics": {
-        "words": 1789,
-        "headings": 22,
+        "words": 1072,
+        "headings": 14,
         "images": 0,
         "tables": 1,
-        "inlineReferenceTargets": 8
+        "inlineReferenceTargets": 9
       },
       "quality": {
         "substance": "SUBSTANZIELL",
@@ -19739,8 +19821,8 @@
         "count": 3
       },
       "metrics": {
-        "words": 2393,
-        "headings": 42,
+        "words": 2526,
+        "headings": 43,
         "images": 0,
         "tables": 0,
         "inlineReferenceTargets": 3
@@ -20109,16 +20191,21 @@
             "target": "OTA-TEC-0025",
             "evidence": "inline-reference",
             "safe": false
+          },
+          {
+            "target": "OTA-REQ-20261130-004",
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
-        "count": 3
+        "count": 4
       },
       "metrics": {
-        "words": 1562,
+        "words": 1809,
         "headings": 33,
         "images": 0,
         "tables": 0,
-        "inlineReferenceTargets": 4
+        "inlineReferenceTargets": 5
       },
       "quality": {
         "substance": "SUBSTANZIELL",
@@ -22416,53 +22503,6 @@
       "metrics": {
         "words": 911,
         "headings": 16,
-        "images": 0,
-        "tables": 0,
-        "inlineReferenceTargets": 0
-      },
-      "quality": {
-        "substance": "SUBSTANZIELL",
-        "genericTitle": false,
-        "genericSummary": false,
-        "relationGap": false,
-        "flags": [
-          "NO_VISUAL"
-        ],
-        "priority": 0
-      }
-    },
-    {
-      "file": "OTA-SCI-0096-2026-DE.md",
-      "signature": "OTA-SCI-0096-2026-DE",
-      "series": "SCI",
-      "year": "2026",
-      "language": "DE",
-      "canonical": {
-        "title": "Magnetobiologie künstlicher Habitate — Hypomagnetfeld, Mitochondrien, ROS und Evidenzgrenzen",
-        "summary": "Evidenzdossier zu experimentellen Effekten hypomagnetischer und veränderter statischer Magnetfelder auf mitochondriale Physiologie und ROS in Modellorganismen. Trennt Befund, Mechanismushypothese und Raumfahrt-/Habitatextrapolation strikt.",
-        "relatedCount": 1
-      },
-      "extracted": {
-        "title": null,
-        "author": null,
-        "classification": null,
-        "excerpt": "**Version:** 1.0 **Stand:** 27. September 2026 **Status:** wissenschaftlicher Grundlagenentwurf"
-      },
-      "titleReview": {
-        "tier": "OK",
-        "candidate": null,
-        "evidence": "canonical-title"
-      },
-      "candidates": {
-        "title": null,
-        "derivedTitle": null,
-        "summary": null,
-        "relations": [],
-        "count": 0
-      },
-      "metrics": {
-        "words": 779,
-        "headings": 12,
         "images": 0,
         "tables": 0,
         "inlineReferenceTargets": 0

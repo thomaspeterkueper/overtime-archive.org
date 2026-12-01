@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T14:56:32.215Z",
+  "generatedAt": "2026-12-01T14:48:11.849Z",
   "documents": [
     {
       "signature": "OTA-ART-0001-2087-DE",
@@ -2049,7 +2049,7 @@
     }
   ],
   "summary": {
-    "referenceCount": 1728,
+    "referenceCount": 1729,
     "openReferenceCount": 242,
     "openTargetCount": 127,
     "classifications": {
@@ -2889,7 +2889,7 @@
       "contexts": [
         "ndoberfläche. Das Fahrzeug landet ohne Aerobraking vollständig propulsiv. #### Kanonische „20 min“ Die aus `OTA-TEC-0025` übernommene Angabe **20 Minuten Abstieg [F]** wird in diesem Dossier verbindlich als > **Powered Descent / Antriebsabstieg von PDI (Powered Descent",
         "h dokumentiert `[OFFEN]`. --- ### 20. Ökonomie LLO→Oberfläche-Ticketanteil: 3.100 USD / 2.500 LS [F] laut `OTA-TEC-0025`. Bau-, Wartungs- und Treibstoffkosten sind nicht separat geschlossen. --- ### 21. NOXIA-Referenz NOXIA referenziert `objectId: pelican-lunar-shut",
-        "A Lunar Surface Technology / Dust Mitigation portfolio. ## Dossier-Status **AKTIV / kanonisch ergänzend zu `OTA-TEC-0025`.** Die realwissenschaftlichen Grenzen sind präzisiert. Offen bleiben Treibstofftyp, Besatzungsgröße, vollständiger Δv-/Massenschluss, konkrete Abort"
+        "; Mondstaub-Grundlagen: `DOC:KUE:KUE-SCI-0185-2026-DE`. ## Dossier-Status **AKTIV / kanonisch ergänzend zu `OTA-TEC-0025`.** Die realwissenschaftlichen Grenzen sind präzisiert. Offen bleiben Treibstofftyp, Besatzungsgröße, vollständiger Δv-/Massenschluss, konkrete Abort"
       ],
       "status": "unresolved",
       "classification": "base-id-ambiguous",
@@ -10162,7 +10162,7 @@
       "source": "OTA-SCI-0118-2026-DE",
       "target": "OTA-BIO-0028-2026-DE",
       "contexts": [
-        "dDocuments: [\"OTA-SCI-0117-2026-DE\", \"OTA-TEC-0124-2026-DE\", \"OTA-SCI-0119-2026-DE\", \"OTA-SCI-0059-2026-DE\", \"OTA-BIO-0028-2026-DE\"] review: last: \"2026-11-25\" next: \"2027-11-25\" reason: \"Archäometrische Methodik stabil, Provenienzstudien kommen laufend hinzu; Korrektur und"
+        "dDocuments: [\"OTA-SCI-0117-2026-DE\", \"OTA-TEC-0124-2026-DE\", \"OTA-SCI-0119-2026-DE\", \"OTA-SCI-0059-2026-DE\", \"OTA-BIO-0028-2026-DE\"] review: last: \"2026-11-25\" next: \"2027-11-25\" reason: \"Archäometrische Methodik stabil, Provenienzstudien kommen laufend hinzu; Realteil seit"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -16879,7 +16879,7 @@
       "target": "OTA-LSC-0003",
       "contexts": [
         "| | Verwandte Dokumente | OTA-LSC-0003 · OTA-LSC-0004 · OTA-LSC-0005 · OTA-SCI-0048 · OTA-TEC-0032 · OTA-SCI-0023 | --- > **[KURATORISCHE VORBEMERKUNG]** > > OTA-LSC-0005 hat erkl",
-        "rapolation sozialer Realmuster | --- ## QUERVERWEISE | Dokument | Verbindung | |----------|------------| | OTA-LSC-0003 | UPE-Grundlagen: Biophysik, ROS-Kopplung | | OTA-LSC-0004 | Lebensstil/Supplementierung: Basistherapie | | OTA-LSC-0005 | UPE-Dynamik/PBM: Licht als"
+        ". Exp. Biol. 2003;41(5):452–456. --- ## QUERVERWEISE | Dokument | Verbindung | |----------|------------| | OTA-LSC-0003 | UPE-Grundlagen: Biophysik, ROS-Kopplung | | OTA-LSC-0004 | Lebensstil/Supplementierung: Basistherapie | | OTA-LSC-0005 | UPE-Dynamik/PBM: Licht als"
       ],
       "status": "resolved-base-id",
       "classification": "base-id-resolved",
@@ -24614,7 +24614,7 @@
       "source": "OTA-SCI-0029-2025-DE",
       "target": "OTA-SCI-0029",
       "contexts": [
-        "level: \"N1\" purpose: read - id: \"KD:MATH-STAT:N1\" level: \"N1\" purpose: read --- # OTA-SCI-0029 — SSTO-Massenbudget und Treibstoffchemie ## ASCE-Schließaudit **Version:** v1.1 · Rechenaudit 2026-09-19 **Status:** AKTIV; ASCE-Massen-/Δv-Schlu"
+        "korde altern schnell; Rechnungen stabil; Korrekturen per OTA-REQ-20261201-004.\" abgeschlossen: false --- # OTA-SCI-0029 — SSTO-Massenbudget und Treibstoffchemie ## ASCE-Schließaudit **Version:** v1.1 · Rechenaudit 2026-09-19 **Status:** AKTIV; ASCE-Massen-/Δv-Schlu"
       ],
       "status": "resolved-base-id",
       "classification": "base-id-resolved",
@@ -24721,7 +24721,7 @@
       "source": "OTA-SCI-0028-2025-DE",
       "target": "OTA-SCI-0029-2025-DE",
       "contexts": [
-        "kühler-Technologie | Kanonisch | | OTA-SCI-0027-2025-DE | Graphen-Keramik-Verbundwerkstoffe | Kanonisch | | **OTA-SCI-0029-2025-DE** | **SSTO-Massenbudget & Treibstoffchemie** | **In Arbeit** | --- ## X. QUELLENVERZEICHNIS **[R] Real — Operativ & Peer-reviewed:** 1. NASA JPL,"
+        "kühler-Technologie | Kanonisch | | OTA-SCI-0027-2025-DE | Graphen-Keramik-Verbundwerkstoffe | Kanonisch | | **OTA-SCI-0029-2025-DE** | **SSTO-Massenbudget & Treibstoffchemie** | **In Arbeit** | --- ## X. QUELLENVERZEICHNIS **[R] Real — Operativ & Peer-reviewed:** Realgrundlag"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -29558,7 +29558,7 @@
       "contexts": [
         "e-Temenon Paradox). Migration am 2026-11-06 auf Anweisung von Thomas (EXT-ECO-OTA-20261106-001); zusammen mit OTA-SCI-0117 (vormals 0083) und OTA-SCI-0119 (vormals 0085) fortlaufend nummeriert.\" --- # OTA-SCI-0118 — Obsidian: Archäometrie ## Provenienzanalyse, Hydratatio",
         "häometrie ## Provenienzanalyse, Hydratationsdatierung, Handelsrouten **Serie:** SCI **Verwandte Dokumente:** OTA-SCI-0117 (Obsidian: Materialwissenschaft) · OTA-TEC-0124 (Splitterlupe) · OTA-SCI-0119 (Lodestone) · OTA-SCI-0059 (Meteoritisches Eisen) **Verfasst von:** Tho",
-        "24 (Splitterlupe). Materialwissenschaftliche Grundlagen des Obsidians (Chemie, Magnetismus, Optik) stehen in OTA-SCI-0117. Dieses Dokument behandelt ausschließlich die analytischen Methoden und die Handelsrouten. --- ## I. PROVENIENZANALYSE: XRF `[R]` ### 1.1 Grundpri",
+        "24 (Splitterlupe). Materialwissenschaftliche Grundlagen des Obsidians (Chemie, Magnetismus, Optik) stehen in OTA-SCI-0117. Dieses Dokument behandelt ausschließlich die analytischen Methoden und die Handelsrouten. --- ## I. PROVENIENZANALYSE: XRF `[R]` Obsidianquellen",
         "nsschicht: Wie alt ist die letzte Bearbeitung der Oberfläche? - Magnetische Analyse: Welche Domänenphysik? (→ OTA-SCI-0117) **Was XRF *nicht* zeigt:** Die Resonanzeigenschaften. In einer realen Laborsituation wäre ein echter Archäometrist an genau derselben Grenze: alle"
       ],
       "status": "resolved-base-id",
@@ -31571,7 +31571,8 @@
       "target": "OTA-TEC-0025-2050-DE",
       "contexts": [
         "[\"NOXIA\", \"Mond\", \"Lander\", \"Oberflächenzugang\", \"Mondstaub\", \"Antriebsabstieg\", \"Abort\"] relatedDocuments: [\"OTA-TEC-0025-2050-DE\", \"OTA-TEC-0016-2063-DE\", \"OTA-TEC-0082-2026-DE\"] summary: \"Kanonisches OTA-Technikdossier des PELICAN Lunar Shuttle. Definiert die kanonischen 20 Mi",
-        "luss, konkrete Abortarchitektur, Vorläufersystem vor 2052 und Rückbau. ### Offener Cross-Document-Abgleich `OTA-TEC-0025-2050-DE` enthält in seiner älteren Staubtabelle weiterhin die Kurzform „Lungenschäden (Silikose)“ und bezeichnet in der Routentabelle `LLO → Oberfläche — 20"
+        "len Artemis-/HLS-Stand 2026 mit Verweis auf DOC:KUE:KUE-SCI-0182-2026-DE ergänzt, Cross-Document-Abgleich mit OTA-TEC-0025-2050-DE v3.1 als erledigt vermerkt (OTA-REQ-20261130-004 A). Keine Fahrzeug-, Frequenz- oder NOXIA-Werte geändert. --- ### 19. Rückbau Nicht kanonisch dok",
+        "s, konkrete Abortarchitektur, Vorläufersystem vor 2052 und Rückbau. ### Cross-Document-Abgleich (erledigt) `OTA-TEC-0025-2050-DE` v3.1 (2026-09-19) übernimmt beide Präzisierungen: keine dokumentierte Apollo-Silikose; 20 min = PELICAN-Antriebsabstieg PDI→Touchdown, nicht Gesamtt"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -35402,7 +35403,8 @@
       "target": "OTA-TEC-0094-2026-DE",
       "contexts": [
         "earchive sourceOfTruth: false entities: mentions: [] relations: requires: [] teaches: [] expands: [\"OTA-TEC-0094-2026-DE\"] cites: [] sync: graphVersion: \"KXF-0.2\" graphUpdated: \"2026-09-01\" exportedFrom: kueper-knowledge-graph --- # Solarfeld — Photovoltaische",
-        "elektrostatische Anhaftung den Betrieb dominieren. ## Verhältnis zu Tharsis Hub Das Tharsis-Energiedossier `OTA-TEC-0094-2026-DE` erlaubt solare Ergänzung, setzt sie aber nicht als lebenserhaltende Primärquelle. Dieses Dossier beschreibt die Solarquelle selbst und ist daher **k"
+        "ars als dominierender Mechanismus nicht belegt [H]. ## Verhältnis zu Tharsis Hub Das Tharsis-Energiedossier `OTA-TEC-0094-2026-DE` erlaubt solare Ergänzung, setzt sie aber nicht als lebenserhaltende Primärquelle. Dieses Dossier beschreibt die Solarquelle selbst und ist daher **k",
+        "Candidate `RES-20260919-7A1DB2F2`, Request `EXT-KG-OTA-20261129-001`. Keine neuen Ertrags- oder kW/m²-Werte; `OTA-TEC-0094-2026-DE` und NOXIA unverändert. - v1.2 (2026-12-01): [R]-Prinzipienabschnitt qualitativ um die Verlust- und Betriebsposten innerhalb der eigenen Systemgrenze"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -35990,6 +35992,23 @@
           "file": "src/content/documents/OTA-TEC-0117-2026-DE.md"
         }
       ],
+      "resolvedTarget": "OTA-TEC-0117-2026-DE",
+      "sourceCount": 1,
+      "priority": 0,
+      "title": "Orbitales Solar-Array — modulares Stationsenergiemodul",
+      "description": "Entwurfsdossier eines modularen orbitalen Solar-Arrays für NOXIA-Stationen; Leistungs-, Speicher- und Schattenbetriebswerte bleiben offen.",
+      "descriptionStatus": "canonical",
+      "targetFile": "src/content/documents/OTA-TEC-0117-2026-DE.md"
+    },
+    {
+      "source": "OTA-TEC-0109-2026-DE",
+      "target": "OTA-TEC-0117-2026-DE",
+      "contexts": [
+        "te und Verfügbarkeit. OTA setzt keine universelle kW-pro-Fläche-Zahl. Die orbitale Photovoltaikklasse ist in `OTA-TEC-0117-2026-DE` beschrieben; dieses Dossier verweist nur darauf und übernimmt von dort keine Werte. ## Umwelt- und Fehlerfälle Verschattung, Staub, mechanische Bes"
+      ],
+      "status": "resolved",
+      "classification": "existing",
+      "candidates": [],
       "resolvedTarget": "OTA-TEC-0117-2026-DE",
       "sourceCount": 1,
       "priority": 0,
