@@ -59,3 +59,9 @@ Drive-Sammelordner: https://drive.google.com/drive/folders/1NTHoNwJboWQiDur6BDoG
 - [TEM-030 – Gold, Postselektion und Eigenzeit](TEM-030-mechanism-interventions.md): balancierter Material-/Geometrie-/Kopplungs-/Referenztaktversuch mit drei Instrumenten und zwei Umgebungen; unbedingte und postselektierte Anzeige werden nur aus denselben Rohdaten ausgewertet.
 - Google Drive: https://docs.google.com/document/d/12z6OzXs0XrSBBsLLHgowjzpbF0Zrst2h-rNuyqpR8XI/edit
 - Enthält M0-Standardquantenmessung, M1-Instrumentartefakt, M2-fiktionale Temenon-Kopplung; sieben Simulations-Kontrollszenarien; noch **keine gemessenen Ergebnisse oder ausgeführten Tests**.
+
+## TEM-030 – NOXIA-Simulator (01.12.2026)
+- Umsetzung auf isoliertem Branch `research/tem-030-mechanism-simulator-20261201`: https://github.com/thomaspeterkueper/noxiagame/tree/research/tem-030-mechanism-simulator-20261201
+- Quellcode, Tests und Forschungsprotokoll in `lib/game/temenon/tem030Mechanism.ts`, `lib/game/temenon/tem030Mechanism.test.ts`, `docs/research/temenon/TEM-030-mechanism-simulator.md`.
+- Lokaler Entstehungstest: 13/13 bestanden, 100 Seeds × 7 Fallklassen. Synthesegenerator, **kein** Nachweis von Zeitphysik oder Goldkopplung; verborgen selektive Störung bleibt falsch-positiv (`mechanism-candidate` mit Warnflag).
+- Noch kein PR, kein Merge, keine Migration oder Live-Integration; vollständige Repo-CI ausstehend.
