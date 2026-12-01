@@ -6,6 +6,7 @@ Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-25-OTA-SCI-0027-2025-DE.md`
 Zuordnung: Teile nach KUE – aber erst nach Bereinigung (ECO-ARC-0038 §3 Nr. 3). Realteil sind 1.1 (Tabelle „Klassische Lösungen“), 2.1, 2.2, 3.1 (Fourier-Teil) und 8.1 Punkt 2; Setzung/Spekulation sind 1.2, 2.3, 3.2, IV, V, VI (ASCE-Wertung), VII, 8.1 Punkt 3, 8.2. Ein KUE-Request wird erst nach Umsetzung von A und Entscheidung C gestellt (Vorschlag im Prüfbericht: gemeinsames KUE-Dokument „Wiederverwendbare Hitzeschilde und Ultra-Hochtemperatur-Keramiken – Stand 2026“, ggf. zusammen mit dem Realteil von OTA-SCI-0026/0028).
 Voraussetzung: Punkt A sofort umsetzbar. Punkt B wartet auf Thomas.
+Teilweise erledigt: 2026-12-01 – Punkt A (1–8) umgesetzt in OTA-SCI-0027 v1.1 durch die Begutachtung (ECO-ARC-0038 §3b); Versionsfeld im Kopf mit angeglichen. Offen bleibt Punkt B (wartet auf Thomas); der KUE-Request folgt nach Entscheidung B.
 Erfasst den Eintrag zu OTA-SCI-0027 aus `OTA-REQ-20261106-quellenpruefung.md` (3 nicht auffindbar).
 
 ## Anlass
