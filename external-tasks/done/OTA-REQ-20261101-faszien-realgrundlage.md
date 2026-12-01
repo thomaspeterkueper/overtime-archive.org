@@ -1,6 +1,8 @@
 # OTA-REQ-20261101-003 – OTA-LSC-0006-2026-DE (Faszien-Biophysik): Quellen nachtragen, Marker abstufen
 
-Status: open
+Status: done
+Erledigt: 2026-12-01
+Umgesetzt: OTA-LSC-0006-2026-DE v1.1 (Claude, Ökosystem-Kreislauf) – alle sieben Punkte; bei 2 die Abstufung auf [T]/[H] gewählt (keine Primärquelle), bei 4 die Meridian-Aussage gestrichen, bei 5 Kennzeichnung als Rekonstruktion [T]. Tabelle in 5.2 ([S→F]) unverändert.
 Datum: 2026-11-01
 Quelle: Begutachtung nach ECO-ARC-0037 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-01-OTA-LSC-0006-2026-DE.md`
