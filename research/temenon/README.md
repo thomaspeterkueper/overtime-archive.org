@@ -54,3 +54,8 @@ Drive-Sammelordner: https://drive.google.com/drive/folders/1NTHoNwJboWQiDur6BDoG
 - Querbezug: OTA-Issue #59 (Gold / EIGENZEIT), OTA-NAR-0002 (GOLD-AVI), OTA-SCI-0017 und TEM-003 (Chiralgold/Materialresonanz); TEM-030 bleibt mechanismusorientierter Experimentplan.
 - Evidenzgrenze: Postselektion kann nur eine **konditionierte effektive Uhranzeige** scheinbar vorauseilen lassen; kein Beleg, dass Gold oder Au₂Hₓ die geometrische Eigenzeit bzw. das biologische Altern beeinflusst.
 - Ohne Kanon- oder Produktfreigabe; keine Migration, keine Änderungen an NOXIA-Runtime.
+
+## TEM-030 – Mechanismusorientierte Versuchspräregistrierung (01.12.2026)
+- [TEM-030 – Gold, Postselektion und Eigenzeit](TEM-030-mechanism-interventions.md): balancierter Material-/Geometrie-/Kopplungs-/Referenztaktversuch mit drei Instrumenten und zwei Umgebungen; unbedingte und postselektierte Anzeige werden nur aus denselben Rohdaten ausgewertet.
+- Google Drive: https://docs.google.com/document/d/12z6OzXs0XrSBBsLLHgowjzpbF0Zrst2h-rNuyqpR8XI/edit
+- Enthält M0-Standardquantenmessung, M1-Instrumentartefakt, M2-fiktionale Temenon-Kopplung; sieben Simulations-Kontrollszenarien; noch **keine gemessenen Ergebnisse oder ausgeführten Tests**.
