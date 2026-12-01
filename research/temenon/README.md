@@ -49,6 +49,7 @@ Drive-Sammelordner: https://drive.google.com/drive/folders/1NTHoNwJboWQiDur6BDoG
 
 ## TEM-031 – Quantenuhr-Postselektion und GOLD-AVI/EIGENZEIT (01.12.2026)
 - Neue Forschungsnotiz: [TEM-031 – Quantenuhren, Postselektion und Gold/Eigenzeit](TEM-031-quantenuhren-postselektion-gold-eigenzeit.md).
+- Drive-Dossier: https://docs.google.com/document/d/1VggsX8cEJUSb1ABuIyvkwUrQttgUzGR5mDL7KobxK0g/edit
 - Originalpreprint: https://arxiv.org/abs/2611.12609 (Kaku/Matsumura/Fujita, 09.11.2026).
 - Querbezug: OTA-Issue #59 (Gold / EIGENZEIT), OTA-NAR-0002 (GOLD-AVI), OTA-SCI-0017 und TEM-003 (Chiralgold/Materialresonanz); TEM-030 bleibt mechanismusorientierter Experimentplan.
 - Evidenzgrenze: Postselektion kann nur eine **konditionierte effektive Uhranzeige** scheinbar vorauseilen lassen; kein Beleg, dass Gold oder Au₂Hₓ die geometrische Eigenzeit bzw. das biologische Altern beeinflusst.
