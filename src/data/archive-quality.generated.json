@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T14:48:12.517Z",
+  "generatedAt": "2026-12-01T14:51:12.221Z",
   "summary": {
     "documents": 341,
     "substantial": 192,
@@ -15,7 +15,7 @@
     "titleReviewOK": 273,
     "safeTitleCandidates": 0,
     "summaryCandidates": 19,
-    "relationCandidates": 1121,
+    "relationCandidates": 1122,
     "safeRelationCandidates": 0
   },
   "documents": [
@@ -4508,16 +4508,21 @@
             "target": "OTA-FND-0006-2025-DE",
             "evidence": "inline-reference",
             "safe": false
+          },
+          {
+            "target": "OTA-REQ-20261126-003",
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
-        "count": 4
+        "count": 5
       },
       "metrics": {
-        "words": 3450,
+        "words": 3812,
         "headings": 0,
         "images": 0,
         "tables": 0,
-        "inlineReferenceTargets": 4
+        "inlineReferenceTargets": 5
       },
       "quality": {
         "substance": "SUBSTANZIELL",
