@@ -21,3 +21,7 @@ Claude-Status: wartet auf Thomas
 
 - `OTA-SCI-0029-2025-DE` (SSTO-Massenbudget) und `OTA-TEC-0027-2091-DE` (ASCE-Shuttle) stützen sich auf SABRE – bei deren Begutachtung Punkt 1 und 2 mitprüfen.
 - Andere Repositories: keine direkte Wirkung erkannt.
+
+## Ergänzung 2026-12-01 (Begutachtung OTA-SCI-0029-2025-DE)
+
+Zu Punkt 1: Die Administratoren (PwC) haben im Juni 2025 einen bevorzugten Bieter ausgewählt (Name nicht veröffentlicht); Anfang Dezember 2025 war der Verkauf von IP und Sachwerten noch nicht abgeschlossen, bei Scheitern ist eine Auktion vorgesehen (Perry, D., FlightGlobal, Dez. 2025: https://www.flightglobal.com/aerospace/reaction-engines-asset-sale-progresses-as-administrators-continue-talks-with-preferred-bidder/165531.article). Ein Abschluss bis Ende 2026 ist nicht belegt. Für die Weltlinien-Frage (wie SABRE zu Skylon/ASCE kommt) ist ein späterer Käufer der Rechte als realer Anker denkbar – Entscheidung weiter bei Thomas. Prüfbericht: `kueper-ecosystem/reviews/2026-12-01-OTA-SCI-0029-2025-DE.md`.
