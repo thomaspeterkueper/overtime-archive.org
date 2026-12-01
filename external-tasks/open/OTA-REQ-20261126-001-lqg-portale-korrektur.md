@@ -6,6 +6,7 @@ Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-26-OTA-SCI-0038-2026-EN.md`
 Zuordnung: Entscheidung Thomas – das Dokument ist Thomas' eigenes LQG-Arbeitspapier (Portal-Hypothese H1–H4, Verstärkungskette, Vorhersagen P1–P4). Die als [ESTABLISHED] markierten LQG-Grundlagen (§1.2, §4.1, §4.3) sind Teil der Argumentation des Papiers und nicht abtrennbar, solange Thomas nicht über den Ort seiner Modelle entscheidet (ECO-ARC-0038 „Nicht entschieden"). `DOC:KUE:KUE-SCI-QUANTUM-GRAVITY-2026-DE` deckt nur Holographie/emergente Raumzeit ab (Berührung mit §4.4 ER = EPR und §7.3), nicht LQG, Spinschaum oder Quantengravitations-Phänomenologie – kein vollständiges KUE-Gegenstück.
 Voraussetzung: Punkt A sofort umsetzbar (rein bibliographisch bzw. Beschreibung der zitierten Realbefunde; Modell, Parameter und Vorhersagen unverändert). Punkt B entfällt vorerst. Punkt C wartet auf Thomas.
+Hinweis 2026-12-01 (Begutachtung, ECO-ARC-0038 §3b): OTA-SCI-0038-2026-EN wurde am 2026-11-29 außerhalb dieses Requests auf v1.0.1 gebracht (Literaturangaben und Kodierung in den Referenzen korrigiert, Commit 5335590). Die „alt“-Zitate und Zählungen in A (z. B. [11], [19], [47], Version, Kodierungsfälle) passen nicht mehr; A muss vor der Umsetzung gegen v1.0.1 abgeglichen werden und wurde deshalb nicht umgesetzt.
 Erfasst die Einträge zu OTA-SCI-0038-2026-EN aus `OTA-REQ-20261106-quellenpruefung.md` (erster Lauf 6 fehlerhaft; Folgelauf 2 fehlerhaft, 2 nicht auffindbar, 1 zu ungenau; offen: [43]).
 
 ## Anlass

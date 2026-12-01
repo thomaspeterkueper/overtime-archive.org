@@ -6,6 +6,7 @@ Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-26-OTA-SCI-0028-2025-DE.md`
 Zuordnung: Teile nach KUE – erst nach Bereinigung (ECO-ARC-0038 §3 Nr. 3). Werkneutraler Realteil sind 1.1 (Beispiel Space Shuttle), 2.1, 2.2, VI (6.1, 6.2), in IV die Zeile 2025 von 4.1 und der Satz „Problem (2025)“ in 4.2, in V die Zeilen „Plasma-Erzeugung“, „Elektrostatische Beschleunigung“ und „Mikro-Plasma-Pulsing“ sowie die [R]-Quellen in X. Setzung/Spekulation sind ASD-Konzept und Architektur (1.2, 2.3, III), ASCE-Tabellen in 1.1, die Zeilen 2035–2075 in 4.1, die „Lösungen (hypothetisch)“ in 4.2, VII, VIII und alle Kuratornotizen. Kein KUE-Gegenstück; neues KUE-Dokument per `kueper.com/external-tasks/open/EXT-OTA-KUE-20261126-002.md` (aus geprüften Quellen, nicht aus dem OTA-Text).
 Voraussetzung: Punkt A sofort umsetzbar. Punkt B erst, wenn das KUE-Dokument aus EXT-OTA-KUE-20261126-002 in `kueper.com/main` gemergt ist (Signatur dort vergeben, im Folgenden `KUE-SCI-NNNN`). Punkt C wartet auf Thomas.
+Teilweise erledigt: 2026-12-01 – Punkt A (1–13) umgesetzt in OTA-SCI-0028 v1.1 durch die Begutachtung (ECO-ARC-0038 §3b); Versionsfeld im Kopf mit angeglichen. Offen: B (wartet auf das KUE-Dokument aus EXT-OTA-KUE-20261126-002), C (wartet auf Thomas).
 Erfasst die Einträge zu OTA-SCI-0028 aus `OTA-REQ-20261106-quellenpruefung.md` (Lauf 1: 3 zu ungenau; Lauf 2: 1 fehlerhaft, 1 nicht auffindbar).
 
 ## Anlass
