@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T14:51:11.470Z",
+  "generatedAt": "2026-12-01T20:55:09.685Z",
   "documents": [
     {
       "signature": "OTA-ART-0001-2087-DE",
@@ -2049,7 +2049,7 @@
     }
   ],
   "summary": {
-    "referenceCount": 1729,
+    "referenceCount": 1730,
     "openReferenceCount": 242,
     "openTargetCount": 127,
     "classifications": {
@@ -33045,7 +33045,7 @@
       "source": "OTA-TEC-0100-2026-DE",
       "target": "OTA-TEC-0038-2026-DE",
       "contexts": [
-        "e: [\"NOXIA\", \"Generation Mars\"] tags: [\"Tharsis Hub\", \"Nahrung\", \"Vorrat\", \"Pflanzenbau\"] relatedDocuments: [\"OTA-TEC-0038-2026-DE\"] summary: \"Phase-2-Dossier der 30-Tage-Nahrungsreserve, lagertechnischen Redundanz und nachgelagerten lokalen Frischproduktion.\" objectClass: plant",
+        "e: [\"NOXIA\", \"Generation Mars\"] tags: [\"Tharsis Hub\", \"Nahrung\", \"Vorrat\", \"Pflanzenbau\"] relatedDocuments: [\"OTA-TEC-0038-2026-DE\", \"OTA-TEC-0095-2026-DE\"] summary: \"Phase-2-Dossier der 30-Tage-Nahrungsreserve, lagertechnischen Redundanz und nachgelagerten lokalen Frischprodukti",
         "earchive sourceOfTruth: false entities: mentions: [] relations: requires: [] teaches: [] expands: [\"OTA-TEC-0038-2026-DE\"] cites: [] sync: graphVersion: \"KXF-0.2\" graphUpdated: \"2026-08-30\" exportedFrom: kueper-knowledge-graph --- # Tharsis Hub — Nahrung, Vorrä"
       ],
       "status": "resolved",
@@ -35418,6 +35418,25 @@
       "targetFile": "src/content/documents/OTA-TEC-0094-2026-DE.md"
     },
     {
+      "source": "OTA-TEC-0100-2026-DE",
+      "target": "OTA-TEC-0095-2026-DE",
+      "contexts": [
+        "Mars\"] tags: [\"Tharsis Hub\", \"Nahrung\", \"Vorrat\", \"Pflanzenbau\"] relatedDocuments: [\"OTA-TEC-0038-2026-DE\", \"OTA-TEC-0095-2026-DE\"] summary: \"Phase-2-Dossier der 30-Tage-Nahrungsreserve, lagertechnischen Redundanz und nachgelagerten lokalen Frischproduktion.\" objectClass: plant",
+        "strom (in der Nahrung gebundenes Wasser und Rehydratationswasser) und seine Buchung in den Wasserbudgets von `OTA-TEC-0095-2026-DE`, ohne Doppelzählung. ## Medien und Kreisläufe Pflanzenmodule der Ausbauphase erhalten eigenen Wasser-/Nährstoffkreislauf mit kontrollierter Rückfüh",
+        "einer Frischproduktion als [H]; Lagervolumen und nahrungsgekoppelter Wasserstrom als [OFFEN] mit Verweis auf `OTA-TEC-0095-2026-DE`. Grundlage: `RES-20260919-D820B5A7`, Request `EXT-KG-OTA-20261130-002`. Entscheidung, Phasenplan, Lagerdomänen und NOXIA-Werte unverändert; keine ka"
+      ],
+      "status": "resolved",
+      "classification": "existing",
+      "candidates": [],
+      "resolvedTarget": "OTA-TEC-0095-2026-DE",
+      "sourceCount": 2,
+      "priority": 0,
+      "title": "Tharsis Hub — Wasser-ISRU, Aufbereitung und Reserven",
+      "description": "Phase-2-Dossier der lokalen Wassergewinnung, Aufbereitung, getrennten Kreisläufe und 30-Tage-Reserven von Tharsis Hub.",
+      "descriptionStatus": "canonical",
+      "targetFile": "src/content/documents/OTA-TEC-0095-2026-DE.md"
+    },
+    {
       "source": "OTA-TEC-0107-2026-DE",
       "target": "OTA-TEC-0095-2026-DE",
       "contexts": [
@@ -35428,7 +35447,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-TEC-0095-2026-DE",
-      "sourceCount": 1,
+      "sourceCount": 2,
       "priority": 0,
       "title": "Tharsis Hub — Wasser-ISRU, Aufbereitung und Reserven",
       "description": "Phase-2-Dossier der lokalen Wassergewinnung, Aufbereitung, getrennten Kreisläufe und 30-Tage-Reserven von Tharsis Hub.",
