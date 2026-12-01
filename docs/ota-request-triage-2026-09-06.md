@@ -56,6 +56,7 @@ Diese Antworten sind gegen die jeweiligen Ausgangsrequests abzugleichen und ansc
 
 **Status:** low priority / SSF-Quellenverlinkung.  
 **Aktion:** erst bei stabiler OTA↔SSF-Brücke.
+**Nachtrag 01.12.2026:** abgelehnt – die fünf Quellen sind externe Realquellen, keine OTA-Dokumente (`external-tasks/rejected/OTA-REQ-20260718-002.md`).
 
 ## Qualitätsarbeit danach
 
