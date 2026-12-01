@@ -10,6 +10,7 @@ Voraussetzung:
 - Punkt A5 erst nach Abgleich mit dem Volltext von Reed et al., der in diesem Lauf nicht abrufbar war.
 - Punkt B erst, wenn das KUE-Dokument aus EXT-OTA-KUE-20261130-002 in `kueper.com/main` gemergt ist. Die Signatur wird dort vergeben und heißt im Folgenden `KUE-SCI-NNNN`.
 - Kein Punkt berührt Kanon, Weltlogik oder Thomas' eigene Modelle.
+Teilweise erledigt: 2026-12-01 – Punkte A1–A4, A6 und A7 umgesetzt in OTA-SCI-0096-2026-DE v1.0.1 (Claude, Ökosystem-Kreislauf), Wortlaut wie vorgeschlagen. Offen: A5 (Volltext Reed et al. in diesem Lauf erneut nicht abrufbar) und B (wartet auf das KUE-Dokument aus EXT-OTA-KUE-20261130-002).
 Erfasst den Eintrag zu OTA-SCI-0096-2026-DE aus `OTA-REQ-20261106-quellenpruefung.md`. Beide „weiter_offen“-Punkte aus `kueper-ecosystem/status/quellenpruefung-2026-11-offen.json` sind geklärt, beide Angaben sind korrekt.
 
 ## Anlass
