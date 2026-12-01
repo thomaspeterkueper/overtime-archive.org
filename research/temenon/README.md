@@ -46,3 +46,10 @@ Drive-Sammelordner: https://drive.google.com/drive/folders/1NTHoNwJboWQiDur6BDoG
 - Drive: https://docs.google.com/document/d/14CcyvJSeOktEXSrLPISuMDVKmwwWl-qMgeUOZLC8-nU/edit
 - Code/Tests: NOXIA Draft-PR #921; **nicht nach main gemergt**.
 - Nächste Hypothesenprüfung: TEM-030 mit orthogonalen Mechanismus-Interventionen und konkurrierenden Kausalmodellen.
+
+## TEM-031 – Quantenuhr-Postselektion und GOLD-AVI/EIGENZEIT (01.12.2026)
+- Neue Forschungsnotiz: [TEM-031 – Quantenuhren, Postselektion und Gold/Eigenzeit](TEM-031-quantenuhren-postselektion-gold-eigenzeit.md).
+- Originalpreprint: https://arxiv.org/abs/2611.12609 (Kaku/Matsumura/Fujita, 09.11.2026).
+- Querbezug: OTA-Issue #59 (Gold / EIGENZEIT), OTA-NAR-0002 (GOLD-AVI), OTA-SCI-0017 und TEM-003 (Chiralgold/Materialresonanz); TEM-030 bleibt mechanismusorientierter Experimentplan.
+- Evidenzgrenze: Postselektion kann nur eine **konditionierte effektive Uhranzeige** scheinbar vorauseilen lassen; kein Beleg, dass Gold oder Au₂Hₓ die geometrische Eigenzeit bzw. das biologische Altern beeinflusst.
+- Ohne Kanon- oder Produktfreigabe; keine Migration, keine Änderungen an NOXIA-Runtime.
