@@ -19,11 +19,12 @@ Jeder vollständige Block ist ein balancierter faktorieller **2×2×2×2-Versuch
 1. `material`: gold-architecture vs matched-reference; referenzmaterial optisch/elektrisch soweit messbar angepasst, Unterschiede als Kovariaten erfasst.
 2. `resonator_geometry`: calibrated-A vs orthogonal-B; zwei vorab definierte Resonatorgeometrien, keine nachträgliche Auswahl.
 3. `coupling`: active vs sham; Randomisierung verdeckt und durch getrennten Seed nachvollziehbar.
-4. `selection`: unconditional vs preregistered-postselected; **beide Auswertungen stammen aus exakt denselben vollständigen Rohereignissen**, daher ist dieser Faktor nicht unabhängig randomisiert und darf nicht als unabhängige Replikation behandelt werden.
+4. `clock_reference`: nominal vs shifted; gezielte Variation der Takt-/Phasenreferenz, unabhängig von Material, Geometrie und Kopplung.
+
+`selection`: unconditional vs preregistered-postselected ist **nur ein Auswertevergleich an denselben Rohereignissen**, kein fünfter randomisierter Faktor und keine unabhängige Replikation.
 
 Zusätzlich orthogonale Mechanismusprüfungen in stratifizierten Blöcken:
-- `clock_reference`: Taktfrequenz/Phasenreferenz gezielt variieren;
-- `shielding`: Sensorabschirmung/Entkopplung variieren;
+- `shielding`: Sensorabschirmung/Entkopplung in gesonderten, stratifizierten Kontrollblöcken variieren;
 - `environment`: mindestens zwei Umgebungen, Instrumente wechseln die Umgebungen.
 
 Mindestens **3 unabhängige Instrumente**, zwei Umgebungen, je Instrument beide Materialien und alle Aktiv-/Sham-Bedingungen. Blockreihenfolgen reproduzierbar aus dokumentiertem Seed, vor der Messung fixiert. Verblindung von Material-Labels und Interventionsstatus bei der Auswertung; Entblindung erst nach gesperrtem Auswertecode.
@@ -44,7 +45,7 @@ Ein Rohereignis bewahrt alle Messungen, auch verworfene:
 **Fiktive Simulations-Schwellen (v0.1, keine Naturkonstanten):** `abs(D_active) >= 0.25` normierte Detektoreinheiten und gleichgerichteter Effekt in mindestens 3 Instrumenten über 2 Umgebungen; Störkontraste `<= 0.10`. Solche Schwellen sind zunächst nur Software-Akzeptanzkriterien und bedürfen vor einer wissenschaftlichen Interpretation begründeter Effekt-/Varianzannahmen.
 
 ## Fallzahl, Power und Stop-Regel
-- **Pilot nur zur Varianzkalibrierung:** je 3 Instrumente × 2 Umgebungen × 16 Bedingungskombinationen × 20 vollständige Ereignisse = **1.920 Rohereignisse**; dabei sind `selection`-Auswertungen derselben Ereignisse nicht doppelt zu zählen. Hinweis: Der 16er Faktor beschreibt die vier Manipulationen Material×Geometrie×Kopplung×eine Referenz-/Abschirmvariante; Postselektion ist ausdrücklich nur Auswerteoperation. Die konkrete Zuordnung zu Uhr-/Abschirmvariation ist vor Umsetzung als vierter **experimenteller** Faktor festzuschreiben.
+- **Pilot nur zur Varianzkalibrierung:** je 3 Instrumente × 2 Umgebungen × 16 Bedingungskombinationen (Material×Geometrie×Kopplung×Referenztakt) × 20 vollständige Ereignisse = **1.920 Rohereignisse**; dabei sind `selection`-Auswertungen derselben Ereignisse nicht doppelt zu zählen. Abschirmblöcke sind zusätzlich und separat zu planen; sie sind nicht Teil dieser Pilot-Fallzahl.
 - Unabhängige instrumentübergreifende Replikation bleibt N=3, nicht N=1.920. Eine belastbare Power-Zahl ist ohne Streuungs-/ICC-Schätzungen **nicht seriös angebbar**. Nach dem Pilot mit eingefrorenem Analyseplan Power via clusterbasierter Simulation bestimmen; bestätigende Studie auf unabhängigem Holdout planen.
 - Kein vorzeitiges Abbrechen bei positivem Signal, kein nachträglicher Seed-/Schwellenwechsel. Abbruch nur bei technischen Sicherheits-/Qualitätsfehlern, immer mit dokumentiertem Grund.
 
