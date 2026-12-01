@@ -1,6 +1,6 @@
 # OTA-REQ-20261130-003 – OTA-SCI-0096-2026-DE (Magnetobiologie künstlicher Habitate): Autorennamen und Befundangaben korrigieren, Quellen ergänzen, danach Realteil auf Verweis nach KUE kürzen
 
-Status: open
+Status: done
 Datum: 2026-11-30
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-30-OTA-SCI-0096-2026-DE.md`
@@ -8,9 +8,9 @@ Zuordnung: ganz nach KUE. Das Dokument ist ein reines Realdossier ohne Setzung [
 Voraussetzung:
 - Punkte A1–A4, A6 und A7 sind sofort umsetzbar (bibliographisch, Präzisierung nach Primärquelle, Metadaten).
 - Punkt A5 erst nach Abgleich mit dem Volltext von Reed et al., der in diesem Lauf nicht abrufbar war.
-- Punkt B erst, wenn das KUE-Dokument aus EXT-OTA-KUE-20261130-002 in `kueper.com/main` gemergt ist. Die Signatur wird dort vergeben und heißt im Folgenden `KUE-SCI-NNNN`.
+- Punkt B erst, wenn das KUE-Dokument aus EXT-OTA-KUE-20261130-002 in `kueper.com/main` gemergt ist. Die Signatur wird dort vergeben und heißt im Folgenden `KUE-SCI-NNNN` (vergeben: `KUE-SCI-0234-2026-DE`).
 - Kein Punkt berührt Kanon, Weltlogik oder Thomas' eigene Modelle.
-Teilweise erledigt: 2026-12-01 – Punkte A1–A4, A6 und A7 umgesetzt in OTA-SCI-0096-2026-DE v1.0.1 (Claude, Ökosystem-Kreislauf), Wortlaut wie vorgeschlagen. Offen: A5 (Volltext Reed et al. in diesem Lauf erneut nicht abrufbar) und B (wartet auf das KUE-Dokument aus EXT-OTA-KUE-20261130-002).
+Teilweise erledigt: 2026-12-01 – Punkte A1–A4, A6 und A7 umgesetzt in OTA-SCI-0096-2026-DE v1.0.1 (Claude, Ökosystem-Kreislauf), Wortlaut wie vorgeschlagen. Punkt B umgesetzt in OTA-SCI-0096-2026-DE v1.1 (Ökosystem-Kreislauf, Claude, 2026-12-01, Branch `claude/OTA-REQ-20261130-003-B`; `KUE-SCI-NNNN` = `KUE-SCI-0234-2026-DE`). A5 ist in OTA gegenstandslos: Die betroffenen Sätze in §2 sind mit B entfallen. Der Volltext von Reed et al. war auch am 01.12.2026 nicht abrufbar; die Wildtyp-Aussage ist in KUE-SCI-0234 (Abschnitt I) als strittig geführt und wird dort beim nächsten Review geklärt.
 Erfasst den Eintrag zu OTA-SCI-0096-2026-DE aus `OTA-REQ-20261106-quellenpruefung.md`. Beide „weiter_offen“-Punkte aus `kueper-ecosystem/status/quellenpruefung-2026-11-offen.json` sind geklärt, beide Angaben sind korrekt.
 
 ## Anlass
@@ -68,3 +68,13 @@ B. **Nach KUE-Merge (ECO-ARC-0038 §3a, Brückendokument):**
 - KUEPER Knowledge Graph: §7 bleibt in OTA, die Regel „EXTRAPOLATED_TO vererbt keinen Evidenzstatus“ gilt unverändert. Die Domänen `KD:BIO`, `KD:PHYS-EM` und `KD:PHYS-QM` sind durch die Korrekturen nicht berührt.
 - `noxiagame`: keine konkrete Wirkung festgestellt. §7 verbietet hart codierte Gesundheitsmodifikatoren; die Befunde ändern daran nichts.
 - `status/ota-kue-zuordnung.md` (kueper-ecosystem): Zeile OTA-SCI-0096 ergänzen.
+
+## Erledigt
+
+2026-12-01 – Ökosystem-Kreislauf (Claude), Branch `claude/OTA-REQ-20261130-003-B`.
+
+## Umgesetzt
+
+- A1–A4, A6, A7: OTA-SCI-0096-2026-DE v1.0.1 (Begutachtung 2026-12-01).
+- B: OTA-SCI-0096-2026-DE v1.1 – §2–§5 durch „2. Reale Basis (Kurzfassung)“ mit Verweis auf `DOC:KUE:KUE-SCI-0234-2026-DE` ersetzt, Abgrenzungsblock wörtlich dahinter, §6 und §7 unverändert, §8 auf Realgrundlage und Preprint gekürzt, §9 entfallen, §1 Zweck angepasst, `relatedDocuments` um KUE-SCI-0234 (relation `basis`) ergänzt, `epistemicStatus` ["R", "T", "H"].
+- A5: gegenstandslos in OTA (siehe oben), Klärung in KUE-SCI-0234.

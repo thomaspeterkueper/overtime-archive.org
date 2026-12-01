@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-01T14:51:12.221Z",
+  "generatedAt": "2026-12-01T20:55:10.233Z",
   "summary": {
     "documents": 341,
     "substantial": 192,
-    "short": 106,
-    "fragments": 43,
+    "short": 107,
+    "fragments": 42,
     "genericTitles": 68,
     "genericSummaries": 41,
     "relationGaps": 270,
@@ -9947,6 +9947,60 @@
       }
     },
     {
+      "file": "OTA-SCI-0096-2026-DE.md",
+      "signature": "OTA-SCI-0096-2026-DE",
+      "series": "SCI",
+      "year": "2026",
+      "language": "DE",
+      "canonical": {
+        "title": "Magnetobiologie künstlicher Habitate — Hypomagnetfeld, Mitochondrien, ROS und Evidenzgrenzen",
+        "summary": "Evidenzdossier zu experimentellen Effekten hypomagnetischer und veränderter statischer Magnetfelder auf mitochondriale Physiologie und ROS in Modellorganismen. Trennt Befund, Mechanismushypothese und Raumfahrt-/Habitatextrapolation strikt.",
+        "relatedCount": 2
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "**Version:** 1.1 **Stand:** 1. Dezember 2026 **Status:** wissenschaftlicher Grundlagenentwurf"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-REQ-20261130-003",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 1
+      },
+      "metrics": {
+        "words": 388,
+        "headings": 9,
+        "images": 0,
+        "tables": 0,
+        "inlineReferenceTargets": 1
+      },
+      "quality": {
+        "substance": "KURZ",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 4
+      }
+    },
+    {
       "file": "OTA-SCI-0098-2026-DE.md",
       "signature": "OTA-SCI-0098-2026-DE",
       "series": "SCI",
@@ -10648,54 +10702,6 @@
       "metrics": {
         "words": 232,
         "headings": 8,
-        "images": 0,
-        "tables": 0,
-        "inlineReferenceTargets": 0
-      },
-      "quality": {
-        "substance": "FRAGMENT",
-        "genericTitle": false,
-        "genericSummary": false,
-        "relationGap": false,
-        "flags": [
-          "NO_VISUAL",
-          "LOW_SUBSTANCE"
-        ],
-        "priority": 4
-      }
-    },
-    {
-      "file": "OTA-TEC-0100-2026-DE.md",
-      "signature": "OTA-TEC-0100-2026-DE",
-      "series": "TEC",
-      "year": "2026",
-      "language": "DE",
-      "canonical": {
-        "title": "Tharsis Hub — Nahrung, Vorräte und Frischproduktion",
-        "summary": "Phase-2-Dossier der 30-Tage-Nahrungsreserve, lagertechnischen Redundanz und nachgelagerten lokalen Frischproduktion.",
-        "relatedCount": 1
-      },
-      "extracted": {
-        "title": null,
-        "author": null,
-        "classification": null,
-        "excerpt": "## Evidenzbasis [R] SSF gibt für 497 Personen 0,57–0,91 t Nahrung/Tag und **17–27 t für 30 Tage** als Größenordnung an."
-      },
-      "titleReview": {
-        "tier": "OK",
-        "candidate": null,
-        "evidence": "canonical-title"
-      },
-      "candidates": {
-        "title": null,
-        "derivedTitle": null,
-        "summary": null,
-        "relations": [],
-        "count": 0
-      },
-      "metrics": {
-        "words": 276,
-        "headings": 9,
         "images": 0,
         "tables": 0,
         "inlineReferenceTargets": 0
@@ -18620,60 +18626,6 @@
       }
     },
     {
-      "file": "OTA-SCI-0096-2026-DE.md",
-      "signature": "OTA-SCI-0096-2026-DE",
-      "series": "SCI",
-      "year": "2026",
-      "language": "DE",
-      "canonical": {
-        "title": "Magnetobiologie künstlicher Habitate — Hypomagnetfeld, Mitochondrien, ROS und Evidenzgrenzen",
-        "summary": "Evidenzdossier zu experimentellen Effekten hypomagnetischer und veränderter statischer Magnetfelder auf mitochondriale Physiologie und ROS in Modellorganismen. Trennt Befund, Mechanismushypothese und Raumfahrt-/Habitatextrapolation strikt.",
-        "relatedCount": 1
-      },
-      "extracted": {
-        "title": null,
-        "author": null,
-        "classification": null,
-        "excerpt": "**Version:** 1.0.1 **Stand:** 1. Dezember 2026 **Status:** wissenschaftlicher Grundlagenentwurf"
-      },
-      "titleReview": {
-        "tier": "OK",
-        "candidate": null,
-        "evidence": "canonical-title"
-      },
-      "candidates": {
-        "title": null,
-        "derivedTitle": null,
-        "summary": null,
-        "relations": [
-          {
-            "target": "OTA-REQ-20261130-003",
-            "evidence": "inline-reference",
-            "safe": false
-          }
-        ],
-        "count": 1
-      },
-      "metrics": {
-        "words": 932,
-        "headings": 13,
-        "images": 0,
-        "tables": 0,
-        "inlineReferenceTargets": 1
-      },
-      "quality": {
-        "substance": "SUBSTANZIELL",
-        "genericTitle": false,
-        "genericSummary": false,
-        "relationGap": true,
-        "flags": [
-          "RELATION_GAP",
-          "NO_VISUAL"
-        ],
-        "priority": 2
-      }
-    },
-    {
       "file": "OTA-SCI-0097-2026-DE.md",
       "signature": "OTA-SCI-0097-2026-DE",
       "series": "SCI",
@@ -20625,8 +20577,8 @@
         "count": 5
       },
       "metrics": {
-        "words": 967,
-        "headings": 29,
+        "words": 1198,
+        "headings": 30,
         "images": 0,
         "tables": 0,
         "inlineReferenceTargets": 5
@@ -22557,6 +22509,53 @@
         "headings": 21,
         "images": 0,
         "tables": 1,
+        "inlineReferenceTargets": 1
+      },
+      "quality": {
+        "substance": "SUBSTANZIELL",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": false,
+        "flags": [
+          "NO_VISUAL"
+        ],
+        "priority": 0
+      }
+    },
+    {
+      "file": "OTA-TEC-0100-2026-DE.md",
+      "signature": "OTA-TEC-0100-2026-DE",
+      "series": "TEC",
+      "year": "2026",
+      "language": "DE",
+      "canonical": {
+        "title": "Tharsis Hub — Nahrung, Vorräte und Frischproduktion",
+        "summary": "Phase-2-Dossier der 30-Tage-Nahrungsreserve, lagertechnischen Redundanz und nachgelagerten lokalen Frischproduktion.",
+        "relatedCount": 2
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "## Evidenzbasis [R] Bezugsgröße ist die **verpackte Startmasse** nach NASA BVAD Rev 2 (*Life Support Baseline Values and Assumptions Document*, NASA/TP-2015-218570/REV2, Ewert, Chen & Powell 2022, Tab. 4-47), ohne Container und Sekundärstruktur: - ISS-Nominalwert „As-Shipped, Packaged“: 1,83 kg je Person und Tag – für 497 Personen und 30 Tage **27,3 t**.…"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [],
+        "count": 0
+      },
+      "metrics": {
+        "words": 764,
+        "headings": 10,
+        "images": 0,
+        "tables": 0,
         "inlineReferenceTargets": 1
       },
       "quality": {
