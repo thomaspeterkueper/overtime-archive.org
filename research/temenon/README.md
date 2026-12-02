@@ -65,3 +65,8 @@ Drive-Sammelordner: https://drive.google.com/drive/folders/1NTHoNwJboWQiDur6BDoG
 - Quellcode, Tests und Forschungsprotokoll in `lib/game/temenon/tem030Mechanism.ts`, `lib/game/temenon/tem030Mechanism.test.ts`, `docs/research/temenon/TEM-030-mechanism-simulator.md`.
 - Lokaler Entstehungstest: 13/13 bestanden, 100 Seeds × 7 Fallklassen. Synthesegenerator, **kein** Nachweis von Zeitphysik oder Goldkopplung; verborgen selektive Störung bleibt falsch-positiv (`mechanism-candidate` mit Warnflag).
 - Noch kein PR, kein Merge, keine Migration oder Live-Integration; vollständige Repo-CI ausstehend.
+
+## TEM-032 – Postselektierte gravitative „Abstoßung“ als Messkontrolle (02.12.2026)
+- [TEM-032 – Quantengravitation und Postselektion](TEM-032-quantum-gravity-postselection.md): Saldanha/Marletto/Vedral, *Physical Review A* 114 (2026), DOI 10.1103/df22-8kb6.
+- Relevanz für TEM-030/031: konditionierte Impulsanzeige und konditionierte Uhrenanzeige sind getrennte Größen; beide erfordern Kontrolle der Erfolgsraten und der unbedingten Gesamtdaten.
+- 10⁻⁴ Postselektionsquote im Modellbeispiel → TEM-030-Pilot mit 1.920 Rohereignissen nicht als Test dieses seltenen Effekts geeignet. Keine bestätigte Antigravitation, keine Gold-/Eigenzeit-Kausalbeziehung und kein Tech-Unlock.
