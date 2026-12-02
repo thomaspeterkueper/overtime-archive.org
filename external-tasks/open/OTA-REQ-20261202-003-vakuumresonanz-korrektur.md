@@ -6,7 +6,7 @@ Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-02-OTA-SCI-0037-2026-DE.md`
 Zuordnung: KUE-Gegenstück vorhanden – `KUE-SCI-0168-2026-DE` v0.2 (Messbefund STAR/CMS, QCD-Deutung, Grenzen) deckt II und den CMS-Teil von 5.1 vollständig ab; Casimir-Grundlage in `KUE-SCI-0012-2026-DE` §6.1. Bleibt OTA: III.1/III.3 als kurze Realanker, IV, V (Hypothesen/Spekulation), 5.3, VI, VIII (Omnizedenz), alle Kuratornotizen (χ-Feld, noXIA, RESO). Abweichungen nach KUE per `kueper.com/external-tasks/open/EXT-OTA-KUE-20261202-003.md`.
 Voraussetzung: Punkt A sofort umsetzbar. Punkt B setzt `KUE-SCI-0168-2026-DE` ≥ v0.2 in `kueper.com/main` voraus (erfüllt); empfohlen nach Merge von EXT-OTA-KUE-20261202-003 (dann v0.3). Punkt C bis auf C.3 (8.2) und C.9 am 02.12.2026 entschieden und umgesetzt.
-Claude-Status: wartet auf Thomas (nur noch C.3 Teil 8.2 – Omnizedenz-Begriffsdefinitionen „Vakuumresonanz“/„Feldkondensation“ konditional fassen? – und C.9 Signaturkollision „OTA-SCI-0037-2026-DE: Kosmologische Integration“ in OTA-SCI-0036/0041, kein vorhandenes Dokument passt). C.1, C.2, C.3 (5.3), C.4–C.7 am 02.12.2026 umgesetzt (v1.2); C.8 mit Punkt B erledigen.
+Claude-Status: wartet auf Thomas (nur noch C.3 Teil 8.2 – Omnizedenz-Begriffsdefinitionen „Vakuumresonanz“/„Feldkondensation“ konditional fassen?). C.1, C.2, C.3 (5.3), C.4–C.7 am 02.12.2026 umgesetzt (v1.2); C.9 am 02.12.2026 umgesetzt (Verweise in OTA-SCI-0036 v1.2 und OTA-SCI-0041 v1.1.3 gestrichen); C.8 mit Punkt B erledigen.
 Erfasst die 3 ungeprüften Einzelangaben zu OTA-SCI-0037-2026-DE aus `status/quellenpruefung-2026-11.md` (alle geprüft).
 
 ## Anlass
@@ -75,7 +75,7 @@ B. **Kürzung auf Verweis (ECO-ARC-0038 §3a; KUE-SCI-0168 vorhanden):**
    - Alles Übrige (I, III, IV, V außer CMS-Absatz, VI–VIII, alle KN, Status-Übersicht) bleibt unverändert.
    - Versionssprung v1.3, Revisionsvermerk „<Datum> | v1.3: Realteil (II, CMS-Vergleich) nach DOC:KUE:KUE-SCI-0168-2026-DE ausgelagert (OTA-REQ-20261202-003 B).“ Nicht stärker kennzeichnen als KUE ([ESTABLISHED, vorläufig] für CMS).
 
-C. **Claude-Status: C.1, C.2, C.3 (5.3), C.4–C.7 entschieden (Thomas, 02.12.2026) und in v1.2 umgesetzt; C.3 (8.2) und C.9 wartet auf Thomas; C.8 mit B** – Interpretations-/Spekulationsebene, Kuratornotizen, Omnizedenz:
+C. **Claude-Status: C.1, C.2, C.3 (5.3), C.4–C.7, C.9 entschieden (Thomas, 02.12.2026) und umgesetzt; C.3 (8.2) wartet auf Thomas; C.8 mit B** – Interpretations-/Spekulationsebene, Kuratornotizen, Omnizedenz:
    1. Markerlegende: [INTERPRETATION] steht für die QCD-Modelldeutung der STAR-Autoren (2.2, 2.3, 3.2 – in KUE [T]) und für die Omnizedenz-Sprache (VI, VIII). Vorschlag: für die QCD-Deutung einen eigenen Marker (z. B. [THEORETICAL] ≙ T) einführen; Thomas entscheidet.
    2. VI: „Die RHIC-Daten stützen ein Bild, in dem Identität …“ widerspricht der eigenen Warnung („NICHT durch die RHIC-Daten gestützt“). Vorschlag: „Die RHIC-Daten werden hier zum Anlass für ein Bild genommen, in dem Identität …“.
    3. 5.3 „Information als Grundkategorie“ („beim Übergang vom Virtuellen zum Realen“) und 8.2 „Vakuumresonanz“/„Feldkondensation“ („virtuelle Teilchenpaare als getaktetes Hintergrundrauschen existieren“, „virtuelle Zustände … auskristallisieren“) setzen die in 2.1/3.2 zurückgenommene Vorstellung als Tatsache voraus. Vorschlag: konditional formulieren („Wenn man … als Übergang vom Virtuellen zum Realen liest, …“). Setzung – nur auf Entscheidung.
@@ -94,3 +94,5 @@ C. **Claude-Status: C.1, C.2, C.3 (5.3), C.4–C.7 entschieden (Thomas, 02.12.20
 - `status/ota-kue-zuordnung.md` (kueper-ecosystem): neue Zeile OTA-SCI-0037-2026-DE in Gruppe K.
 
 Teilweise erledigt: 2026-12-02 (Claude, mit Thomas) – OTA-SCI-0037-2026-DE v1.2: neuer Marker [THEORETICAL] (≙ T) für die QCD-Modelldeutung in 2.2, 2.3, 3.2 (C.1); VI „RHIC-Daten stützen“ → „werden zum Anlass genommen“ (C.2); 5.3 konditional (C.3, Teil 1); VII Mittelfristig und SUSY in 5.1 [SPECULATIVE] (C.4); Feynman-Satz sinngemäß (C.5); KN-5.1 „~40–45“ (C.6); Kopf-Status „Aktiv“ = Frontmatter (C.7, Regel 2). Offen: C.3 Teil 8.2 (Omnizedenz-Begriffsdefinitionen) und C.9 Signaturkollision (wartet auf Thomas); C.8 Status-Übersicht zusammen mit B; A und B normale Bearbeitung (A dann v1.3).
+
+Teilweise erledigt: 2026-12-02 (Claude, mit Thomas) – C.9: Signaturkollision „OTA-SCI-0037-2026-DE: Kosmologische Integration“ nach der Regel „Kaputte Werkverweise“ aufgelöst – Verweise gestrichen in OTA-SCI-0036-2026-DE v1.2 (Executive Summary, 1.1, 1.2, 1.4, 4.2, 8.1) und OTA-SCI-0041-2026-DE v1.1.3 (XI). Offen: C.3 Teil 8.2 (Omnizedenz-Begriffsdefinitionen, wartet auf Thomas); C.8 mit B; A und B normale Bearbeitung.
