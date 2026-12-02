@@ -6,6 +6,7 @@ Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-27-OTA-SCI-0030-2090-DE.md`
 Zuordnung: bleibt OTA – das Dokument ist eine Kapitelübersicht ohne ausformulierten Realteil; die realen Anker (Korngrenzen, inverser Hall-Petch-Effekt, Kanazawa-Blattgold, etruskische Granulation, Pedalino et al.) stehen nur als Überschriften im Dienst des χ-Feld-/Λ-Modells (eigenes Modell von Thomas). Keine Abtrennung nach KUE.
 Voraussetzung: Punkte A und B sofort umsetzbar (bibliographisch bzw. Querverweise). Punkt C: **Claude-Status: wartet auf Thomas**.
+Teilweise erledigt: 2026-12-02 – Punkte A und B umgesetzt in OTA-SCI-0030-2090-DE v1.3.1 durch die Begutachtung (ECO-ARC-0038 §3b); `relatedDocuments` danach leer. Offen bleibt Punkt C (wartet auf Thomas).
 Erfasst den Eintrag zu OTA-SCI-0030-2090 aus `OTA-REQ-20261106-quellenpruefung.md` (1 fehlerhaft).
 
 Bereits direkt korrigiert (Metadaten nach ECO-ARC-0037 §4, 2026-11-27): `summary` und `tags` beschrieben irrtümlich HD 20794 d (aus `OTA-SCI-0030-2025-DE` übernommen) und wurden an den Inhalt angepasst.
