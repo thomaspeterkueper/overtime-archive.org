@@ -5,8 +5,8 @@ Datum: 2026-12-01
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-01-OTA-SCI-0008-2096-DE.md`
 Zuordnung: Teile nach KUE – werkneutraler Realteil sind 1.1 (Lebenserwartung nach Geschlecht), 1.2 (etablierte Erklärungen) und 2.1 (Studien zu Singen und Gesundheit). Setzung bleibt vollständig: Bellmann-Studie 2096/2098 als Rahmen, Singen-Hypothese, 12-Hz-/Baumeister-Bezüge (Abstract „Sekundäre Beobachtung“, KN-01–03, IV), Resonanzkuppeln (V), 6.2, Revisionsverlauf 2096/2098. Neues KUE-Dokument per `kueper.com/external-tasks/open/EXT-OTA-KUE-20261201-001.md`.
-Voraussetzung: Punkt A sofort umsetzbar. Punkt B erst, wenn das KUE-Dokument aus EXT-OTA-KUE-20261201-001 in `kueper.com/main` gemergt ist (Signatur dort vergeben, im Folgenden `KUE-SCI-NNNN`). Punkt C wartet auf Thomas.
-Claude-Status: wartet auf Thomas (nur Punkt C – Fiktion als Befund und Prämissen der Singen-Hypothese)
+Voraussetzung: Punkt A sofort umsetzbar. Punkt B erst, wenn das KUE-Dokument aus EXT-OTA-KUE-20261201-001 in `kueper.com/main` gemergt ist (Signatur dort vergeben, im Folgenden `KUE-SCI-NNNN`). Punkt C von Thomas am 02.12.2026 entschieden (umgesetzt).
+Claude-Status: Punkt C entschieden und umgesetzt (Thomas-Entscheidung 02.12.2026, OTA-SCI-0008 v1.1); offen sind nur A und B (kein Thomas-Punkt; A sofort umsetzbar, B nach KUE-Merge)
 Erfasst die fünf Einträge zu OTA-SCI-0008 aus `OTA-REQ-20261106-quellenpruefung.md` / `status/quellenpruefung-2026-11.md` (zu ungenau).
 
 ## Anlass
@@ -40,7 +40,7 @@ B. **Mit KUE-Dokument (ECO-ARC-0038 §3a):**
    - Realquellen auf „Realgrundlage: `DOC:KUE:KUE-SCI-NNNN`“ kürzen.
    - Versionssprung v1.2, Revisionsvermerk „<Datum> (Kurator) | v1.2: Realteil nach DOC:KUE:KUE-SCI-NNNN ausgelagert (OTA-REQ-20261201-001 B).“ Nicht stärker kennzeichnen als KUE. `relatedDocuments` um KUE-SCI-NNNN ergänzen, falls das Schema KUE-Ziele erlaubt.
 
-C. **Claude-Status: wartet auf Thomas** – Fiktion als Befund und Prämissen der Hypothese:
+C. **Claude-Status: entschieden (Thomas, 02.12.2026), umgesetzt in v1.1** – Fiktion als Befund und Prämissen der Hypothese:
    1. 2.2 „**\[R\] --- Schwedische Chorstudie (2018, n=8.000):**“ samt Tabelle (68/32 %, 47/18 %, 82/34 %): Die Studie ist nicht nachweisbar. Vorschlag: als Setzung `[F]` kennzeichnen (Studie der OTA-Welt) oder streichen. Real belegt ist nur, dass in Schweden etwa 600.000 Menschen (rund 6 %) in Chören singen (Karlstad University 2024), ohne Geschlechterquote.
    2. „Frauen singen häufiger \[R\]“ (Abstract), „Frauen singen 2-3× häufiger als Männer \[R\]“ (Abstract, 2.2 Interpretation, 6.1): ohne Beleg; Vorschlag `[H]`. Das ist die Prämisse der Singen-Hypothese.
    3. Abstract „Effekte sind messbar und lebensverlängernd (+5-8 Jahre, geschätzt) \[R, S\]“ → Vorschlag „mit geringerer Mortalität assoziiert \[R\]; eine Lebensverlängerung um 5–8 Jahre ist nicht belegt \[S\]“. Abstract „5-8 Jahre länger“ und 6.1 „5-6 Jahre länger“ an „rund 5 Jahre (weltweit)“ angleichen.
@@ -52,3 +52,5 @@ C. **Claude-Status: wartet auf Thomas** – Fiktion als Befund und Prämissen de
 - `kueper.com`: EXT-OTA-KUE-20261201-001 (neues KUE-Dokument „Singen, Chor und Gesundheit – Evidenzlage“).
 - Andere Repositories: keine direkte Wirkung erkannt (Resonanzkuppeln/Mars in V sind Setzung).
 - `status/ota-kue-zuordnung.md` (kueper-ecosystem): Zeile OTA-SCI-0008 ergänzt.
+
+Teilweise erledigt: 2026-12-02 (Claude, mit Thomas) – Punkt C in OTA-SCI-0008-2096-DE v1.1 umgesetzt: Schwedische Chorstudie als [F] mit Kuratornote KN-04 (realer Stand Karlstad 2024); „Frauen singen (2-3×) häufiger“, 3.1 und kulturelle Konditionierung (6.1) als [H]; Abstract-Mortalitätsaussage korrigiert, Gender-Gap auf „rund 5 Jahre (weltweit)“ angeglichen; 12-Hz-Bezüge [F]/[S] mit Kuratornote KN-05 (Vickhoff 2013); epistemicStatus um H, S ergänzt. Offen: Punkte A (Realanker-Korrekturen, Realquellen) und B (KUE-Auslagerung nach Merge von EXT-OTA-KUE-20261201-001) – kein Thomas-Punkt, normale Bearbeitung; A sollte die Version dann auf v1.2 setzen.
