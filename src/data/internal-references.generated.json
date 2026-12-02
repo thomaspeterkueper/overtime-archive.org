@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T20:55:09.685Z",
+  "generatedAt": "2026-12-02T13:36:25.029Z",
   "documents": [
     {
       "signature": "OTA-ART-0001-2087-DE",
@@ -1185,7 +1185,7 @@
     },
     {
       "signature": "OTA-SCI-0037-2026-DE",
-      "title": "OTA-SCI-0037-2026-DE",
+      "title": "Vakuumresonanz – Wenn das Nichts zur Quelle wird",
       "summary": "STAR-Lambda-Antilambda-Spinkorrelation [R], QCD-Vakuum-/Dekohärenz-Deutung [T/H], Resonanzrahmen [W/S]; aktualisiert mit CMS-2026-Kreuzvergleich.",
       "file": "src/content/documents/OTA-SCI-0037-2026-DE.md"
     },
@@ -2050,8 +2050,8 @@
   ],
   "summary": {
     "referenceCount": 1730,
-    "openReferenceCount": 242,
-    "openTargetCount": 127,
+    "openReferenceCount": 240,
+    "openTargetCount": 126,
     "classifications": {
       "missing": 82,
       "shorthand-resolved": 10,
@@ -2060,7 +2060,7 @@
       "language-ambiguous": 1,
       "translation-missing": 2,
       "temporal-mismatch": 15,
-      "temporal-ambiguous": 6,
+      "temporal-ambiguous": 5,
       "underspecified": 2,
       "ambiguous-base": 0,
       "planned": 0,
@@ -2090,8 +2090,8 @@
         }
       ],
       "resolvedTarget": null,
-      "sourceCount": 25,
-      "priority": 25,
+      "sourceCount": 24,
+      "priority": 24,
       "title": "OTA-FND-0001",
       "description": "",
       "descriptionStatus": null,
@@ -2119,8 +2119,8 @@
         }
       ],
       "resolvedTarget": null,
-      "sourceCount": 25,
-      "priority": 25,
+      "sourceCount": 24,
+      "priority": 24,
       "title": "OTA-FND-0001",
       "description": "",
       "descriptionStatus": null,
@@ -2148,8 +2148,8 @@
         }
       ],
       "resolvedTarget": null,
-      "sourceCount": 25,
-      "priority": 25,
+      "sourceCount": 24,
+      "priority": 24,
       "title": "OTA-FND-0001",
       "description": "",
       "descriptionStatus": null,
@@ -2178,8 +2178,8 @@
         }
       ],
       "resolvedTarget": null,
-      "sourceCount": 25,
-      "priority": 25,
+      "sourceCount": 24,
+      "priority": 24,
       "title": "OTA-FND-0001",
       "description": "",
       "descriptionStatus": null,
@@ -2212,8 +2212,8 @@
         }
       ],
       "resolvedTarget": null,
-      "sourceCount": 25,
-      "priority": 25,
+      "sourceCount": 24,
+      "priority": 24,
       "title": "OTA-FND-0001",
       "description": "",
       "descriptionStatus": null,
@@ -2223,7 +2223,7 @@
       "source": "OTA-FND-0004-2025-DE",
       "target": "OTA-FND-0001",
       "contexts": [
-        "natur:** **OTA-FND-0004** **Temporaler Status:** Achronisch **Bezug:** OTA-FND-0001 (NOXIA), OTA-SCI-0001 (Formelsammlung) **Version:** 1.1 **Status:** Kanonisch -----",
+        "natur:** **OTA-FND-0004** **Temporaler Status:** Achronisch **Bezug:** OTA-FND-0001 (NOXIA), OTA-SCI-0001 (Formelsammlung) **Version:** 1.1 **Status:** Aktiv -----",
         "* Dieses Dokument etabliert die ontologische Grundlage fuer Kommunikation innerhalb der NOXIA-Saga. Waehrend OTA-FND-0001 das semiotische Fundament legt (Selbstverneinung -\\> Struktur), definiert Die Grosse Stille das kommunikative Fundament (Resonanz statt Signal). Die",
         "\" setzt eine Trennung voraus, die auf fundamentaler Ebene nicht existiert. **\\[KN-2.1\\]** Die Verbindung zu OTA-FND-0001 ist strukturell: Dort wird NOXIA als Selbstverneinung beschrieben, die Struktur generiert. Hier wird Stille als Nicht-Trennung beschrieben, die Kommu",
         "**Status** --------------------- ---------------------------------- --------------- OTA-FND-0001 NOXIA \\-- Das autologische Kanonisch Universum OTA-SCI-0001 Formelsamm"
@@ -2243,8 +2243,8 @@
         }
       ],
       "resolvedTarget": null,
-      "sourceCount": 25,
-      "priority": 25,
+      "sourceCount": 24,
+      "priority": 24,
       "title": "OTA-FND-0001",
       "description": "",
       "descriptionStatus": null,
@@ -2271,8 +2271,8 @@
         }
       ],
       "resolvedTarget": null,
-      "sourceCount": 25,
-      "priority": 25,
+      "sourceCount": 24,
+      "priority": 24,
       "title": "OTA-FND-0001",
       "description": "",
       "descriptionStatus": null,
@@ -2299,8 +2299,8 @@
         }
       ],
       "resolvedTarget": null,
-      "sourceCount": 25,
-      "priority": 25,
+      "sourceCount": 24,
+      "priority": 24,
       "title": "OTA-FND-0001",
       "description": "",
       "descriptionStatus": null,
@@ -2327,8 +2327,8 @@
         }
       ],
       "resolvedTarget": null,
-      "sourceCount": 25,
-      "priority": 25,
+      "sourceCount": 24,
+      "priority": 24,
       "title": "OTA-FND-0001",
       "description": "",
       "descriptionStatus": null,
@@ -2355,8 +2355,8 @@
         }
       ],
       "resolvedTarget": null,
-      "sourceCount": 25,
-      "priority": 25,
+      "sourceCount": 24,
+      "priority": 24,
       "title": "OTA-FND-0001",
       "description": "",
       "descriptionStatus": null,
@@ -2387,8 +2387,8 @@
         }
       ],
       "resolvedTarget": null,
-      "sourceCount": 25,
-      "priority": 25,
+      "sourceCount": 24,
+      "priority": 24,
       "title": "OTA-FND-0001",
       "description": "",
       "descriptionStatus": null,
@@ -2417,8 +2417,8 @@
         }
       ],
       "resolvedTarget": null,
-      "sourceCount": 25,
-      "priority": 25,
+      "sourceCount": 24,
+      "priority": 24,
       "title": "OTA-FND-0001",
       "description": "",
       "descriptionStatus": null,
@@ -2445,8 +2445,8 @@
         }
       ],
       "resolvedTarget": null,
-      "sourceCount": 25,
-      "priority": 25,
+      "sourceCount": 24,
+      "priority": 24,
       "title": "OTA-FND-0001",
       "description": "",
       "descriptionStatus": null,
@@ -2473,8 +2473,8 @@
         }
       ],
       "resolvedTarget": null,
-      "sourceCount": 25,
-      "priority": 25,
+      "sourceCount": 24,
+      "priority": 24,
       "title": "OTA-FND-0001",
       "description": "",
       "descriptionStatus": null,
@@ -2501,8 +2501,8 @@
         }
       ],
       "resolvedTarget": null,
-      "sourceCount": 25,
-      "priority": 25,
+      "sourceCount": 24,
+      "priority": 24,
       "title": "OTA-FND-0001",
       "description": "",
       "descriptionStatus": null,
@@ -2530,8 +2530,8 @@
         }
       ],
       "resolvedTarget": null,
-      "sourceCount": 25,
-      "priority": 25,
+      "sourceCount": 24,
+      "priority": 24,
       "title": "OTA-FND-0001",
       "description": "",
       "descriptionStatus": null,
@@ -2558,8 +2558,8 @@
         }
       ],
       "resolvedTarget": null,
-      "sourceCount": 25,
-      "priority": 25,
+      "sourceCount": 24,
+      "priority": 24,
       "title": "OTA-FND-0001",
       "description": "",
       "descriptionStatus": null,
@@ -2586,8 +2586,8 @@
         }
       ],
       "resolvedTarget": null,
-      "sourceCount": 25,
-      "priority": 25,
+      "sourceCount": 24,
+      "priority": 24,
       "title": "OTA-FND-0001",
       "description": "",
       "descriptionStatus": null,
@@ -2615,8 +2615,8 @@
         }
       ],
       "resolvedTarget": null,
-      "sourceCount": 25,
-      "priority": 25,
+      "sourceCount": 24,
+      "priority": 24,
       "title": "OTA-FND-0001",
       "description": "",
       "descriptionStatus": null,
@@ -2643,8 +2643,8 @@
         }
       ],
       "resolvedTarget": null,
-      "sourceCount": 25,
-      "priority": 25,
+      "sourceCount": 24,
+      "priority": 24,
       "title": "OTA-FND-0001",
       "description": "",
       "descriptionStatus": null,
@@ -2671,8 +2671,8 @@
         }
       ],
       "resolvedTarget": null,
-      "sourceCount": 25,
-      "priority": 25,
+      "sourceCount": 24,
+      "priority": 24,
       "title": "OTA-FND-0001",
       "description": "",
       "descriptionStatus": null,
@@ -2699,8 +2699,8 @@
         }
       ],
       "resolvedTarget": null,
-      "sourceCount": 25,
-      "priority": 25,
+      "sourceCount": 24,
+      "priority": 24,
       "title": "OTA-FND-0001",
       "description": "",
       "descriptionStatus": null,
@@ -2727,36 +2727,8 @@
         }
       ],
       "resolvedTarget": null,
-      "sourceCount": 25,
-      "priority": 25,
-      "title": "OTA-FND-0001",
-      "description": "",
-      "descriptionStatus": null,
-      "targetFile": null
-    },
-    {
-      "source": "OTA-SCI-0036-2026-DE",
-      "target": "OTA-FND-0001",
-      "contexts": [
-        "ung | Kanonisch | ### 8.2 Grundlagendokumente | Signatur | Titel | Status | |----------|-------|--------| | OTA-FND-0001 | NOXIA - Das autologische Universum | Kanonisch | | OTA-FND-0005-2025-DE | AVI-Modell: Publikations-Portfolio | Kanonisch | | OTA-FND-0008-2025-DE |"
-      ],
-      "status": "unresolved",
-      "classification": "base-id-ambiguous",
-      "candidates": [
-        {
-          "signature": "OTA-FND-0001-2025-DE",
-          "title": "OTA-FND-0001-2025-DE",
-          "file": "src/content/documents/OTA-FND-0001-2025-DE.md"
-        },
-        {
-          "signature": "OTA-FND-0001-NACHTRAG-2026-DE",
-          "title": "OTA-FND-0001-NACHTRAG-2026-DE",
-          "file": "src/content/documents/OTA-FND-0001-NACHTRAG-2026-DE.md"
-        }
-      ],
-      "resolvedTarget": null,
-      "sourceCount": 25,
-      "priority": 25,
+      "sourceCount": 24,
+      "priority": 24,
       "title": "OTA-FND-0001",
       "description": "",
       "descriptionStatus": null,
@@ -2783,8 +2755,8 @@
         }
       ],
       "resolvedTarget": null,
-      "sourceCount": 25,
-      "priority": 25,
+      "sourceCount": 24,
+      "priority": 24,
       "title": "OTA-FND-0001",
       "description": "",
       "descriptionStatus": null,
@@ -3117,7 +3089,7 @@
       "source": "OTA-BIO-0020-2026-DE",
       "target": "OTA-BIO-0021-2026-DE",
       "contexts": [
-        "Freigabestufe:** \\[EXTENDED\\] --- Für Saga-Leser **Verwandte Dokumente:** OTA-SCI-0045-2026-DE · OTA-BIO-0021-2026-DE **Version:** 1.0 **Status:** Kanonisch -------------------------- ----------------------------------------------"
+        "Freigabestufe:** \\[EXTENDED\\] --- Für Saga-Leser **Verwandte Dokumente:** OTA-SCI-0045-2026-DE · OTA-BIO-0021-2026-DE **Version:** 1.0 **Status:** Aktiv -------------------------- ----------------------------------------------"
       ],
       "status": "unresolved",
       "classification": "missing",
@@ -5124,7 +5096,7 @@
       "source": "OTA-BIO-0005-2025-DE",
       "target": "OTA-BIO-0002",
       "contexts": [
-        "1.0 --- 2026-02-27 **Status** Kanonisch **Querverweise** OTA-BIO-0001-2025-DE (Zereya); OTA-BIO-0002 (Peter/Jakob --- ausstehend); OTA-CUL-0017-2180-DE (Kalgaii --- Erstauflage 2"
+        "1.0 --- 2026-02-27 **Status** Aktiv **Querverweise** OTA-BIO-0001-2025-DE (Zereya); OTA-BIO-0002 (Peter/Jakob --- ausstehend); OTA-CUL-0017-2180-DE (Kalgaii --- Erstauflage 2"
       ],
       "status": "unresolved",
       "classification": "missing",
@@ -5514,7 +5486,7 @@
       "source": "OTA-FND-0004-2025-DE",
       "target": "OTA-SCI-0001",
       "contexts": [
-        "**OTA-FND-0004** **Temporaler Status:** Achronisch **Bezug:** OTA-FND-0001 (NOXIA), OTA-SCI-0001 (Formelsammlung) **Version:** 1.1 **Status:** Kanonisch --------------------------",
+        "**OTA-FND-0004** **Temporaler Status:** Achronisch **Bezug:** OTA-FND-0001 (NOXIA), OTA-SCI-0001 (Formelsammlung) **Version:** 1.1 **Status:** Aktiv --------------------------",
         "on Signalen, sondern *Resonanz* \\-- wie zwei Saiten, die im selben Feld schwingen. Die Formelsammlung (siehe OTA-SCI-0001, Gl. 1.2.3.1) definiert Bewusstseins-Kohaerenz chi als: ***chi = Wurzel(Ori \\* AVI \\* Reso \\* Kran \\* Ira \\* Numa)*** Wenn chi den kritischen Wert",
         "NOXIA \\-- Das autologische Kanonisch Universum OTA-SCI-0001 Formelsammlung \\-- *Ausstehend* chi-Feld-Gleichungen OTA-RED-0012-2171 Die Spi"
       ],
@@ -5822,7 +5794,7 @@
       "target": "OTA-TEC-0028",
       "contexts": [
         "**Institution** Solar Science Foundation, Tsukuba **Querverweis** OTA-TEC-0028, OTA-FND-0008 **Peer Review** \\[AUSSTEHEND\\] -- JGR (2048) -----------------------------------------------------------------",
-        "\\[4\\] Chao et al. (2020): \\\"Variations in LOD and Atmospheric Angular Momentum\\\", Surv. Geophys. 5. \\[OTA-TEC-0028\\] \\\"Post-Dotierungs-Halbleitertechnologie\\\" 6. \\[OTA-FND-0008\\] \\\"AVI-Modell\\\" \\[DOKUMENTENDE\\] *Supplementary Document zu OTA-TEC-0028-2048-DE ("
+        "Angular Momentum\\\", Surv. Geophys. \\[Angabe nicht nachweisbar – Quelle durch Kurator zu klären\\] 5. \\[OTA-TEC-0028\\] \\\"Post-Dotierungs-Halbleitertechnologie\\\" 6. \\[OTA-FND-0008\\] \\\"AVI-Modell\\\" \\[DOKUMENTENDE\\] *Supplementary Document zu OTA-TEC-0028-2048-DE ("
       ],
       "status": "unresolved",
       "classification": "base-id-ambiguous",
@@ -5850,6 +5822,7 @@
       "source": "OTA-SCI-0030-2090-DE",
       "target": "OTA-TEC-0029",
       "contexts": [
+        "127-002 A/B). ### Abhängigkeiten - OTA-FND-0004 (AVI-Modell, Grundlagen) - γ-Fenster v2.0 (RESO-Kopplung) - OTA-TEC-0029 (Etruskische Goldgranulation, parallel; Signatur zu klären) - ISS-Experiment-Protokoll 2088-2090 - Pedalino et al. (2026), Probing quantum mechanics",
         "Freigabe:** Ausstehend **Nächste Schritte:** 1. Review durch Materials Physics Division 2. Integration mit OTA-TEC-0029 3. Vorbereitung OTA-NAR-0003 4. Au-Nanocluster ISS-Mission 2092 --- *Erstellt: 2090-02-15* *Finalisiert: 2090-04-15* *OverTime Archive — Docume"
       ],
       "status": "unresolved",
@@ -6906,34 +6879,6 @@
       "targetFile": null
     },
     {
-      "source": "OTA-SCI-0030-2090-DE",
-      "target": "OTA-TEC-0029-0650BCE-DE",
-      "contexts": [
-        "cklungslinien ### Abhängigkeiten - OTA-FND-0004 (AVI-Modell, Grundlagen) - γ-Fenster v2.0 (RESO-Kopplung) - OTA-TEC-0029-0650BCE-DE (Etruskische Goldgranulation, parallel) - ISS-Experiment-Protokoll 2088-2090 - Pedalino et al., Nature 634, 340-344 (2026) ### Kurzzusammenfassung"
-      ],
-      "status": "unresolved",
-      "classification": "temporal-ambiguous",
-      "candidates": [
-        {
-          "signature": "OTA-TEC-0029-2026-DE",
-          "title": "Thermische Dioden und nichtreziproke Wärmeströme — Gerichtete Energieflüsse durch gebrochene Lorentz-Reziprozität",
-          "file": "src/content/documents/OTA-TEC-0029-2026-DE.md"
-        },
-        {
-          "signature": "OTA-TEC-0029-2048-DE",
-          "title": "Quantensensorik & KI-Integration für LOD-Validierung",
-          "file": "src/content/documents/OTA-TEC-0029-2048-DE.md"
-        }
-      ],
-      "resolvedTarget": null,
-      "sourceCount": 1,
-      "priority": 1,
-      "title": "OTA-TEC-0029-0650BCE-DE",
-      "description": "",
-      "descriptionStatus": null,
-      "targetFile": null
-    },
-    {
       "source": "OTA-TEC-0032-2091-DE",
       "target": "OTA-TEC-0029-2091-DE",
       "contexts": [
@@ -7919,7 +7864,7 @@
       "source": "OTA-BIO-0005-2025-DE",
       "target": "OTA-BIO-0001-2025-DE",
       "contexts": [
-        "nisch **Version** 1.0 --- 2026-02-27 **Status** Kanonisch **Querverweise** OTA-BIO-0001-2025-DE (Zereya); OTA-BIO-0002 (Peter/Jakob --- ausstehend); OTA-CUL-0017-2180-DE (Kalgaii --- Erstauflage",
+        "nisch **Version** 1.0 --- 2026-02-27 **Status** Aktiv **Querverweise** OTA-BIO-0001-2025-DE (Zereya); OTA-BIO-0002 (Peter/Jakob --- ausstehend); OTA-CUL-0017-2180-DE (Kalgaii --- Erstauflage",
         "----- ------------ **Signatur** **Titel** **Verbindung** **Status** OTA-BIO-0001-2025-DE Zereya bat Rachael --- Mutter, \\[F\\] Zentral Aktiv Formerin OTA-BIO-"
       ],
       "status": "resolved",
@@ -7937,7 +7882,7 @@
       "source": "OTA-BIO-0017-2026-DE",
       "target": "OTA-BIO-0001-2025-DE",
       "contexts": [
-        "Freigabestufe:** \\[EXTENDED\\] --- Für Saga-Leser **Verwandte Dokumente:** OTA-SCI-0045-2026-DE · OTA-BIO-0001-2025-DE · OTA-HIS-0006-9500BCE-DE **Version:** 1.0 **Status:** Kanonisch ------------------"
+        "Freigabestufe:** \\[EXTENDED\\] --- Für Saga-Leser **Verwandte Dokumente:** OTA-SCI-0045-2026-DE · OTA-BIO-0001-2025-DE · OTA-HIS-0006-9500BCE-DE **Version:** 1.0 **Status:** Aktiv ------------------"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -7954,7 +7899,7 @@
       "source": "OTA-BIO-0019-2026-DE",
       "target": "OTA-BIO-0001-2025-DE",
       "contexts": [
-        "eser **Verwandte Dokumente:** OTA-SCI-0045-2026-DE · OTA-BIO-0018-2026-DE · OTA-BIO-0001-2025-DE **Version:** 1.0 **Status:** Kanonisch -------------------------- ----------------------------------------------"
+        "eser **Verwandte Dokumente:** OTA-SCI-0045-2026-DE · OTA-BIO-0018-2026-DE · OTA-BIO-0001-2025-DE **Version:** 1.0 **Status:** Aktiv -------------------------- ----------------------------------------------"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -9477,7 +9422,7 @@
       "source": "OTA-BIO-0018-2026-DE",
       "target": "OTA-BIO-0017-2026-DE",
       "contexts": [
-        "eser **Verwandte Dokumente:** OTA-SCI-0045-2026-DE · OTA-BIO-0019-2026-DE · OTA-BIO-0017-2026-DE **Version:** 1.0 **Status:** Kanonisch -------------------------- ----------------------------------------------"
+        "eser **Verwandte Dokumente:** OTA-SCI-0045-2026-DE · OTA-BIO-0019-2026-DE · OTA-BIO-0017-2026-DE **Version:** 1.0 **Status:** Aktiv -------------------------- ----------------------------------------------"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -9511,7 +9456,7 @@
       "source": "OTA-BIO-0019-2026-DE",
       "target": "OTA-BIO-0018-2026-DE",
       "contexts": [
-        "Freigabestufe:** \\[EXTENDED\\] --- Für Saga-Leser **Verwandte Dokumente:** OTA-SCI-0045-2026-DE · OTA-BIO-0018-2026-DE · OTA-BIO-0001-2025-DE **Version:** 1.0 **Status:** Kanonisch ---------------------"
+        "Freigabestufe:** \\[EXTENDED\\] --- Für Saga-Leser **Verwandte Dokumente:** OTA-SCI-0045-2026-DE · OTA-BIO-0018-2026-DE · OTA-BIO-0001-2025-DE **Version:** 1.0 **Status:** Aktiv ---------------------"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -9592,7 +9537,7 @@
       "source": "OTA-BIO-0018-2026-DE",
       "target": "OTA-BIO-0019-2026-DE",
       "contexts": [
-        "Freigabestufe:** \\[EXTENDED\\] --- Für Saga-Leser **Verwandte Dokumente:** OTA-SCI-0045-2026-DE · OTA-BIO-0019-2026-DE · OTA-BIO-0017-2026-DE **Version:** 1.0 **Status:** Kanonisch ---------------------"
+        "Freigabestufe:** \\[EXTENDED\\] --- Für Saga-Leser **Verwandte Dokumente:** OTA-SCI-0045-2026-DE · OTA-BIO-0019-2026-DE · OTA-BIO-0017-2026-DE **Version:** 1.0 **Status:** Aktiv ---------------------"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -11363,7 +11308,24 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-FND-0001-2025-DE",
-      "sourceCount": 1,
+      "sourceCount": 2,
+      "priority": 0,
+      "title": "OTA-FND-0001-2025-DE",
+      "description": "noχ¹ᐃ — Das autologische Universum. Gründungsdokument des OTA. Selbstinstanziierende Archivphilosophie.",
+      "descriptionStatus": "canonical",
+      "targetFile": "src/content/documents/OTA-FND-0001-2025-DE.md"
+    },
+    {
+      "source": "OTA-SCI-0036-2026-DE",
+      "target": "OTA-FND-0001-2025-DE",
+      "contexts": [
+        "ung | Kanonisch | ### 8.2 Grundlagendokumente | Signatur | Titel | Status | |----------|-------|--------| | OTA-FND-0001-2025-DE | NOXIA - Das autologische Universum | Kanonisch | | OTA-FND-0005-2025-DE | AVI-Modell: Publikations-Portfolio | Kanonisch | | OTA-FND-0008-2025-DE |"
+      ],
+      "status": "resolved",
+      "classification": "existing",
+      "candidates": [],
+      "resolvedTarget": "OTA-FND-0001-2025-DE",
+      "sourceCount": 2,
       "priority": 0,
       "title": "OTA-FND-0001-2025-DE",
       "description": "noχ¹ᐃ — Das autologische Universum. Gründungsdokument des OTA. Selbstinstanziierende Archivphilosophie.",
@@ -11772,7 +11734,7 @@
       "source": "OTA-SCI-0030-2090-DE",
       "target": "OTA-FND-0004",
       "contexts": [
-        "inalisierung — Integration aller relevanten Elemente aus parallelen Entwicklungslinien ### Abhängigkeiten - OTA-FND-0004 (AVI-Modell, Grundlagen) - γ-Fenster v2.0 (RESO-Kopplung) - OTA-TEC-0029-0650BCE-DE (Etruskische Goldgranulation, parallel) - ISS-Experiment-Protokol"
+        "markiert, irrtümlichen Querverweis auf HD 20794 d entfernt (OTA-REQ-20261127-002 A/B). ### Abhängigkeiten - OTA-FND-0004 (AVI-Modell, Grundlagen) - γ-Fenster v2.0 (RESO-Kopplung) - OTA-TEC-0029 (Etruskische Goldgranulation, parallel; Signatur zu klären) - ISS-Experiment"
       ],
       "status": "resolved-base-id",
       "classification": "base-id-resolved",
@@ -11961,7 +11923,7 @@
       "source": "OTA-SCI-0036-2026-DE",
       "target": "OTA-FND-0005-2025-DE",
       "contexts": [
-        "| Status | |----------|-------|--------| | OTA-FND-0001 | NOXIA - Das autologische Universum | Kanonisch | | OTA-FND-0005-2025-DE | AVI-Modell: Publikations-Portfolio | Kanonisch | | OTA-FND-0008-2025-DE | Omnizedenz: Epistemologie | Kanonisch | --- ## IX. REVISIONSVERLAUF **"
+        "s | |----------|-------|--------| | OTA-FND-0001-2025-DE | NOXIA - Das autologische Universum | Kanonisch | | OTA-FND-0005-2025-DE | AVI-Modell: Publikations-Portfolio | Kanonisch | | OTA-FND-0008-2025-DE | Omnizedenz: Epistemologie | Kanonisch | --- ## IX. REVISIONSVERLAUF **"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -12354,7 +12316,7 @@
       "target": "OTA-FND-0008",
       "contexts": [
         "** Solar Science Foundation, Tsukuba **Querverweis** OTA-TEC-0028, OTA-FND-0008 **Peer Review** \\[AUSSTEHEND\\] -- JGR (2048) ----------------------------------------------------------------------- ## INH",
-        "Angular Momentum\\\", Surv. Geophys. 5. \\[OTA-TEC-0028\\] \\\"Post-Dotierungs-Halbleitertechnologie\\\" 6. \\[OTA-FND-0008\\] \\\"AVI-Modell\\\" \\[DOKUMENTENDE\\] *Supplementary Document zu OTA-TEC-0028-2048-DE (Abschnitt 8.5)* *OverTime Archive -- Dokumentation der Zukunft,"
+        "– Quelle durch Kurator zu klären\\] 5. \\[OTA-TEC-0028\\] \\\"Post-Dotierungs-Halbleitertechnologie\\\" 6. \\[OTA-FND-0008\\] \\\"AVI-Modell\\\" \\[DOKUMENTENDE\\] *Supplementary Document zu OTA-TEC-0028-2048-DE (Abschnitt 8.5)* *OverTime Archive -- Dokumentation der Zukunft,"
       ],
       "status": "resolved-base-id",
       "classification": "base-id-resolved",
@@ -14071,7 +14033,7 @@
       "source": "OTA-FND-0031-2026-DE",
       "target": "OTA-FND-0029-2026-DE",
       "contexts": [
-        "fte Dokumente:** — OTA-LIT-0003-2026-DE (Mishkenaz-Kernset Zereya-Welt) · Wortebene Ra-La-om / Bi-La-om — OTA-FND-0029-2026-DE (Mishkenaz als Schöpfungssprache) · Klang-Körper-Bezug — OTA-LIT-0002-2026-DE (Phonologische Invarianten) · Klangcharakter **Status:** Kanonisch"
+        "fte Dokumente:** — OTA-LIT-0003-2026-DE (Mishkenaz-Kernset Zereya-Welt) · Wortebene Ra-La-om / Bi-La-om — OTA-FND-0029-2026-DE (Mishkenaz als Schöpfungssprache) · Klang-Körper-Bezug — OTA-LIT-0002-2026-DE (Phonologische Invarianten) · Klangcharakter **Status:** Aktiv (Gly"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -15121,7 +15083,7 @@
       "source": "OTA-BIO-0017-2026-DE",
       "target": "OTA-HIS-0006-9500BCE-DE",
       "contexts": [
-        "eser **Verwandte Dokumente:** OTA-SCI-0045-2026-DE · OTA-BIO-0001-2025-DE · OTA-HIS-0006-9500BCE-DE **Version:** 1.0 **Status:** Kanonisch -------------------------- ----------------------------------------------",
+        "eser **Verwandte Dokumente:** OTA-SCI-0045-2026-DE · OTA-BIO-0001-2025-DE · OTA-HIS-0006-9500BCE-DE **Version:** 1.0 **Status:** Aktiv -------------------------- ----------------------------------------------",
         "st > unbestimmt gelassen. Das Archiv verweist auf die archäologische und > mythologische Forschungslage (vgl. OTA-HIS-0006-9500BCE-DE), ohne eine > fiktive Datierung als historische Tatsache zu präsentieren. Anya ist > Gründungsfigur --- nicht Geschichtsdokument.* > > *--- T.P.K.*"
       ],
       "status": "resolved",
@@ -16515,7 +16477,7 @@
       "source": "OTA-FND-0031-2026-DE",
       "target": "OTA-LIT-0002-2026-DE",
       "contexts": [
-        "ebene Ra-La-om / Bi-La-om — OTA-FND-0029-2026-DE (Mishkenaz als Schöpfungssprache) · Klang-Körper-Bezug — OTA-LIT-0002-2026-DE (Phonologische Invarianten) · Klangcharakter **Status:** Kanonisch (Glyphendefinition). Integration in einen vollständigen Omnizedenz-Glyphenkatalo"
+        "ebene Ra-La-om / Bi-La-om — OTA-FND-0029-2026-DE (Mishkenaz als Schöpfungssprache) · Klang-Körper-Bezug — OTA-LIT-0002-2026-DE (Phonologische Invarianten) · Klangcharakter **Status:** Aktiv (Glyphendefinition). Integration in einen vollständigen Omnizedenz-Glyphenkatalog (O"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -19308,7 +19270,7 @@
       "source": "OTA-SCI-0043-2026-DE",
       "target": "OTA-OBS-0005-2026-DE",
       "contexts": [
-        "ggin 2026\", \"BECMO\", \"Secular Variation\"] relatedDocuments: [\"OTA-SCI-0041-2026-DE\", \"OTA-SCI-0042-2026-DE\", \"OTA-OBS-0005-2026-DE\", \"OTA-SCI-0026-2026-DE\", \"OTA-SCI-0082-2026-DE\"] summary: \"Quellenaudit der LLSVP-Forschung: beobachtete Tiefmantelstruktur und Geodynamo-Randbeding"
+        "ggin 2026\", \"BECMO\", \"Secular Variation\"] relatedDocuments: [\"OTA-SCI-0041-2026-DE\", \"OTA-SCI-0042-2026-DE\", \"OTA-OBS-0005-2026-DE\", \"OTA-SCI-0026-2048-DE\", \"OTA-SCI-0036-2026-DE\", \"OTA-SCI-0082-2026-DE\"] summary: \"Quellenaudit der LLSVP-Forschung: beobachtete Tiefmantelstruktur"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -22655,7 +22617,7 @@
       "source": "OTA-SCI-0045-2026-DE",
       "target": "OTA-SCI-0013-2025-DE",
       "contexts": [
-        "Kanonisch **Freigabestufe:** \\[EXTENDED\\] --- Für Saga-Leser **Verwandte Dokumente:** OTA-SCI-0013-2025-DE · OTA-SCI-0014-2025-DE · OTA-SCI-0023-2025-DE · OTA-FND-0006-2025-DE ------------------------ --------------------------",
+        "Aktiv **Freigabestufe:** \\[EXTENDED\\] --- Für Saga-Leser **Verwandte Dokumente:** OTA-SCI-0013-2025-DE · OTA-SCI-0014-2025-DE · OTA-SCI-0023-2025-DE · OTA-FND-0006-2025-DE ------------------------ --------------------------",
         "as Λ-System verbindet sich direkt mit bestehenden OTA-Dokumenten: Die Frequenz-Sensitivität bei Mars-Kindern (OTA-SCI-0013-2025-DE) zeigt eine parallel entwickelte Adaptation; die χ-Feld-Hypothese (OTA-SCI-0023-2025-DE) teilt das Schwefel/Fe-S-Cluster-Fundament mit der Λ-Biochemi"
       ],
       "status": "resolved",
@@ -24214,7 +24176,7 @@
       "target": "OTA-SCI-0024-2026-EN",
       "contexts": [
         "\"\\u03c7-Feld\", \"Pr\\u00e4kursor-Theorie\", \"AVI\", \"Quantenvakuum\", \"Omnizedenz\"] relatedDocuments: - target: \"OTA-SCI-0024-2026-EN\" relation: \"related\" context: \"Im Dokument ausdrücklich unter den verwandten Dokumenten bzw. Querverweisen aufgeführt.\" descriptionStatus",
-        "tativ **Version:** 1.0 **Status:** Kanonisch **Bezug:** OTA-SCI-0024-2026-EN/DE **Epistemischer Status:** \\[I\\] Interpretation · \\[S\\] Spekulativ -------------------------- -------------------------------------------- ━",
+        "tativ **Version:** 1.0 **Status:** Aktiv **Bezug:** OTA-SCI-0024-2026-EN/DE **Epistemischer Status:** \\[I\\] Interpretation · \\[S\\] Spekulativ -------------------------- -------------------------------------------- ━",
         "--------------------- -------------- **Signatur** **Titel** **Status** OTA-SCI-0024-2026-EN χ-Field Mediator Model Kanonisch (English) OTA-SCI-0024-2026-DE χ-Feld-Mediator"
       ],
       "status": "resolved",
@@ -24391,7 +24353,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-SCI-0026-2026-DE",
-      "sourceCount": 4,
+      "sourceCount": 3,
       "priority": 0,
       "title": "Interstellare Schwefelchemie — Die Entdeckung von 2,5-Cyclohexadien-1-thion",
       "description": "Interstellare Schwefelchemie: astrochemische Grundlagen [R], Reaktionsmechanismen [T], Implikationen für Biogenese [S].",
@@ -24410,24 +24372,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-SCI-0026-2026-DE",
-      "sourceCount": 4,
-      "priority": 0,
-      "title": "Interstellare Schwefelchemie — Die Entdeckung von 2,5-Cyclohexadien-1-thion",
-      "description": "Interstellare Schwefelchemie: astrochemische Grundlagen [R], Reaktionsmechanismen [T], Implikationen für Biogenese [S].",
-      "descriptionStatus": "canonical",
-      "targetFile": "src/content/documents/OTA-SCI-0026-2026-DE.md"
-    },
-    {
-      "source": "OTA-SCI-0043-2026-DE",
-      "target": "OTA-SCI-0026-2026-DE",
-      "contexts": [
-        "cular Variation\"] relatedDocuments: [\"OTA-SCI-0041-2026-DE\", \"OTA-SCI-0042-2026-DE\", \"OTA-OBS-0005-2026-DE\", \"OTA-SCI-0026-2026-DE\", \"OTA-SCI-0082-2026-DE\"] summary: \"Quellenaudit der LLSVP-Forschung: beobachtete Tiefmantelstruktur und Geodynamo-Randbedingungen werden von BECMO-U"
-      ],
-      "status": "resolved",
-      "classification": "existing",
-      "candidates": [],
-      "resolvedTarget": "OTA-SCI-0026-2026-DE",
-      "sourceCount": 4,
+      "sourceCount": 3,
       "priority": 0,
       "title": "Interstellare Schwefelchemie — Die Entdeckung von 2,5-Cyclohexadien-1-thion",
       "description": "Interstellare Schwefelchemie: astrochemische Grundlagen [R], Reaktionsmechanismen [T], Implikationen für Biogenese [S].",
@@ -24446,12 +24391,29 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-SCI-0026-2026-DE",
-      "sourceCount": 4,
+      "sourceCount": 3,
       "priority": 0,
       "title": "Interstellare Schwefelchemie — Die Entdeckung von 2,5-Cyclohexadien-1-thion",
       "description": "Interstellare Schwefelchemie: astrochemische Grundlagen [R], Reaktionsmechanismen [T], Implikationen für Biogenese [S].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0026-2026-DE.md"
+    },
+    {
+      "source": "OTA-SCI-0043-2026-DE",
+      "target": "OTA-SCI-0026-2048-DE",
+      "contexts": [
+        "cular Variation\"] relatedDocuments: [\"OTA-SCI-0041-2026-DE\", \"OTA-SCI-0042-2026-DE\", \"OTA-OBS-0005-2026-DE\", \"OTA-SCI-0026-2048-DE\", \"OTA-SCI-0036-2026-DE\", \"OTA-SCI-0082-2026-DE\"] summary: \"Quellenaudit der LLSVP-Forschung: beobachtete Tiefmantelstruktur und Geodynamo-Randbeding"
+      ],
+      "status": "resolved",
+      "classification": "existing",
+      "candidates": [],
+      "resolvedTarget": "OTA-SCI-0026-2048-DE",
+      "sourceCount": 1,
+      "priority": 0,
+      "title": "OTA-SCI-0026-2048-DE",
+      "description": "AVI-LOD-Index und Geophysikalische Modellierung 2048 — Erweiterte Theorie und historische Analyse im NOXIA-Kontext.",
+      "descriptionStatus": "canonical",
+      "targetFile": "src/content/documents/OTA-SCI-0026-2048-DE.md"
     },
     {
       "source": "OTA-SCI-0026-2025-DE",
@@ -24614,7 +24576,7 @@
       "source": "OTA-SCI-0029-2025-DE",
       "target": "OTA-SCI-0029",
       "contexts": [
-        "korde altern schnell; Rechnungen stabil; Korrekturen per OTA-REQ-20261201-004.\" abgeschlossen: false --- # OTA-SCI-0029 — SSTO-Massenbudget und Treibstoffchemie ## ASCE-Schließaudit **Version:** v1.1 · Rechenaudit 2026-09-19 **Status:** AKTIV; ASCE-Massen-/Δv-Schlu"
+        "korde altern schnell; Rechnungen stabil; Korrekturen per OTA-REQ-20261201-004.\" abgeschlossen: false --- # OTA-SCI-0029 — SSTO-Massenbudget und Treibstoffchemie ## ASCE-Schließaudit **Version:** v1.2 · Rechenaudit 2026-09-19, Realanker 2026-12-02 **Status:** AKTIV;"
       ],
       "status": "resolved-base-id",
       "classification": "base-id-resolved",
@@ -24783,24 +24745,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-SCI-0030-2025-DE",
-      "sourceCount": 5,
-      "priority": 0,
-      "title": "HD 20794 d — Die episodische Supererde",
-      "description": "Kompilationsdokument zu HD 20794 d — episodische Supererde im G-Typ-System 20 Lichtjahre entfernt. Orbitale Charakteristik [R], Atmosphärenspekulation [T], habitabilitätsbezogene Extrapolationen [S].",
-      "descriptionStatus": "canonical",
-      "targetFile": "src/content/documents/OTA-SCI-0030-2025-DE.md"
-    },
-    {
-      "source": "OTA-SCI-0030-2090-DE",
-      "target": "OTA-SCI-0030-2025-DE",
-      "contexts": [
-        "\", \"Etruskische Granulation\", \"2090\", \"NOXIA\", \"Prospektiv\", \"Materialphysik\"] relatedDocuments: - target: \"OTA-SCI-0030-2025-DE\" relation: \"related\" context: \"Bereits in der Legacy-Inline-Liste des Ausgangsdokuments als relatedDocuments hinterlegt; beim Encoding-Pass e"
-      ],
-      "status": "resolved",
-      "classification": "existing",
-      "candidates": [],
-      "resolvedTarget": "OTA-SCI-0030-2025-DE",
-      "sourceCount": 5,
+      "sourceCount": 4,
       "priority": 0,
       "title": "HD 20794 d — Die episodische Supererde",
       "description": "Kompilationsdokument zu HD 20794 d — episodische Supererde im G-Typ-System 20 Lichtjahre entfernt. Orbitale Charakteristik [R], Atmosphärenspekulation [T], habitabilitätsbezogene Extrapolationen [S].",
@@ -24819,7 +24764,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-SCI-0030-2025-DE",
-      "sourceCount": 5,
+      "sourceCount": 4,
       "priority": 0,
       "title": "HD 20794 d — Die episodische Supererde",
       "description": "Kompilationsdokument zu HD 20794 d — episodische Supererde im G-Typ-System 20 Lichtjahre entfernt. Orbitale Charakteristik [R], Atmosphärenspekulation [T], habitabilitätsbezogene Extrapolationen [S].",
@@ -24838,7 +24783,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-SCI-0030-2025-DE",
-      "sourceCount": 5,
+      "sourceCount": 4,
       "priority": 0,
       "title": "HD 20794 d — Die episodische Supererde",
       "description": "Kompilationsdokument zu HD 20794 d — episodische Supererde im G-Typ-System 20 Lichtjahre entfernt. Orbitale Charakteristik [R], Atmosphärenspekulation [T], habitabilitätsbezogene Extrapolationen [S].",
@@ -24856,7 +24801,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-SCI-0030-2025-DE",
-      "sourceCount": 5,
+      "sourceCount": 4,
       "priority": 0,
       "title": "HD 20794 d — Die episodische Supererde",
       "description": "Kompilationsdokument zu HD 20794 d — episodische Supererde im G-Typ-System 20 Lichtjahre entfernt. Orbitale Charakteristik [R], Atmosphärenspekulation [T], habitabilitätsbezogene Extrapolationen [S].",
@@ -25022,7 +24967,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-SCI-0036-2026-DE",
-      "sourceCount": 8,
+      "sourceCount": 9,
       "priority": 0,
       "title": "OMNIZEDENZ v2.3",
       "description": "Mathematische Fundamente der Omnizedenz v2.3: Frequenzvektor-Theorie, χ-Parameter (Kopplungsstärke 0–1), Resonanzgleichungen und empirische Verankerung im Protonenradius-Rätsel. Dreischichtig: Realphysik [R] → Hypothetische Erweiterungen [H] → Theoretisches Framework [T].",
@@ -25039,7 +24984,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-SCI-0036-2026-DE",
-      "sourceCount": 8,
+      "sourceCount": 9,
       "priority": 0,
       "title": "OMNIZEDENZ v2.3",
       "description": "Mathematische Fundamente der Omnizedenz v2.3: Frequenzvektor-Theorie, χ-Parameter (Kopplungsstärke 0–1), Resonanzgleichungen und empirische Verankerung im Protonenradius-Rätsel. Dreischichtig: Realphysik [R] → Hypothetische Erweiterungen [H] → Theoretisches Framework [T].",
@@ -25056,7 +25001,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-SCI-0036-2026-DE",
-      "sourceCount": 8,
+      "sourceCount": 9,
       "priority": 0,
       "title": "OMNIZEDENZ v2.3",
       "description": "Mathematische Fundamente der Omnizedenz v2.3: Frequenzvektor-Theorie, χ-Parameter (Kopplungsstärke 0–1), Resonanzgleichungen und empirische Verankerung im Protonenradius-Rätsel. Dreischichtig: Realphysik [R] → Hypothetische Erweiterungen [H] → Theoretisches Framework [T].",
@@ -25073,7 +25018,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-SCI-0036-2026-DE",
-      "sourceCount": 8,
+      "sourceCount": 9,
       "priority": 0,
       "title": "OMNIZEDENZ v2.3",
       "description": "Mathematische Fundamente der Omnizedenz v2.3: Frequenzvektor-Theorie, χ-Parameter (Kopplungsstärke 0–1), Resonanzgleichungen und empirische Verankerung im Protonenradius-Rätsel. Dreischichtig: Realphysik [R] → Hypothetische Erweiterungen [H] → Theoretisches Framework [T].",
@@ -25090,7 +25035,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-SCI-0036-2026-DE",
-      "sourceCount": 8,
+      "sourceCount": 9,
       "priority": 0,
       "title": "OMNIZEDENZ v2.3",
       "description": "Mathematische Fundamente der Omnizedenz v2.3: Frequenzvektor-Theorie, χ-Parameter (Kopplungsstärke 0–1), Resonanzgleichungen und empirische Verankerung im Protonenradius-Rätsel. Dreischichtig: Realphysik [R] → Hypothetische Erweiterungen [H] → Theoretisches Framework [T].",
@@ -25108,7 +25053,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-SCI-0036-2026-DE",
-      "sourceCount": 8,
+      "sourceCount": 9,
       "priority": 0,
       "title": "OMNIZEDENZ v2.3",
       "description": "Mathematische Fundamente der Omnizedenz v2.3: Frequenzvektor-Theorie, χ-Parameter (Kopplungsstärke 0–1), Resonanzgleichungen und empirische Verankerung im Protonenradius-Rätsel. Dreischichtig: Realphysik [R] → Hypothetische Erweiterungen [H] → Theoretisches Framework [T].",
@@ -25125,7 +25070,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-SCI-0036-2026-DE",
-      "sourceCount": 8,
+      "sourceCount": 9,
       "priority": 0,
       "title": "OMNIZEDENZ v2.3",
       "description": "Mathematische Fundamente der Omnizedenz v2.3: Frequenzvektor-Theorie, χ-Parameter (Kopplungsstärke 0–1), Resonanzgleichungen und empirische Verankerung im Protonenradius-Rätsel. Dreischichtig: Realphysik [R] → Hypothetische Erweiterungen [H] → Theoretisches Framework [T].",
@@ -25143,7 +25088,24 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-SCI-0036-2026-DE",
-      "sourceCount": 8,
+      "sourceCount": 9,
+      "priority": 0,
+      "title": "OMNIZEDENZ v2.3",
+      "description": "Mathematische Fundamente der Omnizedenz v2.3: Frequenzvektor-Theorie, χ-Parameter (Kopplungsstärke 0–1), Resonanzgleichungen und empirische Verankerung im Protonenradius-Rätsel. Dreischichtig: Realphysik [R] → Hypothetische Erweiterungen [H] → Theoretisches Framework [T].",
+      "descriptionStatus": "canonical",
+      "targetFile": "src/content/documents/OTA-SCI-0036-2026-DE.md"
+    },
+    {
+      "source": "OTA-SCI-0043-2026-DE",
+      "target": "OTA-SCI-0036-2026-DE",
+      "contexts": [
+        "dDocuments: [\"OTA-SCI-0041-2026-DE\", \"OTA-SCI-0042-2026-DE\", \"OTA-OBS-0005-2026-DE\", \"OTA-SCI-0026-2048-DE\", \"OTA-SCI-0036-2026-DE\", \"OTA-SCI-0082-2026-DE\"] summary: \"Quellenaudit der LLSVP-Forschung: beobachtete Tiefmantelstruktur und Geodynamo-Randbedingungen werden von BECMO-U"
+      ],
+      "status": "resolved",
+      "classification": "existing",
+      "candidates": [],
+      "resolvedTarget": "OTA-SCI-0036-2026-DE",
+      "sourceCount": 9,
       "priority": 0,
       "title": "OMNIZEDENZ v2.3",
       "description": "Mathematische Fundamente der Omnizedenz v2.3: Frequenzvektor-Theorie, χ-Parameter (Kopplungsstärke 0–1), Resonanzgleichungen und empirische Verankerung im Protonenradius-Rätsel. Dreischichtig: Realphysik [R] → Hypothetische Erweiterungen [H] → Theoretisches Framework [T].",
@@ -25161,14 +25123,14 @@
       "candidates": [
         {
           "signature": "OTA-SCI-0037-2026-DE",
-          "title": "OTA-SCI-0037-2026-DE",
+          "title": "Vakuumresonanz – Wenn das Nichts zur Quelle wird",
           "file": "src/content/documents/OTA-SCI-0037-2026-DE.md"
         }
       ],
       "resolvedTarget": "OTA-SCI-0037-2026-DE",
       "sourceCount": 2,
       "priority": 0,
-      "title": "OTA-SCI-0037-2026-DE",
+      "title": "Vakuumresonanz – Wenn das Nichts zur Quelle wird",
       "description": "STAR-Lambda-Antilambda-Spinkorrelation [R], QCD-Vakuum-/Dekohärenz-Deutung [T/H], Resonanzrahmen [W/S]; aktualisiert mit CMS-2026-Kreuzvergleich.",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0037-2026-DE.md"
@@ -25184,14 +25146,14 @@
       "candidates": [
         {
           "signature": "OTA-SCI-0037-2026-DE",
-          "title": "OTA-SCI-0037-2026-DE",
+          "title": "Vakuumresonanz – Wenn das Nichts zur Quelle wird",
           "file": "src/content/documents/OTA-SCI-0037-2026-DE.md"
         }
       ],
       "resolvedTarget": "OTA-SCI-0037-2026-DE",
       "sourceCount": 2,
       "priority": 0,
-      "title": "OTA-SCI-0037-2026-DE",
+      "title": "Vakuumresonanz – Wenn das Nichts zur Quelle wird",
       "description": "STAR-Lambda-Antilambda-Spinkorrelation [R], QCD-Vakuum-/Dekohärenz-Deutung [T/H], Resonanzrahmen [W/S]; aktualisiert mit CMS-2026-Kreuzvergleich.",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0037-2026-DE.md"
@@ -25208,7 +25170,7 @@
       "resolvedTarget": "OTA-SCI-0037-2026-DE",
       "sourceCount": 10,
       "priority": 0,
-      "title": "OTA-SCI-0037-2026-DE",
+      "title": "Vakuumresonanz – Wenn das Nichts zur Quelle wird",
       "description": "STAR-Lambda-Antilambda-Spinkorrelation [R], QCD-Vakuum-/Dekohärenz-Deutung [T/H], Resonanzrahmen [W/S]; aktualisiert mit CMS-2026-Kreuzvergleich.",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0037-2026-DE.md"
@@ -25228,7 +25190,7 @@
       "resolvedTarget": "OTA-SCI-0037-2026-DE",
       "sourceCount": 10,
       "priority": 0,
-      "title": "OTA-SCI-0037-2026-DE",
+      "title": "Vakuumresonanz – Wenn das Nichts zur Quelle wird",
       "description": "STAR-Lambda-Antilambda-Spinkorrelation [R], QCD-Vakuum-/Dekohärenz-Deutung [T/H], Resonanzrahmen [W/S]; aktualisiert mit CMS-2026-Kreuzvergleich.",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0037-2026-DE.md"
@@ -25249,7 +25211,7 @@
       "resolvedTarget": "OTA-SCI-0037-2026-DE",
       "sourceCount": 10,
       "priority": 0,
-      "title": "OTA-SCI-0037-2026-DE",
+      "title": "Vakuumresonanz – Wenn das Nichts zur Quelle wird",
       "description": "STAR-Lambda-Antilambda-Spinkorrelation [R], QCD-Vakuum-/Dekohärenz-Deutung [T/H], Resonanzrahmen [W/S]; aktualisiert mit CMS-2026-Kreuzvergleich.",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0037-2026-DE.md"
@@ -25266,7 +25228,7 @@
       "resolvedTarget": "OTA-SCI-0037-2026-DE",
       "sourceCount": 10,
       "priority": 0,
-      "title": "OTA-SCI-0037-2026-DE",
+      "title": "Vakuumresonanz – Wenn das Nichts zur Quelle wird",
       "description": "STAR-Lambda-Antilambda-Spinkorrelation [R], QCD-Vakuum-/Dekohärenz-Deutung [T/H], Resonanzrahmen [W/S]; aktualisiert mit CMS-2026-Kreuzvergleich.",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0037-2026-DE.md"
@@ -25283,7 +25245,7 @@
       "resolvedTarget": "OTA-SCI-0037-2026-DE",
       "sourceCount": 10,
       "priority": 0,
-      "title": "OTA-SCI-0037-2026-DE",
+      "title": "Vakuumresonanz – Wenn das Nichts zur Quelle wird",
       "description": "STAR-Lambda-Antilambda-Spinkorrelation [R], QCD-Vakuum-/Dekohärenz-Deutung [T/H], Resonanzrahmen [W/S]; aktualisiert mit CMS-2026-Kreuzvergleich.",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0037-2026-DE.md"
@@ -25300,7 +25262,7 @@
       "resolvedTarget": "OTA-SCI-0037-2026-DE",
       "sourceCount": 10,
       "priority": 0,
-      "title": "OTA-SCI-0037-2026-DE",
+      "title": "Vakuumresonanz – Wenn das Nichts zur Quelle wird",
       "description": "STAR-Lambda-Antilambda-Spinkorrelation [R], QCD-Vakuum-/Dekohärenz-Deutung [T/H], Resonanzrahmen [W/S]; aktualisiert mit CMS-2026-Kreuzvergleich.",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0037-2026-DE.md"
@@ -25317,7 +25279,7 @@
       "resolvedTarget": "OTA-SCI-0037-2026-DE",
       "sourceCount": 10,
       "priority": 0,
-      "title": "OTA-SCI-0037-2026-DE",
+      "title": "Vakuumresonanz – Wenn das Nichts zur Quelle wird",
       "description": "STAR-Lambda-Antilambda-Spinkorrelation [R], QCD-Vakuum-/Dekohärenz-Deutung [T/H], Resonanzrahmen [W/S]; aktualisiert mit CMS-2026-Kreuzvergleich.",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0037-2026-DE.md"
@@ -25334,7 +25296,7 @@
       "resolvedTarget": "OTA-SCI-0037-2026-DE",
       "sourceCount": 10,
       "priority": 0,
-      "title": "OTA-SCI-0037-2026-DE",
+      "title": "Vakuumresonanz – Wenn das Nichts zur Quelle wird",
       "description": "STAR-Lambda-Antilambda-Spinkorrelation [R], QCD-Vakuum-/Dekohärenz-Deutung [T/H], Resonanzrahmen [W/S]; aktualisiert mit CMS-2026-Kreuzvergleich.",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0037-2026-DE.md"
@@ -25351,7 +25313,7 @@
       "resolvedTarget": "OTA-SCI-0037-2026-DE",
       "sourceCount": 10,
       "priority": 0,
-      "title": "OTA-SCI-0037-2026-DE",
+      "title": "Vakuumresonanz – Wenn das Nichts zur Quelle wird",
       "description": "STAR-Lambda-Antilambda-Spinkorrelation [R], QCD-Vakuum-/Dekohärenz-Deutung [T/H], Resonanzrahmen [W/S]; aktualisiert mit CMS-2026-Kreuzvergleich.",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0037-2026-DE.md"
@@ -25369,7 +25331,7 @@
       "resolvedTarget": "OTA-SCI-0037-2026-DE",
       "sourceCount": 10,
       "priority": 0,
-      "title": "OTA-SCI-0037-2026-DE",
+      "title": "Vakuumresonanz – Wenn das Nichts zur Quelle wird",
       "description": "STAR-Lambda-Antilambda-Spinkorrelation [R], QCD-Vakuum-/Dekohärenz-Deutung [T/H], Resonanzrahmen [W/S]; aktualisiert mit CMS-2026-Kreuzvergleich.",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0037-2026-DE.md"
@@ -25442,7 +25404,7 @@
       "source": "OTA-SCI-0043-2026-DE",
       "target": "OTA-SCI-0041-2026-DE",
       "contexts": [
-        "\", \"Geodynamo\", \"Seismologie\", \"Tiefe Erde\", \"Biggin 2026\", \"BECMO\", \"Secular Variation\"] relatedDocuments: [\"OTA-SCI-0041-2026-DE\", \"OTA-SCI-0042-2026-DE\", \"OTA-OBS-0005-2026-DE\", \"OTA-SCI-0026-2026-DE\", \"OTA-SCI-0082-2026-DE\"] summary: \"Quellenaudit der LLSVP-Forschung: beobach"
+        "\", \"Geodynamo\", \"Seismologie\", \"Tiefe Erde\", \"Biggin 2026\", \"BECMO\", \"Secular Variation\"] relatedDocuments: [\"OTA-SCI-0041-2026-DE\", \"OTA-SCI-0042-2026-DE\", \"OTA-OBS-0005-2026-DE\", \"OTA-SCI-0026-2048-DE\", \"OTA-SCI-0036-2026-DE\", \"OTA-SCI-0082-2026-DE\"] summary: \"Quellenaudit der"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -25483,7 +25445,7 @@
       "source": "OTA-SCI-0043-2026-DE",
       "target": "OTA-SCI-0042-2026-DE",
       "contexts": [
-        "ogie\", \"Tiefe Erde\", \"Biggin 2026\", \"BECMO\", \"Secular Variation\"] relatedDocuments: [\"OTA-SCI-0041-2026-DE\", \"OTA-SCI-0042-2026-DE\", \"OTA-OBS-0005-2026-DE\", \"OTA-SCI-0026-2026-DE\", \"OTA-SCI-0082-2026-DE\"] summary: \"Quellenaudit der LLSVP-Forschung: beobachtete Tiefmantelstruktur",
+        "ogie\", \"Tiefe Erde\", \"Biggin 2026\", \"BECMO\", \"Secular Variation\"] relatedDocuments: [\"OTA-SCI-0041-2026-DE\", \"OTA-SCI-0042-2026-DE\", \"OTA-OBS-0005-2026-DE\", \"OTA-SCI-0026-2048-DE\", \"OTA-SCI-0036-2026-DE\", \"OTA-SCI-0082-2026-DE\"] summary: \"Quellenaudit der LLSVP-Forschung: beobach",
         "j0835). Daher nur vorsichtig als vorläufige Methoden-/Datenreferenz verwenden. ### Archiv-Querverweis 13. **OTA-SCI-0042-2026-DE v1.5.** Maßgebliche OTA-Kuration für Dumont/Guglielmi und die LOD-Seismizitätsfrage. --- ## XII. REVISIONSVERLAUF | Version | Datum | Änderung | |"
       ],
       "status": "resolved",
@@ -26042,7 +26004,7 @@
       "source": "OTA-BIO-0017-2026-DE",
       "target": "OTA-SCI-0045-2026-DE",
       "contexts": [
-        "er / Formgeberin) **Freigabestufe:** \\[EXTENDED\\] --- Für Saga-Leser **Verwandte Dokumente:** OTA-SCI-0045-2026-DE · OTA-BIO-0001-2025-DE · OTA-HIS-0006-9500BCE-DE **Version:** 1.0 **Status:** Kanonis",
+        "er / Formgeberin) **Freigabestufe:** \\[EXTENDED\\] --- Für Saga-Leser **Verwandte Dokumente:** OTA-SCI-0045-2026-DE · OTA-BIO-0001-2025-DE · OTA-HIS-0006-9500BCE-DE **Version:** 1.0 **Status:** Aktiv",
         "------ Februar 2026 Erstellung als OTA-BIO-0017-2026-DE (Version 1.0). Ausgelagert aus OTA-SCI-0045-2026-DE (Λ-Haplogruppe Dossier). Kuratorische Anmerkung: Anya ist der Anfang --- und das Archiv beginnt immer am Anfang."
       ],
       "status": "resolved",
@@ -26060,7 +26022,7 @@
       "source": "OTA-BIO-0018-2026-DE",
       "target": "OTA-SCI-0045-2026-DE",
       "contexts": [
-        "e 1 --- Intuition **Freigabestufe:** \\[EXTENDED\\] --- Für Saga-Leser **Verwandte Dokumente:** OTA-SCI-0045-2026-DE · OTA-BIO-0019-2026-DE · OTA-BIO-0017-2026-DE **Version:** 1.0 **Status:** Kanonisch",
+        "e 1 --- Intuition **Freigabestufe:** \\[EXTENDED\\] --- Für Saga-Leser **Verwandte Dokumente:** OTA-SCI-0045-2026-DE · OTA-BIO-0019-2026-DE · OTA-BIO-0017-2026-DE **Version:** 1.0 **Status:** Aktiv",
         "------ Februar 2026 Erstellung als OTA-BIO-0018-2026-DE (Version 1.0). Ausgelagert aus OTA-SCI-0045-2026-DE. Kuratorische Anmerkung: Martha ist die stille Mitte der Linie. Sie aktiviert sich nicht selbst. Sie macht es den"
       ],
       "status": "resolved",
@@ -26078,7 +26040,7 @@
       "source": "OTA-BIO-0019-2026-DE",
       "target": "OTA-SCI-0045-2026-DE",
       "contexts": [
-        "haftliche Analyse **Freigabestufe:** \\[EXTENDED\\] --- Für Saga-Leser **Verwandte Dokumente:** OTA-SCI-0045-2026-DE · OTA-BIO-0018-2026-DE · OTA-BIO-0001-2025-DE **Version:** 1.0 **Status:** Kanonisch",
+        "haftliche Analyse **Freigabestufe:** \\[EXTENDED\\] --- Für Saga-Leser **Verwandte Dokumente:** OTA-SCI-0045-2026-DE · OTA-BIO-0018-2026-DE · OTA-BIO-0001-2025-DE **Version:** 1.0 **Status:** Aktiv",
         "------ Februar 2026 Erstellung als OTA-BIO-0019-2026-DE (Version 1.0). Ausgelagert aus OTA-SCI-0045-2026-DE. Kuratorische Anmerkung: Miriam ist die Wissenschaftlerin der Linie --- die einzige, die das Richtige in der Spra"
       ],
       "status": "resolved",
@@ -26096,7 +26058,7 @@
       "source": "OTA-BIO-0020-2026-DE",
       "target": "OTA-SCI-0045-2026-DE",
       "contexts": [
-        "überformt) **Freigabestufe:** \\[EXTENDED\\] --- Für Saga-Leser **Verwandte Dokumente:** OTA-SCI-0045-2026-DE · OTA-BIO-0021-2026-DE **Version:** 1.0 **Status:** Kanonisch -------------------------- -----------------------",
+        "überformt) **Freigabestufe:** \\[EXTENDED\\] --- Für Saga-Leser **Verwandte Dokumente:** OTA-SCI-0045-2026-DE · OTA-BIO-0021-2026-DE **Version:** 1.0 **Status:** Aktiv -------------------------- -----------------------",
         "------ Februar 2026 Erstellung als OTA-BIO-0020-2026-DE (Version 1.0). Ausgelagert aus OTA-SCI-0045-2026-DE. Kuratorische Anmerkung: Zhì Án beweist, was das Archiv behauptet: Der Mechanismus kennt keine Kulturgrenze. Nur"
       ],
       "status": "resolved",
@@ -28150,7 +28112,7 @@
       "source": "OTA-SCI-0043-2026-DE",
       "target": "OTA-SCI-0082-2026-DE",
       "contexts": [
-        "dDocuments: [\"OTA-SCI-0041-2026-DE\", \"OTA-SCI-0042-2026-DE\", \"OTA-OBS-0005-2026-DE\", \"OTA-SCI-0026-2026-DE\", \"OTA-SCI-0082-2026-DE\"] summary: \"Quellenaudit der LLSVP-Forschung: beobachtete Tiefmantelstruktur und Geodynamo-Randbedingungen werden von BECMO-Ursprungshypothesen, mode"
+        "41-2026-DE\", \"OTA-SCI-0042-2026-DE\", \"OTA-OBS-0005-2026-DE\", \"OTA-SCI-0026-2048-DE\", \"OTA-SCI-0036-2026-DE\", \"OTA-SCI-0082-2026-DE\"] summary: \"Quellenaudit der LLSVP-Forschung: beobachtete Tiefmantelstruktur und Geodynamo-Randbedingungen werden von BECMO-Ursprungshypothesen, mode"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -31571,7 +31533,7 @@
       "target": "OTA-TEC-0025-2050-DE",
       "contexts": [
         "[\"NOXIA\", \"Mond\", \"Lander\", \"Oberflächenzugang\", \"Mondstaub\", \"Antriebsabstieg\", \"Abort\"] relatedDocuments: [\"OTA-TEC-0025-2050-DE\", \"OTA-TEC-0016-2063-DE\", \"OTA-TEC-0082-2026-DE\"] summary: \"Kanonisches OTA-Technikdossier des PELICAN Lunar Shuttle. Definiert die kanonischen 20 Mi",
-        "len Artemis-/HLS-Stand 2026 mit Verweis auf DOC:KUE:KUE-SCI-0182-2026-DE ergänzt, Cross-Document-Abgleich mit OTA-TEC-0025-2050-DE v3.1 als erledigt vermerkt (OTA-REQ-20261130-004 A). Keine Fahrzeug-, Frequenz- oder NOXIA-Werte geändert. --- ### 19. Rückbau Nicht kanonisch dok",
+        "len Artemis-/HLS-Stand 2026 mit Verweis auf DOC:KUE:KUE-SCI-0182-2026-DE ergänzt, Cross-Document-Abgleich mit OTA-TEC-0025-2050-DE v3.1 als erledigt vermerkt (OTA-REQ-20261130-004 A). Keine Fahrzeug-, Frequenz- oder NOXIA-Werte geändert. - **v1.4 (2026-12-02):** Mondstaub-Realtei",
         "s, konkrete Abortarchitektur, Vorläufersystem vor 2052 und Rückbau. ### Cross-Document-Abgleich (erledigt) `OTA-TEC-0025-2050-DE` v3.1 (2026-09-19) übernimmt beide Präzisierungen: keine dokumentierte Apollo-Silikose; 20 min = PELICAN-Antriebsabstieg PDI→Touchdown, nicht Gesamtt"
       ],
       "status": "resolved",
@@ -31874,7 +31836,7 @@
       "target": "OTA-TEC-0028-2048-DE",
       "contexts": [
         "----------------------------------- ----------------------------------- **Bezug** OTA-TEC-0028-2048-DE (Abschnitt 8.5) **Status** \\[E2+E3+E4\\] Datenanalyse →",
-        "gs-Halbleitertechnologie\\\" 6. \\[OTA-FND-0008\\] \\\"AVI-Modell\\\" \\[DOKUMENTENDE\\] *Supplementary Document zu OTA-TEC-0028-2048-DE (Abschnitt 8.5)* *OverTime Archive -- Dokumentation der Zukunft, Kuratierung der Gegenwart*"
+        "gs-Halbleitertechnologie\\\" 6. \\[OTA-FND-0008\\] \\\"AVI-Modell\\\" \\[DOKUMENTENDE\\] *Supplementary Document zu OTA-TEC-0028-2048-DE (Abschnitt 8.5)* *OverTime Archive -- Dokumentation der Zukunft, Kuratierung der Gegenwart* ## Revisionsverlauf 2026-12-02 | v1.0.1: Literaturanga"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -32408,7 +32370,7 @@
       "source": "OTA-SCI-0059-2026-DE",
       "target": "OTA-TEC-0035",
       "contexts": [
-        "ein spezifisches kleines Artefakt (wahrnehmbare Warmemenge aus Spurenkonzentrationen) ist [F] und erfolgt in OTA-TEC-0035. — T.P.K.* **V. GEOLOGISCHER KONTEXT: SAUERLAND** **5.1 Devonische Eisenerzformationen [R]** Das Sauerland gehort zur Rheinischen Schiefermasse (d"
+        "ein spezifisches kleines Artefakt (wahrnehmbare Warmemenge aus Spurenkonzentrationen) ist [F] und erfolgt in OTA-TEC-0035. — T.P.K.* **V. GEOLOGISCHER KONTEXT: SAUERLAND** **5.1 Devonische Eisenerzformationen [R]** Das Sauerland gehört zum Rheinischen Schiefergebirge"
       ],
       "status": "resolved-base-id",
       "classification": "base-id-resolved",
@@ -33009,8 +32971,9 @@
       "source": "OTA-TEC-0098-2026-DE",
       "target": "OTA-TEC-0038-2026-DE",
       "contexts": [
-        "A\", \"Generation Mars\"] tags: [\"Tharsis Hub\", \"Thermalkontrolle\", \"Radiator\", \"Marsstaub\"] relatedDocuments: [\"OTA-TEC-0038-2026-DE\"] summary: \"Phase-2-Dossier der segmentierten Wärmeaufnahme, -verteilung und -abfuhr mit staubtoleranten Radiatorfeldern.\" objectClass: infrastructur",
-        "earchive sourceOfTruth: false entities: mentions: [] relations: requires: [] teaches: [] expands: [\"OTA-TEC-0038-2026-DE\"] cites: [] sync: graphVersion: \"KXF-0.2\" graphUpdated: \"2026-08-30\" exportedFrom: kueper-knowledge-graph --- # Tharsis Hub — Thermalkontrol"
+        "A\", \"Generation Mars\"] tags: [\"Tharsis Hub\", \"Thermalkontrolle\", \"Radiator\", \"Marsstaub\"] relatedDocuments: [\"OTA-TEC-0038-2026-DE\", \"OTA-TEC-0094-2026-DE\"] summary: \"Phase-2-Dossier der segmentierten Wärmeaufnahme, -verteilung und -abfuhr mit staubtoleranten Radiatorfeldern.\" ob",
+        "earchive sourceOfTruth: false entities: mentions: [] relations: requires: [] teaches: [] expands: [\"OTA-TEC-0038-2026-DE\"] cites: [] sync: graphVersion: \"KXF-0.2\" graphUpdated: \"2026-08-30\" exportedFrom: kueper-knowledge-graph --- # Tharsis Hub — Thermalkontrol",
+        "et KUEPER Engineering; die 6-MW-Auslegung bleibt bis dahin unverändert (Bilanz in `OTA-TEC-0094-2026-DE` und `OTA-TEC-0038-2026-DE`). - Verlust eines Wärmerings → kritische Verbraucher über zweiten Ring. ## Wartung Robotische Inspektion, Oberflächenreinigung, austauschbare Pumpe"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -35391,7 +35354,25 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-TEC-0094-2026-DE",
-      "sourceCount": 2,
+      "sourceCount": 3,
+      "priority": 0,
+      "title": "Tharsis Hub — Primärenergie-, Speicher- und Black-Start-System",
+      "description": "Phase-2-Dossier der nuklear dominierten, räumlich segmentierten Energieversorgung von Tharsis Hub mit Black-Start- und Inselbetriebsfähigkeit.",
+      "descriptionStatus": "canonical",
+      "targetFile": "src/content/documents/OTA-TEC-0094-2026-DE.md"
+    },
+    {
+      "source": "OTA-TEC-0098-2026-DE",
+      "target": "OTA-TEC-0094-2026-DE",
+      "contexts": [
+        "ags: [\"Tharsis Hub\", \"Thermalkontrolle\", \"Radiator\", \"Marsstaub\"] relatedDocuments: [\"OTA-TEC-0038-2026-DE\", \"OTA-TEC-0094-2026-DE\"] summary: \"Phase-2-Dossier der segmentierten Wärmeaufnahme, -verteilung und -abfuhr mit staubtoleranten Radiatorfeldern.\" objectClass: infrastructur",
+        "astabwurf greift, entscheidet KUEPER Engineering; die 6-MW-Auslegung bleibt bis dahin unverändert (Bilanz in `OTA-TEC-0094-2026-DE` und `OTA-TEC-0038-2026-DE`). - Verlust eines Wärmerings → kritische Verbraucher über zweiten Ring. ## Wartung Robotische Inspektion, Oberflächenrei"
+      ],
+      "status": "resolved",
+      "classification": "existing",
+      "candidates": [],
+      "resolvedTarget": "OTA-TEC-0094-2026-DE",
+      "sourceCount": 3,
       "priority": 0,
       "title": "Tharsis Hub — Primärenergie-, Speicher- und Black-Start-System",
       "description": "Phase-2-Dossier der nuklear dominierten, räumlich segmentierten Energieversorgung von Tharsis Hub mit Black-Start- und Inselbetriebsfähigkeit.",
@@ -35410,7 +35391,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-TEC-0094-2026-DE",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "priority": 0,
       "title": "Tharsis Hub — Primärenergie-, Speicher- und Black-Start-System",
       "description": "Phase-2-Dossier der nuklear dominierten, räumlich segmentierten Energieversorgung von Tharsis Hub mit Black-Start- und Inselbetriebsfähigkeit.",
