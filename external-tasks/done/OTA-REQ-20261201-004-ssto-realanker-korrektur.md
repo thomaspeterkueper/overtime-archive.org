@@ -1,6 +1,8 @@
 # OTA-REQ-20261201-004 – OTA-SCI-0029-2025-DE (SSTO-Massenbudget, ASCE-Schließaudit): Realanker und Quellenanker präzisieren
 
-Status: open
+Status: done
+Erledigt: 2026-12-02 (Claude, Ökosystem-Kreislauf)
+Umgesetzt: Punkt A (1–10) in OTA-SCI-0029-2025-DE v1.2, Wortlaut wie vorgeschlagen; GAO-Titel am Original übernommen. Setzungen II, IV, V-Zielwerte, VII, VIII unverändert.
 Datum: 2026-12-01
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-01-OTA-SCI-0029-2025-DE.md`
