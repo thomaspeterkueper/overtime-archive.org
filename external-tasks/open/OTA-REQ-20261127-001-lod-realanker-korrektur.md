@@ -6,6 +6,7 @@ Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-27-OTA-SCI-0026-2048-DE.md`
 Zuordnung: Entscheidung Thomas – das Dokument ist eine In-universe-Analyse (fiktiver Autor, 2048, Marker T/H/S/W) zum AVI-Modell. Der Realteil (Part I: LOD-Messverfahren, Referenzmodell, historische Ereignisse) hat in KUE bereits Gegenstücke: `DOC:KUE:KUE-SCI-0177-2026-DE` §VI a (Erdrotation, EOP, IERS 20 C04) und `DOC:KUE:KUE-SCI-0169-2026-DE` (LOD-Schwankungen und Seismizität). Fehlendes wird per `kueper.com/external-tasks/open/EXT-OTA-KUE-20261127-001.md` in KUE-SCI-0177 ergänzt.
 Voraussetzung: Punkt A sofort umsetzbar (rein bibliographisch). Punkte B und C: **Claude-Status: wartet auf Thomas** (die realen Werte tragen die AVI-Argumentation „beispiellos“ und das Szenario A; Kürzung eines W-Dokuments).
+Teilweise erledigt: 2026-12-02 – Punkt A umgesetzt in OTA-SCI-0026-2048-DE v1.0.1 durch die Begutachtung (ECO-ARC-0038 §3b); Versionsfeld im Kopf mit angeglichen, Revisionsverlauf am Ende neu angelegt. Offen: B und C (warten auf Thomas).
 Erfasst den Eintrag zu OTA-SCI-0026-2048 aus `OTA-REQ-20261106-quellenpruefung.md` (1 nicht auffindbar).
 
 ## Anlass
