@@ -1,0 +1,11 @@
+{
+  "target": "ENG",
+  "title": "KITE-Shuttle: quantitative Massen-/Δv-Schließung (180 kN, 8–12 t Treibstoff, 45 t max, 15-t-Fracht-Pod)",
+  "reason": "OTA-TEC-0016-2063-DE v1.3 setzt nach EXT-KG-OTA-20261119-002 die Brenndauer auf ~3–4 min Vollschub gesamt (180 kN, 8–12 t Methalox, Isp 360–380 s) und ein aeroassistiertes LMO-Profil (EXT-KG-OTA-20261119-001: Eintritt ~3,5–4 km/s, ≤ ~4–5 g). Laut KG-Research-Candidate RES-20260903-F765D0E9 ergeben 8–12 t auf 45 t nur ~0,7–1,2 km/s Δv; T/W auf dem Mars ~1,08 (45 t) bzw. ~1,73 (28 t). Das Massenbudget 28 t leer + 12 t Treibstoff + 15 t Fracht = 55 t (mit 8 t: 51 t) überschreitet die 45-t-Maximalmasse. OTA hat den Konflikt in [KN-02] als [OFFEN] markiert; die quantitative Schließung gehört nach der OTA-Engineering-Eskalationsregel zu kueper-engineering.",
+  "requested_change": "Eine rechnerisch geschlossene KITE-Konfiguration erarbeiten: (1) Leermasse/Treibstoff/15-t-Fracht-Pod entweder als sich ausschließende Missionskonfigurationen oder als neues Massenbudget unter der 45-t-Grenze; (2) Δv-Bilanz des Abstiegs aus LMO (Deorbit-Burn laut Timeline 2 min, Aeroshell-Braking, terminaler Landeburn) gegen 8–12 t prüfen und die Aufteilung der ~3–4 min Brenndauer festhalten; (3) klären, wie der Rückweg Oberfläche → LMO als Orbit-zu-Oberfläche-Shuttle versorgt wird (Betankung an der Oberfläche, Tank-Pod o. Ä.), da 8–12 t dafür nicht reichen. Annahmen (Isp, Aeroshell-Masse, Reserve) nachvollziehbar dokumentieren. Kanonwerte 180 kN, 28 t, 45 t, 8/12 t, 15 t, Abmessungen, Timeline und NOXIA-/Balancing-Werte nicht eigenständig ändern, sondern als Vorschlag zurückgeben.",
+  "expected_result": "Engineering-Notiz oder Parameterdokument mit geschlossener Massen-/Δv-Bilanz und konkretem Vorschlag; Rückgabe als Canonicalization-/Decision-Request an OTA. Danach kann OTA den [OFFEN]-Punkt in OTA-TEC-0016-2063-DE [KN-02] durch einen Verweis ersetzen.",
+  "priority": "normal",
+  "parent_task": "overtime-archive.org/external-tasks/done/EXT-KG-OTA-20261119-002.md",
+  "depth": 1,
+  "affects": ["OTA", "ENG"]
+}
