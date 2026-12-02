@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T14:30:03.685Z",
+  "generatedAt": "2026-12-02T23:48:05.812Z",
   "documents": [
     {
       "signature": "OTA-ART-0001-2087-DE",
@@ -1252,7 +1252,7 @@
     {
       "signature": "OTA-SCI-0026-2026-DE",
       "title": "Interstellare Schwefelchemie — Die Entdeckung von 2,5-Cyclohexadien-1-thion",
-      "summary": "Interstellare Schwefelchemie: astrochemische Grundlagen [R], Reaktionsmechanismen [T], Implikationen für Biogenese [S].",
+      "summary": "Interstellare Schwefelchemie: Nachweis von 2,5-Cyclohexadien-1-thion (Araki et al. 2026) [R], Deutung zum Schwefelrätsel [T], Werkbezüge [S].",
       "file": "src/content/documents/OTA-SCI-0026-2026-DE.md"
     },
     {
@@ -27609,8 +27609,8 @@
       "source": "OTA-SCI-0026-2026-DE",
       "target": "OTA-SCI-0009-2025-DE",
       "contexts": [
-        "erstellare Schwefelchemie\", \"H2S\", \"SO2\", \"Molek\\u00fclwolken\", \"Astrochemie\"] relatedDocuments: - target: \"OTA-SCI-0009-2025-DE\" relation: \"related\" context: \"Im Dokument ausdrücklich unter den verwandten Dokumenten bzw. Querverweisen aufgeführt.\" descriptionStatus",
-        "rrestrische Nukleobasen in Murchison, nicht Thiophenol. ^⁵^ Araki et al. (2026), ibid. VERWANDTE DOKUMENTE OTA-SCI-0009-2025-DE \\| Planetare Schumann-Resonanzen und AVI-Kopplung \\| Frequenzphysik OTA-SCI-0010-2025-DE \\| Von der Stratigraphie zur Frequenzanalyse (Draft) \\| Arc"
+        "elchemie\", \"Thiophenol\", \"G+0.693-0.027\", \"Molek\\u00fclwolken\", \"Astrochemie\"] relatedDocuments: - target: \"OTA-SCI-0009-2025-DE\" relation: \"related\" context: \"Im Dokument ausdrücklich unter den verwandten Dokumenten bzw. Querverweisen aufgeführt.\" descriptionStatus",
+        "(2023): Gas phase Elemental abundances in Molecular cloudS (GEMS) VII. *A&A* 670, A114. VERWANDTE DOKUMENTE OTA-SCI-0009-2025-DE \\| Planetare Schumann-Resonanzen und AVI-Kopplung \\| Frequenzphysik OTA-SCI-0010-2025-DE \\| Von der Stratigraphie zur Frequenzanalyse (Draft) \\| Arc"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -29680,7 +29680,7 @@
         {
           "signature": "OTA-SCI-0026-2026-DE",
           "title": "Interstellare Schwefelchemie — Die Entdeckung von 2,5-Cyclohexadien-1-thion",
-          "summary": "Interstellare Schwefelchemie: astrochemische Grundlagen [R], Reaktionsmechanismen [T], Implikationen für Biogenese [S].",
+          "summary": "Interstellare Schwefelchemie: Nachweis von 2,5-Cyclohexadien-1-thion (Araki et al. 2026) [R], Deutung zum Schwefelrätsel [T], Werkbezüge [S].",
           "file": "src/content/documents/OTA-SCI-0026-2026-DE.md"
         }
       ],
@@ -29688,7 +29688,7 @@
       "sourceCount": 1,
       "priority": 0,
       "title": "Interstellare Schwefelchemie — Die Entdeckung von 2,5-Cyclohexadien-1-thion",
-      "description": "Interstellare Schwefelchemie: astrochemische Grundlagen [R], Reaktionsmechanismen [T], Implikationen für Biogenese [S].",
+      "description": "Interstellare Schwefelchemie: Nachweis von 2,5-Cyclohexadien-1-thion (Araki et al. 2026) [R], Deutung zum Schwefelrätsel [T], Werkbezüge [S].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0026-2026-DE.md"
     },
@@ -29705,7 +29705,7 @@
       "sourceCount": 3,
       "priority": 0,
       "title": "Interstellare Schwefelchemie — Die Entdeckung von 2,5-Cyclohexadien-1-thion",
-      "description": "Interstellare Schwefelchemie: astrochemische Grundlagen [R], Reaktionsmechanismen [T], Implikationen für Biogenese [S].",
+      "description": "Interstellare Schwefelchemie: Nachweis von 2,5-Cyclohexadien-1-thion (Araki et al. 2026) [R], Deutung zum Schwefelrätsel [T], Werkbezüge [S].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0026-2026-DE.md"
     },
@@ -29724,7 +29724,7 @@
       "sourceCount": 3,
       "priority": 0,
       "title": "Interstellare Schwefelchemie — Die Entdeckung von 2,5-Cyclohexadien-1-thion",
-      "description": "Interstellare Schwefelchemie: astrochemische Grundlagen [R], Reaktionsmechanismen [T], Implikationen für Biogenese [S].",
+      "description": "Interstellare Schwefelchemie: Nachweis von 2,5-Cyclohexadien-1-thion (Araki et al. 2026) [R], Deutung zum Schwefelrätsel [T], Werkbezüge [S].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0026-2026-DE.md"
     },
@@ -29743,7 +29743,7 @@
       "sourceCount": 3,
       "priority": 0,
       "title": "Interstellare Schwefelchemie — Die Entdeckung von 2,5-Cyclohexadien-1-thion",
-      "description": "Interstellare Schwefelchemie: astrochemische Grundlagen [R], Reaktionsmechanismen [T], Implikationen für Biogenese [S].",
+      "description": "Interstellare Schwefelchemie: Nachweis von 2,5-Cyclohexadien-1-thion (Araki et al. 2026) [R], Deutung zum Schwefelrätsel [T], Werkbezüge [S].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0026-2026-DE.md"
     },

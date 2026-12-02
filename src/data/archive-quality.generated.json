@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T14:30:04.262Z",
+  "generatedAt": "2026-12-02T23:48:06.395Z",
   "summary": {
     "documents": 367,
     "substantial": 217,
@@ -13275,7 +13275,7 @@
       "language": "DE",
       "canonical": {
         "title": "Interstellare Schwefelchemie — Die Entdeckung von 2,5-Cyclohexadien-1-thion",
-        "summary": "Interstellare Schwefelchemie: astrochemische Grundlagen [R], Reaktionsmechanismen [T], Implikationen für Biogenese [S].",
+        "summary": "Interstellare Schwefelchemie: Nachweis von 2,5-Cyclohexadien-1-thion (Araki et al. 2026) [R], Deutung zum Schwefelrätsel [T], Werkbezüge [S].",
         "relatedCount": 3
       },
       "extracted": {
@@ -13318,7 +13318,7 @@
         "count": 4
       },
       "metrics": {
-        "words": 813,
+        "words": 945,
         "headings": 0,
         "images": 0,
         "tables": 0,
