@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-02T13:54:42.237Z",
+  "generatedAt": "2026-12-02T14:13:10.570Z",
   "summary": {
-    "documents": 341,
-    "substantial": 197,
-    "short": 106,
+    "documents": 367,
+    "substantial": 217,
+    "short": 112,
     "fragments": 38,
     "genericTitles": 66,
     "genericSummaries": 41,
-    "relationGaps": 272,
-    "withoutVisuals": 335,
+    "relationGaps": 299,
+    "withoutVisuals": 361,
     "titleReviewA": 0,
-    "titleReviewB": 7,
-    "titleReviewC": 59,
-    "titleReviewOK": 275,
+    "titleReviewB": 8,
+    "titleReviewC": 58,
+    "titleReviewOK": 301,
     "safeTitleCandidates": 0,
     "summaryCandidates": 19,
-    "relationCandidates": 1148,
+    "relationCandidates": 1418,
     "safeRelationCandidates": 0
   },
   "documents": [
@@ -1213,11 +1213,6 @@
             "safe": false
           },
           {
-            "target": "OTA-SCI-0037-2026-DE",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
             "target": "OTA-OBS-0005-2026-DE",
             "evidence": "inline-reference",
             "safe": false
@@ -1251,16 +1246,26 @@
             "target": "OTA-REQ-20261127-003",
             "evidence": "inline-reference",
             "safe": false
+          },
+          {
+            "target": "OTA-SCI-0037-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-REQ-20261202-003",
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
-        "count": 10
+        "count": 11
       },
       "metrics": {
         "words": 515,
         "headings": 0,
         "images": 1,
         "tables": 1,
-        "inlineReferenceTargets": 10
+        "inlineReferenceTargets": 11
       },
       "quality": {
         "substance": "KURZ",
@@ -1643,82 +1648,6 @@
           "NO_HEADINGS"
         ],
         "priority": 8
-      }
-    },
-    {
-      "file": "OTA-ART-0001-2087-DE.md",
-      "signature": "OTA-ART-0001-2087-DE",
-      "series": "ART",
-      "year": "2087",
-      "language": "DE",
-      "canonical": {
-        "title": "OTA-ART-0001-2087-DE",
-        "summary": "Monolith-01 (AXIS) — Artefakt-Dossier und Kammer-Spezifikation. Valles Marineris, Sektor Omega-7, Lava-Tube 88-Beta. Zentrales NOXIA-Artefakt 2087.",
-        "relatedCount": 0
-      },
-      "extracted": {
-        "title": null,
-        "author": null,
-        "classification": null,
-        "excerpt": "-------------------- --------------------------------------------------- **Dokumenttyp:** Artefakt-Dossier"
-      },
-      "titleReview": {
-        "tier": "C",
-        "candidate": null,
-        "evidence": "editorial-decision-required"
-      },
-      "candidates": {
-        "title": null,
-        "derivedTitle": null,
-        "summary": null,
-        "relations": [
-          {
-            "target": "OTA-TEC-0023-2089-DE",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-TEC-0027-2089-DE",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-RED-0003-2091-DE",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-SCI-0015-2025-DE",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-BIO-0010-2025-DE",
-            "evidence": "inline-reference",
-            "safe": false
-          }
-        ],
-        "count": 5
-      },
-      "metrics": {
-        "words": 2940,
-        "headings": 0,
-        "images": 0,
-        "tables": 0,
-        "inlineReferenceTargets": 5
-      },
-      "quality": {
-        "substance": "SUBSTANZIELL",
-        "genericTitle": true,
-        "genericSummary": false,
-        "relationGap": true,
-        "flags": [
-          "GENERIC_TITLE",
-          "RELATION_GAP",
-          "NO_VISUAL",
-          "NO_HEADINGS"
-        ],
-        "priority": 7
       }
     },
     {
@@ -4636,6 +4565,90 @@
       }
     },
     {
+      "file": "OTA-ART-0001-2087-DE.md",
+      "signature": "OTA-ART-0001-2087-DE",
+      "series": "ART",
+      "year": "2087",
+      "language": "DE",
+      "canonical": {
+        "title": "OTA-ART-0001-2087-DE",
+        "summary": "Monolith-01 (AXIS) — Artefakt-Dossier und Kammer-Spezifikation. Valles Marineris, Sektor Omega-7, Lava-Tube 88-Beta. Zentrales NOXIA-Artefakt 2087.",
+        "relatedCount": 0
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "-------------------- --------------------------------------------------- **Dokumenttyp:** Artefakt-Dossier"
+      },
+      "titleReview": {
+        "tier": "B",
+        "candidate": "Revisionsvermerk",
+        "evidence": "first-non-structural-heading"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": {
+          "value": "Revisionsvermerk",
+          "evidence": "first-non-structural-heading",
+          "safe": false
+        },
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-TEC-0023-2089-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-TEC-0127-2089-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-RED-0003-2091-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-SCI-0015-2025-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-BIO-0010-2025-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-TEC-0027-2089-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 7
+      },
+      "metrics": {
+        "words": 2974,
+        "headings": 1,
+        "images": 0,
+        "tables": 0,
+        "inlineReferenceTargets": 6
+      },
+      "quality": {
+        "substance": "SUBSTANZIELL",
+        "genericTitle": true,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "GENERIC_TITLE",
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 6
+      }
+    },
+    {
       "file": "OTA-BIO-0006-2025-DE.md",
       "signature": "OTA-BIO-0006-2025-DE",
       "series": "BIO",
@@ -5250,6 +5263,16 @@
             "safe": false
           },
           {
+            "target": "OTA-BIO-0022-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-SCI-0023",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
             "target": "OTA-NAR-0002",
             "evidence": "inline-reference",
             "safe": false
@@ -5260,14 +5283,14 @@
             "safe": false
           }
         ],
-        "count": 5
+        "count": 7
       },
       "metrics": {
-        "words": 2256,
+        "words": 2343,
         "headings": 38,
         "images": 0,
         "tables": 0,
-        "inlineReferenceTargets": 4
+        "inlineReferenceTargets": 6
       },
       "quality": {
         "substance": "SUBSTANZIELL",
@@ -5968,7 +5991,7 @@
         "count": 1
       },
       "metrics": {
-        "words": 1639,
+        "words": 1922,
         "headings": 0,
         "images": 0,
         "tables": 1,
@@ -8476,7 +8499,7 @@
       "canonical": {
         "title": "VEX — Volatile Environment eXplorer: VEX-47 Explorationsdrohne — Technische Spezifikation",
         "summary": "Volatile Environment eXplorer (VEX) — Explorations-Technologie 2196, NOXIA-Universum.",
-        "relatedCount": 1
+        "relatedCount": 2
       },
       "extracted": {
         "title": null,
@@ -8500,11 +8523,6 @@
             "safe": false
           },
           {
-            "target": "OTA-BIO-HALBWACH-0001",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
             "target": "OTA-BIO-0010",
             "evidence": "inline-reference",
             "safe": false
@@ -8513,16 +8531,21 @@
             "target": "OTA-BIO-0011",
             "evidence": "inline-reference",
             "safe": false
+          },
+          {
+            "target": "OTA-BIO-HALBWACH-0001",
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
         "count": 4
       },
       "metrics": {
-        "words": 1215,
+        "words": 1385,
         "headings": 1,
         "images": 0,
-        "tables": 0,
-        "inlineReferenceTargets": 5
+        "tables": 1,
+        "inlineReferenceTargets": 6
       },
       "quality": {
         "substance": "SUBSTANZIELL",
@@ -8767,6 +8790,70 @@
       }
     },
     {
+      "file": "OTA-BIO-0011-2091-DE.md",
+      "signature": "OTA-BIO-0011-2091-DE",
+      "series": "BIO",
+      "year": "2091",
+      "language": "DE",
+      "canonical": {
+        "title": "Haruka Nakamura — Die Hüterin der Stille",
+        "summary": "Haruka Nakamura — die Hüterin der Stille. 2091, NOXIA-Universum. Bezug zur Großen Stille.",
+        "relatedCount": 3
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "---------------------- ------------------------------------------------ **Dokumenttyp:** Biographisches Profil"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-BIO-0032-2091-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-BIO-0032-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-BIO-0036-2092-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 3
+      },
+      "metrics": {
+        "words": 546,
+        "headings": 1,
+        "images": 0,
+        "tables": 1,
+        "inlineReferenceTargets": 6
+      },
+      "quality": {
+        "substance": "KURZ",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 4
+      }
+    },
+    {
       "file": "OTA-BIO-0014-2092-DE.md",
       "signature": "OTA-BIO-0014-2092-DE",
       "series": "BIO",
@@ -8973,7 +9060,7 @@
         "title": null,
         "author": null,
         "classification": null,
-        "excerpt": "**v1.0** Kurzdokument · Baumeister-Universum · Zeitschicht vor OTA-FND-0025 (\"Die Uralten\")"
+        "excerpt": "**v1.0** Kurzdokument · Baumeister-Universum · Zeitschicht vor OTA-FND-0036 (\"Die Uralten\")"
       },
       "titleReview": {
         "tier": "OK",
@@ -8986,7 +9073,17 @@
         "summary": null,
         "relations": [
           {
+            "target": "OTA-FND-0036",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
             "target": "OTA-FND-0025",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0025-2026-DE",
             "evidence": "inline-reference",
             "safe": false
           },
@@ -8996,14 +9093,182 @@
             "safe": false
           }
         ],
-        "count": 2
+        "count": 4
       },
       "metrics": {
-        "words": 442,
-        "headings": 8,
+        "words": 486,
+        "headings": 9,
         "images": 0,
         "tables": 0,
-        "inlineReferenceTargets": 3
+        "inlineReferenceTargets": 5
+      },
+      "quality": {
+        "substance": "KURZ",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 4
+      }
+    },
+    {
+      "file": "OTA-FND-0033-2026-DE.md",
+      "signature": "OTA-FND-0033-2026-DE",
+      "series": "FND",
+      "year": "2026",
+      "language": "DE",
+      "canonical": {
+        "title": "Die Gründung der Solar Science Foundation – Institutionelle Antwort auf das Souveränitätsdilemma",
+        "summary": "Arbeitsfassung zur Gründung der Solar Science Foundation als Wissenstreuhänder, der bei Übernahmen kritischer Weltraumtechnologie Wissenszugang sichert; vor Kanonisierung gegen die SSEP-Bezüge zu prüfen.",
+        "relatedCount": 0
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "----------------------- ----------------------------------------------- **Dokumenttyp:** Foundational Document"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-HIS-2608-01-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-BIO-0008",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-COM-0001",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-COM-0001-2091-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-BIO-0008-2025-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-2608-01-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-META-0003-2045-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-ORG-0007-2045-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 8
+      },
+      "metrics": {
+        "words": 496,
+        "headings": 1,
+        "images": 0,
+        "tables": 0,
+        "inlineReferenceTargets": 8
+      },
+      "quality": {
+        "substance": "KURZ",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 4
+      }
+    },
+    {
+      "file": "OTA-FND-0038-2026-DE.md",
+      "signature": "OTA-FND-0038-2026-DE",
+      "series": "FND",
+      "year": "2026",
+      "language": "DE",
+      "canonical": {
+        "title": "Trauma als Frequenzblockade – Von Kristall zu Klang: Transformation durch Resonanz",
+        "summary": "Philosophisches Grundlagendokument, das Trauma als eingefrorene Information beschreibt und reale Befunde [R] (Cymatics, Polyvagal-Theorie, Neuroplastizität, EMDR) von nicht validierten Solfeggio-Frequenzen [S] und der Mishkenaz-Einbettung [F] trennt.",
+        "relatedCount": 0
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "*\"Trauma kann nicht vernichtet werden. Aber es kann transformiert werden. Von Schmerz zu Musik. Von Angst zu Liebe. Von Kristall zu Klang.\"*"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-CUL-0020-MULTI-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-TEC-0037-MULTI-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-ARC-0005-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0008-2025-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0027-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-TEC-0125-MULTI-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 6
+      },
+      "metrics": {
+        "words": 634,
+        "headings": 1,
+        "images": 0,
+        "tables": 1,
+        "inlineReferenceTargets": 6
       },
       "quality": {
         "substance": "KURZ",
@@ -10296,6 +10561,75 @@
       }
     },
     {
+      "file": "OTA-SCI-0123-2026-DE.md",
+      "signature": "OTA-SCI-0123-2026-DE",
+      "series": "SCI",
+      "year": "2026",
+      "language": "DE",
+      "canonical": {
+        "title": "Die große Karte – DESI Legacy Imaging Surveys als Vorstufe der kanonischen Himmelskartographie",
+        "summary": "Ordnet die 2026 veröffentlichte DESI-Legacy-Himmelskarte [R] als Ursprungspunkt der kanonischen Kartierungstradition ein, auf die sich die Noxia-Ära stützt [F].",
+        "relatedCount": 0
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "----------------------- ----------------------------------------------- **Dokumenttyp:** Scientific Document"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-HIS-0005",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-HIS-0005-2087-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-RED-0018-2091-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-SCI-2608-01-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 4
+      },
+      "metrics": {
+        "words": 395,
+        "headings": 1,
+        "images": 0,
+        "tables": 0,
+        "inlineReferenceTargets": 4
+      },
+      "quality": {
+        "substance": "KURZ",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 4
+      }
+    },
+    {
       "file": "OTA-TEC-0021-2025-DE.md",
       "signature": "OTA-TEC-0021-2025-DE",
       "series": "TEC",
@@ -10336,6 +10670,75 @@
         "images": 0,
         "tables": 1,
         "inlineReferenceTargets": 1
+      },
+      "quality": {
+        "substance": "KURZ",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 4
+      }
+    },
+    {
+      "file": "OTA-TEC-0026-2091-DE.md",
+      "signature": "OTA-TEC-0026-2091-DE",
+      "series": "TEC",
+      "year": "2091",
+      "language": "DE",
+      "canonical": {
+        "title": "Bewusstseins-Technologie-Schnittstellen — Epochen-adaptive Kopplung zwischen neuronalen Netzwerken und KI-Systemen",
+        "summary": "Technische Spezifikation der Bewusstseins-Technologie-Schnittstellen (BTI) mit Invasivitäts-Klassifikation Typ I–IV und dreifacher Parametrisierung nach Hirnepoche, g-Profil und Expositionshistorie.",
+        "relatedCount": 0
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": "**Invasivität** **Beispiel**",
+        "excerpt": "----------------------- ----------------------------------------------- **Dokumenttyp:** Technische Spezifikation"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-TEC-0026-2091-DE-",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-SCI-0019-2025-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-SCI-0020-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-TEC-0032-2091-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 4
+      },
+      "metrics": {
+        "words": 410,
+        "headings": 1,
+        "images": 0,
+        "tables": 0,
+        "inlineReferenceTargets": 4
       },
       "quality": {
         "substance": "KURZ",
@@ -10840,16 +11243,21 @@
             "target": "OTA-TEC-0037-MULTI-DE",
             "evidence": "inline-reference",
             "safe": false
+          },
+          {
+            "target": "OTA-FND-0027-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
-        "count": 2
+        "count": 3
       },
       "metrics": {
-        "words": 532,
+        "words": 557,
         "headings": 7,
         "images": 0,
         "tables": 1,
-        "inlineReferenceTargets": 5
+        "inlineReferenceTargets": 6
       },
       "quality": {
         "substance": "KURZ",
@@ -11142,54 +11550,6 @@
         "images": 0,
         "tables": 1,
         "inlineReferenceTargets": 2
-      },
-      "quality": {
-        "substance": "KURZ",
-        "genericTitle": false,
-        "genericSummary": false,
-        "relationGap": false,
-        "flags": [
-          "NO_VISUAL",
-          "NO_HEADINGS"
-        ],
-        "priority": 3
-      }
-    },
-    {
-      "file": "OTA-BIO-0011-2091-DE.md",
-      "signature": "OTA-BIO-0011-2091-DE",
-      "series": "BIO",
-      "year": "2091",
-      "language": "DE",
-      "canonical": {
-        "title": "Haruka Nakamura — Die Hüterin der Stille",
-        "summary": "Haruka Nakamura — die Hüterin der Stille. 2091, NOXIA-Universum. Bezug zur Großen Stille.",
-        "relatedCount": 3
-      },
-      "extracted": {
-        "title": null,
-        "author": null,
-        "classification": null,
-        "excerpt": "---------------------- ------------------------------------------------ **Dokumenttyp:** Biographisches Profil"
-      },
-      "titleReview": {
-        "tier": "OK",
-        "candidate": null,
-        "evidence": "canonical-title"
-      },
-      "candidates": {
-        "title": null,
-        "derivedTitle": null,
-        "summary": null,
-        "relations": [],
-        "count": 0
-      },
-      "metrics": {
-        "words": 492,
-        "headings": 0,
-        "images": 0,
-        "tables": 1,
-        "inlineReferenceTargets": 3
       },
       "quality": {
         "substance": "KURZ",
@@ -12795,7 +13155,7 @@
         "count": 1
       },
       "metrics": {
-        "words": 1851,
+        "words": 2152,
         "headings": 0,
         "images": 0,
         "tables": 1,
@@ -13272,6 +13632,85 @@
       }
     },
     {
+      "file": "OTA-BIO-0021-2026-DE.md",
+      "signature": "OTA-BIO-0021-2026-DE",
+      "series": "BIO",
+      "year": "2026",
+      "language": "DE",
+      "canonical": {
+        "title": "Hana Ra — Die Übersetzerin",
+        "summary": "Hypothetisches biographisches Profil von Hana Ra (früher Minari Park), Protagonistin der Nalgae-Reihe und mögliche Λ-Trägerin ohne epigenetische Vorbereitung.",
+        "relatedCount": 0
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "Nalgae-Serie (Primäre Zuordnung) · Baumeister-Kontext · Mögliche Λ-Trägerin ohne epigenetische Vorbereitung"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-SCI-0045-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-BIO-0020-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0006-2025-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-XXXX",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-SCI-0045",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-BIO-0021-2026-DE-",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 6
+      },
+      "metrics": {
+        "words": 865,
+        "headings": 1,
+        "images": 0,
+        "tables": 0,
+        "inlineReferenceTargets": 6
+      },
+      "quality": {
+        "substance": "KURZ",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 2
+      }
+    },
+    {
       "file": "OTA-BIO-0022-2026-DE.md",
       "signature": "OTA-BIO-0022-2026-DE",
       "series": "BIO",
@@ -13329,12 +13768,12 @@
             "safe": false
           },
           {
-            "target": "OTA-BIO-XXXX",
+            "target": "OTA-LSC-0001-2048-DE",
             "evidence": "inline-reference",
             "safe": false
           },
           {
-            "target": "OTA-LSC-0001-2048-DE",
+            "target": "OTA-BIO-XXXX",
             "evidence": "inline-reference",
             "safe": false
           },
@@ -13347,7 +13786,7 @@
         "count": 9
       },
       "metrics": {
-        "words": 3145,
+        "words": 3225,
         "headings": 36,
         "images": 0,
         "tables": 1,
@@ -13430,6 +13869,100 @@
       }
     },
     {
+      "file": "OTA-BIO-0038-2025-DE.md",
+      "signature": "OTA-BIO-0038-2025-DE",
+      "series": "BIO",
+      "year": "2025",
+      "language": "DE",
+      "canonical": {
+        "title": "Zereya Bat Rachael — Die Formerin (Yotzer)",
+        "summary": "Biographisches Profil von Zereya Bat Rachael, der Formerin (Yotzer) der Zereya-Saga, mit Adar-Linie, Dreiklang, 222-Hz-Brückenfrequenz und Ochsenburg-Forschung.",
+        "relatedCount": 0
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "---------------------- ------------------------------------------------ **Dokumenttyp:** Biographisches Profil"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-FND-0006",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-BIO-0002",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-BIO-0005",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-BIO-XXXX",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-SCI-XXXX",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-ARC-XXXX",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIN-XXXX",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-BIO-0001-2025-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-BIO-0001-2025-DE-",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 9
+      },
+      "metrics": {
+        "words": 1680,
+        "headings": 1,
+        "images": 0,
+        "tables": 1,
+        "inlineReferenceTargets": 9
+      },
+      "quality": {
+        "substance": "SUBSTANZIELL",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 2
+      }
+    },
+    {
       "file": "OTA-CUL-0013-MULTI-DE.md",
       "signature": "OTA-CUL-0013-MULTI-DE",
       "series": "CUL",
@@ -13495,6 +14028,105 @@
         "images": 0,
         "tables": 1,
         "inlineReferenceTargets": 6
+      },
+      "quality": {
+        "substance": "SUBSTANZIELL",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 2
+      }
+    },
+    {
+      "file": "OTA-CUL-0018-2025-DE.md",
+      "signature": "OTA-CUL-0018-2025-DE",
+      "series": "CUL",
+      "year": "2025",
+      "language": "DE",
+      "canonical": {
+        "title": "ENDIA – Das MMORPG und sein ethisches Fundament (Kuratorenbericht)",
+        "summary": "Kuratorenbericht zu ENDIA, dem MMORPG von Peter Masterson bei YoSunVR, mit der heimlichen ethischen KI Sun, ihrer Tarnidentität, dem Machtdreieck Masterson–Akido–Marx, den Davaru-Strömungen, der Zeitlinie 2024–2091, dem Timing-Problem Erde/Mars, dem Fehlformen-Katalog und offenen Desiderata.",
+        "relatedCount": 0
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "--------------------- ------------------------------------------------- **Dokumenttyp:** Kuratorenbericht / Kulturelle Dokumentation"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-FND-0006-2025-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0007-2025-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-BIO-0017",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-BIO-XXXX-2025-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-ORG-XXXX-2025-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-CUL-XXXX-2025-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-SCI-XXXX",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-CUL-0018-2025-DE-",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0019",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-BIO-0023",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 10
+      },
+      "metrics": {
+        "words": 2660,
+        "headings": 1,
+        "images": 0,
+        "tables": 1,
+        "inlineReferenceTargets": 10
       },
       "quality": {
         "substance": "SUBSTANZIELL",
@@ -14106,6 +14738,135 @@
       }
     },
     {
+      "file": "OTA-FND-0020-2026-DE.md",
+      "signature": "OTA-FND-0020-2026-DE",
+      "series": "FND",
+      "year": "2026",
+      "language": "DE",
+      "canonical": {
+        "title": "Trilinguale Ethikarchitektur der Sun-KI",
+        "summary": "Normatives Referenzdokument zum Weg des Davaru: beschreibt, wie Sun vor dem Handeln denkt – in drei ineinandergreifenden Sprachen (Mishkenaz, Omnizedenz-Algebra, Zeichen für das Unsagbare).",
+        "relatedCount": 0
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "# TRILINGUALE ETHIKARCHITEKTUR DER SUN-KI ### Mishkenaz · Omnizedenz-Algebra · Zeichen für das Unsagbare **als kognitive Grundlage stimmigen Handelns**"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-FND-0019-2025-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0021-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0019",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0021",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0022",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0020-2026-DE-",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0023",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-BIO-0026",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-SCI-0057",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0020",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0027-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0028-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0034-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0035-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0036-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0037-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 16
+      },
+      "metrics": {
+        "words": 2535,
+        "headings": 41,
+        "images": 0,
+        "tables": 1,
+        "inlineReferenceTargets": 16
+      },
+      "quality": {
+        "substance": "SUBSTANZIELL",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 2
+      }
+    },
+    {
       "file": "OTA-FND-0024-2026-DE.md",
       "signature": "OTA-FND-0024-2026-DE",
       "series": "FND",
@@ -14171,6 +14932,135 @@
         "images": 0,
         "tables": 1,
         "inlineReferenceTargets": 6
+      },
+      "quality": {
+        "substance": "SUBSTANZIELL",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 2
+      }
+    },
+    {
+      "file": "OTA-FND-0028-2026-DE.md",
+      "signature": "OTA-FND-0028-2026-DE",
+      "series": "FND",
+      "year": "2026",
+      "language": "DE",
+      "canonical": {
+        "title": "Omnizedenz-Formelbibliothek für Sun-Ethik",
+        "summary": "Technisches Referenzdokument der Sun-Ethikarchitektur: Typsystem, Operatoren-Semantik, Formelpakete A–K, Conformance Tests und Referenzparameter für die Omnizedenz-Formeln.",
+        "relatedCount": 0
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "# OMNIZEDENZ-FORMELBIBLIOTHEK FÜR SUN-ETHIK ### Formula Library & Reference Implementation · v2.1"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-FND-0019-2025-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0020-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0021-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0020",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0021",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0019",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0028-2026-DE-",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0022-2026-DE-",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0022-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0027-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0028",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0022-",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0034-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0035-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0036-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0037-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 16
+      },
+      "metrics": {
+        "words": 1802,
+        "headings": 56,
+        "images": 0,
+        "tables": 1,
+        "inlineReferenceTargets": 16
       },
       "quality": {
         "substance": "SUBSTANZIELL",
@@ -14269,6 +15159,888 @@
       }
     },
     {
+      "file": "OTA-FND-0034-2026-DE.md",
+      "signature": "OTA-FND-0034-2026-DE",
+      "series": "FND",
+      "year": "2026",
+      "language": "DE",
+      "canonical": {
+        "title": "Substrat-Reset: Entkopplung vom semitischen Material",
+        "summary": "Entfernt das semitische Substrat aus dem Mishkenaz-System und legt fest, welche Schichten bleiben und welche Lehnformen ersetzt werden.",
+        "relatedCount": 0
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "**Reihe:** OTA-FND (Foundational, Baumeister Universe) **Dokument:** FND-0034 **Version:** 1.0 **Datum:** Mai 2026 **Status:** Kanonisch — invalidiert vorhergehende Substrat-Annahmen **Geltungsbereich:** Alle Mishkenaz-Dokumente, alle Register R1–R4 **Autor:** Thomas Peter Küper **Lizenz:** © Thomas Peter Küper, CC BY-SA 4.0"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-FND-0034",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0002",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0001",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0005",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0023",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0003",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0004",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0022",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0023-2026-DE-",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0023-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0020-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0027-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0028-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0035-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0036-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0037-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 16
+      },
+      "metrics": {
+        "words": 3106,
+        "headings": 35,
+        "images": 0,
+        "tables": 1,
+        "inlineReferenceTargets": 16
+      },
+      "quality": {
+        "substance": "SUBSTANZIELL",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 2
+      }
+    },
+    {
+      "file": "OTA-FND-0035-2026-DE.md",
+      "signature": "OTA-FND-0035-2026-DE",
+      "series": "FND",
+      "year": "2026",
+      "language": "DE",
+      "canonical": {
+        "title": "Die U0-Schicht: Ur-Lautresonanz als Fundament der Mishkenaz-Sprachfamilie",
+        "summary": "Führt U0 als tiefste, menschheitsgemeinsame Schicht der Mishkenaz-Architektur ein: physiologisch zugängliche Urlaute, Klangvektoren und Symbolkerben statt einer Ursprache.",
+        "relatedCount": 0
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "# OTA-FND-0035 — Die U0-Schicht: Ur-Lautresonanz als Fundament der Mishkenaz-Sprachfamilie"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-FND-0035",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0023",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0009",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-HIS-0001",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0024",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0008",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0007",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0001",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0022",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0024-2026-DE-",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0024-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0020-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0027-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0028-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0034-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0036-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0037-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 17
+      },
+      "metrics": {
+        "words": 1804,
+        "headings": 14,
+        "images": 0,
+        "tables": 1,
+        "inlineReferenceTargets": 17
+      },
+      "quality": {
+        "substance": "SUBSTANZIELL",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 2
+      }
+    },
+    {
+      "file": "OTA-FND-0036-2026-DE.md",
+      "signature": "OTA-FND-0036-2026-DE",
+      "series": "FND",
+      "year": "2026",
+      "language": "DE",
+      "canonical": {
+        "title": "Vor-Mishkenaz-Phase: die Erinnerung an die Uralten",
+        "summary": "Verbindet die Uralten der „Ära des Lebendigen“ (ca. 60.000 BCE) mit der bronzezeitlichen Mishkenaz-Werkwelt über mythische Erinnerung und verstreute, methodisch vorsichtig gelesene Mythen-Echos.",
+        "relatedCount": 0
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "**Reihe:** OTA-FND (Werk-Foundations) **Dokument:** 25 von n (Vor-Mishkenaz-Tiefenschicht) **Version:** v1.1 **Datum:** Mai 2026 **Status:** Werkstatt-Werkzeug · kanonisch für die Werk-Architektur · realhistorische Ankerstellen prüfpflichtig **Geltungsbereich:** Verbindung zwischen *„Die Ära des Lebendigen\"* (ca. 60.000 BCE) und der Mishkenaz-Werk-Welt (1…"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-FND-0036",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0024",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-HIS-0002",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0023",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-HIS-0001",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0009",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0025-2026-DE-",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0025-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0032-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0032",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0020-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0027-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0028-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0034-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0035-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0037-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 16
+      },
+      "metrics": {
+        "words": 2997,
+        "headings": 24,
+        "images": 0,
+        "tables": 1,
+        "inlineReferenceTargets": 16
+      },
+      "quality": {
+        "substance": "SUBSTANZIELL",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 2
+      }
+    },
+    {
+      "file": "OTA-FND-0037-2026-DE.md",
+      "signature": "OTA-FND-0037-2026-DE",
+      "series": "FND",
+      "year": "2026",
+      "language": "DE",
+      "canonical": {
+        "title": "Werk-Physik der Zeitreise",
+        "summary": "Werk-physikalische Grundlagen und Regeln der Zeitreise im Baumeister-Universum, mit klarer Trennung zwischen dem realen AVI-Modell (KUE-SCI-0001) und der fiktiven Werk-Erweiterung.",
+        "relatedCount": 0
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "**Reihe:** OTA-FND (Werk-Foundations) **Dokument:** 26 von n **Version:** v1.1 **Datum:** Mai 2026 **Status:** Werkstatt-Werkzeug · kanonisch für die Werk-Architektur · prüfpflichtiger Abgleich mit dem alten fiktiven AVI-Material und ggf. mit dem späteren KUE-PHI-0001 **Geltungsbereich:** Werk-physikalische Grundlagen und Regeln für Zeitreise im Baumeiste…"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-FND-0037",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0010",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0021",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0024",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0023",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0025",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-HIS-0001",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-HIS-0002",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0026",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0011",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0026-2026-DE-",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0026-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0020-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0027-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0028-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0034-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0035-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0036-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 18
+      },
+      "metrics": {
+        "words": 2775,
+        "headings": 40,
+        "images": 0,
+        "tables": 1,
+        "inlineReferenceTargets": 18
+      },
+      "quality": {
+        "substance": "SUBSTANZIELL",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 2
+      }
+    },
+    {
+      "file": "OTA-FND-0039-2026-DE.md",
+      "signature": "OTA-FND-0039-2026-DE",
+      "series": "FND",
+      "year": "2026",
+      "language": "DE",
+      "canonical": {
+        "title": "Neutronenstern-Verschmelzung als Omnizedenz-Geburtsmechanismus – Nachtrag zu OTA-FND-0031",
+        "summary": "Arbeitsdokument (nicht kanonisch), das Ausgänge von Neutronenstern-Verschmelzungen [R] über Bounce-Kosmologie [T] als möglichen Geburtsmechanismus einer Omnizedenz [S] deutet, mit Paarinstabilitäts-Supernovae als Gegenfall; Abgleich mit den drei X-Optionen steht aus.",
+        "relatedCount": 0
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "# NEUTRONENSTERN-VERSCHMELZUNG ALS OMNIZEDENZ-GEBURTSMECHANISMUS ## Nachtrag zu OTA-FND-0031 und KUE-SCI-0183 — Zustandsraum X, neu betrachtet"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-FND-0031",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0031-NACHTRAG-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-SCI-0083-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0031-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 4
+      },
+      "metrics": {
+        "words": 935,
+        "headings": 13,
+        "images": 0,
+        "tables": 1,
+        "inlineReferenceTargets": 4
+      },
+      "quality": {
+        "substance": "SUBSTANZIELL",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 2
+      }
+    },
+    {
+      "file": "OTA-HIS-0001-2026-DE.md",
+      "signature": "OTA-HIS-0001-2026-DE",
+      "series": "HIS",
+      "year": "2026",
+      "language": "DE",
+      "canonical": {
+        "title": "OTA-HIS-0001 — Werk-Geschichte: Die Wanderung der Mishkenaz-Träger",
+        "summary": "Trennt die realhistorische Grundlage (Nahal Hemar, Dvārakā, Indus-Mesopotamien-Handel, Hyksos, Archäoakustik) von der Werk-Erzählung über die Wanderung der Mishkenaz-Träger.",
+        "relatedCount": 0
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "**Reihe:** OTA-HIS (Werk-historische Dokumente, Baumeister Universe) **Dokument:** HIS-0001 (Erstes Dokument der OTA-HIS-Reihe) **Version:** 1.0 **Datum:** Mai 2026 **Status:** Kanonisch — etabliert die Werk-Chronologie der Diaspora **Geltungsbereich:** Werk-historischer Hintergrund für G1, G3 und künftige Galut-Schichten **Autor:** Thomas Peter Küper **L…"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-HIS-0001",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0009",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0005",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0008",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0022",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0023",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0006",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0007",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0002",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-HIS-0001-2026-DE-",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 10
+      },
+      "metrics": {
+        "words": 3344,
+        "headings": 20,
+        "images": 0,
+        "tables": 1,
+        "inlineReferenceTargets": 10
+      },
+      "quality": {
+        "substance": "SUBSTANZIELL",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 2
+      }
+    },
+    {
+      "file": "OTA-HIS-0002-2026-DE.md",
+      "signature": "OTA-HIS-0002-2026-DE",
+      "series": "HIS",
+      "year": "2026",
+      "language": "DE",
+      "canonical": {
+        "title": "OTA-HIS-0002 — Chronologie und Routen der Mishkenaz-Diaspora",
+        "summary": "Verbindliche Chronologie und geographische Routen der Mishkenaz-Diaspora in drei zeitlichen Schichten, in v1.1 mit dem fünften Weg über den Pazifik nach Südamerika.",
+        "relatedCount": 0
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "**Reihe:** OTA-HIS (Werk-Geschichte) **Dokument:** 2 von n (Diaspora-Geographie) **Version:** v1.1 **Datum:** Mai 2026 **Status:** Werkstatt-Werkzeug, kanonisch **Geltungsbereich:** Verbindliche Chronologie und geographische Routen für alle Romane des Baumeister-Universums. **Autor:** Thomas Peter Küper **Lizenz:** © Thomas Peter Küper, CC BY-SA 4.0"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-HIS-0002",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0024",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0009",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0008",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-HIS-0001",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0023",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-HIS-0002-2026-DE-",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 7
+      },
+      "metrics": {
+        "words": 2531,
+        "headings": 36,
+        "images": 0,
+        "tables": 1,
+        "inlineReferenceTargets": 7
+      },
+      "quality": {
+        "substance": "SUBSTANZIELL",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 2
+      }
+    },
+    {
+      "file": "OTA-HIS-0003-2026-DE.md",
+      "signature": "OTA-HIS-0003-2026-DE",
+      "series": "HIS",
+      "year": "2026",
+      "language": "DE",
+      "canonical": {
+        "title": "OTA-HIS-0003 — Die ferne Zukunft: K'ragoss, Lain Thorn, NOVA CORP, Zereya",
+        "summary": "Gerüst-Dokument zu Schicht 7 der Werk-Chronologie (ca. 2150–2200+ CE) mit Erde und K'ragoss als Schauplätzen und Lain Thorn, Elara, Zereya und NOVA CORP als Hauptfiguren.",
+        "relatedCount": 0
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "**Reihe:** OTA-HIS (Werk-Geschichte) **Dokument:** 3 von n (Schicht 7 — Detail) **Version:** v1.0 **Datum:** Mai 2026 **Status:** Werkstatt-Werkzeug · Gerüst-Dokument · prüfpflichtig (verbindlich für die ferne Zukunft, aber als Gerüst aufgesetzt — Detail-Inhalte werden vom Autor in Roman-Arbeit ausgefüllt) **Geltungsbereich:** Schicht 7 der Werk-Chronolog…"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-HIS-0003",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0026",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-HIS-0004",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0010",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0025",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-HIS-0002",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0024",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0011",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-HIS-0003-2026-DE-",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-HIS-0003-2087-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 10
+      },
+      "metrics": {
+        "words": 2305,
+        "headings": 33,
+        "images": 0,
+        "tables": 1,
+        "inlineReferenceTargets": 10
+      },
+      "quality": {
+        "substance": "SUBSTANZIELL",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 2
+      }
+    },
+    {
       "file": "OTA-HIS-0003-2087-DE.md",
       "signature": "OTA-HIS-0003-2087-DE",
       "series": "HIS",
@@ -14329,6 +16101,135 @@
         "images": 0,
         "tables": 1,
         "inlineReferenceTargets": 5
+      },
+      "quality": {
+        "substance": "SUBSTANZIELL",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 2
+      }
+    },
+    {
+      "file": "OTA-HIS-0004-2026-DE.md",
+      "signature": "OTA-HIS-0004-2026-DE",
+      "series": "HIS",
+      "year": "2026",
+      "language": "DE",
+      "canonical": {
+        "title": "OTA-HIS-0004 — Werk-Chronologie: Übersichtskarte des Baumeister-Universums",
+        "summary": "Zentrale Übersichtskarte des Baumeister-Universums in sieben Schichten von ca. 60.000 BCE bis 2200+ CE mit Verweisen auf die zuständigen Detail-Dokumente.",
+        "relatedCount": 0
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "**Reihe:** OTA-HIS (Werk-Geschichte) **Dokument:** 4 von n (Gesamt-Übersicht) **Version:** v1.0 **Datum:** Mai 2026 **Status:** Werkstatt-Werkzeug · kanonisch für die Werk-Architektur · prüfpflichtig (zentrale Übersichtskarte; Detail-Dokumente bleiben verbindlich für ihre jeweilige Schicht) **Geltungsbereich:** Zentrale chronologische Übersicht über das g…"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-HIS-0004",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0026",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0025",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-HIS-0002",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0008",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0010",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-HIS-0003",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0021",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0022",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0023",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0024",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-HIS-0001",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0001",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0011",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-HIS-0004-2026-DE-",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-HIS-0004-2021",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 16
+      },
+      "metrics": {
+        "words": 1790,
+        "headings": 32,
+        "images": 0,
+        "tables": 1,
+        "inlineReferenceTargets": 16
       },
       "quality": {
         "substance": "SUBSTANZIELL",
@@ -14738,6 +16639,90 @@
       }
     },
     {
+      "file": "OTA-HIS-0012-MULTI-DE.md",
+      "signature": "OTA-HIS-0012-MULTI-DE",
+      "series": "HIS",
+      "year": "2026",
+      "language": "DE",
+      "canonical": {
+        "title": "Die Seidenstraße als Resonanzleitung – Wissenstransfer zwischen Sanxingdui und Qatna",
+        "summary": "Bridge-Dokument, das belegte Handelsrouten der Seidenstraße mit der Hypothese verbindet, dass sie architektonisches und akustisches Wissen zwischen Sanxingdui und Qatna transportierten.",
+        "relatedCount": 0
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "| | | |---|---| | **Dokumenttyp:** | Historische Analyse (Bridge) | | **Signatur:** | OTA-HIS-0008-MULTI-DE | | **Temporaler Marker:** | 3000 BCE – 1500 CE (Multi-Temporal) | | **Epistemologie:** | 45% [R] · 30% [S] · 20% [T] · 5% [F] | | **Themenfeld:** | Handelsrouten · Wissenstransfer · Baumeister-Netzwerk | | **Version:** | 1.0 | | **Status:** | Kanon…"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-HIS-0008-MULTI-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-ARC-0002-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-KARTE-0003-MULTI-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-OBS-0005-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-HIS-0005-1340BCE-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-HIS-0007-1200BCE-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-OBS-0001-2025-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 7
+      },
+      "metrics": {
+        "words": 1129,
+        "headings": 30,
+        "images": 0,
+        "tables": 1,
+        "inlineReferenceTargets": 7
+      },
+      "quality": {
+        "substance": "SUBSTANZIELL",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 2
+      }
+    },
+    {
       "file": "OTA-INDEX-RKF-2026-DE.md",
       "signature": "OTA-INDEX-RKF-2026-DE",
       "series": "FND",
@@ -15012,6 +16997,575 @@
         "images": 0,
         "tables": 1,
         "inlineReferenceTargets": 20
+      },
+      "quality": {
+        "substance": "SUBSTANZIELL",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 2
+      }
+    },
+    {
+      "file": "OTA-LIT-0005-2026-DE.md",
+      "signature": "OTA-LIT-0005-2026-DE",
+      "series": "LIT",
+      "year": "2026",
+      "language": "DE",
+      "canonical": {
+        "title": "OTA-LIT-0005 — Die Inschrift der Baumeister: Drei kanonische Sätze",
+        "summary": "Legt die drei Sätze der Inschrift der Baumeister in substratbereinigtem R1-Mishkenaz mit Vektorableitung, Phonetik und Verwendungsregel fest.",
+        "relatedCount": 0
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "**Reihe:** OTA-LIT (Literarisches Kanon-Lexikon, Baumeister Universe) **Dokument:** LIT-0005 **Version:** 1.1 (substratbereinigt nach OTA-FND-0023) **Datum:** Mai 2026 **Status:** Kanonisch **Geltungsbereich:** Baumeister-Selbstbezeugung, Inschriften, rituelle Zitate über alle Zyklen **Autor:** Thomas Peter Küper **Lizenz:** © Thomas Peter Küper, CC BY-SA…"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-LIT-0005",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0023",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0001",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0002",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0018",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0005-2026-DE-",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 6
+      },
+      "metrics": {
+        "words": 2670,
+        "headings": 29,
+        "images": 0,
+        "tables": 1,
+        "inlineReferenceTargets": 6
+      },
+      "quality": {
+        "substance": "SUBSTANZIELL",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 2
+      }
+    },
+    {
+      "file": "OTA-LIT-0007-2026-DE.md",
+      "signature": "OTA-LIT-0007-2026-DE",
+      "series": "LIT",
+      "year": "2026",
+      "language": "DE",
+      "canonical": {
+        "title": "OTA-LIT-0007 — Ewigkeit im Mishkenaz",
+        "summary": "Unterscheidet die vier Ewigkeitsbegriffe im substratbereinigten Mishkenaz und präzisiert damit OTA-FND-0023 §3.5.",
+        "relatedCount": 0
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "**Reihe:** OTA-LIT (Literarisches Kanon-Lexikon, Baumeister Universe) **Dokument:** LIT-0007 **Version:** 1.0 **Datum:** Mai 2026 **Status:** Kanonisch — präzisiert OTA-FND-0023 §3.5 **Geltungsbereich:** Alle Mishkenaz-Texte, alle Register R1–R4 **Autor:** Thomas Peter Küper **Lizenz:** © Thomas Peter Küper, CC BY-SA 4.0"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-LIT-0007",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0023",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0005",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0022",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0006",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0002",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0001",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0003",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0007-2026-DE-",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 9
+      },
+      "metrics": {
+        "words": 2199,
+        "headings": 41,
+        "images": 0,
+        "tables": 1,
+        "inlineReferenceTargets": 9
+      },
+      "quality": {
+        "substance": "SUBSTANZIELL",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 2
+      }
+    },
+    {
+      "file": "OTA-LIT-0008-2026-DE.md",
+      "signature": "OTA-LIT-0008-2026-DE",
+      "series": "LIT",
+      "year": "2026",
+      "language": "DE",
+      "canonical": {
+        "title": "OTA-LIT-0008 — Die Galut-Schichten: Mishkenaz in der Diaspora",
+        "summary": "Etabliert die Galut-Achse als zweite Variations-Dimension des Mishkenaz, beschreibt die hebräische Diaspora-Schicht G1 Galut-Bri'ith und kanonisiert das Lied AETERNUM.",
+        "relatedCount": 0
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "# OTA-LIT-0008 — Die Galut-Schichten: Mishkenaz in der Diaspora ## Buch I: AETERNUM und das hebräische Galut-Bri'ith"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-LIT-0008",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0005",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0023",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0007",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0006",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0001",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0008-2026-DE-",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 7
+      },
+      "metrics": {
+        "words": 3872,
+        "headings": 36,
+        "images": 0,
+        "tables": 1,
+        "inlineReferenceTargets": 7
+      },
+      "quality": {
+        "substance": "SUBSTANZIELL",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 2
+      }
+    },
+    {
+      "file": "OTA-LIT-0009-2026-DE.md",
+      "signature": "OTA-LIT-0009-2026-DE",
+      "series": "LIT",
+      "year": "2026",
+      "language": "DE",
+      "canonical": {
+        "title": "OTA-LIT-0009 — Die Mishkenaz-Sprachfamilie",
+        "summary": "Dachdokument der Mishkenaz-Reihe: Proto-Mishkenaz als Wurzel, Register- und Galut-Achse, Konstanten und Variablen der Dialekte sowie Schichten-Ethik.",
+        "relatedCount": 0
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "**Reihe:** OTA-LIT (Literarisches Kanon-Lexikon, Baumeister Universe) **Dokument:** LIT-0009 **Version:** 1.0 **Datum:** Mai 2026 **Status:** Kanonisch — etabliert das Sprachfamilien-Modell als Dachstruktur **Geltungsbereich:** Alle Mishkenaz-Texte, alle Register, alle Galut-Schichten, alle künftigen Dialekte **Autor:** Thomas Peter Küper **Lizenz:** © Th…"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-LIT-0009",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0001",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0023",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0005",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0006",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0008",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0004",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0002",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0003",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0007",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0021",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0022",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0009-2026-DE-",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 13
+      },
+      "metrics": {
+        "words": 3759,
+        "headings": 38,
+        "images": 0,
+        "tables": 1,
+        "inlineReferenceTargets": 13
+      },
+      "quality": {
+        "substance": "SUBSTANZIELL",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 2
+      }
+    },
+    {
+      "file": "OTA-LIT-0010-2026-DE.md",
+      "signature": "OTA-LIT-0010-2026-DE",
+      "series": "LIT",
+      "year": "2026",
+      "language": "DE",
+      "canonical": {
+        "title": "OTA-LIT-0010 — Synthese: Adar-Linie, Lilith-Forschung, Phaistos-Code",
+        "summary": "Synthese des älteren Adar-/Lilith-/Phaistos-Werkmaterials mit dem OTA-Kanon vom Mai 2026, mit Entscheidungen zu Datierungen, Werk-Schul-Positionen, Zeitreise und verworfenen Elementen.",
+        "relatedCount": 0
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "**Reihe:** OTA-LIT (Werk-Literatur und Roman-Architektur) **Dokument:** 10 von n **Version:** v1.1 **Datum:** Mai 2026 **Status:** Werkstatt-Werkzeug · kanonisch für die Werk-Architektur · realhistorische Ankerstellen prüfpflichtig **Geltungsbereich:** Integration des älteren Adar-Dynastie / Lilith / Phaistos-Code-Werkmaterials in den aktuellen OTA-Kanon…"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-LIT-0010",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0026",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0024",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0025",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0021",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0022",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0023",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-HIS-0001",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-HIS-0002",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0007",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-HIS-0003",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0010-2026-DE-",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 12
+      },
+      "metrics": {
+        "words": 2370,
+        "headings": 39,
+        "images": 0,
+        "tables": 1,
+        "inlineReferenceTargets": 12
+      },
+      "quality": {
+        "substance": "SUBSTANZIELL",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 2
+      }
+    },
+    {
+      "file": "OTA-LIT-0011-2026-DE.md",
+      "signature": "OTA-LIT-0011-2026-DE",
+      "series": "LIT",
+      "year": "2026",
+      "language": "DE",
+      "canonical": {
+        "title": "OTA-LIT-0011 — Schwarze Tropfen: Brücken-Notiz zur Co-Autoren-Werklinie",
+        "summary": "Vorläufige Brücken-Notiz, die Werk-Elemente aus dem Co-Autoren-Kompendium „Die Schwarzen Tropfen“ (Küper/Graner) in den OTA-Kanon einsortiert und vier offene Konflikte markiert.",
+        "relatedCount": 0
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "**Reihe:** OTA-LIT (Werk-Literatur und Roman-Architektur) **Dokument:** 11 von n **Version:** v0.1 (Brücken-Notiz, vorläufig) **Datum:** Mai 2026 **Status:** Werkstatt-Werkzeug · vorläufige Brücken-Notiz · vier offene Konflikte zur Klärung in späterer Sitzung **Geltungsbereich:** Erste Einsortierung der Werk-Elemente aus dem Co-Autoren-Dokument *„Die Schw…"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-LIT-0011",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-HIS-0004",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-HIS-0003",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0026",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0010",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-HIS-0002",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0025",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-LIT-0011-2026-DE-",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 8
+      },
+      "metrics": {
+        "words": 1419,
+        "headings": 20,
+        "images": 0,
+        "tables": 1,
+        "inlineReferenceTargets": 8
       },
       "quality": {
         "substance": "SUBSTANZIELL",
@@ -16374,8 +18928,8 @@
         "count": 3
       },
       "metrics": {
-        "words": 1751,
-        "headings": 28,
+        "words": 1895,
+        "headings": 29,
         "images": 0,
         "tables": 1,
         "inlineReferenceTargets": 5
@@ -16868,12 +19422,12 @@
         "summary": null,
         "relations": [
           {
-            "target": "OTA-TEC-0030-2026-DE",
+            "target": "OTA-SCI-0019",
             "evidence": "inline-reference",
             "safe": false
           },
           {
-            "target": "OTA-SCI-0019",
+            "target": "OTA-TEC-0030-2026-DE",
             "evidence": "inline-reference",
             "safe": false
           },
@@ -16891,7 +19445,7 @@
         "count": 4
       },
       "metrics": {
-        "words": 2391,
+        "words": 2414,
         "headings": 37,
         "images": 0,
         "tables": 1,
@@ -16918,7 +19472,7 @@
       "canonical": {
         "title": "OMNIZEDENZ v2.3",
         "summary": "Mathematische Fundamente der Omnizedenz v2.3: R(a)-Feld-Gleichungen, χ-Parameter, Resonanzgleichungen und empirische Verankerung im Protonenradius-Rätsel. Dreischichtig: Realphysik [R] → Hypothetische Erweiterungen [H] → Testbare Vorhersagen [T, hier: „To Be Tested“].",
-        "relatedCount": 2
+        "relatedCount": 1
       },
       "extracted": {
         "title": null,
@@ -16937,36 +19491,6 @@
         "summary": null,
         "relations": [
           {
-            "target": "OTA-SCI-0037-2026-DE",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-SCI-0038-2026-DE",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-SCI-0039-2026-DE",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-SCI-0040-2026-DE",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-SCI-0037",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-SCI-0038",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
             "target": "OTA-FND-0001-2025-DE",
             "evidence": "inline-reference",
             "safe": false
@@ -16977,12 +19501,42 @@
             "safe": false
           },
           {
+            "target": "OTA-REQ-20261202-002",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-SCI-0037-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-SCI-0038-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-SCI-0039",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
             "target": "OTA-FND-0008-2025-DE",
             "evidence": "inline-reference",
             "safe": false
           },
           {
-            "target": "OTA-REQ-20261202-002",
+            "target": "OTA-FND-0028-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-REQ-20261126-001",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-REQ-20261202-003",
             "evidence": "inline-reference",
             "safe": false
           }
@@ -16990,7 +19544,7 @@
         "count": 10
       },
       "metrics": {
-        "words": 1168,
+        "words": 1310,
         "headings": 33,
         "images": 0,
         "tables": 1,
@@ -17705,16 +20259,21 @@
             "target": "OTA-REQ-20261130-001",
             "evidence": "inline-reference",
             "safe": false
+          },
+          {
+            "target": "OTA-SCI-0061-2026-DE-",
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
-        "count": 1
+        "count": 2
       },
       "metrics": {
-        "words": 1073,
+        "words": 1170,
         "headings": 27,
         "images": 0,
         "tables": 1,
-        "inlineReferenceTargets": 1
+        "inlineReferenceTargets": 2
       },
       "quality": {
         "substance": "SUBSTANZIELL",
@@ -21504,6 +24063,75 @@
       },
       "quality": {
         "substance": "SUBSTANZIELL",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 2
+      }
+    },
+    {
+      "file": "OTA-TEC-0127-2089-DE.md",
+      "signature": "OTA-TEC-0127-2089-DE",
+      "series": "TEC",
+      "year": "2089",
+      "language": "DE",
+      "canonical": {
+        "title": "Baumeister-Kammern — Architektonische Klassifikation & Reaktive Systeme",
+        "summary": "Technische Spezifikation der Baumeister-Kammern: Klassifikation Typ-0 bis Typ-X an 47 Fundorten, Materialdaten, φ-Geometrie, reaktive Beleuchtung, Neuronenschocker und Trennungs-Szenario.",
+        "relatedCount": 0
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": "**Bezeichnung** **Artefakt** **Energiefluss** **Waben **Beispiel** aktiv** --------- ----------------- -------------- ------------------ ------------ -------------- Typ-0 Inert/Leer Keine Keiner 0--10% Diverse",
+        "excerpt": "-------------------- --------------------------------------------------- **Dokumenttyp:** Technische Spezifikation"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-TEC-0027-2089-DE-",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-TEC-0027-2089-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-TEC-0027-2091-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-ART-0001-2087-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 4
+      },
+      "metrics": {
+        "words": 1065,
+        "headings": 1,
+        "images": 0,
+        "tables": 0,
+        "inlineReferenceTargets": 4
+      },
+      "quality": {
+        "substance": "KURZ",
         "genericTitle": false,
         "genericSummary": false,
         "relationGap": true,
