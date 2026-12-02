@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T23:48:06.395Z",
+  "generatedAt": "2026-12-02T23:52:02.038Z",
   "summary": {
     "documents": 367,
     "substantial": 217,
@@ -19745,7 +19745,7 @@
         "title": null,
         "author": null,
         "classification": null,
-        "excerpt": "**Dokumenttyp:** Wissenschaftliche Analyse mit getrennten Evidenzschichten **Version:** 1.2 · Quellenaudit 2026-09-19, Ergänzung 2026-12-02 **Ursprungsfassung:** 2026-02-09 **Kurator:** T. P. Küper **Klassifikation:** [R] Befund · [H] Hypothese/Modell · [S] werkinterne Spekulation · [OFFEN] nicht geschlossen"
+        "excerpt": "**Dokumenttyp:** Wissenschaftliche Analyse mit getrennten Evidenzschichten **Version:** 1.3 · Quellenaudit 2026-09-19, Ergänzung 2026-12-03 **Ursprungsfassung:** 2026-02-09 **Kurator:** T. P. Küper **Klassifikation:** [R] Befund · [H] Hypothese/Modell · [S] werkinterne Spekulation · [OFFEN] nicht geschlossen"
       },
       "titleReview": {
         "tier": "OK",
@@ -19791,7 +19791,7 @@
         "count": 6
       },
       "metrics": {
-        "words": 2889,
+        "words": 3221,
         "headings": 39,
         "images": 0,
         "tables": 1,

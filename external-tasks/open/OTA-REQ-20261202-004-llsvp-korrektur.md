@@ -6,7 +6,7 @@ Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-02-OTA-SCI-0043-2026-DE.md`
 Zuordnung: Teile nach KUE – werkneutraler Realteil sind I, II, III, IV, VI.1, VIII (ohne Seismizitätsbezug), IX Fragen 1–4 und 6. Werkbezug bleibt vollständig: 0, V, VI.2, VII (AVI/Omnizedenz [S]), IX Frage 5, X, XIII. Neues KUE-Dokument per `kueper.com/external-tasks/open/EXT-OTA-KUE-20261202-004.md`; kein KUE-Gegenstück (KUE-SCI-0235 gehört zu OTA-SCI-0041).
 Voraussetzung: Punkt A sofort umsetzbar. Punkt B erst, wenn das KUE-Dokument aus EXT-OTA-KUE-20261202-004 in `kueper.com/main` gemergt ist (Signatur dort vergeben, im Folgenden `KUE-SCI-NNNN`). Punkt C am 02.12.2026 entschieden und umgesetzt.
-Claude-Status: entschieden – Thomas-Entscheidung 02.12.2026 (OTA-Grundsatzregeln); Punkt C in v1.2 umgesetzt, offen sind nur A und B (kein Thomas-Punkt)
+Claude-Status: Punkte A und C umgesetzt (OTA-SCI-0043 v1.3 bzw. v1.2); offen ist nur B (kein Thomas-Punkt, erst nach Merge von EXT-OTA-KUE-20261202-004 in kueper.com)
 Erfasst die beiden Einträge zu OTA-SCI-0043-2026 aus `OTA-REQ-20261106-quellenpruefung.md` / `status/quellenpruefung-2026-11.md` (Dannberg/Cottaar 2021 „zu ungenau“; Wang & Klemperer 2026 „browser_pruefen“ – Angabe bestätigt).
 
 ## Anlass
@@ -66,3 +66,5 @@ C. **Claude-Status: entschieden (Thomas, 02.12.2026), umgesetzt in v1.2:**
 - Andere Repositories: keine direkte Wirkung erkannt.
 
 Teilweise erledigt: 2026-12-02 (Claude, mit Thomas) – Punkt C in OTA-SCI-0043-2026-DE v1.2 umgesetzt: Wang & Klemperer in 5.3 nur als Methodenbeispiel für Katalogarbeit (oberster Mantel, nicht CMB), Literatur-Eintrag bleibt (C.1); Recherchestand 5.3 auf 2026-12-02 (C.2); X.1 „OTA-SCI-0026-2048-DE“ (C.3); OTA-SCI-0082-2026-DE aus `relatedDocuments` entfernt, kein Bezug im Text (C.4). Offen: Punkte A (Literatur und Realteil; dann v1.3) und B (KUE-Auslagerung nach Merge von EXT-OTA-KUE-20261202-004) – kein Thomas-Punkt, normale Bearbeitung.
+
+Teilweise erledigt: 2026-12-03 (Claude, Ökosystem-Kreislauf) – Punkt A in OTA-SCI-0043-2026-DE v1.3 umgesetzt (A.1–A.9: Dichte-Zeile mit Richards 2023, Volumen/Masse, Dannberg-Wert, Rogers-Absatz in 1.3, Ursprungsalternativen in 2.3, Wang & Klemperer in 5.3 mit dem Wortlaut aus C zusammengeführt, IX Frage 4, LITERATUR 8/10/11/12 und neu 14–16, Kopf und Revisionsverlauf). Offen: Punkt B (dann v1.4).
