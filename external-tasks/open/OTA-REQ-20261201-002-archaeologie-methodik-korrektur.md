@@ -5,8 +5,8 @@ Datum: 2026-12-01
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-01-OTA-SCI-0010-2025-DE.md`
 Zuordnung: Teile nach KUE – werkneutraler Realteil sind I (Stratigraphie, Typologie, Seriation), II (C-14, Kalibrierung, weitere radiometrische Methoden), III.1–III.3 (Prospektion, LiDAR) und der Faktenteil von III.4, außerdem IV.1–IV.2 (Archäoakustik) und IV.4 „Entdeckung/Fakten“ (Konkan-Petroglyphen). Für die Schumann-Grundwerte in IV.3 gibt es KUE-Gegenstücke (`KUE-SCI-0012-2026-DE`, `KUE-SCI-0223-2026-DE`). Setzung/Spekulation bleiben vollständig: IV.3 Kontroverse, IV.4 Frequenz-Hypothese, IV.5, V–VII, Anhänge A/B (Entropie-Index, AVI-/χ-Bezüge, NOXIA), KN, Epilog. Neue KUE-Dokumente per `kueper.com/external-tasks/open/EXT-OTA-KUE-20261201-002.md`.
-Voraussetzung: Punkt A sofort umsetzbar. Punkt B erst, wenn die KUE-Dokumente aus EXT-OTA-KUE-20261201-002 in `kueper.com/main` gemergt sind (Signaturen dort vergeben, im Folgenden `KUE-SCI-MMMM` für die Methodengeschichte und `KUE-SCI-NNNN` für Archäoakustik/Konkan). Punkt C wartet auf Thomas.
-Claude-Status: wartet auf Thomas (nur Punkt C – als `[R]` geführte Setzungen in Motto, III.4 und Anhang B)
+Voraussetzung: Punkt A sofort umsetzbar. Punkt B erst, wenn die KUE-Dokumente aus EXT-OTA-KUE-20261201-002 in `kueper.com/main` gemergt sind (Signaturen dort vergeben, im Folgenden `KUE-SCI-MMMM` für die Methodengeschichte und `KUE-SCI-NNNN` für Archäoakustik/Konkan). Punkt C von Thomas am 02.12.2026 entschieden (umgesetzt).
+Claude-Status: Punkt C entschieden und umgesetzt (Thomas-Entscheidung 02.12.2026, OTA-SCI-0010 v1.2); offen sind nur A und B (kein Thomas-Punkt; A sofort umsetzbar, B nach KUE-Merge)
 Erfasst die beiden Einträge zu OTA-SCI-0010 aus `OTA-REQ-20261106-quellenpruefung.md` / `status/quellenpruefung-2026-11.md` (zu ungenau).
 
 ## Anlass
@@ -48,7 +48,7 @@ B. **Mit KUE-Dokumenten (ECO-ARC-0038 §3a):** Abschnittsüberschriften bleiben 
    - Quellen der ausgelagerten Teile auf „Realgrundlage: `DOC:KUE:KUE-SCI-MMMM`, `DOC:KUE:KUE-SCI-NNNN`“ kürzen; Loeb 2021 und Bergner & Seligman 2023 bleiben (Anhang B).
    - Versionssprung v1.3, Revisionsvermerk „<Datum> | Version 1.3: Realteile nach DOC:KUE:KUE-SCI-MMMM und DOC:KUE:KUE-SCI-NNNN ausgelagert (OTA-REQ-20261201-002 B).“ Nicht stärker kennzeichnen als KUE.
 
-C. **Claude-Status: wartet auf Thomas** – als `[R]` geführte Setzungen bzw. unbelegte Angaben:
+C. **Claude-Status: entschieden (Thomas, 02.12.2026), umgesetzt in v1.2** – als `[R]` geführte Setzungen bzw. unbelegte Angaben:
    1. Motto „— Anonym, archäoakustisches Symposium, 2019 [R]“: nicht belegbar; Vorschlag `[F]` oder Marker streichen.
    2. III.4 „Weekend Surveyors“ (crowdfinanzierte GPR-Kartierung römischer Villen) und die Peru/Bolivien-Angaben zu drohnengestützter Raubgrabung: nicht belegt; Vorschlag `[F]` bzw. `[S]`.
    3. Anhang B, Zeilen mit `[R]`: Gizeh „120 Hz“ (keine begutachtete Messung), Mars „InSight-Daten, 8–14 Hz“ (InSight hatte kein Instrument für Schumann-Resonanzen; nach `KUE-SCI-0223-2026-DE` nur modelliert), Mond „Eigenmoden 0,5–2 Hz“ und Enceladus „Resonanzen in unterirdischem Ozean (Cassini)“ (nicht als Befund belegt). Vorschlag: `[T]` bzw. `[S]`. Die Entropiewerte sind Setzung und bleiben.
@@ -61,3 +61,5 @@ C. **Claude-Status: wartet auf Thomas** – als `[R]` geführte Setzungen bzw. u
 - `OTA-OBS-0001-2025-DE` (Maya Danava, Konkan) nutzt die Konkan-Fakten; bei dessen Begutachtung die Datierung `[H]` mitprüfen.
 - `OTA-SCI-0009-2025-DE` (Mars-Schumann): bereits nach `KUE-SCI-0223` korrigiert (OTA-REQ-20261118-001); Anhang B hier widerspricht dem noch (C.3).
 - `status/ota-kue-zuordnung.md` (kueper-ecosystem): Zeile OTA-SCI-0010 ergänzt.
+
+Teilweise erledigt: 2026-12-02 (Claude, mit Thomas) – Punkt C in OTA-SCI-0010-2025-DE v1.2 umgesetzt: Motto [F]; III.4 „Weekend Surveyors“ [F], Peru/Bolivien [S] mit Kuratornote; Anhang B Gizeh/Enceladus [S], Mond/Mars [T] (Mars ohne „InSight-Daten“, Verweis KUE-SCI-0223) mit Kuratornote; 8.2 Sagan-Urheberschaft gestrichen; Dank als [F] gekennzeichnet. Offen: Punkte A (Realteil-Korrekturen, Quellen; dann Version 1.3) und B (KUE-Auslagerung nach Merge von EXT-OTA-KUE-20261201-002) – kein Thomas-Punkt, normale Bearbeitung.

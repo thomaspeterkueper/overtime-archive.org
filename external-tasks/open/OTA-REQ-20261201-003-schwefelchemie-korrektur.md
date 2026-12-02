@@ -5,8 +5,8 @@ Datum: 2026-12-01
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-01-OTA-SCI-0026-2026-DE.md`
 Zuordnung: Teile nach KUE – werkneutraler Realteil sind 1.1, 1.2, 2.1, 2.2, der erste Satz von 2.3 und III. Werkbezug bleibt vollständig: KN-IV.1 (Zereya-Timeline, GENERATION MARS, AVI-Frequenzphysik, GANDHAKA) und der Resonator-Gedanke in 2.3. Neues KUE-Dokument per `kueper.com/external-tasks/open/EXT-OTA-KUE-20261201-003.md`.
-Voraussetzung: Punkt A sofort umsetzbar. Punkt B erst, wenn das KUE-Dokument aus EXT-OTA-KUE-20261201-003 in `kueper.com/main` gemergt ist (Signatur dort vergeben, im Folgenden `KUE-SCI-NNNN`). Punkt C wartet auf Thomas.
-Claude-Status: wartet auf Thomas (nur Punkt C – 2.3 „Ringmoleküle und Resonanzen“, Brücke zu KN-IV.1/AVI)
+Voraussetzung: Punkt A sofort umsetzbar. Punkt B erst, wenn das KUE-Dokument aus EXT-OTA-KUE-20261201-003 in `kueper.com/main` gemergt ist (Signatur dort vergeben, im Folgenden `KUE-SCI-NNNN`). Punkt C von Thomas am 02.12.2026 entschieden (umgesetzt).
+Claude-Status: Punkt C entschieden und umgesetzt (Thomas-Entscheidung 02.12.2026, OTA-SCI-0026 v1.1); offen sind nur A und B (kein Thomas-Punkt; A sofort umsetzbar, B nach KUE-Merge)
 Erfasst die beiden Einträge zu OTA-SCI-0026-2026 aus `OTA-REQ-20261106-quellenpruefung.md` / `status/quellenpruefung-2026-11.md` (zu ungenau).
 
 ## Anlass
@@ -41,7 +41,7 @@ B. **Mit KUE-Dokument (ECO-ARC-0038 §3a):**
    - LITERATUR auf „Realgrundlage: `DOC:KUE:KUE-SCI-NNNN`“ plus Araki et al. 2026 kürzen. KN-IV.1 und 2.3 bleiben wörtlich.
    - Versionssprung v1.2, Revisionsvermerk „<Datum> | v1.2: Realteil nach DOC:KUE:KUE-SCI-NNNN ausgelagert (OTA-REQ-20261201-003 B).“ Nicht stärker kennzeichnen als KUE.
 
-C. **Claude-Status: wartet auf Thomas** – 2.3 „Ringförmige Moleküle und Resonanzen“ ist die Brücke zu KN-IV.1 Nr. 3 (AVI):
+C. **Claude-Status: entschieden (Thomas, 02.12.2026), umgesetzt in v1.1** – 2.3 „Ringförmige Moleküle und Resonanzen“ ist die Brücke zu KN-IV.1 Nr. 3 (AVI):
    1. „Die 92 Spektrallinien repräsentieren verschiedene Schwingungsmoden -- jede Linie eine spezifische Frequenz.“ ist sachlich falsch: Es sind Rotationsübergänge, keine Schwingungsmoden. Vorschlag: „Die Spektrallinien sind Rotationsübergänge -- jede Linie eine spezifische Frequenz.“
    2. „Ringmoleküle können als molekulare Resonatoren fungieren.“ steht unmarkiert im Realteil; Vorschlag: Marker `[S]` ergänzen.
    3. KN-IV.1 Nr. 3 spricht ebenfalls von „92 Spektrallinien“ als Resonanzfrequenzen – Setzung, bleibt; Thomas entscheidet, ob dort „Rotationslinien“ stehen soll.
@@ -52,3 +52,5 @@ C. **Claude-Status: wartet auf Thomas** – 2.3 „Ringförmige Moleküle und Re
 - `OTA-SCI-0023-2025-DE` / `KUE-SCI-0231-2026-DE` (irdische Schwefelgase): kein Überlapp, nur Querverweis möglich.
 - Andere Repositories: keine direkte Wirkung erkannt.
 - `status/ota-kue-zuordnung.md` (kueper-ecosystem): Zeile OTA-SCI-0026-2026 aktualisiert.
+
+Teilweise erledigt: 2026-12-02 (Claude, mit Thomas) – Punkt C in OTA-SCI-0026-2026-DE v1.1 umgesetzt: 2.3 „Schwingungsmoden“ → Rotationsübergänge, Resonator-Satz als [S]; KN-IV.1 Nr. 3 „92 Spektrallinien“ → „92 Rotationslinien“ (Messprinzip, Regel 1), AVI-Brücke als Setzung unverändert. Kopf-„Status: Kanonisch“ vs. Frontmatter AKTIV: Frontmatter gilt (Regel 2). Offen: Punkte A (Realteil, Literatur, Metadaten; dann v1.2) und B (KUE-Auslagerung nach Merge von EXT-OTA-KUE-20261201-003) – kein Thomas-Punkt, normale Bearbeitung.

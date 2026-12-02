@@ -5,8 +5,8 @@ Datum: 2026-12-02
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-02-OTA-SCI-0043-2026-DE.md`
 Zuordnung: Teile nach KUE – werkneutraler Realteil sind I, II, III, IV, VI.1, VIII (ohne Seismizitätsbezug), IX Fragen 1–4 und 6. Werkbezug bleibt vollständig: 0, V, VI.2, VII (AVI/Omnizedenz [S]), IX Frage 5, X, XIII. Neues KUE-Dokument per `kueper.com/external-tasks/open/EXT-OTA-KUE-20261202-004.md`; kein KUE-Gegenstück (KUE-SCI-0235 gehört zu OTA-SCI-0041).
-Voraussetzung: Punkt A sofort umsetzbar. Punkt B erst, wenn das KUE-Dokument aus EXT-OTA-KUE-20261202-004 in `kueper.com/main` gemergt ist (Signatur dort vergeben, im Folgenden `KUE-SCI-NNNN`). Punkt C wartet auf Thomas.
-Claude-Status: wartet auf Thomas (nur Punkt C)
+Voraussetzung: Punkt A sofort umsetzbar. Punkt B erst, wenn das KUE-Dokument aus EXT-OTA-KUE-20261202-004 in `kueper.com/main` gemergt ist (Signatur dort vergeben, im Folgenden `KUE-SCI-NNNN`). Punkt C am 02.12.2026 entschieden und umgesetzt.
+Claude-Status: entschieden – Thomas-Entscheidung 02.12.2026 (OTA-Grundsatzregeln); Punkt C in v1.2 umgesetzt, offen sind nur A und B (kein Thomas-Punkt)
 Erfasst die beiden Einträge zu OTA-SCI-0043-2026 aus `OTA-REQ-20261106-quellenpruefung.md` / `status/quellenpruefung-2026-11.md` (Dannberg/Cottaar 2021 „zu ungenau“; Wang & Klemperer 2026 „browser_pruefen“ – Angabe bestätigt).
 
 ## Anlass
@@ -52,7 +52,7 @@ B. **Mit KUE-Dokument (ECO-ARC-0038 §3a):**
    - `epistemicStatus` bleibt R, H, S, OFFEN.
    - Versionssprung v1.3, Revisionsvermerk „| v1.3 | <Datum> | Realteil nach DOC:KUE:KUE-SCI-NNNN ausgelagert (OTA-REQ-20261202-004 B). |“. Nicht stärker kennzeichnen als KUE.
 
-C. **Claude-Status: wartet auf Thomas:**
+C. **Claude-Status: entschieden (Thomas, 02.12.2026), umgesetzt in v1.2:**
    1. Wang & Klemperer (2026) betrifft Beben im obersten kontinentalen Mantel und trägt eine offene Expression of Concern. Soll die Arbeit in 5.3 und in der Literatur überhaupt bleiben (Vorschlag: streichen oder nur als Methodenbeispiel für Katalogarbeit behalten)?
    2. 5.3 „Stand **2026-08-30** …“: Recherchestand auf das Datum einer neuen Suche setzen? Am 2026-12-02 wurde bei begrenzter Suche weiterhin kein globaler Test gefunden.
    3. X.1 Zeile 3 „**OTA-SCI-0026**“ eindeutig machen: „**OTA-SCI-0026-2048-DE**“ (Kuratorregister).
@@ -64,3 +64,5 @@ C. **Claude-Status: wartet auf Thomas:**
 - `kueper-ecosystem`: `status/quellenpruefung-2026-11-offen.json` – Punkt Wang & Klemperer (browser_pruefen) erledigt; Angabe korrekt, Fundstelle der EoC ergänzt. `status/ota-kue-zuordnung.md`: Zeile OTA-SCI-0043-2026 aktualisiert.
 - `OTA-SCI-0041-2026-DE` / `KUE-SCI-0235-2026-DE` und `KUE-SCI-0200-2026-DE`: nur Querverweis, kein Überlapp.
 - Andere Repositories: keine direkte Wirkung erkannt.
+
+Teilweise erledigt: 2026-12-02 (Claude, mit Thomas) – Punkt C in OTA-SCI-0043-2026-DE v1.2 umgesetzt: Wang & Klemperer in 5.3 nur als Methodenbeispiel für Katalogarbeit (oberster Mantel, nicht CMB), Literatur-Eintrag bleibt (C.1); Recherchestand 5.3 auf 2026-12-02 (C.2); X.1 „OTA-SCI-0026-2048-DE“ (C.3); OTA-SCI-0082-2026-DE aus `relatedDocuments` entfernt, kein Bezug im Text (C.4). Offen: Punkte A (Literatur und Realteil; dann v1.3) und B (KUE-Auslagerung nach Merge von EXT-OTA-KUE-20261202-004) – kein Thomas-Punkt, normale Bearbeitung.
