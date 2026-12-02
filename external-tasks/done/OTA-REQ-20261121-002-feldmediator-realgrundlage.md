@@ -1,13 +1,13 @@
 # OTA-REQ-20261121-002 – OTA-SCI-0024-2026-DE und -EN (Skalares Feldmediator-Modell): Zitate korrigieren, Realgrundlage aktualisieren
 
-Status: open
+Status: done
 Datum: 2026-11-21
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfberichte: `kueper-ecosystem/reviews/2026-11-21-OTA-SCI-0024-2026-DE.md`, `kueper-ecosystem/reviews/2026-11-21-OTA-SCI-0024-2026-EN.md`
 Zuordnung: Entscheidung Thomas – das Dokument ist Thomas' eigener Modellvorschlag (χ-Feld); es wandert nicht nach KUE. Der werkneutrale Forschungsstand zur S₈-Spannung soll per `kueper.com/external-tasks/open/EXT-OTA-KUE-20261121-002.md` in KUE dokumentiert werden.
 Voraussetzung: Punkt A sofort umsetzbar (in DE und EN gleich). Punkt C erst, wenn das KUE-Dokument aus EXT-OTA-KUE-20261121-002 in `kueper.com/main` gemergt ist.
 KUE-Dokument: `KUE-SCI-0219-2026-DE` (Die S₈-Spannung, `kueper.com/src/content/kue/sci/kue-sci-0219-2026-de.md`, in `main` seit 2026-11-24) – Voraussetzung für Punkt C erfüllt, Signatur eingetragen am 2026-11-26 (EXT-KUE-OTA-20261125-002). Punkt C wartet weiter auf Thomas.
-Claude-Status: wartet auf Thomas (nur noch Punkte B3 und B4 – Größenordnung und Einheiten des Wirkungsquerschnitts in II.B sowie die Zahlenwerte der R(a)-Rechnung in III.A; beides sind Aussagen des χ-Feld-Modells selbst. B1, B2, B5 und C sind am 2026-12-02 umgesetzt.)
+Claude-Status: entschieden – Thomas-Entscheidung 02.12.2026 (OTA-Grundsatzregeln, claude-laeufe.md 2.5.0)
 Teilweise erledigt: 2026-11-23 – Punkt A umgesetzt in OTA-SCI-0024 DE v1.1 und EN v2.1 durch die Begutachtung (ECO-ARC-0038 §3b). Offen: B und C (warten auf Thomas bzw. auf das KUE-Dokument aus EXT-OTA-KUE-20261121-002).
 Erfasst die Punkte zu OTA-SCI-0024 DE/EN aus `OTA-REQ-20261106-quellenpruefung.md`.
 
@@ -48,3 +48,16 @@ C. **Mit KUE-Dokument (umgesetzt 2026-12-02):** Unter I.A einen Satz „Forschun
 - `status/ota-kue-zuordnung.md` (kueper-ecosystem): Zeilen OTA-SCI-0024 DE/EN ergänzt.
 
 Teilweise erledigt: 2026-12-02 (Claude, mit Thomas) – B1 (Signifikanzangabe zu Zu et al. und Marker I.B [ETABLIERT] → [PHÄNOMENOLOGISCH]/[PHENOMENOLOGICAL]), B2 (Stand 2026 der S₈-Spannung als Zusatzabsatz in I.A.1: KiDS-Legacy 0,73σ, DES Y6 2,0σ; die Motivationsformulierung des Modells bleibt wörtlich), B5 (Euclid: Start 1. Juli 2023, Routinebetrieb seit Februar 2024; DR1-Foundation 12.11.2026 ohne Kosmologie, vollständiges DR1 Mitte 2027) und C (Verweis `DOC:KUE:KUE-SCI-0219-2026-DE` in I.A) in OTA-SCI-0024 DE v1.2 und EN v2.2 umgesetzt; Revisionsverlauf jeweils ergänzt. Modell, Lagrangian, Vorhersagen und KN-0.1 unverändert. Offen: B3 (Größenordnung und Einheiten des Wirkungsquerschnitts in II.B) und B4 (Zahlenwerte der R(a)-Rechnung in III.A) – Aussagen des χ-Feld-Modells selbst (wartet auf Thomas).
+
+## Erledigt
+
+Status: done
+Erledigt: 2026-12-02 (Claude, mit Thomas; Thomas-Entscheidung 02.12.2026 (OTA-Grundsatzregeln, claude-laeufe.md 2.5.0))
+
+## Umgesetzt
+
+- `OTA-SCI-0024-2026-DE` v1.3 und `OTA-SCI-0024-2026-EN` v2.3 (Modellrechnung nachgerechnet mit Python):
+  - B3 (II.B): g_νχ = α_eff / (4π · M_Pl) mit α_eff ~ 10⁻⁶, M_Pl ≈ 1,22 × 10¹⁹ GeV ergibt ≈ 6,5 × 10⁻²⁷ GeV⁻¹ (statt 10⁻¹⁰); der Ausdruck für σ_νDM hat die Einheit GeV⁻⁴ (≈ 1,7 × 10⁻⁶⁸ GeV⁻⁴), keine Fläche – 10⁻⁴⁴ cm² war nicht ableitbar; Vergleichswert u ≈ 10⁻⁴ ↔ σ_νDM ≈ 7 × 10⁻²⁹ cm² bei m_DM = 100 GeV ergänzt. Schlusssatz „präzise die schwache Kopplung …“ wörtlich belassen und als [OFFEN] markiert, da die Korrektur ihn nicht mehr stützt.
+  - B4 (III.A): R(1/1100) ≈ 1,173 statt 1,136; β ist nicht festgelegt (0,940 entspräche β ≈ 0,39, mit 1,136 β ≈ 0,49) – Verhältnis 0,940 und 3,3 % Abweichung als [OFFEN] markiert.
+  - Modellidee, Annahmen und Schlussfolgerungen unverändert; Revisionsverlauf ergänzt.
+- Hinweis für Thomas (nicht Gegenstand von B3/B4, nicht geändert): Nach R(a) = 1 + ε·cos(ω·ln a + φ) mit ω = 9,06 oszilliert R zwischen z = 0 und z = 1099 rund zehnmal (z. B. R ≈ 0,85 bei z = 0,5 und z = 2, ≈ 1,0 bei z = 1); die „Schlüsselsignatur: monotoner Anstieg in S₈(z)“ folgt daraus nicht. Außerdem ist L_int = g_νχ · χ · (ν̄ γ^μ ν) nicht Lorentz-skalar (freier Index μ), und die angegebenen Dimensionen der Kopplungen passen nicht zur Massendimension 4 des Lagrangians.
