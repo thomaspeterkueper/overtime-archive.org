@@ -5,7 +5,7 @@ Datum: 2026-11-30
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-30-OTA-SCI-0061-2026-DE.md`
 Zuordnung: Teile nach KUE – der veröffentlichte Teil (I erster Absatz, II–V, 6.1 erster Absatz, 6.2) ist werkneutraler Realteil ohne KUE-Gegenstück; neu per `kueper.com/external-tasks/open/EXT-OTA-KUE-20261130-001.md`. In OTA bleiben Leitsatz `[T]`, die TGT-Kopplungsthese `[T]` (6.1), 6.3, IX (nur Brücken- und `[T]`-Zeilen), KN-1/KN-2 und die `[F]`-Abschnitte VII–VIII des Vollarchivs.
-Voraussetzung: Punkt A sofort umsetzbar (nur `[R]`-Aussagen und Literatur). Punkt B erst, wenn das KUE-Dokument aus EXT-OTA-KUE-20261130-001 in `kueper.com/main` gemergt ist (Signatur dort vergeben, im Folgenden `KUE-SCI-NNNN`). Punkt C wartet auf Thomas. Leitsatz, alle `[T]`-Aussagen, KN-1/KN-2 und die Kuratorische Notiz zu VII–VIII bleiben in A und B unverändert.
+Voraussetzung: Punkt A sofort umsetzbar (nur `[R]`-Aussagen und Literatur). Punkt B erst, wenn das KUE-Dokument aus EXT-OTA-KUE-20261130-001 in `kueper.com/main` gemergt ist (Signatur dort vergeben, im Folgenden `KUE-SCI-NNNN`). Punkt C entschieden (Thomas-Entscheidung 02.12.2026): C1/C2 umgesetzt, C3 mit B umsetzen. Leitsatz, alle `[T]`-Aussagen, KN-1/KN-2 und die Kuratorische Notiz zu VII–VIII bleiben in A und B unverändert.
 Erfasst den Eintrag zu OTA-SCI-0061-2026-DE aus `OTA-REQ-20261106-quellenpruefung.md` (1 zu ungenau, 2 im Browser zu prüfen; dazu 1 ungeprüft aus dem Folgelauf). Die Frage zur Vollfassung (v1.0/v1.1 mit VII–VIII, nur in Drive) liegt bereits in `EXT-ECO-OTA-20261107-001` und `EXT-ECO-OTA-20261108-001` und wird hier nicht gedoppelt.
 
 ## Anlass
@@ -56,7 +56,7 @@ B. **Mit KUE-Dokument (ECO-ARC-0038 §3a):**
    - Frontmatter: `relatedDocuments` um `DOC:KUE:KUE-SCI-NNNN` ergänzen, sofern das Schema KUE-Ziele zulässt (sonst nur im Text); `summary` am Ende ergänzen: „Realgrundlage in DOC:KUE:KUE-SCI-NNNN.“
    - Versionssprung v1.3-partial, Revisionsvermerk: „**v1.3-partial (<Datum>):** Realteil nach DOC:KUE:KUE-SCI-NNNN ausgelagert (OTA-REQ-20261130-001 B).“ Leitsatz, `[T]`-Aussagen, KN-1/KN-2 bleiben wörtlich. Nicht stärker kennzeichnen als KUE.
 
-C. **Claude-Status: wartet auf Thomas**
+C. **Claude-Status: entschieden (Thomas-Entscheidung 02.12.2026) – C1/C2 umgesetzt in v1.1.1-partial; C3 zusammen mit B umsetzen**
    1. **TGT-Kopplungsthese (6.1 zweiter Absatz, IX letzte Zeile, KN-2):** Für „erhöhte elektromagnetische Kopplung hochgespannter TGT-Konformere“ wurde kein Beleg gefunden. Hinweis zur Einordnung: Die gespannten, leicht spaltbaren allosterischen Disulfide sind in der Literatur vor allem −RHStaple-Konfigurationen, nicht TGT. Die These ist Brücke zur `[F]`-Antennen-Hypothese (VII). Ob sie `[T]` bleibt, auf `[S]` gesetzt oder umformuliert wird, entscheidet Thomas.
    2. **§6.3 (MoS₂/WS₂):** Übergangsmetall-Dichalkogenide enthalten keine S–S-Bindungen (Schichten S–Mo–S bzw. S–W–S). Vorschlag: zweiten Satz ersetzen durch „Sie sind keine Proteine und enthalten keine S–S-Bindungen; dass Schwefelarchitekturen informationsverarbeitende Materialeigenschaften tragen, ist hier eine Analogie. `[T]`“ und im IX die Zeile „MoS₂/WS₂ als schwefelbasierte 2D-Halbleiter `[R]`“ belassen. Der Abschnitt dient erkennbar der Brücke zum Werk – Entscheidung Thomas.
    3. **KN-1:** „Die Realwissenschaft der S-S-Bindung … ist hier vollständig dokumentiert.“ stimmt nach B nicht mehr. Vorschlag: „… ist in `DOC:KUE:KUE-SCI-NNNN` dokumentiert; dieses Dokument hält die Brücke zum OTA-Kontext.“ Kuratornotiz – nur mit Zustimmung von Thomas.
@@ -68,3 +68,5 @@ C. **Claude-Status: wartet auf Thomas**
 - KG: Frontmatter führt `KD:PHYS-THERM:N1` und `KD:PHYS-QM:N2`; fachlich näher läge eine Biochemie-Domain (im Bestand z. B. `KD:BIO-BASIC:N2`). Nur Hinweis an `kueper-knowledge-graph`, keine Änderung in diesem Request.
 - Vollfassung VII–VIII (nur Drive): offen in `EXT-ECO-OTA-20261107-001` / `EXT-ECO-OTA-20261108-001`; B und C ändern nichts an diesen Abschnitten.
 - `status/ota-kue-zuordnung.md` (kueper-ecosystem): Zeile OTA-SCI-0061 ergänzt.
+
+Teilweise erledigt: 2026-12-02 (Claude, mit Thomas) – C1 und C2 umgesetzt in OTA-SCI-0061 v1.1.1-partial: TGT-Kopplungsthese (6.1, IX) `[T]` → `[S]` mit Kuratornote (kein Beleg, allosterische Disulfide vor allem −RHStaple); 6.3 zweiter Satz als `[T]`-Analogie ohne S–S-Bindungen umformuliert; `epistemicStatus` und Kopftabelle um S ergänzt. C3 entschieden (Wortkorrektur nach Regel 1), aber erst sinnvoll nach B. Offen: A (sofort umsetzbar, nicht Gegenstand dieses Laufs), B nach Merge des KUE-Dokuments aus EXT-OTA-KUE-20261130-001 (noch offen in kueper.com) und C3 (KN-1-Wortlaut) zusammen mit B; nichts davon wartet noch auf Thomas.
