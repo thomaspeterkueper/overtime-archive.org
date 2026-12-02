@@ -4,7 +4,7 @@ Status: open
 Datum: 2026-11-01
 Quelle: Begutachtung nach ECO-ARC-0037 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-01-OTA-BIO-0022-2026-DE.md`
-Claude-Status: wartet auf Thomas (Punkte 3 und 6 – Λ-Weltlogik bzw. χ-Feld-Kanon)
+Claude-Status: wartet auf Thomas – nur noch Punkt 6: Kanon-Spannung zwischen 6.1 (χ-Feld-Hypothese als wirksame OTA-Physik) und OTA-LSC-0001-2048-DE (Forschungsprogramm 2085–2096 gescheitert/falsifiziert); gewollte Perspektivdifferenz oder Widerspruch (ggf. Eintrag im Widerspruchsregister). Punkt 3 (Marker [R/S] → [S/F]) ist am 2026-12-02 umgesetzt.
 Betrifft: [R]-Aussagen in 3.2 und 4.2, Marker in 4.2, Metadaten. Biografie, Genealogie, Miriam-Fragment und alle [F]-Setzungen bleiben unberührt.
 
 ## Befunde und Änderungsvorschlag
@@ -19,3 +19,10 @@ Betrifft: [R]-Aussagen in 3.2 und 4.2, Marker in 4.2, Metadaten. Biografie, Gene
 ## Wirkung
 
 OTA-intern: Punkt 6 betrifft OTA-SCI-0023, OTA-LSC-0001-2048-DE, OTA-LSC-0006-2026-DE. Keine Wirkung auf andere Repositories.
+
+Teilweise erledigt: 2026-12-02 (Claude, mit Thomas) – In `OTA-BIO-0022-2026-DE` v1.1:
+- Punkt 1: Wikipedia-Quelle zum 4-AcO-DiPT-Derivat durch Klein et al. (2021, ACS Pharmacol. Transl. Sci. 4(2)) ersetzt, Formulierung „vermutlich Prodrug von 4-HO-DiPT“, Herkunftsebene Forschung.
+- Punkt 2: Synästhesie-Prävalenz auf „rund 4 % über alle Formen, einzelne Formen meist unter 2 %“ mit Simner et al. 2006 und Simner & Carmichael 2015.
+- Punkt 3: Marker der Λ-Verbindung in 4.2 von [R/S] auf [S/F] gesetzt, mit Hinweis, was daran real ist.
+- Punkt 4: `knowledge.domains` von `KD:GEO-PLANET:N1` auf `KD:BIO:N1` aus dem KG-Katalog umgestellt.
+- Punkt 5: Status-Kopf auf AKTIV angeglichen (ein doppelter Kopfblock war nicht mehr vorhanden); Tippfehler „das größte Leerstelle“, „Serotoninerge“, „einer Schwangeren Λ-Trägerin“ korrigiert. Offen: Kanon-Spannung χ-Feld (6.1) gegen OTA-LSC-0001-2048-DE (wartet auf Thomas).
