@@ -1,6 +1,6 @@
 # OTA-REQ-20261125-002 – OTA-SCI-0118-2026-DE (Obsidian: Archäometrie): Quellen und Realteil korrigieren, danach Realteil auf Verweis nach KUE kürzen
 
-Status: open
+Status: done
 Datum: 2026-11-25
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-25-OTA-SCI-0118-2026-DE.md`
@@ -36,7 +36,7 @@ B. **Mit KUE-Dokument (ECO-ARC-0038 §3a):** Abschnittsüberschriften I–III bl
    - QUELLEN auf „Realgrundlage: `DOC:KUE:KUE-SCI-NNNN`“ plus Campbell et al. 2021 und Friedman & Smith 1960 kürzen. IV und V bleiben.
    - Versionssprung v1.3, Revisionsvermerk „<Datum>: Realteil nach DOC:KUE:KUE-SCI-NNNN ausgelagert (OTA-REQ-20261125-002 B).“ Nicht stärker kennzeichnen als KUE.
 
-C. **Claude-Status: wartet auf Thomas (nur noch der doppelte Absatz „Was XRF *nicht* zeigt“ in 2.4 – Werktext zur Figur Anton, keine Physik-/Setzungsfrage; die Datumsangabe in 1.4 ist am 2026-12-02 umgesetzt)** – 1.4 „Die Bilsteinhöhle-Achse [T→F]“, Zeile Karpathisch 1: „~4.000–2.000 v. Chr.“ widerspricht 3.2. Vorschlag (nur Datumsangabe, Setzung sonst unberührt): „Hauptphase etwa 5300–3500 v. Chr.“. Außerdem steht in 2.4 (`[R-Anker→F]`) der Absatz „Was XRF *nicht* zeigt“ zweimal (Lang- und Kurzfassung); Vorschlag: einen davon streichen – Werktext, daher nur nach Entscheidung.
+C. **Claude-Status: entschieden – Thomas-Entscheidung 02.12.2026 (Kurzfassung gestrichen); zuvor offen: nur noch der doppelte Absatz „Was XRF *nicht* zeigt“ in 2.4 – Werktext zur Figur Anton, keine Physik-/Setzungsfrage; die Datumsangabe in 1.4 ist am 2026-12-02 umgesetzt)** – 1.4 „Die Bilsteinhöhle-Achse [T→F]“, Zeile Karpathisch 1: „~4.000–2.000 v. Chr.“ widerspricht 3.2. Vorschlag (nur Datumsangabe, Setzung sonst unberührt): „Hauptphase etwa 5300–3500 v. Chr.“. Außerdem steht in 2.4 (`[R-Anker→F]`) der Absatz „Was XRF *nicht* zeigt“ zweimal (Lang- und Kurzfassung); Vorschlag: einen davon streichen – Werktext, daher nur nach Entscheidung.
 
 ## Wirkung
 
@@ -45,3 +45,12 @@ C. **Claude-Status: wartet auf Thomas (nur noch der doppelte Absatz „Was XRF *
 - `status/ota-kue-zuordnung.md` (kueper-ecosystem): Zeile OTA-SCI-0118 ergänzt.
 
 Teilweise erledigt: 2026-12-02 (Claude, mit Thomas) – 1.4 Zeile Karpathisch 1 auf „Hauptphase etwa 5300–3500 v. Chr.“ angeglichen (OTA-SCI-0118-2026-DE v1.4). Offen: doppelter Absatz „Was XRF *nicht* zeigt“ in 2.4, welcher gestrichen wird (wartet auf Thomas).
+
+## Erledigt
+
+Status: done
+Erledigt: 2026-12-02 (Claude, mit Thomas; Thomas-Entscheidung 02.12.2026 (OTA-Grundsatzregeln, claude-laeufe.md 2.5.0))
+
+## Umgesetzt
+
+- C: In 2.4 von `OTA-SCI-0118-2026-DE` den doppelten Absatz „Was XRF *nicht* zeigt (kurz)“ gestrichen (spätere, schwächere Kurzfassung); die Langfassung bleibt (v1.5). Die Datumsangabe in 1.4 war bereits in v1.4 angeglichen.
