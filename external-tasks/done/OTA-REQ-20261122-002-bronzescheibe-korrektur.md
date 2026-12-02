@@ -1,6 +1,6 @@
 # OTA-REQ-20261122-002 – OTA-SCI-0081-2026-DE (Bronzescheibe): Frequenzrechnung und Quellen korrigieren, Realteile nach KUE kürzen
 
-Status: open
+Status: done
 Datum: 2026-11-22
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-22-OTA-SCI-0081-2026-DE.md`
@@ -56,3 +56,16 @@ C. **Mit KUE-Dokumenten (ECO-ARC-0038 §3a):**
 - `kueper.com`: EXT-OTA-KUE-20261122-002 (zwei neue Dokumente oder ein Dokument mit zwei Teilen).
 - `OTA-TEC-0081-2026-DE` (fiktionale Anwendung der Scheibe) und `OTA-SCI-0080-2026-DE` (Schlüssel-Akustik): bei ihrer Begutachtung die korrigierten Frequenzen prüfen – Entscheidung über die Werkfolgen bei Thomas.
 - `status/ota-kue-zuordnung.md` (kueper-ecosystem): Zeile OTA-SCI-0081 aktualisiert.
+
+## Erledigt
+
+Status: done
+Erledigt: 2026-12-02 (Claude, mit Thomas; Thomas-Entscheidung 02.12.2026 (OTA-Grundsatzregeln, claude-laeufe.md 2.5.0))
+
+## Umgesetzt
+
+- B.1: §1.3 um den Satz zum Ultraschall-Modus (drei Knotenkreise um 40 kHz; hörbar eher (0,1) bei etwa 4–5 kHz) ergänzt, KN-1.3 und §VI-Zeile „Drei Knotenkreise“ entsprechend präzisiert; Hypothesen A/B unverändert.
+- B.2: §3.3 und §VI auf den tiefsten Scheibenmodus von etwa 2–3 kHz umgestellt; Überlappungsanalyse: Radialmode des Schlüssels nur am Rand, Kopplung eher über Obertöne.
+- B.3: KN-5.1-Astronomie an `DOC:KUE:KUE-SCI-0207-2026-DE` angeglichen (Thuban Polstern etwa 3940–1790 v. Chr., engste Polnähe um 2830 v. Chr., Kochab um 1100 v. Chr.; Datierungsanker als Fenster von mehreren Jahrhunderten).
+- B.4: Kopfzeile Status an Frontmatter angeglichen („Aktiv“), kueper.com-Kandidat auf I.1–I.2 und II.1–II.2 (ausgelagert nach KUE-SCI-0221/0222) präzisiert.
+- OTA-SCI-0081-2026-DE v1.5, Revisionsverlauf ergänzt.
