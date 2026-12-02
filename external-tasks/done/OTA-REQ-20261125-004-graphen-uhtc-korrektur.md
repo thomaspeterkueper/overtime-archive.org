@@ -1,6 +1,6 @@
 # OTA-REQ-20261125-004 – OTA-SCI-0027-2025-DE (Graphen-Keramik-Verbundwerkstoffe, GCV-7): Realteil bereinigen, fingierte Quelle und Fiktion-als-Befund klären
 
-Status: open
+Status: done
 Datum: 2026-11-25
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-25-OTA-SCI-0027-2025-DE.md`
@@ -43,3 +43,17 @@ B. **Claude-Status: wartet auf Thomas** – Fiktion als Befund:
 - `OTA-TEC-0027-2091-DE` (ASCE-Hitzeschild) stützt sich auf GCV-7; nach Entscheidung B bei dessen Begutachtung die Kennzeichnung mitprüfen.
 - `OTA-SCI-0026-2025-DE`, `OTA-SCI-0028-2025-DE` (gleiche Serie): bei ihrer Begutachtung auf dieselben Muster (fingierte NASA/TM-Nummern) prüfen; vgl. `OTA-REQ-20261030-sabre-realgrundlage.md`.
 - `status/ota-kue-zuordnung.md` (kueper-ecosystem): Zeile OTA-SCI-0027 aktualisiert.
+
+## Erledigt
+
+Status: done
+Erledigt: 2026-12-02 (Claude, mit Thomas; Thomas-Entscheidung 02.12.2026 (OTA-Grundsatzregeln, claude-laeufe.md 2.5.0))
+
+## Umgesetzt
+
+- B.1: 3.2 als „**[F] OTA-Setzung** – In der OTA-Welt durchgeführte FEM-Simulationen für GCV-7“ gekennzeichnet, Quellenzeile NASA/TM-2023-20230012345 gestrichen; Tabellenwerte und KN-02 unverändert.
+- B.2: Quellen 2 und 7 aus [R]/[T] herausgenommen und unter „Fingierte Angabe (OTA-Setzung, kein realer Beleg)“ als „fingiert, nicht in NASA NTRS nachweisbar“ geführt.
+- B.3: 4.1 Zeile 2025 → „2–3 | Laborproben graphenverstärkter UHTC an Hochschulen | [R] (Zhou 2020, Broniszewski 2024)“.
+- B.4: V Zeile Labor-Komposit auf Hochschul-Laborstudien umgestellt, „500 Flüge Lebensdauer“ → `[S]` „OTA-Simulation (Setzung)“. Gesamtbewertung (40/30/30) und Revisionsvermerk v1.0 (40/60) widersprechen sich nicht (30 + 30 = 60), daher unverändert.
+- B.5: 4.2 „Roll-to-Roll-CVD defektarmer Großflächen (2035)“.
+- OTA-SCI-0027-2025-DE v1.2, Revisionsverlauf ergänzt. Der KUE-Request (laut Zuordnung nach Entscheidung B) ist noch zu stellen.
