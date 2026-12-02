@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T14:13:10.570Z",
+  "generatedAt": "2026-12-02T14:30:04.262Z",
   "summary": {
     "documents": 367,
     "substantial": 217,
@@ -15,7 +15,7 @@
     "titleReviewOK": 301,
     "safeTitleCandidates": 0,
     "summaryCandidates": 19,
-    "relationCandidates": 1418,
+    "relationCandidates": 1429,
     "safeRelationCandidates": 0
   },
   "documents": [
@@ -1223,11 +1223,6 @@
             "safe": false
           },
           {
-            "target": "OTA-FND-0008-2025-DE",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
             "target": "OTA-SCI-0017-2025-DE",
             "evidence": "inline-reference",
             "safe": false
@@ -1254,6 +1249,11 @@
           },
           {
             "target": "OTA-REQ-20261202-003",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0008-2025-DE",
             "evidence": "inline-reference",
             "safe": false
           }
@@ -3995,7 +3995,7 @@
         "title": null,
         "author": null,
         "classification": null,
-        "excerpt": "Eine wissenschaftliche Referenz für Zereya-Saga · Yin Hua Saga · Miriam Chroniken · Resonanz-Saga · GANDHAKA · Mars-Linie"
+        "excerpt": "Eine wissenschaftliche Referenz für Zereya-Saga · Yin Hua Saga · Miriam Chroniken · Resonanz-Saga · GANDHAKA · Mars-Linie · NALGAE"
       },
       "titleReview": {
         "tier": "C",
@@ -4028,19 +4028,49 @@
             "safe": false
           },
           {
+            "target": "OTA-BIO-0021-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-NAR-0003-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-KOM-0001-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-NAR-0003",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-KOM-0001",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
             "target": "OTA-REQ-20261126-003",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-SCI-0045-2026-DE-",
             "evidence": "inline-reference",
             "safe": false
           }
         ],
-        "count": 5
+        "count": 11
       },
       "metrics": {
-        "words": 3879,
+        "words": 4066,
         "headings": 0,
         "images": 0,
         "tables": 0,
-        "inlineReferenceTargets": 5
+        "inlineReferenceTargets": 11
       },
       "quality": {
         "substance": "SUBSTANZIELL",
@@ -6058,19 +6088,24 @@
             "safe": false
           },
           {
+            "target": "OTA-OBS-0005-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
             "target": "OTA-REQ-20261127-001",
             "evidence": "inline-reference",
             "safe": false
           }
         ],
-        "count": 5
+        "count": 6
       },
       "metrics": {
-        "words": 1163,
+        "words": 1267,
         "headings": 30,
         "images": 0,
         "tables": 0,
-        "inlineReferenceTargets": 4
+        "inlineReferenceTargets": 5
       },
       "quality": {
         "substance": "SUBSTANZIELL",
@@ -9702,7 +9737,7 @@
       "canonical": {
         "title": "Zhurong-Entdeckung: Wasser-Fenster auf Mars verlängert bis Amazonis-Epoche (~750 Mio. Jahre)",
         "summary": "Zhurong-Befunde zu Wasser im Amazonium in Utopia Planitia (Radar 2026: geschichtete Ablagerung, etwa 750 Mio. Jahre) und ihre Nutzung für die Relikt-Fenster-Hypothese und Utopia Planitia im Werk; Realteil in KUE-SCI-0202.",
-        "relatedCount": 1
+        "relatedCount": 0
       },
       "extracted": {
         "title": null,
@@ -9724,16 +9759,26 @@
             "target": "OTA-REQ-20261112-001",
             "evidence": "inline-reference",
             "safe": false
+          },
+          {
+            "target": "OTA-SCI-0023-2025-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-REQ-20261112-",
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
-        "count": 1
+        "count": 3
       },
       "metrics": {
-        "words": 593,
+        "words": 609,
         "headings": 11,
         "images": 0,
         "tables": 0,
-        "inlineReferenceTargets": 2
+        "inlineReferenceTargets": 3
       },
       "quality": {
         "substance": "KURZ",
@@ -9798,7 +9843,7 @@
         "count": 4
       },
       "metrics": {
-        "words": 555,
+        "words": 611,
         "headings": 18,
         "images": 0,
         "tables": 1,
@@ -13353,7 +13398,7 @@
         "count": 6
       },
       "metrics": {
-        "words": 2212,
+        "words": 2269,
         "headings": 0,
         "images": 0,
         "tables": 0,
@@ -18346,6 +18391,11 @@
         "summary": null,
         "relations": [
           {
+            "target": "OTA-SCI-0026-2048-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
             "target": "OTA-OBS-0005",
             "evidence": "inline-reference",
             "safe": false
@@ -18374,16 +18424,21 @@
             "target": "OTA-OBS-0001-2025-DE",
             "evidence": "inline-reference",
             "safe": false
+          },
+          {
+            "target": "OTA-REQ-20261127-001",
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
-        "count": 6
+        "count": 8
       },
       "metrics": {
-        "words": 1984,
+        "words": 2069,
         "headings": 44,
         "images": 0,
         "tables": 1,
-        "inlineReferenceTargets": 6
+        "inlineReferenceTargets": 8
       },
       "quality": {
         "substance": "SUBSTANZIELL",
@@ -19544,8 +19599,8 @@
         "count": 10
       },
       "metrics": {
-        "words": 1310,
-        "headings": 33,
+        "words": 1465,
+        "headings": 34,
         "images": 0,
         "tables": 1,
         "inlineReferenceTargets": 11
@@ -19603,7 +19658,7 @@
         "count": 2
       },
       "metrics": {
-        "words": 5510,
+        "words": 5586,
         "headings": 54,
         "images": 0,
         "tables": 1,
@@ -21549,7 +21604,7 @@
         "count": 9
       },
       "metrics": {
-        "words": 1121,
+        "words": 1120,
         "headings": 14,
         "images": 0,
         "tables": 1,

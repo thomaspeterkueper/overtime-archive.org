@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T14:13:10.089Z",
+  "generatedAt": "2026-12-02T14:30:03.685Z",
   "documents": [
     {
       "signature": "OTA-ART-0001-2087-DE",
@@ -2205,7 +2205,7 @@
     }
   ],
   "summary": {
-    "referenceCount": 1967,
+    "referenceCount": 1974,
     "openReferenceCount": 244,
     "openTargetCount": 127,
     "classifications": {
@@ -10307,7 +10307,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-BIO-0021-2026-DE",
-      "sourceCount": 5,
+      "sourceCount": 6,
       "priority": 0,
       "title": "Hana Ra — Die Übersetzerin",
       "description": "Hypothetisches biographisches Profil von Hana Ra (früher Minari Park), Protagonistin der Nalgae-Reihe und mögliche Λ-Trägerin ohne epigenetische Vorbereitung.",
@@ -10324,7 +10324,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-BIO-0021-2026-DE",
-      "sourceCount": 5,
+      "sourceCount": 6,
       "priority": 0,
       "title": "Hana Ra — Die Übersetzerin",
       "description": "Hypothetisches biographisches Profil von Hana Ra (früher Minari Park), Protagonistin der Nalgae-Reihe und mögliche Λ-Trägerin ohne epigenetische Vorbereitung.",
@@ -10341,7 +10341,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-BIO-0021-2026-DE",
-      "sourceCount": 5,
+      "sourceCount": 6,
       "priority": 0,
       "title": "Hana Ra — Die Übersetzerin",
       "description": "Hypothetisches biographisches Profil von Hana Ra (früher Minari Park), Protagonistin der Nalgae-Reihe und mögliche Λ-Trägerin ohne epigenetische Vorbereitung.",
@@ -10358,7 +10358,26 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-BIO-0021-2026-DE",
-      "sourceCount": 5,
+      "sourceCount": 6,
+      "priority": 0,
+      "title": "Hana Ra — Die Übersetzerin",
+      "description": "Hypothetisches biographisches Profil von Hana Ra (früher Minari Park), Protagonistin der Nalgae-Reihe und mögliche Λ-Trägerin ohne epigenetische Vorbereitung.",
+      "descriptionStatus": "canonical",
+      "targetFile": "src/content/documents/OTA-BIO-0021-2026-DE.md"
+    },
+    {
+      "source": "OTA-SCI-0045-2026-DE",
+      "target": "OTA-BIO-0021-2026-DE",
+      "contexts": [
+        "2025-DE · OTA-SCI-0023-2025-DE · OTA-FND-0006-2025-DE · OTA-BIO-0021-2026-DE · OTA-NAR-0003-2026-DE · OTA-KOM-0001-2026-DE ------------------------ ---------------------------------------------- *",
+        "tungsebenen im Archiv koexistieren (→ OTA-KOM-0001, Partitursprache von innen) - Verbundene Dokumente: OTA-BIO-0021-2026-DE · OTA-NAR-0003-2026-DE · OTA-KOM-0001-2026-DE > **\\[KN-07\\]** *Hana Ra ist nicht schwächer als Zereya. Sie hatte keine > Vorfahrinnen, die den W",
+        "bene ersetzt, Verweise auf OTA-NAR-0003-2026-DE, OTA-KOM-0001-2026-DE und OTA-BIO-0021-2026-DE ergänzt, NALGAE in den Gültigkeitsbereich aufgenommen, Zeile „Isolierte Trägerin“ im Vererbungsdiagramm ergänzt."
+      ],
+      "status": "resolved",
+      "classification": "existing",
+      "candidates": [],
+      "resolvedTarget": "OTA-BIO-0021-2026-DE",
+      "sourceCount": 6,
       "priority": 0,
       "title": "Hana Ra — Die Übersetzerin",
       "description": "Hypothetisches biographisches Profil von Hana Ra (früher Minari Park), Protagonistin der Nalgae-Reihe und mögliche Λ-Trägerin ohne epigenetische Vorbereitung.",
@@ -10376,7 +10395,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-BIO-0021-2026-DE",
-      "sourceCount": 5,
+      "sourceCount": 6,
       "priority": 0,
       "title": "Hana Ra — Die Übersetzerin",
       "description": "Hypothetisches biographisches Profil von Hana Ra (früher Minari Park), Protagonistin der Nalgae-Reihe und mögliche Λ-Trägerin ohne epigenetische Vorbereitung.",
@@ -12170,7 +12189,7 @@
       "source": "OTA-SCI-0036-2026-DE",
       "target": "OTA-FND-0001-2025-DE",
       "contexts": [
-        "ung | Kanonisch | ### 8.2 Grundlagendokumente | Signatur | Titel | Status | |----------|-------|--------| | OTA-FND-0001-2025-DE | NOXIA - Das autologische Universum | Kanonisch | | OTA-FND-0005-2025-DE | AVI-Modell: Publikations-Portfolio | Kanonisch | --- ## IX. REVISIONSVE"
+        "ung | Kanonisch | ### 8.2 Grundlagendokumente | Signatur | Titel | Status | |----------|-------|--------| | OTA-FND-0001-2025-DE | NOXIA - Das autologische Universum | Kanonisch | | OTA-FND-0005-2025-DE | AVI-Modell: Publikations-Portfolio | Kanonisch | ### 8.3 Schwesterfassun"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -12774,7 +12793,7 @@
       "source": "OTA-SCI-0036-2026-DE",
       "target": "OTA-FND-0005-2025-DE",
       "contexts": [
-        "s | |----------|-------|--------| | OTA-FND-0001-2025-DE | NOXIA - Das autologische Universum | Kanonisch | | OTA-FND-0005-2025-DE | AVI-Modell: Publikations-Portfolio | Kanonisch | --- ## IX. REVISIONSVERLAUF **2026-02-04** — Version 2.3.0: Hauptformelsammlung erstellt. Int"
+        "s | |----------|-------|--------| | OTA-FND-0001-2025-DE | NOXIA - Das autologische Universum | Kanonisch | | OTA-FND-0005-2025-DE | AVI-Modell: Publikations-Portfolio | Kanonisch | ### 8.3 Schwesterfassungen | Ort | Inhalt | Verhältnis | |-----|--------|------------| | `DOC:KU"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -12791,7 +12810,7 @@
       "source": "OTA-SCI-0041-2026-DE",
       "target": "OTA-FND-0005-2025-DE",
       "contexts": [
-        "LOD-Reversal Kanonisch Beobachtungsprotokoll OTA-FND-0005-2025-DE AVI-Modell: Kanonisch Publikations-Portfolio OTA-FND-0008-2025-DE Omnizedenz: Epist"
+        "LOD-Reversal Kanonisch Beobachtungsprotokoll OTA-FND-0005-2025-DE AVI-Modell: Kanonisch Publikations-Portfolio OTA-SCI-0017-2025-DE Superionisches Go"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -12965,7 +12984,7 @@
       "source": "OTA-SCI-0045-2026-DE",
       "target": "OTA-FND-0006-2025-DE",
       "contexts": [
-        "Dokumente:** OTA-SCI-0013-2025-DE · OTA-SCI-0014-2025-DE · OTA-SCI-0023-2025-DE · OTA-FND-0006-2025-DE ------------------------ ---------------------------------------------- **Kurator: Thomas Peter Küper** *Frankfurt am Main* *\\[Archivierungsdatu"
+        "Dokumente:** OTA-SCI-0013-2025-DE · OTA-SCI-0014-2025-DE · OTA-SCI-0023-2025-DE · OTA-FND-0006-2025-DE · OTA-BIO-0021-2026-DE · OTA-NAR-0003-2026-DE · OTA-KOM-0001-2026-DE ------------------------"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -13374,7 +13393,8 @@
       "source": "OTA-SCI-0041-2026-DE",
       "target": "OTA-FND-0008-2025-DE",
       "contexts": [
-        "AVI-Modell: Kanonisch Publikations-Portfolio OTA-FND-0008-2025-DE Omnizedenz: Epistemologie Kanonisch OTA-SCI-0017-2025-DE Superionisches Goldhydrid Kanonisch OTA-TEC-0029-2048-DE Quanten"
+        "REQ-20261202-003` Punkt C.9; Thomas-Entscheidung 02.12.2026). **2026-12-02** --- Version 1.1.4: Verweis auf „OTA-FND-0008-2025-DE – Omnizedenz: Epistemologie“ in XI gestrichen; Signaturkollision, unter OTA-FND-0008-2025-DE steht „Solares Finanzsystem: Grundlagen“ (Regel „kaputte",
+        ".4: Verweis auf „OTA-FND-0008-2025-DE – Omnizedenz: Epistemologie“ in XI gestrichen; Signaturkollision, unter OTA-FND-0008-2025-DE steht „Solares Finanzsystem: Grundlagen“ (Regel „kaputte Werkverweise“; Thomas-Entscheidung 02.12.2026). ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -20019,7 +20039,7 @@
         }
       ],
       "resolvedTarget": "OTA-KOM-0001-2026-DE",
-      "sourceCount": 3,
+      "sourceCount": 4,
       "priority": 0,
       "title": "OTA-KOM-0001-2026-DE",
       "description": "Begleitpartitur zur Innenperspektive — Band 1 Kapitel 01-16, Kette vom Hexenteich.",
@@ -20042,7 +20062,7 @@
         }
       ],
       "resolvedTarget": "OTA-KOM-0001-2026-DE",
-      "sourceCount": 3,
+      "sourceCount": 4,
       "priority": 0,
       "title": "OTA-KOM-0001-2026-DE",
       "description": "Begleitpartitur zur Innenperspektive — Band 1 Kapitel 01-16, Kette vom Hexenteich.",
@@ -20065,7 +20085,31 @@
         }
       ],
       "resolvedTarget": "OTA-KOM-0001-2026-DE",
-      "sourceCount": 3,
+      "sourceCount": 4,
+      "priority": 0,
+      "title": "OTA-KOM-0001-2026-DE",
+      "description": "Begleitpartitur zur Innenperspektive — Band 1 Kapitel 01-16, Kette vom Hexenteich.",
+      "descriptionStatus": "canonical",
+      "targetFile": "src/content/documents/OTA-KOM-0001-2026-DE.md"
+    },
+    {
+      "source": "OTA-SCI-0045-2026-DE",
+      "target": "OTA-KOM-0001",
+      "contexts": [
+        "tung erhält --- und wie DIS und Λ-Aktivierung als kompatible Deutungsebenen im Archiv koexistieren (→ OTA-KOM-0001, Partitursprache von innen) - Verbundene Dokumente: OTA-BIO-0021-2026-DE · OTA-NAR-0003-2026-DE · OTA-KOM-0001-2026-DE > **\\[KN-07\\]** *Hana",
+        "e dokumentierten Vorfahrinnen mit Λ-Aktivierung; DIS und Λ-Hypothese als kompatible Deutungsebenen (→ OTA-KOM-0001) **TEIL IX --- Wissenschaftliche Quellengrundlage** **\\[R\\]** *Die folgenden Quellen bilden Realanker. Die Λ-spezifische Extrapolation beginnt dort"
+      ],
+      "status": "resolved-base-id",
+      "classification": "base-id-resolved",
+      "candidates": [
+        {
+          "signature": "OTA-KOM-0001-2026-DE",
+          "title": "OTA-KOM-0001-2026-DE",
+          "file": "src/content/documents/OTA-KOM-0001-2026-DE.md"
+        }
+      ],
+      "resolvedTarget": "OTA-KOM-0001-2026-DE",
+      "sourceCount": 4,
       "priority": 0,
       "title": "OTA-KOM-0001-2026-DE",
       "description": "Begleitpartitur zur Innenperspektive — Band 1 Kapitel 01-16, Kette vom Hexenteich.",
@@ -20082,7 +20126,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-KOM-0001-2026-DE",
-      "sourceCount": 3,
+      "sourceCount": 4,
       "priority": 0,
       "title": "OTA-KOM-0001-2026-DE",
       "description": "Begleitpartitur zur Innenperspektive — Band 1 Kapitel 01-16, Kette vom Hexenteich.",
@@ -20099,7 +20143,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-KOM-0001-2026-DE",
-      "sourceCount": 3,
+      "sourceCount": 4,
       "priority": 0,
       "title": "OTA-KOM-0001-2026-DE",
       "description": "Begleitpartitur zur Innenperspektive — Band 1 Kapitel 01-16, Kette vom Hexenteich.",
@@ -20116,7 +20160,26 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-KOM-0001-2026-DE",
-      "sourceCount": 3,
+      "sourceCount": 4,
+      "priority": 0,
+      "title": "OTA-KOM-0001-2026-DE",
+      "description": "Begleitpartitur zur Innenperspektive — Band 1 Kapitel 01-16, Kette vom Hexenteich.",
+      "descriptionStatus": "canonical",
+      "targetFile": "src/content/documents/OTA-KOM-0001-2026-DE.md"
+    },
+    {
+      "source": "OTA-SCI-0045-2026-DE",
+      "target": "OTA-KOM-0001-2026-DE",
+      "contexts": [
+        "2025-DE · OTA-BIO-0021-2026-DE · OTA-NAR-0003-2026-DE · OTA-KOM-0001-2026-DE ------------------------ ---------------------------------------------- **Kurator: Thomas Peter Küper** *Frankfurt am Main* *\\[Archivierungsdatu",
+        "0001, Partitursprache von innen) - Verbundene Dokumente: OTA-BIO-0021-2026-DE · OTA-NAR-0003-2026-DE · OTA-KOM-0001-2026-DE > **\\[KN-07\\]** *Hana Ra ist nicht schwächer als Zereya. Sie hatte keine > Vorfahrinnen, die den Weg bereiteten. Die Fähigkeit ist identisch. Der >",
+        "als kompatible Deutungsebene ersetzt, Verweise auf OTA-NAR-0003-2026-DE, OTA-KOM-0001-2026-DE und OTA-BIO-0021-2026-DE ergänzt, NALGAE in den Gültigkeitsbereich aufgenommen, Zeile „Isolierte"
+      ],
+      "status": "resolved",
+      "classification": "existing",
+      "candidates": [],
+      "resolvedTarget": "OTA-KOM-0001-2026-DE",
+      "sourceCount": 4,
       "priority": 0,
       "title": "OTA-KOM-0001-2026-DE",
       "description": "Begleitpartitur zur Innenperspektive — Band 1 Kapitel 01-16, Kette vom Hexenteich.",
@@ -23495,7 +23558,7 @@
         }
       ],
       "resolvedTarget": "OTA-NAR-0003-2026-DE",
-      "sourceCount": 4,
+      "sourceCount": 5,
       "priority": 0,
       "title": "OTA-NAR-0003-2026-DE",
       "description": "Narratives Dokument 2026 — kuratorische Szenenplanung NOXIA-Universum.",
@@ -23520,7 +23583,7 @@
         }
       ],
       "resolvedTarget": "OTA-NAR-0003-2026-DE",
-      "sourceCount": 4,
+      "sourceCount": 5,
       "priority": 0,
       "title": "OTA-NAR-0003-2026-DE",
       "description": "Narratives Dokument 2026 — kuratorische Szenenplanung NOXIA-Universum.",
@@ -23543,7 +23606,7 @@
         }
       ],
       "resolvedTarget": "OTA-NAR-0003-2026-DE",
-      "sourceCount": 4,
+      "sourceCount": 5,
       "priority": 0,
       "title": "OTA-NAR-0003-2026-DE",
       "description": "Narratives Dokument 2026 — kuratorische Szenenplanung NOXIA-Universum.",
@@ -23566,7 +23629,31 @@
         }
       ],
       "resolvedTarget": "OTA-NAR-0003-2026-DE",
-      "sourceCount": 4,
+      "sourceCount": 5,
+      "priority": 0,
+      "title": "OTA-NAR-0003-2026-DE",
+      "description": "Narratives Dokument 2026 — kuratorische Szenenplanung NOXIA-Universum.",
+      "descriptionStatus": "canonical",
+      "targetFile": "src/content/documents/OTA-NAR-0003-2026-DE.md"
+    },
+    {
+      "source": "OTA-SCI-0045-2026-DE",
+      "target": "OTA-NAR-0003",
+      "contexts": [
+        "> > *--- T.P.K.* **Hana Ra (한나) --- Die Übersetzerin** NALGAE --- Zwischen den Welten · Status: Kanonisch (OTA-NAR-0003) · Λ-Hypothese unverändert \\[F\\] · \\[T\\] · Früherer Archivname: Minari Park - Λ-Status: Mögliche Trägerin --- Hypothese - Klinischer Befund: Ha",
+        "hivname: Minari Park - Λ-Status: Mögliche Trägerin --- Hypothese - Klinischer Befund: Hana Ra erhält in OTA-NAR-0003 (Band 1) die Differentialdiagnose DIS (F44.81). Das Archiv behandelt diese Diagnose und die Λ-Hypothese als kompatible, nicht konkurrente Deu"
+      ],
+      "status": "resolved-base-id",
+      "classification": "base-id-resolved",
+      "candidates": [
+        {
+          "signature": "OTA-NAR-0003-2026-DE",
+          "title": "OTA-NAR-0003-2026-DE",
+          "file": "src/content/documents/OTA-NAR-0003-2026-DE.md"
+        }
+      ],
+      "resolvedTarget": "OTA-NAR-0003-2026-DE",
+      "sourceCount": 5,
       "priority": 0,
       "title": "OTA-NAR-0003-2026-DE",
       "description": "Narratives Dokument 2026 — kuratorische Szenenplanung NOXIA-Universum.",
@@ -23583,7 +23670,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-NAR-0003-2026-DE",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "priority": 0,
       "title": "OTA-NAR-0003-2026-DE",
       "description": "Narratives Dokument 2026 — kuratorische Szenenplanung NOXIA-Universum.",
@@ -23600,7 +23687,26 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-NAR-0003-2026-DE",
-      "sourceCount": 2,
+      "sourceCount": 3,
+      "priority": 0,
+      "title": "OTA-NAR-0003-2026-DE",
+      "description": "Narratives Dokument 2026 — kuratorische Szenenplanung NOXIA-Universum.",
+      "descriptionStatus": "canonical",
+      "targetFile": "src/content/documents/OTA-NAR-0003-2026-DE.md"
+    },
+    {
+      "source": "OTA-SCI-0045-2026-DE",
+      "target": "OTA-NAR-0003-2026-DE",
+      "contexts": [
+        "OTA-SCI-0023-2025-DE · OTA-FND-0006-2025-DE · OTA-BIO-0021-2026-DE · OTA-NAR-0003-2026-DE · OTA-KOM-0001-2026-DE ------------------------ ---------------------------------------------- **Kurator: Thomas Peter",
+        "oexistieren (→ OTA-KOM-0001, Partitursprache von innen) - Verbundene Dokumente: OTA-BIO-0021-2026-DE · OTA-NAR-0003-2026-DE · OTA-KOM-0001-2026-DE > **\\[KN-07\\]** *Hana Ra ist nicht schwächer als Zereya. Sie hatte keine > Vorfahrinnen, die den Weg bereiteten. Die Fähi",
+        "ldiagnose DIS (F44.81) als kompatible Deutungsebene ersetzt, Verweise auf OTA-NAR-0003-2026-DE, OTA-KOM-0001-2026-DE und OTA-BIO-0021-2026-DE ergänzt, NALGAE in den Gültigkeitsbereich aufgenommen, Zeile „Isol"
+      ],
+      "status": "resolved",
+      "classification": "existing",
+      "candidates": [],
+      "resolvedTarget": "OTA-NAR-0003-2026-DE",
+      "sourceCount": 3,
       "priority": 0,
       "title": "OTA-NAR-0003-2026-DE",
       "description": "Narratives Dokument 2026 — kuratorische Szenenplanung NOXIA-Universum.",
@@ -24284,7 +24390,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-OBS-0005-2026-DE",
-      "sourceCount": 8,
+      "sourceCount": 9,
       "priority": 0,
       "title": "LOD-REVERSAL",
       "description": "Beobachtungsprotokoll zur Erdrotationsgeschwindigkeit 2024–2032: Am 5. Juli 2024 erreichte die Tageslänge ihren kürzesten Wert seit atomarer Zeitmessung (−1.66 ms). Trennt IERS-Messdaten [R] von theoretischer Interpretation [H] und archivinterner Modellierung [W].",
@@ -24301,7 +24407,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-OBS-0005-2026-DE",
-      "sourceCount": 8,
+      "sourceCount": 9,
       "priority": 0,
       "title": "LOD-REVERSAL",
       "description": "Beobachtungsprotokoll zur Erdrotationsgeschwindigkeit 2024–2032: Am 5. Juli 2024 erreichte die Tageslänge ihren kürzesten Wert seit atomarer Zeitmessung (−1.66 ms). Trennt IERS-Messdaten [R] von theoretischer Interpretation [H] und archivinterner Modellierung [W].",
@@ -24318,7 +24424,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-OBS-0005-2026-DE",
-      "sourceCount": 8,
+      "sourceCount": 9,
       "priority": 0,
       "title": "LOD-REVERSAL",
       "description": "Beobachtungsprotokoll zur Erdrotationsgeschwindigkeit 2024–2032: Am 5. Juli 2024 erreichte die Tageslänge ihren kürzesten Wert seit atomarer Zeitmessung (−1.66 ms). Trennt IERS-Messdaten [R] von theoretischer Interpretation [H] und archivinterner Modellierung [W].",
@@ -24335,7 +24441,24 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-OBS-0005-2026-DE",
-      "sourceCount": 8,
+      "sourceCount": 9,
+      "priority": 0,
+      "title": "LOD-REVERSAL",
+      "description": "Beobachtungsprotokoll zur Erdrotationsgeschwindigkeit 2024–2032: Am 5. Juli 2024 erreichte die Tageslänge ihren kürzesten Wert seit atomarer Zeitmessung (−1.66 ms). Trennt IERS-Messdaten [R] von theoretischer Interpretation [H] und archivinterner Modellierung [W].",
+      "descriptionStatus": "canonical",
+      "targetFile": "src/content/documents/OTA-OBS-0005-2026-DE.md"
+    },
+    {
+      "source": "OTA-SCI-0026-2048-DE",
+      "target": "OTA-OBS-0005-2026-DE",
+      "contexts": [
+        "g und Szenarien > bleiben unverändert; ob die reale Entwicklung sie stützt oder > widerlegt, ist offen. Vgl. `OTA-OBS-0005-2026-DE`. ## 11. SZENARIO-ANALYSE ### Szenario A: Standard-Geophysik LOD(2030) = −2.5 ± 0.5 ms (Trend + Saisonalität) \\[F\\] AVI-LOD-Index \\< 1 (keine Ano"
+      ],
+      "status": "resolved",
+      "classification": "existing",
+      "candidates": [],
+      "resolvedTarget": "OTA-OBS-0005-2026-DE",
+      "sourceCount": 9,
       "priority": 0,
       "title": "LOD-REVERSAL",
       "description": "Beobachtungsprotokoll zur Erdrotationsgeschwindigkeit 2024–2032: Am 5. Juli 2024 erreichte die Tageslänge ihren kürzesten Wert seit atomarer Zeitmessung (−1.66 ms). Trennt IERS-Messdaten [R] von theoretischer Interpretation [H] und archivinterner Modellierung [W].",
@@ -24356,7 +24479,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-OBS-0005-2026-DE",
-      "sourceCount": 8,
+      "sourceCount": 9,
       "priority": 0,
       "title": "LOD-REVERSAL",
       "description": "Beobachtungsprotokoll zur Erdrotationsgeschwindigkeit 2024–2032: Am 5. Juli 2024 erreichte die Tageslänge ihren kürzesten Wert seit atomarer Zeitmessung (−1.66 ms). Trennt IERS-Messdaten [R] von theoretischer Interpretation [H] und archivinterner Modellierung [W].",
@@ -24373,7 +24496,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-OBS-0005-2026-DE",
-      "sourceCount": 8,
+      "sourceCount": 9,
       "priority": 0,
       "title": "LOD-REVERSAL",
       "description": "Beobachtungsprotokoll zur Erdrotationsgeschwindigkeit 2024–2032: Am 5. Juli 2024 erreichte die Tageslänge ihren kürzesten Wert seit atomarer Zeitmessung (−1.66 ms). Trennt IERS-Messdaten [R] von theoretischer Interpretation [H] und archivinterner Modellierung [W].",
@@ -24391,7 +24514,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-OBS-0005-2026-DE",
-      "sourceCount": 8,
+      "sourceCount": 9,
       "priority": 0,
       "title": "LOD-REVERSAL",
       "description": "Beobachtungsprotokoll zur Erdrotationsgeschwindigkeit 2024–2032: Am 5. Juli 2024 erreichte die Tageslänge ihren kürzesten Wert seit atomarer Zeitmessung (−1.66 ms). Trennt IERS-Messdaten [R] von theoretischer Interpretation [H] und archivinterner Modellierung [W].",
@@ -24408,7 +24531,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-OBS-0005-2026-DE",
-      "sourceCount": 8,
+      "sourceCount": 9,
       "priority": 0,
       "title": "LOD-REVERSAL",
       "description": "Beobachtungsprotokoll zur Erdrotationsgeschwindigkeit 2024–2032: Am 5. Juli 2024 erreichte die Tageslänge ihren kürzesten Wert seit atomarer Zeitmessung (−1.66 ms). Trennt IERS-Messdaten [R] von theoretischer Interpretation [H] und archivinterner Modellierung [W].",
@@ -27806,7 +27929,7 @@
       "source": "OTA-SCI-0045-2026-DE",
       "target": "OTA-SCI-0013-2025-DE",
       "contexts": [
-        "Aktiv **Freigabestufe:** \\[EXTENDED\\] --- Für Saga-Leser **Verwandte Dokumente:** OTA-SCI-0013-2025-DE · OTA-SCI-0014-2025-DE · OTA-SCI-0023-2025-DE · OTA-FND-0006-2025-DE ------------------------ --------------------------",
+        "Aktiv **Freigabestufe:** \\[EXTENDED\\] --- Für Saga-Leser **Verwandte Dokumente:** OTA-SCI-0013-2025-DE · OTA-SCI-0014-2025-DE · OTA-SCI-0023-2025-DE · OTA-FND-0006-2025-DE · OTA-BIO-0021-2026-DE · O",
         "as Λ-System verbindet sich direkt mit bestehenden OTA-Dokumenten: Die Frequenz-Sensitivität bei Mars-Kindern (OTA-SCI-0013-2025-DE) zeigt eine parallel entwickelte Adaptation; die χ-Feld-Hypothese (OTA-SCI-0023-2025-DE) teilt das Schwefel/Fe-S-Cluster-Fundament mit der Λ-Biochemi"
       ],
       "status": "resolved",
@@ -27954,7 +28077,7 @@
       "source": "OTA-SCI-0045-2026-DE",
       "target": "OTA-SCI-0014-2025-DE",
       "contexts": [
-        "**Freigabestufe:** \\[EXTENDED\\] --- Für Saga-Leser **Verwandte Dokumente:** OTA-SCI-0013-2025-DE · OTA-SCI-0014-2025-DE · OTA-SCI-0023-2025-DE · OTA-FND-0006-2025-DE ------------------------ ---------------------------------------------- *"
+        "**Freigabestufe:** \\[EXTENDED\\] --- Für Saga-Leser **Verwandte Dokumente:** OTA-SCI-0013-2025-DE · OTA-SCI-0014-2025-DE · OTA-SCI-0023-2025-DE · OTA-FND-0006-2025-DE · OTA-BIO-0021-2026-DE · OTA-NAR-0003-2026-DE ·"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -28345,7 +28468,7 @@
       "source": "OTA-SCI-0041-2026-DE",
       "target": "OTA-SCI-0017-2025-DE",
       "contexts": [
-        "Publikations-Portfolio OTA-FND-0008-2025-DE Omnizedenz: Epistemologie Kanonisch OTA-SCI-0017-2025-DE Superionisches Goldhydrid Kanonisch OTA-TEC-0029-2048-DE Quantensensorik & KI-Analyse Kanonisch OTA-RED-0023-2026-DE AVI-Vak"
+        "AVI-Modell: Kanonisch Publikations-Portfolio OTA-SCI-0017-2025-DE Superionisches Goldhydrid Kanonisch OTA-TEC-0029-2048-DE Quantensensorik & KI-Analyse Kanonisch OTA-RED-0023-2026-DE AVI-Vak"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -29224,8 +29347,8 @@
       "source": "OTA-SCI-0022-2025-DE",
       "target": "OTA-SCI-0023-2025-DE",
       "contexts": [
-        "R\", \"S\", \"F\"] tags: [\"Mars\", \"Zhurong\", \"Wasser\", \"Amazonis\", \"Planetologie\", \"Geologie\"] relatedDocuments: [\"OTA-SCI-0023-2025-DE\"] review: last: \"2026-11-12\" next: \"2027-05-12\" reason: \"Unbelegtes Realdossier mit Fehlern: Korrektur und Umzug des Realteils nach KUE (EXT-OT",
-        "üft) (Request `OTA-REQ-20261112-001` Punkt E; Thomas-Entscheidung 02.12.2026). Offen: ob `relatedDocuments: [\"OTA-SCI-0023-2025-DE\"]` so beabsichtigt ist (wartet auf Thomas). --- **Signatur: OTA-SCI-0022-2025-DE** **ᐃ**"
+        "üft) (Request `OTA-REQ-20261112-001` Punkt E; Thomas-Entscheidung 02.12.2026). Offen: ob `relatedDocuments: [\"OTA-SCI-0023-2025-DE\"]` so beabsichtigt ist (wartet auf Thomas). - v1.3 (2026-12-02): `relatedDocuments`-Verweis auf `OTA-SCI-0023-2025-DE` (Schwefel-/Neurotoxikologie-Do",
+        "0023-2025-DE\"]` so beabsichtigt ist (wartet auf Thomas). - v1.3 (2026-12-02): `relatedDocuments`-Verweis auf `OTA-SCI-0023-2025-DE` (Schwefel-/Neurotoxikologie-Dossier) entfernt (Request `OTA-REQ-20261112-zhurong-aufraeumen` Punkt E; Thomas-Entscheidung 02.12.2026). --- **Signa"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -29242,7 +29365,7 @@
       "source": "OTA-SCI-0045-2026-DE",
       "target": "OTA-SCI-0023-2025-DE",
       "contexts": [
-        "ga-Leser **Verwandte Dokumente:** OTA-SCI-0013-2025-DE · OTA-SCI-0014-2025-DE · OTA-SCI-0023-2025-DE · OTA-FND-0006-2025-DE ------------------------ ---------------------------------------------- **Kurator: Thomas Peter Küper** *Frankfurt am Main",
+        "ga-Leser **Verwandte Dokumente:** OTA-SCI-0013-2025-DE · OTA-SCI-0014-2025-DE · OTA-SCI-0023-2025-DE · OTA-FND-0006-2025-DE · OTA-BIO-0021-2026-DE · OTA-NAR-0003-2026-DE · OTA-KOM-0001-2026-DE -",
         "tät bei Mars-Kindern (OTA-SCI-0013-2025-DE) zeigt eine parallel entwickelte Adaptation; die χ-Feld-Hypothese (OTA-SCI-0023-2025-DE) teilt das Schwefel/Fe-S-Cluster-Fundament mit der Λ-Biochemie. Das vorliegende Dokument liefert die genealogische und biologische Tiefenstruktur, di",
         "materielle Knoten, an dem Quantenmechanik, Mitochondrienfunktion und Bewusstsein zusammenlaufen. Vergleiche: OTA-SCI-0023-2025-DE. **TEIL VII --- Das Λ-System und die Omnizedenz** **Die drei Schichten als epistemologisches Modell** Schicht I (mtDNA) definiert den maximalen Pa"
       ],
@@ -29625,6 +29748,23 @@
       "targetFile": "src/content/documents/OTA-SCI-0026-2026-DE.md"
     },
     {
+      "source": "OTA-OBS-0005-2026-DE",
+      "target": "OTA-SCI-0026-2048-DE",
+      "contexts": [
+        "Vorhersage und Falsifikationskriterium bleiben unverändert; die > Entscheidung liefern die IERS-Daten. Vgl. `OTA-SCI-0026-2048-DE` §10. --- ## VI. VALIDIERUNGSKRITERIEN 2028–2032 [H+T] ### 6.1 Primärkriterium: Vollständiges Reversal **VALIDIERUNG (95% Konfidenz):** Falls bi"
+      ],
+      "status": "resolved",
+      "classification": "existing",
+      "candidates": [],
+      "resolvedTarget": "OTA-SCI-0026-2048-DE",
+      "sourceCount": 2,
+      "priority": 0,
+      "title": "OTA-SCI-0026-2048-DE",
+      "description": "AVI-LOD-Index und Geophysikalische Modellierung 2048 — Erweiterte Theorie und historische Analyse im NOXIA-Kontext.",
+      "descriptionStatus": "canonical",
+      "targetFile": "src/content/documents/OTA-SCI-0026-2048-DE.md"
+    },
+    {
       "source": "OTA-SCI-0043-2026-DE",
       "target": "OTA-SCI-0026-2048-DE",
       "contexts": [
@@ -29636,7 +29776,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-SCI-0026-2048-DE",
-      "sourceCount": 1,
+      "sourceCount": 2,
       "priority": 0,
       "title": "OTA-SCI-0026-2048-DE",
       "description": "AVI-LOD-Index und Geophysikalische Modellierung 2048 — Erweiterte Theorie und historische Analyse im NOXIA-Kontext.",
@@ -37287,7 +37427,7 @@
       "source": "OTA-SCI-0041-2026-DE",
       "target": "OTA-TEC-0029-2048-DE",
       "contexts": [
-        "enz: Epistemologie Kanonisch OTA-SCI-0017-2025-DE Superionisches Goldhydrid Kanonisch OTA-TEC-0029-2048-DE Quantensensorik & KI-Analyse Kanonisch OTA-RED-0023-2026-DE AVI-Vakuumresonanz-Kompendium Kanonisch ---------------------- --------"
+        "Publikations-Portfolio OTA-SCI-0017-2025-DE Superionisches Goldhydrid Kanonisch OTA-TEC-0029-2048-DE Quantensensorik & KI-Analyse Kanonisch OTA-RED-0023-2026-DE AVI-Vakuumresonanz-Kompendium Kanonisch ---------------------- --------"
       ],
       "status": "resolved",
       "classification": "existing",
