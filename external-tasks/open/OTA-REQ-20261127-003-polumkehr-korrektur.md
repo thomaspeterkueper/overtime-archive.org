@@ -6,6 +6,7 @@ Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-27-OTA-SCI-0041-2026-DE.md`
 Zuordnung: Entscheidung Thomas (Inventur Gruppe T) – das Dokument dient der AVI-/R(a)-Integration (Omnizedenz v2.3). Werkneutral ist nur die Darstellung der Studie (Abschnitt I ohne KN-Notizen); dafür schlägt `kueper.com/external-tasks/open/EXT-OTA-KUE-20261127-002.md` ein neues KUE-Dokument „Dauer geomagnetischer Polumkehrungen“ vor (`KUE-SCI-0200-2026-DE` behandelt nur die Perm-Umkehr und die Biokrise). Die eigene Zenodo-Auswertung (II, Anhang A) und die AVI-Teile (III–VII) bleiben in OTA.
 Voraussetzung: Punkt A sofort umsetzbar (bibliographisch und Wiedergabe der Studie). Punkte B und C: **Claude-Status: wartet auf Thomas**.
+Teilweise erledigt: 2026-12-02 – Punkt A (1–5) umgesetzt in OTA-SCI-0041 v1.1.1 (Ökosystem-Kreislauf, Claude, Branch `claude/OTA-REQ-20261127-003-A`), Wortlaut wie vorgeschlagen; Versionsfeld im Kopf angeglichen. Offen: B und C (warten auf Thomas).
 Erfasst den Eintrag zu OTA-SCI-0041 aus `OTA-REQ-20261106-quellenpruefung.md` (1 fehlerhaft, 1 nicht auffindbar, 2 zu ungenau).
 
 ## Anlass
@@ -30,3 +31,11 @@ C. **Claude-Status: wartet auf Thomas** – Kürzung nach ECO-ARC-0038 §3a, fal
 
 - `kueper.com`: EXT-OTA-KUE-20261127-002 (neues KUE-Dokument „Dauer geomagnetischer Polumkehrungen“, Querverweis auf KUE-SCI-0200).
 - Verwandte AVI-Dokumente (`OTA-OBS-0005-2026-DE`, `OTA-SCI-0036-2026-DE`) bei ihrer Begutachtung mit Punkt B abgleichen.
+
+## Umgesetzt
+
+2026-12-02, Claude (Ökosystem-Kreislauf):
+
+- **Punkt A** vollständig: OTA-SCI-0041 v1.1.1 – Executive Summary trennt 18/70 kyr (Paper) von 30/68 kyr (eigene Zenodo-Auswertung, nicht begutachtet); Literatur 14 mit DOI-Link und „online 20.01.2026“, 17 mit vollständigem Titel und „Phys. Earth Planet. Inter.“, 20 mit Verweis auf `DOC:KUE:KUE-SCI-0169-2026-DE` §V und Le Mouël et al. 2019, 21 als „nicht ermittelt“. KN-Notizen, II–IX und Anhang unverändert. Der Satz „Die Zenodo-Daten sind vollständig verifiziert“ bleibt bis zur Entscheidung B stehen.
+- Prüfungen: `tools/validate_ota_metadata.py`, Metadaten-Checks, `npm run verify` grün.
+- **Punkte B und C** offen, warten auf Thomas.
