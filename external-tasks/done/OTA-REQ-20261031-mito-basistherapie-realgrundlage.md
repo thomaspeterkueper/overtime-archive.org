@@ -1,10 +1,10 @@
 # OTA-REQ-20261031-002 – OTA-LSC-0004-2026-DE (Mitochondriale Basistherapie): Realgrundlage korrigieren
 
-Status: open
+Status: done
 Datum: 2026-10-31
 Quelle: Begutachtung nach ECO-ARC-0037 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-10-31-OTA-LSC-0004-2026-DE.md`
-Claude-Status: wartet auf Thomas (Punkt 1 berührt die Dosierungsbrücke KN-02 zum EIQM-Kanon aus OTA-SCI-0048)
+Claude-Status: entschieden – Thomas-Entscheidung 02.12.2026 (OTA-Grundsatzregeln, claude-laeufe.md 2.5.0)
 Betrifft: nur [R]/[T]-Kennzeichnungen in Teil IV und Tabelle 4.2. Λ-Synthese (Teil V, KN-01/03/04) bleibt unberührt.
 
 ## Befunde und Änderungsvorschlag
@@ -20,3 +20,19 @@ Betrifft: nur [R]/[T]-Kennzeichnungen in Teil IV und Tabelle 4.2. Λ-Synthese (T
 ## Wirkung
 
 Keine Wirkung auf andere Repositories erkannt. OTA-intern: `OTA-SCI-0048-2031-DE` bleibt als Fiktion unberührt; nur die [R]-Kennzeichnung der Brücke in diesem Dokument ändert sich.
+
+## Erledigt
+
+Status: done
+Erledigt: 2026-12-02 (Claude, mit Thomas; Thomas-Entscheidung 02.12.2026 (OTA-Grundsatzregeln, claude-laeufe.md 2.5.0))
+
+## Umgesetzt
+
+In `OTA-LSC-0004-2026-DE` v1.1:
+- Punkt 1: CoQ10-Akutzeile (400 mg i.v.) und KN-02 als [F] (EIQM-Protokoll 2031); realer Stand (nur Prüfpräparat BPM31510-IV) ergänzt; nur die orale Dosierung bleibt [R].
+- Punkt 2: Komplex-I-Bypass auf Idebenon (Haefeli et al. 2011; Raxone 2015) umgestellt.
+- Punkt 3: CoQ10-Wirksamkeit als [T] mit Evidenzlage (klar nur bei primärem CoQ10-Mangel).
+- Punkt 4: Ubiquinol-Vorteil als [T], formulierungsabhängig und strittig.
+- Punkt 5: Sicherheitsangabe: 1200 mg/Tag Observed Safe Level, geprüft bis 2400–3000 mg/Tag.
+- Punkt 6: NOPARK-Studie (Brage et al., JAMA 2026) in Tabelle 4.2 ergänzt.
+- Punkt 7: Status-Kopf AKTIV (Frontmatter gilt).
