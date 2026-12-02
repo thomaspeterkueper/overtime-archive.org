@@ -1,8 +1,8 @@
 # OTA-REQ-20261103-001 – OTA-SCI-0017-2025-DE (Goldhydrid als Resonanzanker): Realteil korrigieren und auf Verweis nach KUE-SCI-0183 kürzen
 
-Status: open
+Status: done
 Datum: 2026-11-03
-Claude-Status: wartet auf Thomas
+Claude-Status: entschieden – Thomas-Entscheidung 02.12.2026 (OTA-Grundsatzregeln, claude-laeufe.md 2.5.0)
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-03-OTA-SCI-0017-2025-DE.md`
 Zuordnung: KUE-Gegenstück vorhanden (Gruppe K) – `DOC:KUE:KUE-SCI-0183-2026-DE`; AVI-Teil: Entscheidung Thomas (eigenes Modell, bleibt in OTA)
@@ -34,3 +34,18 @@ Abschnitt I ist die Realgrundlage der AVI-Erweiterung (Gl. G.1–G.3, Vorhersage
 
 - `kueper.com`: Magnetar-Befund fehlt in KUE-SCI-0195 – Request `kueper.com/external-tasks/open/EXT-OTA-KUE-20261103-001.md`.
 - OTA-TEC-0021-2025-DE (MOF-Hypothesendossier, ebenfalls Gruppe K zu KUE-SCI-0183) ist noch nicht begutachtet.
+
+## Erledigt
+
+Status: done
+Erledigt: 2026-12-02 (Claude, mit Thomas; Thomas-Entscheidung 02.12.2026 (OTA-Grundsatzregeln, claude-laeufe.md 2.5.0))
+
+## Umgesetzt
+
+In `OTA-SCI-0017-2025-DE` v1.2:
+- Punkt 1: §1.1 nach ECO-ARC-0038 §3a auf eine Grundinformation mit Verweis auf `DOC:KUE:KUE-SCI-0183-2026-DE` gekürzt; „stabile Gold-Wasserstoff-Verbindung“ und „T ≈ 2000 °C“ entfallen (richtig: etwa 40 GPa, 2200 K); die [H]-Arbeitsabschätzung Δt_phase bleibt.
+- Punkt 2: §1.2 auf [R/OFFEN] umgestellt (Kilonova GW170817 belegt, Produktionsbilanz offen, Magnetar-Befund Patel u. a. 2025), Verweis auf `DOC:KUE:KUE-SCI-0195-2026-DE`; Prämisse von P2 als offene Produktionsbilanz benannt.
+- Punkt 3: §1.3 auf zwei Sätze gekürzt mit Verweis auf `DOC:KUE:KUE-SCI-0195-2026-DE`; Pyykkö-Referenz bleibt.
+- Punkt 4: S_H in Gl. G.1 als [T/H – Modellgröße, angelehnt an die H-Diffusivität] gekennzeichnet.
+- Punkt 5: Abschnitte II–V und Falsifikationskriterium unverändert.
+- Punkt 6: Version v1.2, `summary` angepasst, Revisionsvermerk ergänzt.
