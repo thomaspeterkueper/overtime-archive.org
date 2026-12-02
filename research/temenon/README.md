@@ -73,5 +73,6 @@ Drive-Sammelordner: https://drive.google.com/drive/folders/1NTHoNwJboWQiDur6BDoG
 
 ## TEM-033 – LHCb / seltene B-Zerfälle als indirekte Präzisionssonde (02.12.2026)
 - [TEM-033 – Zeptoverse, seltene B-Meson-Zerfälle und indirekte Sensorik](TEM-033-zeptoverse-rare-decays.md).
+- Google Drive: https://docs.google.com/document/d/1ZVPFNoCBSSpq4boKLreDKwFhOUl3mFnVSHT8HvlVsQ0/edit
 - Originalbefund (CERN 03.11.2026; arXiv:2611.00230): 3,2σ-Evidenz für `B⁰→μ⁺μ⁻`, mit Standardmodell konsistent, **keine neue Naturkraft entdeckt**.
 - Methodischer Transfer: streng getrennter Rare-Event-Sensor für künftige NOXIA-Forschung (Hintergrundmodell, Effizienz, Likelihood, Blind-Holdout, Replikation); keine Vermischung mit TEM-031/032-Postselektion, kein Zusammenhang mit Gold/Eigenzeit nachgewiesen.
