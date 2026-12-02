@@ -1,6 +1,6 @@
 # OTA-REQ-20261118-001 – OTA-SCI-0009-2025-DE (Planetare Schumann-Resonanzen und AVI-Kopplung): Realteil korrigieren und nach KUE-Umzug kürzen
 
-Status: open
+Status: done
 Datum: 2026-11-18
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-18-OTA-SCI-0009-2025-DE.md`
@@ -46,3 +46,15 @@ E. **Claude-Status: wartet auf Thomas** – Folgende Punkte berühren Setzung, S
 
 - `kueper-ecosystem/status/ota-kue-zuordnung.md`: Zeile OTA-SCI-0009 ergänzt.
 - Querverweise in OTA-SCI-0015, OTA-MON-0002 und OTA-RED-0012 bleiben gültig.
+
+## Erledigt
+
+Status: done
+Erledigt: 2026-12-02 (Claude, mit Thomas; Thomas-Entscheidung 02.12.2026 (OTA-Grundsatzregeln, claude-laeufe.md 2.5.0))
+
+## Umgesetzt
+
+- E1: [KN-01] in OTA-SCI-0009 v1.2 um „Eine Folgesuche (Anderson et al.) fand das Signal allerdings nicht.“ ergänzt (ohne Jahreszahl, da die Folgesuche im Request nur über arXiv:1111.0685 belegt ist).
+- E2: §6.1-Tabelle und Anhang: „Vagus-Nerv/HRV-Fenster“ → „EEG Alpha/SMR-Übergang 10–15 Hz \[R\]“; Hypothese B nennt nur noch den EEG-Bezug (HRV/Vagustonus gestrichen), Hypothese und [KN-03] unverändert.
+- E3: §6.1-Tabelle: Ruf et al. 2009 → „um 10 Hz, unbestätigt \[R\]“.
+- Revisionsverlauf um Version 1.2 ergänzt.

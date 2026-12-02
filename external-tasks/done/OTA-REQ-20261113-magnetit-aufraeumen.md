@@ -1,6 +1,6 @@
 # OTA-REQ-20261113-001 – OTA-SCI-0060-2026-DE (Biogenes Magnetit, Alpha-ERD): Realteil korrigieren und auf Verweis nach KUE-SCI-0170 kürzen
 
-Status: open
+Status: done
 Datum: 2026-11-13
 Teilweise erledigt: 2026-11-13 – Punkte A–D umgesetzt in OTA-SCI-0060 v1.1 durch die Begutachtung (ECO-ARC-0038 §3b); `relatedDocuments` nicht um KUE-SCI-0170 ergänzt (keine KUE-Ziele im Bestand, Verweis steht im Text). Offen bleibt Punkt E (wartet auf Thomas).
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
@@ -50,3 +50,14 @@ Abschnitt IV, die kuratorischen Notizen, die Werkzuordnung (Serie „Die Kette v
 
 - `kueper.com/external-tasks/open/EXT-OTA-KUE-20261113-001.md`: Ergänzungen für KUE-SCI-0170 (konkurrierende Radikalpaar-Befunde beim Menschen).
 - `status/ota-kue-zuordnung.md` (kueper-ecosystem): Zeile OTA-SCI-0060 aktualisiert; die Inventurgruppe A ist hier faktisch K.
+
+## Erledigt
+
+Status: done
+Erledigt: 2026-12-02 (Claude, mit Thomas; Thomas-Entscheidung 02.12.2026 (OTA-Grundsatzregeln, claude-laeufe.md 2.5.0))
+
+## Umgesetzt
+
+- Punkt E: OTA-SCI-0060 v1.2 – Kopftabelle an Frontmatter angeglichen (Status „Aktiv“; „kueper.com-Status“ ersetzt durch „Realgrundlage: DOC:KUE:KUE-SCI-0170-2026-DE“).
+- Marker: Kopfzeile und `epistemicStatus` auf `["R", "T", "H", "S", "F"]` – Vorschlag umgesetzt, [T] beibehalten, weil 4.2 und Tabelle (Konditionierung) ihn weiter führen.
+- Frontmatter-Titel: „Biogenes Magnetit im menschlichen Gehirn“.

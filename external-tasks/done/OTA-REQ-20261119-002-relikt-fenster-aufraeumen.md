@@ -1,6 +1,6 @@
 # OTA-REQ-20261119-002 – OTA-SCI-0020-2026-DE (Relikt-Fenster): Realteil auf Verweise nach KUE kürzen und Quellen korrigieren
 
-Status: open
+Status: done
 Datum: 2026-11-19
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-19-OTA-SCI-0020-2026-DE.md`
@@ -36,3 +36,14 @@ E. Claude-Status: wartet auf Thomas
 
 - `kueper.com`: EXT-OTA-KUE-20261119-001 (neues Dokument Prudhoe Dome; Ergänzung KUE-SCI-0202 um Kite et al. 2025).
 - `status/ota-kue-zuordnung.md` (kueper-ecosystem): Zeile OTA-SCI-0020 ergänzt.
+
+## Erledigt
+
+Status: done
+Erledigt: 2026-12-02 (Claude, mit Thomas; Thomas-Entscheidung 02.12.2026 (OTA-Grundsatzregeln, claude-laeufe.md 2.5.0))
+
+## Umgesetzt
+
+- Kopfzeile „Status: Aktiv“ war bereits an Frontmatter angeglichen (geprüft); Kuratorische Notiz und Abstract korrekt, unverändert.
+- Tags in OTA-SCI-0020 v1.3: „Mars“, „Grönland“, „Holozän“, „Habitabilität“ ergänzt; „Magnetfeld“ und „Kosmologie“ entfernt (im Text ohne Bezug); „AVI“, „Resonanz“ bleiben.
+- §II.4 (AVI-Bezug, eigenes Modell) unverändert.

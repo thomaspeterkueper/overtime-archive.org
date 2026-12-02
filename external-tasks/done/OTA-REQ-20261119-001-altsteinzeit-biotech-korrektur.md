@@ -1,6 +1,6 @@
 # OTA-REQ-20261119-001 – OTA-SCI-0018-60000BCE-DE (Biotechnologische Grundlagen der Altsteinzeit): Realteil korrigieren
 
-Status: open
+Status: done
 Datum: 2026-11-19
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-19-OTA-SCI-0018-60000BCE-DE.md`
@@ -51,3 +51,14 @@ H. Claude-Status: wartet auf Thomas
 ## Wirkung
 
 Keine anderen OTA-Dokumente übernehmen die korrigierten Zahlen (Suche nach Simard/Adamatzky/„Wood Wide Web“ ohne Treffer). Mögliche Bezüge im Uralte-/Baumeister-Worldbuilding (`noxia-universe`, „naturverbundenes Bauen – Myzelsysteme“) konnten in diesem Lauf nicht geprüft werden (kein Zugriff).
+
+## Erledigt
+
+Status: done
+Erledigt: 2026-12-02 (Claude, mit Thomas; Thomas-Entscheidung 02.12.2026 (OTA-Grundsatzregeln, claude-laeufe.md 2.5.0))
+
+## Umgesetzt
+
+- H1: KN-5.1 in OTA-SCI-0018 v1.2 wie vorgeschlagen ergänzt („– ihre weitergehenden Deutungen sind teils umstritten“). Die kuratorische Anmerkung im Revisionsverlauf (Eintrag 1.0) bleibt als historischer Vermerk wörtlich.
+- H2: Kopfzeile „Status: Aktiv“ war bereits angeglichen (geprüft). Marker: Der Text enthält keine Saga-Setzung, aber seit v1.1 \[H\]-Aussagen – `epistemicStatus` R/S/F → R/H/S, `summary` „Saga-Einbindung [F]“ → „umstrittene Deutungen [H]“, Quellenmarker im Kopf um \[H\] ergänzt.
+- Revisionsverlauf um Version 1.2 ergänzt.
