@@ -1,0 +1,11 @@
+{
+  "target": "ENG",
+  "title": "Tharsis Hub Radiatorfelder: Kopplung von Staubdegradationsreserve und N-1-Reserve klären",
+  "reason": "OTA-TEC-0098-2026-DE fordert mindestens 6 MW Wärmeabfuhr mit zusätzlicher Degradationsreserve und löst N-1 über Lastabwurf. Laut KG-Research-Candidate RES-20260920-1C540EFB kann ein staubdegradiertes Feld deutlich weniger als seine saubere Leistung bringen; N-1-Reserve und Staubverlust überlappen. OTA hat die Kombination in v1.1 als [OFFEN] markiert (Request EXT-KG-OTA-20261130-004).",
+  "requested_change": "Technisch klären, ob der Fall „ein Feld verloren, Restfelder staubdegradiert“ über einen Reserveaufschlag oder über erweiterten Lastabwurf abgedeckt wird, und die Annahmen (Degradationsgrad, kritische Last) nachvollziehbar festhalten. Die 6-MW-Bilanz liegt in OTA-TEC-0094/0038; OTA übernimmt das Ergebnis danach als Referenz, ohne selbst kW-, W/m²- oder Flächenwerte zu setzen.",
+  "expected_result": "Engineering-Notiz oder Parameterdokument mit Entscheidung Reserveaufschlag vs. erweiterter Lastabwurf; danach kann OTA den [OFFEN]-Punkt in OTA-TEC-0098-2026-DE „Fehlerfälle“ durch einen Verweis ersetzen.",
+  "priority": "normal",
+  "parent_task": "overtime-archive.org/external-tasks/done/EXT-KG-OTA-20261130-004.md",
+  "depth": 1,
+  "affects": ["OTA", "ENG"]
+}
