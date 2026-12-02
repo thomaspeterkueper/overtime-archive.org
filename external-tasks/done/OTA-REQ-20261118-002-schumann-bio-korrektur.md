@@ -1,6 +1,6 @@
 # OTA-REQ-20261118-002 – OTA-SCI-0015-2025-DE (Schumann-Resonanz: Biologische Relevanz und ISS-Referenzdaten): Realteil korrigieren und nach KUE-Umzug kürzen
 
-Status: open
+Status: done
 Datum: 2026-11-18
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-18-OTA-SCI-0015-2025-DE.md`
@@ -35,3 +35,14 @@ D. **Claude-Status: wartet auf Thomas** – Folgende Punkte berühren Kuratornot
 
 - `kueper-ecosystem/status/ota-kue-zuordnung.md`: Zeile OTA-SCI-0015 aktualisiert.
 - Querverweise aus OTA-SCI-0016-2150 (Mars EEG Atlas) und OTA-TEC-0019-2095 bleiben gültig.
+
+## Erledigt
+
+Status: done
+Erledigt: 2026-12-02 (Claude, mit Thomas; Thomas-Entscheidung 02.12.2026 (OTA-Grundsatzregeln, claude-laeufe.md 2.5.0))
+
+## Umgesetzt
+
+- D1: [KN-01] in OTA-SCI-0015 v1.2 an Simões et al. 2011 angepasst („Die spezifische 7.83 Hz Frequenz ist dort schwächer und verändert: Satellitenmessungen zeigen Schumann-Signale auch in 400–800 km Höhe; die Entkopplung auf der ISS ist also nur teilweise.“); der bisherige Satz „Nur die spezifische 7.83 Hz Frequenz fehlt.“ hätte dem widersprochen. [KN-00] unverändert.
+- D2: Setzung „Planeten ohne natürliche Schumann-Resonanz“ (§3.1) wörtlich belassen, als \[F\] gekennzeichnet, \[F\]-Kuratornotiz zum realen Modellstand (Mars-Grundmode etwa 9–14 Hz, geringe Güte, ungemessen; OTA-SCI-0009, KUE-SCI-0223). Hierarchie, Mars-Szenarien und [KN-02] unverändert. `epistemicStatus` um F ergänzt.
+- Nebenbei: Bei der Kürzung v1.1 war §III samt [KN-02] und alter \[R\]-Referenzliste (Barger/JAMA, Basner, Wever 1974 usw.) doppelt stehen geblieben; Duplikat entfernt, Liste \[HAY\] bleibt (vollendet Punkt B).
