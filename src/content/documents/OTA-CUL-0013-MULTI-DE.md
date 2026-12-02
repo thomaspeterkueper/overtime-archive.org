@@ -47,7 +47,7 @@ knowledge:
 **Temporaler Status:** Multi-temporal (Erde 2065 → Mars 2091)  
 **Quellenmarker:** [F] Fiktional / [I] Interpretation  
 **Version:** 1.0  
-**Status:** Kanonisch  
+**Status:** Aktiv  
 
 **Epistemologische Legende:**  
 `[F]` = Fiktional (noχ¹ᐃ-Universum)  

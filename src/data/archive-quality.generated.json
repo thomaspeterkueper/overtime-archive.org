@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-01T20:55:10.233Z",
+  "generatedAt": "2026-12-02T13:36:25.598Z",
   "summary": {
     "documents": 341,
-    "substantial": 192,
-    "short": 107,
-    "fragments": 42,
-    "genericTitles": 68,
+    "substantial": 193,
+    "short": 108,
+    "fragments": 40,
+    "genericTitles": 67,
     "genericSummaries": 41,
     "relationGaps": 270,
     "withoutVisuals": 335,
     "titleReviewA": 0,
     "titleReviewB": 4,
-    "titleReviewC": 64,
-    "titleReviewOK": 273,
+    "titleReviewC": 63,
+    "titleReviewOK": 274,
     "safeTitleCandidates": 0,
     "summaryCandidates": 19,
-    "relationCandidates": 1122,
+    "relationCandidates": 1127,
     "safeRelationCandidates": 0
   },
   "documents": [
@@ -1303,16 +1303,21 @@
             "target": "OTA-RED-0023-2026-DE",
             "evidence": "inline-reference",
             "safe": false
+          },
+          {
+            "target": "OTA-REQ-20261127-003",
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
-        "count": 9
+        "count": 10
       },
       "metrics": {
-        "words": 491,
+        "words": 514,
         "headings": 0,
         "images": 1,
         "tables": 1,
-        "inlineReferenceTargets": 9
+        "inlineReferenceTargets": 10
       },
       "quality": {
         "substance": "KURZ",
@@ -4387,82 +4392,6 @@
       }
     },
     {
-      "file": "OTA-SCI-0037-2026-DE.md",
-      "signature": "OTA-SCI-0037-2026-DE",
-      "series": "SCI",
-      "year": "2026",
-      "language": "DE",
-      "canonical": {
-        "title": "OTA-SCI-0037-2026-DE",
-        "summary": "STAR-Lambda-Antilambda-Spinkorrelation [R], QCD-Vakuum-/Dekohärenz-Deutung [T/H], Resonanzrahmen [W/S]; aktualisiert mit CMS-2026-Kreuzvergleich.",
-        "relatedCount": 0
-      },
-      "extracted": {
-        "title": null,
-        "author": null,
-        "classification": null,
-        "excerpt": "----------------------- ----------------------------------------------- **Dokumenttyp:** Wissenschaftliche Analyse mit Resonanztheorie-Einbettung"
-      },
-      "titleReview": {
-        "tier": "C",
-        "candidate": null,
-        "evidence": "editorial-decision-required"
-      },
-      "candidates": {
-        "title": null,
-        "derivedTitle": null,
-        "summary": null,
-        "relations": [
-          {
-            "target": "OTA-RED-0022",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-FND-0005",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-SCI-0024",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-TEC-0022",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-BIO-0003",
-            "evidence": "inline-reference",
-            "safe": false
-          }
-        ],
-        "count": 5
-      },
-      "metrics": {
-        "words": 2126,
-        "headings": 0,
-        "images": 0,
-        "tables": 0,
-        "inlineReferenceTargets": 5
-      },
-      "quality": {
-        "substance": "SUBSTANZIELL",
-        "genericTitle": true,
-        "genericSummary": false,
-        "relationGap": true,
-        "flags": [
-          "GENERIC_TITLE",
-          "RELATION_GAP",
-          "NO_VISUAL",
-          "NO_HEADINGS"
-        ],
-        "priority": 7
-      }
-    },
-    {
       "file": "OTA-SCI-0045-2026-DE.md",
       "signature": "OTA-SCI-0045-2026-DE",
       "series": "SCI",
@@ -6202,16 +6131,21 @@
             "target": "OTA-FND-0008",
             "evidence": "inline-reference",
             "safe": false
+          },
+          {
+            "target": "OTA-REQ-20261127-001",
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
-        "count": 4
+        "count": 5
       },
       "metrics": {
-        "words": 907,
-        "headings": 33,
+        "words": 927,
+        "headings": 34,
         "images": 0,
         "tables": 0,
-        "inlineReferenceTargets": 3
+        "inlineReferenceTargets": 4
       },
       "quality": {
         "substance": "SUBSTANZIELL",
@@ -6241,7 +6175,7 @@
         "title": null,
         "author": null,
         "classification": null,
-        "excerpt": "**Dokumenttyp:** Scientific **Signatur:** OTA-SCI-0044-2026-DE **Status:** Kanonisch **Version:** 1.2 · Realteil ausgelagert 2026-11-25 **Datum:** 2026-02-16 **Kurator:** The OverTime Archive"
+        "excerpt": "**Dokumenttyp:** Scientific **Signatur:** OTA-SCI-0044-2026-DE **Status:** Aktiv **Version:** 1.2 · Realteil ausgelagert 2026-11-25 **Datum:** 2026-02-16 **Kurator:** The OverTime Archive"
       },
       "titleReview": {
         "tier": "OK",
@@ -7203,7 +7137,7 @@
         "title": null,
         "author": null,
         "classification": null,
-        "excerpt": "**Dokumenttyp:** Standard Operating Procedure **Signatur:** **OTA-TEC-0019-2091-DE** **Temporaler Status:** Prospektiv [2065–2100] **Version:** 1.4 **Status:** Kanonisch"
+        "excerpt": "**Dokumenttyp:** Standard Operating Procedure **Signatur:** **OTA-TEC-0019-2091-DE** **Temporaler Status:** Prospektiv [2065–2100] **Version:** 1.4 **Status:** Aktiv"
       },
       "titleReview": {
         "tier": "B",
@@ -8559,7 +8493,7 @@
         "title": null,
         "author": null,
         "classification": null,
-        "excerpt": "**Reihe:** OTA-LIT (Literarisches Kanon-Lexikon, Baumeister Universe) **Dokument:** LIT-0001 **Version:** 1.0 **Datum:** April 2026 **Status:** Kanonisch **Autor:** Thomas Peter Küper **Lizenz:** Baumeister-Universum Fiction Lizenz (LICENSE-FICTION.txt) · © Thomas Peter Küper 2026 · Alle Rechte vorbehalten"
+        "excerpt": "**Reihe:** OTA-LIT (Literarisches Kanon-Lexikon, Baumeister Universe) **Dokument:** LIT-0001 **Version:** 1.0 **Datum:** April 2026 **Status:** Aktiv **Autor:** Thomas Peter Küper **Lizenz:** Baumeister-Universum Fiction Lizenz (LICENSE-FICTION.txt) · © Thomas Peter Küper 2026 · Alle Rechte vorbehalten"
       },
       "titleReview": {
         "tier": "OK",
@@ -8570,7 +8504,7 @@
         "title": null,
         "derivedTitle": null,
         "summary": {
-          "value": "**Reihe:** OTA-LIT (Literarisches Kanon-Lexikon, Baumeister Universe) **Dokument:** LIT-0001 **Version:** 1.0 **Datum:** April 2026 **Status:** Kanonisch **Autor:** Thomas Peter Küper **Lizenz:** Baumeister-Universum Fiction Lizenz (LICENSE-FICTION.txt) · © Thomas Peter Küper 2026 · Alle Rechte vorbehalten",
+          "value": "**Reihe:** OTA-LIT (Literarisches Kanon-Lexikon, Baumeister Universe) **Dokument:** LIT-0001 **Version:** 1.0 **Datum:** April 2026 **Status:** Aktiv **Autor:** Thomas Peter Küper **Lizenz:** Baumeister-Universum Fiction Lizenz (LICENSE-FICTION.txt) · © Thomas Peter Küper 2026 · Alle Rechte vorbehalten",
           "evidence": "first-substantive-paragraph",
           "safe": false
         },
@@ -8618,7 +8552,7 @@
         "title": null,
         "author": null,
         "classification": null,
-        "excerpt": "**Reihe:** OTA-LIT (Literarisches Kanon-Lexikon, Baumeister Universe) **Dokument:** LIT-0002 **Version:** 1.0 **Datum:** April 2026 **Status:** Kanonisch — Pflichtlektüre vor jedem Roman **Autor:** Thomas Peter Küper **Lizenz:** Baumeister-Universum Fiction Lizenz (LICENSE-FICTION.txt) · © Thomas Peter Küper 2026 · Alle Rechte vorbehalten"
+        "excerpt": "**Reihe:** OTA-LIT (Literarisches Kanon-Lexikon, Baumeister Universe) **Dokument:** LIT-0002 **Version:** 1.0 **Datum:** April 2026 **Status:** Aktiv – Pflichtlektüre vor jedem Roman **Autor:** Thomas Peter Küper **Lizenz:** Baumeister-Universum Fiction Lizenz (LICENSE-FICTION.txt) · © Thomas Peter Küper 2026 · Alle Rechte vorbehalten"
       },
       "titleReview": {
         "tier": "OK",
@@ -8629,7 +8563,7 @@
         "title": null,
         "derivedTitle": null,
         "summary": {
-          "value": "**Reihe:** OTA-LIT (Literarisches Kanon-Lexikon, Baumeister Universe) **Dokument:** LIT-0002 **Version:** 1.0 **Datum:** April 2026 **Status:** Kanonisch — Pflichtlektüre vor jedem Roman **Autor:** Thomas Peter Küper **Lizenz:** Baumeister-Universum Fiction Lizenz (LICENSE-FICTION.txt) · © Thomas Peter Küper 2026 · Alle Rechte vorbehalten",
+          "value": "**Reihe:** OTA-LIT (Literarisches Kanon-Lexikon, Baumeister Universe) **Dokument:** LIT-0002 **Version:** 1.0 **Datum:** April 2026 **Status:** Aktiv – Pflichtlektüre vor jedem Roman **Autor:** Thomas Peter Küper **Lizenz:** Baumeister-Universum Fiction Lizenz (LICENSE-FICTION.txt) · © Thomas Peter Küper 2026 · Alle Rechte vorbehalten",
           "evidence": "first-substantive-paragraph",
           "safe": false
         },
@@ -8682,7 +8616,7 @@
         "title": null,
         "author": null,
         "classification": null,
-        "excerpt": "**Reihe:** OTA-LIT (Literarisches Kanon-Lexikon, Baumeister Universe) **Dokument:** LIT-0003 **Version:** 1.0 **Datum:** April 2026 **Status:** Kanonisch **Geltungsbereich:** Miriam-Chroniken, Zereya-Saga (Bände 1–8), Soraya-Erzählungen **Autor:** Thomas Peter Küper **Lizenz:** Baumeister-Universum Fiction Lizenz (LICENSE-FICTION.txt) · © Thomas Peter Küp…"
+        "excerpt": "**Reihe:** OTA-LIT (Literarisches Kanon-Lexikon, Baumeister Universe) **Dokument:** LIT-0003 **Version:** 1.0 **Datum:** April 2026 **Status:** Aktiv **Geltungsbereich:** Miriam-Chroniken, Zereya-Saga (Bände 1–8), Soraya-Erzählungen **Autor:** Thomas Peter Küper **Lizenz:** Baumeister-Universum Fiction Lizenz (LICENSE-FICTION.txt) · © Thomas Peter Küper 2…"
       },
       "titleReview": {
         "tier": "OK",
@@ -8693,7 +8627,7 @@
         "title": null,
         "derivedTitle": null,
         "summary": {
-          "value": "**Reihe:** OTA-LIT (Literarisches Kanon-Lexikon, Baumeister Universe) **Dokument:** LIT-0003 **Version:** 1.0 **Datum:** April 2026 **Status:** Kanonisch **Geltungsbereich:** Miriam-Chroniken, Zereya-Saga (Bände 1–8), Soraya-Erzählungen **Autor:** Thomas Peter Küper **Lizenz:** Baumeister-Universum Fiction Lizenz (LICENSE-FICTION.txt) · © Thomas Peter Küp…",
+          "value": "**Reihe:** OTA-LIT (Literarisches Kanon-Lexikon, Baumeister Universe) **Dokument:** LIT-0003 **Version:** 1.0 **Datum:** April 2026 **Status:** Aktiv **Geltungsbereich:** Miriam-Chroniken, Zereya-Saga (Bände 1–8), Soraya-Erzählungen **Autor:** Thomas Peter Küper **Lizenz:** Baumeister-Universum Fiction Lizenz (LICENSE-FICTION.txt) · © Thomas Peter Küper 2…",
           "evidence": "first-substantive-paragraph",
           "safe": false
         },
@@ -8741,7 +8675,7 @@
         "title": null,
         "author": null,
         "classification": null,
-        "excerpt": "**Reihe:** OTA-LIT (Literarisches Kanon-Lexikon, Baumeister Universe) **Dokument:** LIT-0004 **Version:** 1.0 **Datum:** April 2026 **Status:** Kanonisch **Geltungsbereich:** Zyklus DAS GEFÄLLE, Bücher 1–5, Jahr 68–~220 V.Ä. **Autor:** Thomas Peter Küper **Lizenz:** Baumeister-Universum Fiction Lizenz (LICENSE-FICTION.txt) · © Thomas Peter Küper 2026 · Al…"
+        "excerpt": "**Reihe:** OTA-LIT (Literarisches Kanon-Lexikon, Baumeister Universe) **Dokument:** LIT-0004 **Version:** 1.0 **Datum:** April 2026 **Status:** Aktiv **Geltungsbereich:** Zyklus DAS GEFÄLLE, Bücher 1–5, Jahr 68–~220 V.Ä. **Autor:** Thomas Peter Küper **Lizenz:** Baumeister-Universum Fiction Lizenz (LICENSE-FICTION.txt) · © Thomas Peter Küper 2026 · Alle R…"
       },
       "titleReview": {
         "tier": "OK",
@@ -8752,7 +8686,7 @@
         "title": null,
         "derivedTitle": null,
         "summary": {
-          "value": "**Reihe:** OTA-LIT (Literarisches Kanon-Lexikon, Baumeister Universe) **Dokument:** LIT-0004 **Version:** 1.0 **Datum:** April 2026 **Status:** Kanonisch **Geltungsbereich:** Zyklus DAS GEFÄLLE, Bücher 1–5, Jahr 68–~220 V.Ä. **Autor:** Thomas Peter Küper **Lizenz:** Baumeister-Universum Fiction Lizenz (LICENSE-FICTION.txt) · © Thomas Peter Küper 2026 · Al…",
+          "value": "**Reihe:** OTA-LIT (Literarisches Kanon-Lexikon, Baumeister Universe) **Dokument:** LIT-0004 **Version:** 1.0 **Datum:** April 2026 **Status:** Aktiv **Geltungsbereich:** Zyklus DAS GEFÄLLE, Bücher 1–5, Jahr 68–~220 V.Ä. **Autor:** Thomas Peter Küper **Lizenz:** Baumeister-Universum Fiction Lizenz (LICENSE-FICTION.txt) · © Thomas Peter Küper 2026 · Alle R…",
           "evidence": "first-substantive-paragraph",
           "safe": false
         },
@@ -9106,7 +9040,7 @@
         "title": null,
         "author": null,
         "classification": null,
-        "excerpt": "**Dokumenttyp:** Biographisches Profil **Signatur:** OTA-BIO-0035-2092-DE **Status:** Kanonisch **Bezugsjahr:** 2092 **Entitätsreferenz:** `CHAR:NXU:rashid`"
+        "excerpt": "**Dokumenttyp:** Biographisches Profil **Signatur:** OTA-BIO-0035-2092-DE **Status:** Aktiv **Bezugsjahr:** 2092 **Entitätsreferenz:** `CHAR:NXU:rashid`"
       },
       "titleReview": {
         "tier": "OK",
@@ -9768,7 +9702,7 @@
       "canonical": {
         "title": "Λ_Struktur und Gold-Geometrie: Korngrenzenkontrollierte χ-Feld-Kopplung",
         "summary": "Λ_Struktur und strukturabhängige χ-Feld-Kopplung in Gold aus der Perspektive 2090 (NOXIA): Kapitelübersicht mit realen Material- und Archäologieankern [R] (Korngrenzen, inverser Hall-Petch-Effekt, Kanazawa-Blattgold, etruskische Granulation), fiktivem ISS-Experiment 2088–2090 [T/F] und Extrapolationen [S].",
-        "relatedCount": 1
+        "relatedCount": 0
       },
       "extracted": {
         "title": null,
@@ -9787,12 +9721,12 @@
         "summary": null,
         "relations": [
           {
-            "target": "OTA-FND-0004",
+            "target": "OTA-REQ-20261127-002",
             "evidence": "inline-reference",
             "safe": false
           },
           {
-            "target": "OTA-TEC-0029-0650BCE-DE",
+            "target": "OTA-FND-0004",
             "evidence": "inline-reference",
             "safe": false
           },
@@ -9810,7 +9744,7 @@
         "count": 4
       },
       "metrics": {
-        "words": 434,
+        "words": 470,
         "headings": 18,
         "images": 0,
         "tables": 1,
@@ -10671,54 +10605,6 @@
       }
     },
     {
-      "file": "OTA-TEC-0098-2026-DE.md",
-      "signature": "OTA-TEC-0098-2026-DE",
-      "series": "TEC",
-      "year": "2026",
-      "language": "DE",
-      "canonical": {
-        "title": "Tharsis Hub — Thermalkontrolle und Radiatorfelder",
-        "summary": "Phase-2-Dossier der segmentierten Wärmeaufnahme, -verteilung und -abfuhr mit staubtoleranten Radiatorfeldern.",
-        "relatedCount": 1
-      },
-      "extracted": {
-        "title": null,
-        "author": null,
-        "classification": null,
-        "excerpt": "## Evidenzgrenze [R] Marsradiatoren besitzen keinen universellen W/m²-Wert. Leistung hängt u. a. von Temperatur, Emissivität, Solarabsorptivität, Orientierung, Sichtfaktoren, atmosphärischer IR-Last, dünner Konvektion und Staub ab. [R] Marsstaub kann die effektive Emissivität deutlich verschlechtern."
-      },
-      "titleReview": {
-        "tier": "OK",
-        "candidate": null,
-        "evidence": "canonical-title"
-      },
-      "candidates": {
-        "title": null,
-        "derivedTitle": null,
-        "summary": null,
-        "relations": [],
-        "count": 0
-      },
-      "metrics": {
-        "words": 232,
-        "headings": 8,
-        "images": 0,
-        "tables": 0,
-        "inlineReferenceTargets": 0
-      },
-      "quality": {
-        "substance": "FRAGMENT",
-        "genericTitle": false,
-        "genericSummary": false,
-        "relationGap": false,
-        "flags": [
-          "NO_VISUAL",
-          "LOW_SUBSTANCE"
-        ],
-        "priority": 4
-      }
-    },
-    {
       "file": "OTA-TEC-0102-2026-DE.md",
       "signature": "OTA-TEC-0102-2026-DE",
       "series": "TEC",
@@ -10798,54 +10684,6 @@
       "metrics": {
         "words": 191,
         "headings": 8,
-        "images": 0,
-        "tables": 0,
-        "inlineReferenceTargets": 0
-      },
-      "quality": {
-        "substance": "FRAGMENT",
-        "genericTitle": false,
-        "genericSummary": false,
-        "relationGap": false,
-        "flags": [
-          "NO_VISUAL",
-          "LOW_SUBSTANCE"
-        ],
-        "priority": 4
-      }
-    },
-    {
-      "file": "OTA-TEC-0106-2026-DE.md",
-      "signature": "OTA-TEC-0106-2026-DE",
-      "series": "TEC",
-      "year": "2026",
-      "language": "DE",
-      "canonical": {
-        "title": "Tharsis Hub — Kommunikation, Navigation und Systemkontrolle",
-        "summary": "Phase-2-Dossier des lokal autonomen Kommunikations-, Navigations- und Leitsystems mit räumlich getrennten Kontrollkernen.",
-        "relatedCount": 1
-      },
-      "extracted": {
-        "title": null,
-        "author": null,
-        "classification": null,
-        "excerpt": "## Kanonische OTA-Architektur [F/H] - **2 vollwertige lokale Kontrollknoten** in getrennten Habitatclustern; keiner ist alleiniger Master. - **3 lokale Oberflächen-Relay-/Navigationspunkte** für Fahrzeuge, Außenanlagen und Positionsreferenz. - **2 getrennte Erde-/Orbital-Kommunikationsstationen**, nicht im selben Schadensbereich. - Betriebsführung der Kol…"
-      },
-      "titleReview": {
-        "tier": "OK",
-        "candidate": null,
-        "evidence": "canonical-title"
-      },
-      "candidates": {
-        "title": null,
-        "derivedTitle": null,
-        "summary": null,
-        "relations": [],
-        "count": 0
-      },
-      "metrics": {
-        "words": 194,
-        "headings": 9,
         "images": 0,
         "tables": 0,
         "inlineReferenceTargets": 0
@@ -13217,21 +13055,21 @@
       }
     },
     {
-      "file": "OTA-SCI-0059-2026-DE.md",
-      "signature": "OTA-SCI-0059-2026-DE",
+      "file": "OTA-SCI-0037-2026-DE.md",
+      "signature": "OTA-SCI-0037-2026-DE",
       "series": "SCI",
       "year": "2026",
       "language": "DE",
       "canonical": {
-        "title": "Meteoritisches Eisen",
-        "summary": "Meteoritisches Eisen: Herkunft, Zusammensetzung und archäometallurgische Nutzung in der Bronzezeit.",
-        "relatedCount": 2
+        "title": "Vakuumresonanz – Wenn das Nichts zur Quelle wird",
+        "summary": "STAR-Lambda-Antilambda-Spinkorrelation [R], QCD-Vakuum-/Dekohärenz-Deutung [T/H], Resonanzrahmen [W/S]; aktualisiert mit CMS-2026-Kreuzvergleich.",
+        "relatedCount": 0
       },
       "extracted": {
         "title": null,
         "author": null,
         "classification": null,
-        "excerpt": "| **Dokumenttyp:** | Scientific Publication · Wissenschaftliche Grundlage | | --- | --- | | **Signatur:** | OTA-SCI-0059-2026-DE | | **Arbeitsbezeichnung:** | OTA-SCI-HSS-A (Huter-der-Schwellen) | | **Temporaler Marker:** | 2026 | | **Epistemol. Marker:** | [R] Real · [T] Theoretisch · [S] Spekulativ | | **Version:** | 1.0 -- Erstarchivierung | | **Status…"
+        "excerpt": "----------------------- ----------------------------------------------- **Dokumenttyp:** Wissenschaftliche Analyse mit Resonanztheorie-Einbettung"
       },
       "titleReview": {
         "tier": "OK",
@@ -13244,27 +13082,42 @@
         "summary": null,
         "relations": [
           {
-            "target": "OTA-SCI-HSS-A",
+            "target": "OTA-RED-0022",
             "evidence": "inline-reference",
             "safe": false
           },
           {
-            "target": "OTA-TEC-0035",
+            "target": "OTA-FND-0005",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-SCI-0024",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-TEC-0022",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-BIO-0003",
             "evidence": "inline-reference",
             "safe": false
           }
         ],
-        "count": 2
+        "count": 5
       },
       "metrics": {
-        "words": 1106,
+        "words": 2126,
         "headings": 0,
         "images": 0,
-        "tables": 1,
-        "inlineReferenceTargets": 2
+        "tables": 0,
+        "inlineReferenceTargets": 5
       },
       "quality": {
-        "substance": "KURZ",
+        "substance": "SUBSTANZIELL",
         "genericTitle": false,
         "genericSummary": false,
         "relationGap": true,
@@ -14633,7 +14486,7 @@
         "title": null,
         "author": null,
         "classification": null,
-        "excerpt": "**Version:** 1.0 **Status:** Kanonisch **Klassifizierung:** STUFE 5 **Zeitraum:** Januar 2056 – Januar 2069"
+        "excerpt": "**Version:** 1.0 **Status:** Aktiv **Klassifizierung:** STUFE 5 **Zeitraum:** Januar 2056 – Januar 2069"
       },
       "titleReview": {
         "tier": "OK",
@@ -16688,7 +16541,7 @@
         "title": null,
         "author": null,
         "classification": null,
-        "excerpt": "**Version:** v1.1 · Rechenaudit 2026-09-19 **Status:** AKTIV; ASCE-Massen-/Δv-Schluss ausdrücklich **[T/F/OFFEN]**"
+        "excerpt": "**Version:** v1.2 · Rechenaudit 2026-09-19, Realanker 2026-12-02 **Status:** AKTIV; ASCE-Massen-/Δv-Schluss ausdrücklich **[T/F/OFFEN]**"
       },
       "titleReview": {
         "tier": "OK",
@@ -16704,16 +16557,26 @@
             "target": "OTA-SCI-0029",
             "evidence": "inline-reference",
             "safe": false
+          },
+          {
+            "target": "OTA-REQ-20261030-",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-REQ-20261201-004",
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
-        "count": 1
+        "count": 3
       },
       "metrics": {
-        "words": 1194,
+        "words": 1454,
         "headings": 22,
         "images": 0,
         "tables": 1,
-        "inlineReferenceTargets": 2
+        "inlineReferenceTargets": 4
       },
       "quality": {
         "substance": "SUBSTANZIELL",
@@ -16811,7 +16674,7 @@
         "title": null,
         "author": null,
         "classification": null,
-        "excerpt": "**Signatur:** OTA-SCI-0031-2024-DE **Status:** Kanonisch **Klassifikation:** [R] Real / [S] Spekulativ / [T] Theoretisch"
+        "excerpt": "**Signatur:** OTA-SCI-0031-2024-DE **Status:** Aktiv **Klassifikation:** [R] Real / [S] Spekulativ / [T] Theoretisch"
       },
       "titleReview": {
         "tier": "OK",
@@ -17062,7 +16925,7 @@
         "title": null,
         "author": null,
         "classification": null,
-        "excerpt": "**Dokumenttyp:** [R+H+T] Real → Hypothetisch → Theoretisch (dreischichtig) **Signatur:** OTA-SCI-0036-2026-DE **Temporaler Status:** Gegenwärtig · 2026 **Framework:** Omnizedenz v2.3 (AVI-Modell) **Version:** 2.3.0 **Status:** Kanonisch **Supersedes:** Omnizedenz Formelsammlung v2.2 (Arbeitspapier)"
+        "excerpt": "**Dokumenttyp:** [R+H+T] Real → Hypothetisch → Theoretisch (dreischichtig) **Signatur:** OTA-SCI-0036-2026-DE **Temporaler Status:** Gegenwärtig · 2026 **Framework:** Omnizedenz v2.3 (AVI-Modell) **Version:** 2.3.0 **Status:** Aktiv **Supersedes:** Omnizedenz Formelsammlung v2.2 (Arbeitspapier)"
       },
       "titleReview": {
         "tier": "OK",
@@ -17105,7 +16968,7 @@
             "safe": false
           },
           {
-            "target": "OTA-FND-0001",
+            "target": "OTA-FND-0001-2025-DE",
             "evidence": "inline-reference",
             "safe": false
           },
@@ -17258,7 +17121,7 @@
       "canonical": {
         "title": "LLSVPs und die Kern-Mantel-Grenze: Evidenz, Geodynamo und offene Kopplungshypothesen",
         "summary": "Quellenaudit der LLSVP-Forschung: beobachtete Tiefmantelstruktur und Geodynamo-Randbedingungen werden von BECMO-Ursprungshypothesen, moderner regionaler säkularer Variation und werk-internen LOD-/Seismizitätskopplungen getrennt.",
-        "relatedCount": 5
+        "relatedCount": 6
       },
       "extracted": {
         "title": null,
@@ -17661,6 +17524,70 @@
         "images": 0,
         "tables": 1,
         "inlineReferenceTargets": 5
+      },
+      "quality": {
+        "substance": "SUBSTANZIELL",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 2
+      }
+    },
+    {
+      "file": "OTA-SCI-0059-2026-DE.md",
+      "signature": "OTA-SCI-0059-2026-DE",
+      "series": "SCI",
+      "year": "2026",
+      "language": "DE",
+      "canonical": {
+        "title": "Meteoritisches Eisen",
+        "summary": "Meteoritisches Eisen: Herkunft, Zusammensetzung und archäometallurgische Nutzung in der Bronzezeit.",
+        "relatedCount": 2
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "| **Dokumenttyp:** | Scientific Publication · Wissenschaftliche Grundlage | | --- | --- | | **Signatur:** | OTA-SCI-0059-2026-DE | | **Arbeitsbezeichnung:** | OTA-SCI-HSS-A (Huter-der-Schwellen) | | **Temporaler Marker:** | 2026 | | **Epistemol. Marker:** | [R] Real · [T] Theoretisch · [S] Spekulativ | | **Version:** | 1.1 -- Realteil korrigiert (OTA-REQ-…"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-SCI-HSS-A",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-REQ-20261130-002",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-TEC-0035",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 3
+      },
+      "metrics": {
+        "words": 1378,
+        "headings": 1,
+        "images": 0,
+        "tables": 1,
+        "inlineReferenceTargets": 3
       },
       "quality": {
         "substance": "SUBSTANZIELL",
@@ -18548,7 +18475,7 @@
         "count": 1
       },
       "metrics": {
-        "words": 742,
+        "words": 822,
         "headings": 15,
         "images": 0,
         "tables": 1,
@@ -20158,7 +20085,7 @@
         "count": 4
       },
       "metrics": {
-        "words": 1809,
+        "words": 1767,
         "headings": 33,
         "images": 0,
         "tables": 0,
@@ -20925,6 +20852,53 @@
       }
     },
     {
+      "file": "OTA-TEC-0098-2026-DE.md",
+      "signature": "OTA-TEC-0098-2026-DE",
+      "series": "TEC",
+      "year": "2026",
+      "language": "DE",
+      "canonical": {
+        "title": "Tharsis Hub — Thermalkontrolle und Radiatorfelder",
+        "summary": "Phase-2-Dossier der segmentierten Wärmeaufnahme, -verteilung und -abfuhr mit staubtoleranten Radiatorfeldern.",
+        "relatedCount": 2
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "## Evidenzgrenze [R] Marsradiatoren besitzen keinen universellen W/m²-Wert. Leistung hängt u. a. von Temperatur, Emissivität, Solarabsorptivität, Orientierung, Sichtfaktoren, atmosphärischer IR-Last, dünner Konvektion (klein bei Windstille, aber nicht vernachlässigbar und im Sturm bis zur Größenordnung der Strahlungsleistung; Vorzeichen umgebungsabhängig,…"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [],
+        "count": 0
+      },
+      "metrics": {
+        "words": 488,
+        "headings": 9,
+        "images": 0,
+        "tables": 0,
+        "inlineReferenceTargets": 2
+      },
+      "quality": {
+        "substance": "KURZ",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": false,
+        "flags": [
+          "NO_VISUAL"
+        ],
+        "priority": 2
+      }
+    },
+    {
       "file": "OTA-TEC-0105-2026-DE.md",
       "signature": "OTA-TEC-0105-2026-DE",
       "series": "TEC",
@@ -20958,6 +20932,53 @@
         "headings": 12,
         "images": 0,
         "tables": 1,
+        "inlineReferenceTargets": 0
+      },
+      "quality": {
+        "substance": "KURZ",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": false,
+        "flags": [
+          "NO_VISUAL"
+        ],
+        "priority": 2
+      }
+    },
+    {
+      "file": "OTA-TEC-0106-2026-DE.md",
+      "signature": "OTA-TEC-0106-2026-DE",
+      "series": "TEC",
+      "year": "2026",
+      "language": "DE",
+      "canonical": {
+        "title": "Tharsis Hub — Kommunikation, Navigation und Systemkontrolle",
+        "summary": "Phase-2-Dossier des lokal autonomen Kommunikations-, Navigations- und Leitsystems mit räumlich getrennten Kontrollkernen.",
+        "relatedCount": 1
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "## Evidenzgrenze [R] Real gedeckt ist das Separationsprinzip: Das Deep Space Network betreibt drei um rund 120° versetzte Komplexe, weil zwei für durchgehende Abdeckung nicht reichen; Kommunikationspfade werden real über Common-Mode- und Kanalisolationsanalysen voneinander getrennt. [F] Die Zwei-Stationen-Redundanz und die drei Oberflächen-Relay-/Navigati…"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [],
+        "count": 0
+      },
+      "metrics": {
+        "words": 586,
+        "headings": 11,
+        "images": 0,
+        "tables": 0,
         "inlineReferenceTargets": 0
       },
       "quality": {
@@ -22208,7 +22229,7 @@
         "title": null,
         "author": null,
         "classification": null,
-        "excerpt": "**Dokumenttyp:** Organisatorische Analyse **Signatur:** OTA-ORG-0006-2025-DE **Version:** 1.0 **Status:** Kanonisch"
+        "excerpt": "**Dokumenttyp:** Organisatorische Analyse **Signatur:** OTA-ORG-0006-2025-DE **Version:** 1.0 **Status:** Aktiv"
       },
       "titleReview": {
         "tier": "OK",

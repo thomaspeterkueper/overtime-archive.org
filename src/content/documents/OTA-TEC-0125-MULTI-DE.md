@@ -29,7 +29,7 @@ migrationNote: "Migriert von OTA-TEC-0037-MULTI-DE (Drive-Ordner 'Die Kette vom 
 **Dokumenttyp:** Technische Spezifikation
 **Temporaler Status:** Historisch · ca. 1700 BCE
 **Epistemologie:** `[F]` Fiktiv — Konstruierte Sprache
-**Status:** Kanonisch
+**Status:** Aktiv
 
 `[KN-0.1]` Mishkenaz ist eine konstruierte Sakralsprache, die als fiktives Interpretationssystem für die Symbole des Phaistos-Diskos dient. Sie basiert auf dem Polaritätsprinzip: Grammatisches Geschlecht als Funktions-System, nicht als biologische Kategorie. — T.P.K.
 
