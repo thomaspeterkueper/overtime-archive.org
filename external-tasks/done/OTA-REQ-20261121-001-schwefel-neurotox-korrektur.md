@@ -1,6 +1,6 @@
 # OTA-REQ-20261121-001 – OTA-SCI-0023-2025-DE (Schwefel, Quellen und Bewusstsein): Quellen und Mechanismus korrigieren, Realteil nach KUE kürzen
 
-Status: open
+Status: done
 Datum: 2026-11-21
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-21-OTA-SCI-0023-2025-DE.md`
@@ -47,3 +47,15 @@ C. **Mit KUE-Dokument (ECO-ARC-0038 §3a):** Die [R]-Blöcke in §1.1, §1.2, §
 - `kueper.com`: EXT-OTA-KUE-20261121-001 (neues Dokument).
 - `OTA-LSC-0002-2026-DE` (Schwefel im Bewusstsein) und `OTA-SCI-0022-2025-DE` verweisen thematisch auf dasselbe Feld; bei ihrer Begutachtung auf denselben KUE-Verweis prüfen.
 - `status/ota-kue-zuordnung.md` (kueper-ecosystem): Zeile OTA-SCI-0023 aktualisiert.
+
+## Erledigt
+
+Status: done
+Erledigt: 2026-12-02 (Claude, mit Thomas; Thomas-Entscheidung 02.12.2026 (OTA-Grundsatzregeln, claude-laeufe.md 2.5.0))
+
+## Umgesetzt
+
+- B1: §V Kernaussage 3 in OTA-SCI-0023 v1.4 wie vorgeschlagen umgesetzt (Geruchsbelästigung, leichte Angst- und Konzentrationssymptome [R]; DMN-Aktivierung als Extrapolation [I]).
+- B2: In KN-5.1 „bewusstseinserweiternd“ wörtlich belassen, aber als Setzung dieses Archivs [I] kenntlich gemacht, mit kurzem Hinweis auf den realen Stand (Gasotransmitter-Befunde betreffen körpereigene, sehr niedrige Konzentrationen, nicht eingeatmete Dämpfe).
+- B3: In KN-5.1 die Kette „TRP-Kanal-Aktivierung“ an Kim et al. 2023 angeglichen und als [I] gekennzeichnet (Hemmstoffe verhindern den Effekt; in vitro ab etwa 5 ppm Sulfid im Medium, in vivo 1000 ppm H₂S).
+- Modell, narrative Lesart (§III.5), §IV und die übrigen Kuratornotizen unverändert; Revisionsverlauf um Version 1.4 ergänzt.
