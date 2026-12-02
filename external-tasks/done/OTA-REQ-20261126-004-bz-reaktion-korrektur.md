@@ -1,12 +1,12 @@
 # OTA-REQ-20261126-004 – OTA-SCI-0063-2026-DE (Belousov-Zhabotinsky-Reaktion): Quellen und Realteil korrigieren, danach Realteil auf Verweis nach KUE kürzen
 
-Status: open
+Status: done
 Datum: 2026-11-26
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-26-OTA-SCI-0063-2026-DE.md`
 Zuordnung: Teile nach KUE – I (ohne Leitsatz), II 2.1–2.2 (ohne den Absatz „Das Motiv: …“), III, IV, 5.1 und die Zeilen 2–3 von IX sind werkneutraler Realteil; Werkbezug liegt im Leitsatz von I, im Motiv-Absatz von 2.2, in 5.2, VI, VII, VIII, IX Zeile 1 und XI. Neues KUE-Dokument „Belousov-Zhabotinsky-Reaktion“ per `kueper.com/external-tasks/open/EXT-OTA-KUE-20261126-004.md`.
 Voraussetzung: Punkt A sofort umsetzbar. Punkt B erst, wenn das KUE-Dokument aus EXT-OTA-KUE-20261126-004 in `kueper.com/main` gemergt ist (Signatur dort vergeben: `KUE-SCI-0228-2026-DE`, im Folgenden `KUE-SCI-NNNN`). Punkt C wartet auf Thomas.
-Claude-Status: wartet auf Thomas (nur Punkt C – Motiv „kein Ursprung“ in 8.2/8.3)
+Claude-Status: entschieden – Thomas-Entscheidung 02.12.2026 (OTA-Grundsatzregeln, claude-laeufe.md 2.5.0)
 Erfasst den Eintrag zu OTA-SCI-0063 aus `OTA-REQ-20261106-quellenpruefung.md` (2 fehlerhafte Angaben).
 
 ## Anlass
@@ -45,7 +45,7 @@ B. **Mit KUE-Dokument (ECO-ARC-0038 §3a):** Abschnittsüberschriften I–V blei
    - X: auf „Realgrundlage: `DOC:KUE:KUE-SCI-NNNN`“ plus [1], [3], [4], [5] kürzen.
    - Versionssprung v1.2, Revisionsvermerk „<Datum>: Realteil nach DOC:KUE:KUE-SCI-NNNN ausgelagert (OTA-REQ-20261126-004 B).“ VI, VII, VIII und XI bleiben wörtlich. Nicht stärker kennzeichnen als KUE.
 
-C. **Claude-Status: wartet auf Thomas** – Setzung und Kuratornotizen stützen sich auf „keinen Ursprungspunkt der Welle“ (8.2, `[F mit R-Anker]`) und „versucht, den Ursprung zu lokalisieren – und findet keinen“ (8.3). Real gehen BZ-Zielwellen von lokalen Schrittmacherzentren aus (meist zufällige Störstellen), Spiralen rotieren um einen Kern. Das Motiv trägt weiter, wenn es auf „kein Urheber, keine Absicht“ statt „kein Ursprung“ zielt. Vorschlag für 8.2: „In der BZ-Reaktion gibt es keinen Ursprungspunkt der Welle.“ → „In der BZ-Reaktion hat die Welle keinen Urheber: Wo sie beginnt, entscheidet eine zufällige Störstelle, keine Absicht.“ 8.3 und KN-2 (Gutachter als „Gleichgewichtsmodell“) sowie VII (Tabelle `[R-Anker]`) bleiben bis zur Entscheidung unberührt; die Formulierung „Belousovs Gutachter übersahen die Nichtgleichgewichts-Bedingung“ ist mit der Quellenlage vereinbar.
+C. **Claude-Status: entschieden (Thomas-Entscheidung 02.12.2026)** – Setzung und Kuratornotizen stützen sich auf „keinen Ursprungspunkt der Welle“ (8.2, `[F mit R-Anker]`) und „versucht, den Ursprung zu lokalisieren – und findet keinen“ (8.3). Real gehen BZ-Zielwellen von lokalen Schrittmacherzentren aus (meist zufällige Störstellen), Spiralen rotieren um einen Kern. Das Motiv trägt weiter, wenn es auf „kein Urheber, keine Absicht“ statt „kein Ursprung“ zielt. Vorschlag für 8.2: „In der BZ-Reaktion gibt es keinen Ursprungspunkt der Welle.“ → „In der BZ-Reaktion hat die Welle keinen Urheber: Wo sie beginnt, entscheidet eine zufällige Störstelle, keine Absicht.“ 8.3 und KN-2 (Gutachter als „Gleichgewichtsmodell“) sowie VII (Tabelle `[R-Anker]`) bleiben bis zur Entscheidung unberührt; die Formulierung „Belousovs Gutachter übersahen die Nichtgleichgewichts-Bedingung“ ist mit der Quellenlage vereinbar.
 
 ## Wirkung
 
@@ -62,3 +62,13 @@ C. **Claude-Status: wartet auf Thomas** – Setzung und Kuratornotizen stützen 
 - Hinweis aus EXT-KUE-OTA-20261127-005 zu Huang et al. 2004 (*Journal of Neuroscience* 24(44), 9897–9902 statt *Neuron*): In OTA-Dokumenten ist Huang et al. 2004 nicht zitiert; die Zeile zu Spiralwellen im Hirngewebe verweist jetzt auf KUE-SCI-0228, wo die korrekte Angabe steht. Nichts weiter zu ändern.
 - **Punkt C** offen, wartet auf Thomas.
 
+## Erledigt
+
+Status: done
+Erledigt: 2026-12-02 (Claude, mit Thomas; Thomas-Entscheidung 02.12.2026 (OTA-Grundsatzregeln, claude-laeufe.md 2.5.0))
+
+## Umgesetzt
+
+- C, 8.2: „In der BZ-Reaktion gibt es keinen Ursprungspunkt der Welle.“ → „In der BZ-Reaktion hat die Welle keinen Urheber: Wo sie beginnt, entscheidet eine zufällige Störstelle, keine Absicht.“ (OTA-SCI-0063 v1.3).
+- C, 8.3: Zuvas vergebliche Ursprungssuche ist Handlung und bleibt wörtlich `[F]`; Kuratorische Markierung zum realen Stand ergänzt (Schrittmacherzentren an zufälligen Störstellen, Spiralen um einen Kern; Ausgangsort ja, Urheber nein).
+- KN-2 und VII bleiben unverändert („falsches Modell“/Gleichgewichtsmodell ist mit der Quellenlage vereinbar).

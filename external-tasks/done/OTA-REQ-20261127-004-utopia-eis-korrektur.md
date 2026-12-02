@@ -1,6 +1,6 @@
 # OTA-REQ-20261127-004 – OTA-SCI-0090-2026-DE (Utopia Planitia – Untergrundeis): Quellen und Eisangaben korrigieren, danach Realteil auf Verweis nach KUE kürzen
 
-Status: open (A und B umgesetzt 30.11.2026; offen nur C – wartet auf Thomas)
+Status: done
 Datum: 2026-11-27
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-27-OTA-SCI-0090-2026-DE.md`
@@ -27,7 +27,7 @@ B. **Mit KUE-Dokument (ECO-ARC-0038 §3a):**
    - Frontmatter: `relatedDocuments` um `DOC:KUE:KUE-SCI-0202-2026-DE` und `DOC:KUE:KUE-SCI-NNNN` ergänzen, sofern das Schema KUE-Ziele zulässt (sonst nur im Text); `epistemicStatus` auf ["R", "H", "F"] (den nicht standardisierten Marker „OFFEN“ entfernen).
    - Versionssprung v1.1, Revisionsvermerk: „<Datum> | v1.1: Realteil nach DOC:KUE:KUE-SCI-NNNN und DOC:KUE:KUE-SCI-0202-2026-DE ausgelagert (OTA-REQ-20261127-004 B).“ §1, §4–§8 und §10 bleiben wörtlich. Nicht stärker kennzeichnen als KUE.
 
-C. **Claude-Status: wartet auf Thomas** – Der NOXIA-Arbeitskorridor (§5, 44–47° N / 105–115° E, Mittelpunkt 45° N / 110° E) liegt in der Breitenzone der SHARAD-Einheit und nahe dem HRSC-Bildzentrum von 2026 (43° N / 102° E). Das stützt die Setzung, ändert sie aber nicht. Ob §5 oder §8 („Eisreinheit im gewählten Teilgebiet“) einen Hinweis darauf erhalten soll, entscheidet Thomas.
+C. **Claude-Status: entschieden (Thomas-Entscheidung 02.12.2026)** – Der NOXIA-Arbeitskorridor (§5, 44–47° N / 105–115° E, Mittelpunkt 45° N / 110° E) liegt in der Breitenzone der SHARAD-Einheit und nahe dem HRSC-Bildzentrum von 2026 (43° N / 102° E). Das stützt die Setzung, ändert sie aber nicht. Ob §5 oder §8 („Eisreinheit im gewählten Teilgebiet“) einen Hinweis darauf erhalten soll, entscheidet Thomas.
 
 ## Wirkung
 
@@ -39,3 +39,12 @@ C. **Claude-Status: wartet auf Thomas** – Der NOXIA-Arbeitskorridor (§5, 44�
 2026-11-30 – Ökosystem-Kreislauf (Claude), Branch `claude/OTA-REQ-20261127-004`. `OTA-SCI-0090-2026-DE` v1.1: Das KUE-Dokument ist als `KUE-SCI-0233-2026-DE` in `kueper.com/main` (EXT-OTA-KUE-20261127-003). A und B in einem Schritt: §2/§3 durch „2. Reale Basis (Kurzfassung)“ ersetzt (Zhurong-Erstautor und SHARAD-Angaben damit korrigiert, Satz zur Siedlung wörtlich), Quellen auf die Realgrundlage gekürzt, `relatedDocuments` um KUE-SCI-0202 und KUE-SCI-0233 ergänzt, Marker „OFFEN“ aus `epistemicStatus` entfernt, Revisionsvermerke v1.0.1 und v1.1. §1 und die Werkabschnitte wörtlich; durch die Zusammenlegung sind §4–§10 jetzt §3–§9.
 
 Für C gilt deshalb: NOXIA-Arbeitskorridor jetzt §4, „Eisreinheit im gewählten Teilgebiet“ jetzt in §7 (Offene Punkte). Die Frage an Thomas bleibt unverändert.
+
+## Erledigt
+
+Status: done
+Erledigt: 2026-12-02 (Claude, mit Thomas; Thomas-Entscheidung 02.12.2026 (OTA-Grundsatzregeln, claude-laeufe.md 2.5.0))
+
+## Umgesetzt
+
+- C: OTA-SCI-0090 v1.1.1, §4 (NOXIA-Arbeitskorridor): Kuratorischer Hinweis zum realen Stand ergänzt (Korridor in der Breitenzone der SHARAD-Eiseinheit 39–49° N, nahe dem HRSC-Bildzentrum 2026 bei 43° N / 102° E; Verweis auf `DOC:KUE:KUE-SCI-0233-2026-DE`). Setzung (Korridor, Mittelpunkt) und §7 „Eisreinheit im gewählten Teilgebiet“ unverändert; der Hinweis verweist auf §7.
