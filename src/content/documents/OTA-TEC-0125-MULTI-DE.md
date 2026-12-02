@@ -5,13 +5,13 @@ series: "TEC"
 seriesNumber: 125
 year: 2026
 language: "DE"
-version: "v1.0"
+version: "v1.0.1"
 status: "AKTIV"
 accessLevel: 0
 epistemicStatus: ["F"]
 universe: ["Baumeister-Universum"]
 tags: ["Mishkenaz", "Sakralsprache", "Phaistos-Diskos", "Grammatik", "Aktivierungssequenzen"]
-relatedDocuments: ["OTA-CUL-0020-MULTI-DE", "OTA-FND-0027-2026-DE", "OTA-ARC-0005-2026-DE"]
+relatedDocuments: ["OTA-CUL-0020-MULTI-DE", "OTA-FND-0038-2026-DE", "OTA-ARC-0005-2026-DE"]
 summary: "Mishkenaz Sprachsystem — konstruierte Sakralsprache als fiktives Interpretationssystem für die Symbole des Phaistos-Diskos. Basiert auf dem Polaritätsprinzip: grammatisches Geschlecht als Funktions-System."
 kg:
   schema: KXF-0.2
@@ -119,7 +119,7 @@ A-Modus (Adams Weg):
 ## Querverweise
 
 - → OTA-CUL-0020-MULTI-DE: Mishkenaz Symbolsprache
-- → OTA-FND-0027-2026-DE: Trauma als Frequenzblockade
+- → OTA-FND-0038-2026-DE: Trauma als Frequenzblockade
 - → OTA-ARC-0005-2026-DE: Mishkenaz Vernetzungsdokument
 
 ---
@@ -130,6 +130,7 @@ A-Modus (Adams Weg):
 |---|---|
 | **2026-05-08** | v1.0 erstellt (ursprünglich als DOCX). — T.P.K. |
 | **2026-09-07** | Migration von OTA-TEC-0037-MULTI-DE auf OTA-TEC-0125-MULTI-DE (Nummernkollision mit NOXIA-VEX-47-Explorationsdrohne im Master-Repo). Konvertierung von DOCX zu Markdown, KXF-0.2-Frontmatter ergänzt. Inhalt sonst unverändert. |
+| **2026-12-02** | v1.0.1: Querverweis „Trauma als Frequenzblockade“ von OTA-FND-0027-2026-DE (dort steht ein anderes Dokument) auf OTA-FND-0038-2026-DE umgestellt, wo das Drive-Dokument jetzt liegt (Request `EXT-ECO-OTA-20261122-002`; Thomas-Entscheidung 02.12.2026). |
 
 ---
 
