@@ -1,11 +1,11 @@
 # OTA-REQ-20261030-001 – OTA-SCI-0026-2025-DE (SABRE-Vorkühler): Realgrundlage aktualisieren
 
-Status: open
+Status: done
 Datum: 2026-10-30
 Quelle: Begutachtung nach ECO-ARC-0037 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-10-30-OTA-SCI-0026-2025-DE.md`
 Betrifft: [R]/[T]-Abschnitte (I, II, III, V, VI, Quellen). Die 2091-Extrapolationen (SABRE-XII, Inconel-X, VII) sind Setzung und bleiben unberührt; Punkt 1 berührt aber die Weltlinie.
-Claude-Status: wartet auf Thomas – nur noch Punkt 1, Weltlinien-Mechanismus: wie SABRE nach der Insolvenz in der OTA-Weltlinie zu Skylon/ASCE kommt (z. B. Übernahme der Rechte, staatliches Programm). Realgrundlage und [F]-Kennzeichnung sind umgesetzt (2026-12-02).
+Claude-Status: entschieden – Thomas-Entscheidung 02.12.2026 (OTA-Grundsatzregeln, claude-laeufe.md 2.5.0)
 
 ## Befunde und Änderungsvorschlag
 
@@ -27,3 +27,13 @@ Claude-Status: wartet auf Thomas – nur noch Punkt 1, Weltlinien-Mechanismus: w
 Zu Punkt 1: Die Administratoren (PwC) haben im Juni 2025 einen bevorzugten Bieter ausgewählt (Name nicht veröffentlicht); Anfang Dezember 2025 war der Verkauf von IP und Sachwerten noch nicht abgeschlossen, bei Scheitern ist eine Auktion vorgesehen (Perry, D., FlightGlobal, Dez. 2025: https://www.flightglobal.com/aerospace/reaction-engines-asset-sale-progresses-as-administrators-continue-talks-with-preferred-bidder/165531.article). Ein Abschluss bis Ende 2026 ist nicht belegt. Für die Weltlinien-Frage (wie SABRE zu Skylon/ASCE kommt) ist ein späterer Käufer der Rechte als realer Anker denkbar – Entscheidung weiter bei Thomas. Prüfbericht: `kueper-ecosystem/reviews/2026-12-01-OTA-SCI-0029-2025-DE.md`.
 
 Teilweise erledigt: 2026-12-02 (Claude, mit Thomas) – In `OTA-SCI-0026-2025-DE` v1.1 umgesetzt: Punkt 1 Realteil (Abschnitt 3.3 „Stand 2026“ mit Insolvenz und Verkaufsstand, Entwicklungspfad 4.1 und Plattformen VII.2 als [F] mit Kuratornote KN-04, `epistemicStatus` + F), Punkte 2–7 (Kühlmedium, HTX-Bodentest und Tabelle V, Staupunktrechnung und ~520 MW, Schub 2× 400 kN, Zitat als Kuratorparaphrase, Status-Kopf AKTIV). Offen: Weltlinien-Mechanismus, wie SABRE nach der Insolvenz in der OTA-Weltlinie zu Skylon/ASCE kommt (wartet auf Thomas).
+
+## Erledigt
+
+Status: done
+Erledigt: 2026-12-02 (Claude, mit Thomas; Thomas-Entscheidung 02.12.2026 (OTA-Grundsatzregeln, claude-laeufe.md 2.5.0))
+
+## Umgesetzt
+
+- `OTA-SCI-0026-2025-DE` v1.2: Punkt 1 Weltlinien-Mechanismus – neuer Abschnitt 3.4 „Weltlinie: Fortführung als staatliches Programm“ [F]: Nach der realen Insolvenz von Reaction Engines (Okt. 2024) übernehmen in der OTA-Weltlinie UK und ESA Rechte und Team in ein staatliches Programm; Kuratornote KN-05 zum realen Stand (Übernahme nicht belegt, Verkauf nicht abgeschlossen), KN-04 verweist auf 3.4.
+- Realgrundlage und Punkte 2–7 waren bereits in v1.1 umgesetzt.

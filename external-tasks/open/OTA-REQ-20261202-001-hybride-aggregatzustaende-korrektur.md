@@ -6,7 +6,7 @@ Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-02-OTA-SCI-0035-2026-DE.md`
 Zuordnung: Teile nach KUE – werkneutraler Realteil sind I, II, III, IV, V, VI, 7.1, das Zitat in 7.2, 8.1 und IX. Werkbezug bleibt vollständig: Kuratoranmerkung, KN-01 bis KN-05, 7.2 „Mechanismus (spekulativ)“, 7.3, 8.2, 8.3 [F]. Neues KUE-Dokument per `kueper.com/external-tasks/open/EXT-OTA-KUE-20261202-001.md`.
 Voraussetzung: Punkt A sofort umsetzbar. Punkt B erst, wenn das KUE-Dokument aus EXT-OTA-KUE-20261202-001 in `kueper.com/main` gemergt ist (Signatur dort vergeben, im Folgenden `KUE-SCI-NNNN`). Punkt C.1 wartet auf Thomas (C.2–C.4 entschieden und umgesetzt).
-Claude-Status: wartet auf Thomas (nur noch C.1 – kaputte Werkverweise OTA-TEC-0030-2026-DE „Nanokatalysatoren für Mars-Infrastruktur“ und OTA-TEC-0002-2095-DE „Tesla-Resonanz-Module“: kein vorhandenes Dokument passt eindeutig – OTA-TEC-0030-2091-DE ist Spektroskopie, OTA-TEC-0029-2048-DE ist Quantensensorik/LOD, ein Tesla-Resonanz-Modul-Dokument existiert unter keiner der andernorts genannten Signaturen; umstellen, als geplant kennzeichnen oder streichen?). C.2–C.4 am 02.12.2026 umgesetzt (v1.1).
+Claude-Status: entschieden – Thomas-Entscheidung 02.12.2026 (OTA-Grundsatzregeln, claude-laeufe.md 2.5.0): C.1 kaputte Werkverweise gestrichen (v1.2); C.2–C.4 am 02.12.2026 umgesetzt (v1.1). Offen bleiben nur A und B (normale Bearbeitung).
 Erfasst die beiden ungeprüften Einzelangaben zu OTA-SCI-0035-2026 aus `status/quellenpruefung-2026-11.md`.
 
 ## Anlass
@@ -53,7 +53,7 @@ B. **Mit KUE-Dokument (ECO-ARC-0038 §3a):**
    - QUELLEN auf „Realgrundlage: `DOC:KUE:KUE-SCI-NNNN`“ plus Leist et al. 2025 kürzen; OTA-interne Referenzen bleiben. Kuratoranmerkung, KN-01 bis KN-05, 8.1 bis 8.3 bleiben wörtlich (in der Fassung nach A).
    - Versionssprung v1.2, Revisionsvermerk „<Datum> | v1.2: Realteil nach DOC:KUE:KUE-SCI-NNNN ausgelagert (OTA-REQ-20261202-001 B).“ Nicht stärker kennzeichnen als KUE.
 
-C. **Claude-Status: C.2–C.4 entschieden (Thomas, 02.12.2026) und in v1.1 umgesetzt; C.1 wartet auf Thomas:**
+C. **Claude-Status: C.1–C.4 entschieden (Thomas, 02.12.2026); C.2–C.4 in v1.1, C.1 (streichen) in v1.2 umgesetzt:**
    1. Kaputte Werkverweise: `OTA-TEC-0030-2026-DE` („Nanokatalysatoren für Mars-Infrastruktur“, in 7.3 und VERWANDTE DOKUMENTE) und `OTA-TEC-0002-2095-DE` („Tesla-Resonanz-Module“, QUELLEN 9 und VERWANDTE DOKUMENTE) existieren nicht. Thomas entscheidet: auf vorhandene Dokumente umstellen (Tesla-Resonanz-Module werden andernorts als OTA-TEC-0029-2048/-2091 geführt, OTA-TEC-0030-2091-DE ist „Molekulare Spektroskopie für Mars-Exploration“), als geplant kennzeichnen oder streichen.
    2. KN-02: „Eine Flüssigkeit, die 1000 Grad unter ihrem Gefrierpunkt stabil bleibt, sollte nach klassischer Thermodynamik nicht existieren.“ – Unterkühlung ist mit der klassischen Thermodynamik verträglich (metastabil, kinetisch gehemmt). Kuratornotiz, bleibt; Thomas entscheidet, ob „stabil“ → „metastabil“ und der Halbsatz abgeschwächt wird.
    3. Kuratoranmerkung: „erweiterten … diese Kategorien um eine vierte: **hybride Aggregatzustände**“ ist stärker als Arbeit und Mitteilungen („may herald a new form of matter“); Kopfwort „Kanonisch“ vs. `status: AKTIV`. Setzung, bleibt; nur Hinweis.
@@ -67,3 +67,5 @@ C. **Claude-Status: C.2–C.4 entschieden (Thomas, 02.12.2026) und in v1.1 umges
 - `status/ota-kue-zuordnung.md` (kueper-ecosystem): Zeile OTA-SCI-0035-2026 aktualisiert.
 
 Teilweise erledigt: 2026-12-02 (Claude, mit Thomas) – C.2–C.4 in OTA-SCI-0035-2026-DE v1.1 umgesetzt: KN-02 „stabil“ → „metastabil“, Thermodynamik-Halbsatz korrigiert; Kuratoranmerkung an „may herald a new form of matter“ angeglichen; Marker VII geteilt („[R] Kontext / [S] Spekulativ“); Kopf „Status: Aktiv“ entspricht Frontmatter (Regel 2). Offen: C.1 kaputte Werkverweise OTA-TEC-0030-2026-DE und OTA-TEC-0002-2095-DE (wartet auf Thomas); A und B normale Bearbeitung (A dann v1.2).
+
+Teilweise erledigt: 2026-12-02 (Claude, mit Thomas) – C.1 in OTA-SCI-0035-2026-DE v1.2 umgesetzt: kaputte Werkverweise OTA-TEC-0030-2026-DE (7.3, VERWANDTE DOKUMENTE) und OTA-TEC-0002-2095-DE (QUELLEN 9, VERWANDTE DOKUMENTE) gestrichen, Revisionsvermerk ergänzt. Offen: A und B normale Bearbeitung (A dann v1.3, B erst nach KUE-Merge); nichts mehr wartet auf Thomas.
