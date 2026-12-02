@@ -70,3 +70,8 @@ Drive-Sammelordner: https://drive.google.com/drive/folders/1NTHoNwJboWQiDur6BDoG
 - [TEM-032 – Quantengravitation und Postselektion](TEM-032-quantum-gravity-postselection.md): Saldanha/Marletto/Vedral, *Physical Review A* 114 (2026), DOI 10.1103/df22-8kb6.
 - Relevanz für TEM-030/031: konditionierte Impulsanzeige und konditionierte Uhrenanzeige sind getrennte Größen; beide erfordern Kontrolle der Erfolgsraten und der unbedingten Gesamtdaten.
 - 10⁻⁴ Postselektionsquote im Modellbeispiel → TEM-030-Pilot mit 1.920 Rohereignissen nicht als Test dieses seltenen Effekts geeignet. Keine bestätigte Antigravitation, keine Gold-/Eigenzeit-Kausalbeziehung und kein Tech-Unlock.
+
+## TEM-033 – LHCb / seltene B-Zerfälle als indirekte Präzisionssonde (02.12.2026)
+- [TEM-033 – Zeptoverse, seltene B-Meson-Zerfälle und indirekte Sensorik](TEM-033-zeptoverse-rare-decays.md).
+- Originalbefund (CERN 03.11.2026; arXiv:2611.00230): 3,2σ-Evidenz für `B⁰→μ⁺μ⁻`, mit Standardmodell konsistent, **keine neue Naturkraft entdeckt**.
+- Methodischer Transfer: streng getrennter Rare-Event-Sensor für künftige NOXIA-Forschung (Hintergrundmodell, Effizienz, Likelihood, Blind-Holdout, Replikation); keine Vermischung mit TEM-031/032-Postselektion, kein Zusammenhang mit Gold/Eigenzeit nachgewiesen.
