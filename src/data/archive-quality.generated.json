@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-02T13:36:25.598Z",
+  "generatedAt": "2026-12-02T13:42:27.465Z",
   "summary": {
     "documents": 341,
-    "substantial": 193,
-    "short": 108,
-    "fragments": 40,
+    "substantial": 196,
+    "short": 106,
+    "fragments": 39,
     "genericTitles": 67,
     "genericSummaries": 41,
     "relationGaps": 270,
     "withoutVisuals": 335,
     "titleReviewA": 0,
-    "titleReviewB": 4,
-    "titleReviewC": 63,
+    "titleReviewB": 5,
+    "titleReviewC": 62,
     "titleReviewOK": 274,
     "safeTitleCandidates": 0,
     "summaryCandidates": 19,
-    "relationCandidates": 1127,
+    "relationCandidates": 1129,
     "safeRelationCandidates": 0
   },
   "documents": [
@@ -502,63 +502,6 @@
           "RELATION_GAP",
           "NO_VISUAL",
           "NO_HEADINGS"
-        ],
-        "priority": 10
-      }
-    },
-    {
-      "file": "OTA-TEC-0003-2087-DE.md",
-      "signature": "OTA-TEC-0003-2087-DE",
-      "series": "TEC",
-      "year": "2087",
-      "language": "DE",
-      "canonical": {
-        "title": "Cydonia Robotics Surveyor-9 \\\"Spider\\\" (SN: SRV9-4402-B)",
-        "summary": "Technisches Dokument 2087 — NOXIA Generation Mars. Raumfahrttechnologie mit realer Basis.",
-        "relatedCount": 0
-      },
-      "extracted": {
-        "title": "Cydonia Robotics Surveyor-9 \"Spider\" (SN: SRV9-4402-B)",
-        "author": "Marek Kowalski (Chief Tech, Sector 4)",
-        "classification": "TECHNISCHE SPEZIFIKATION / FELD-BERICHT",
-        "excerpt": "----------------------- ----------------------------------------------- **DOC-ID** OTA-TEC-0003-2087-DE"
-      },
-      "titleReview": {
-        "tier": "OK",
-        "candidate": null,
-        "evidence": "canonical-title"
-      },
-      "candidates": {
-        "title": null,
-        "derivedTitle": null,
-        "summary": null,
-        "relations": [
-          {
-            "target": "OTA-SCI-0004-2087-DE",
-            "evidence": "inline-reference",
-            "safe": false
-          }
-        ],
-        "count": 1
-      },
-      "metrics": {
-        "words": 280,
-        "headings": 0,
-        "images": 0,
-        "tables": 0,
-        "inlineReferenceTargets": 1
-      },
-      "quality": {
-        "substance": "FRAGMENT",
-        "genericTitle": false,
-        "genericSummary": true,
-        "relationGap": true,
-        "flags": [
-          "GENERIC_SUMMARY",
-          "RELATION_GAP",
-          "NO_VISUAL",
-          "NO_HEADINGS",
-          "LOW_SUBSTANCE"
         ],
         "priority": 10
       }
@@ -1575,66 +1518,6 @@
         "images": 0,
         "tables": 0,
         "inlineReferenceTargets": 8
-      },
-      "quality": {
-        "substance": "KURZ",
-        "genericTitle": false,
-        "genericSummary": true,
-        "relationGap": true,
-        "flags": [
-          "GENERIC_SUMMARY",
-          "RELATION_GAP",
-          "NO_VISUAL",
-          "NO_HEADINGS"
-        ],
-        "priority": 8
-      }
-    },
-    {
-      "file": "OTA-RED-0016-2091-DE.md",
-      "signature": "OTA-RED-0016-2091-DE",
-      "series": "RED",
-      "year": "2091",
-      "language": "DE",
-      "canonical": {
-        "title": "Das 432-FREQ-ECHO-Signal — Unidentifizierte Transmission an Lena Kowalski",
-        "summary": "Klassifiziertes Dokument 2091 — NOXIA-Universum Stufe 3.",
-        "relatedCount": 4
-      },
-      "extracted": {
-        "title": null,
-        "author": null,
-        "classification": null,
-        "excerpt": "+-----------------------------------------------------------------------+ | **▓▓ KLASSIFIZIERT ▓▓** | | | | Freigabestufe: [EXTENDED] | +-----------------------------------------------------------------------+"
-      },
-      "titleReview": {
-        "tier": "OK",
-        "candidate": null,
-        "evidence": "canonical-title"
-      },
-      "candidates": {
-        "title": null,
-        "derivedTitle": null,
-        "summary": {
-          "value": "+-----------------------------------------------------------------------+ | **▓▓ KLASSIFIZIERT ▓▓** | | | | Freigabestufe: [EXTENDED] | +-----------------------------------------------------------------------+",
-          "evidence": "first-substantive-paragraph",
-          "safe": false
-        },
-        "relations": [
-          {
-            "target": "OTA-FND-0007-2025-DE",
-            "evidence": "inline-reference",
-            "safe": false
-          }
-        ],
-        "count": 2
-      },
-      "metrics": {
-        "words": 680,
-        "headings": 0,
-        "images": 0,
-        "tables": 1,
-        "inlineReferenceTargets": 5
       },
       "quality": {
         "substance": "KURZ",
@@ -3814,82 +3697,6 @@
       }
     },
     {
-      "file": "OTA-KOM-0002-2026-DE.md",
-      "signature": "OTA-KOM-0002-2026-DE",
-      "series": "KOM",
-      "year": "2026",
-      "language": "DE",
-      "canonical": {
-        "title": "OTA-KOM-0002-2026-DE",
-        "summary": "Weddingsong als Duett (männliche Stimme Englisch, weibliche Stimme Thai) – Komposition im NOXIA/Ranat-Ek-Kontext.",
-        "relatedCount": 0
-      },
-      "extracted": {
-        "title": null,
-        "author": null,
-        "classification": null,
-        "excerpt": "------------------------ ---------------------------------------------- **Dokumenttyp:** KOM --- Kompositionsdokument · Song · Duett-Partitur"
-      },
-      "titleReview": {
-        "tier": "C",
-        "candidate": null,
-        "evidence": "editorial-decision-required"
-      },
-      "candidates": {
-        "title": null,
-        "derivedTitle": null,
-        "summary": null,
-        "relations": [
-          {
-            "target": "OTA-NAR-XXXX",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-KOM-0003-2026-DE",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-CUL-0019",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-CUL-0020",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-KOM-0002-2026-DE-",
-            "evidence": "inline-reference",
-            "safe": false
-          }
-        ],
-        "count": 5
-      },
-      "metrics": {
-        "words": 1557,
-        "headings": 0,
-        "images": 0,
-        "tables": 1,
-        "inlineReferenceTargets": 5
-      },
-      "quality": {
-        "substance": "SUBSTANZIELL",
-        "genericTitle": true,
-        "genericSummary": false,
-        "relationGap": true,
-        "flags": [
-          "GENERIC_TITLE",
-          "RELATION_GAP",
-          "NO_VISUAL",
-          "NO_HEADINGS"
-        ],
-        "priority": 7
-      }
-    },
-    {
       "file": "OTA-KOM-0003-2026-DE.md",
       "signature": "OTA-KOM-0003-2026-DE",
       "series": "KOM",
@@ -4782,6 +4589,61 @@
       }
     },
     {
+      "file": "OTA-TEC-0003-2087-DE.md",
+      "signature": "OTA-TEC-0003-2087-DE",
+      "series": "TEC",
+      "year": "2087",
+      "language": "DE",
+      "canonical": {
+        "title": "Cydonia Robotics Surveyor-9 \\\"Spider\\\" (SN: SRV9-4402-B)",
+        "summary": "Technisches Dokument 2087 — NOXIA Generation Mars. Raumfahrttechnologie mit realer Basis.",
+        "relatedCount": 0
+      },
+      "extracted": {
+        "title": "Cydonia Robotics Surveyor-9 \"Spider\" (SN: SRV9-4402-B)",
+        "author": "Marek Kowalski (Chief Tech, Sector 4)",
+        "classification": "TECHNISCHE SPEZIFIKATION / FELD-BERICHT",
+        "excerpt": "----------------------- ----------------------------------------------- **DOC-ID** OTA-TEC-0003-2087-DE"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-SCI-0004-2087-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 1
+      },
+      "metrics": {
+        "words": 384,
+        "headings": 1,
+        "images": 0,
+        "tables": 0,
+        "inlineReferenceTargets": 1
+      },
+      "quality": {
+        "substance": "KURZ",
+        "genericTitle": false,
+        "genericSummary": true,
+        "relationGap": true,
+        "flags": [
+          "GENERIC_SUMMARY",
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 7
+      }
+    },
+    {
       "file": "OTA-TEC-0032-2091-DE.md",
       "signature": "OTA-TEC-0032-2091-DE",
       "series": "TEC",
@@ -5410,6 +5272,85 @@
           "RELATION_GAP",
           "NO_VISUAL",
           "NO_HEADINGS"
+        ],
+        "priority": 6
+      }
+    },
+    {
+      "file": "OTA-KOM-0002-2026-DE.md",
+      "signature": "OTA-KOM-0002-2026-DE",
+      "series": "KOM",
+      "year": "2026",
+      "language": "DE",
+      "canonical": {
+        "title": "OTA-KOM-0002-2026-DE",
+        "summary": "Weddingsong als Duett (männliche Stimme Englisch, weibliche Stimme Thai) – Komposition im NOXIA/Ranat-Ek-Kontext.",
+        "relatedCount": 0
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "------------------------ ---------------------------------------------- **Dokumenttyp:** KOM --- Kompositionsdokument · Song · Duett-Partitur"
+      },
+      "titleReview": {
+        "tier": "B",
+        "candidate": "Revisionsvermerk",
+        "evidence": "first-non-structural-heading"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": {
+          "value": "Revisionsvermerk",
+          "evidence": "first-non-structural-heading",
+          "safe": false
+        },
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-NAR-XXXX",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-KOM-0003-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-CUL-0019",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-CUL-0020",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-KOM-0002-2026-DE-",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 6
+      },
+      "metrics": {
+        "words": 1634,
+        "headings": 1,
+        "images": 0,
+        "tables": 1,
+        "inlineReferenceTargets": 5
+      },
+      "quality": {
+        "substance": "SUBSTANZIELL",
+        "genericTitle": true,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "GENERIC_TITLE",
+          "RELATION_GAP",
+          "NO_VISUAL"
         ],
         "priority": 6
       }
@@ -6861,219 +6802,6 @@
       }
     },
     {
-      "file": "OTA-TEC-0001-2196-DE.md",
-      "signature": "OTA-TEC-0001-2196-DE",
-      "series": "TEC",
-      "year": "2196",
-      "language": "DE",
-      "canonical": {
-        "title": "VEX — Volatile Environment eXplorer: VEX-47 Explorationsdrohne — Technische Spezifikation",
-        "summary": "Volatile Environment eXplorer (VEX) — Explorations-Technologie 2196, NOXIA-Universum.",
-        "relatedCount": 1
-      },
-      "extracted": {
-        "title": null,
-        "author": null,
-        "classification": null,
-        "excerpt": "------------------------- ------------------------------------------------ **Dokumenttyp:** Technische Spezifikation"
-      },
-      "titleReview": {
-        "tier": "OK",
-        "candidate": null,
-        "evidence": "canonical-title"
-      },
-      "candidates": {
-        "title": null,
-        "derivedTitle": null,
-        "summary": null,
-        "relations": [
-          {
-            "target": "OTA-BIO-HALBWACH-0001",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-BIO-0010",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-BIO-0011",
-            "evidence": "inline-reference",
-            "safe": false
-          }
-        ],
-        "count": 3
-      },
-      "metrics": {
-        "words": 1062,
-        "headings": 0,
-        "images": 0,
-        "tables": 0,
-        "inlineReferenceTargets": 4
-      },
-      "quality": {
-        "substance": "KURZ",
-        "genericTitle": false,
-        "genericSummary": true,
-        "relationGap": true,
-        "flags": [
-          "GENERIC_SUMMARY",
-          "RELATION_GAP",
-          "NO_VISUAL",
-          "NO_HEADINGS"
-        ],
-        "priority": 6
-      }
-    },
-    {
-      "file": "OTA-TEC-0004-2087-DE.md",
-      "signature": "OTA-TEC-0004-2087-DE",
-      "series": "TEC",
-      "year": "2087",
-      "language": "DE",
-      "canonical": {
-        "title": "GD-9 Seeker — Gravimetrie-Drohne mit AVI-Gegenmaßnahmen",
-        "summary": "GD-9 SEEKER — Explorations-Sonde 2087, NOXIA-Universum. Mars-Exploration.",
-        "relatedCount": 5
-      },
-      "extracted": {
-        "title": null,
-        "author": null,
-        "classification": null,
-        "excerpt": "------------------------- ------------------------------------------------ **Dokumenttyp:** Technische Spezifikation"
-      },
-      "titleReview": {
-        "tier": "OK",
-        "candidate": null,
-        "evidence": "canonical-title"
-      },
-      "candidates": {
-        "title": null,
-        "derivedTitle": null,
-        "summary": null,
-        "relations": [
-          {
-            "target": "OTA-TEC-0003",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-TEC-0015",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-SCI-0009",
-            "evidence": "inline-reference",
-            "safe": false
-          }
-        ],
-        "count": 3
-      },
-      "metrics": {
-        "words": 1334,
-        "headings": 0,
-        "images": 0,
-        "tables": 0,
-        "inlineReferenceTargets": 8
-      },
-      "quality": {
-        "substance": "SUBSTANZIELL",
-        "genericTitle": false,
-        "genericSummary": true,
-        "relationGap": true,
-        "flags": [
-          "GENERIC_SUMMARY",
-          "RELATION_GAP",
-          "NO_VISUAL",
-          "NO_HEADINGS"
-        ],
-        "priority": 6
-      }
-    },
-    {
-      "file": "OTA-TEC-0015-2082-DE.md",
-      "signature": "OTA-TEC-0015-2082-DE",
-      "series": "TEC",
-      "year": "2082",
-      "language": "DE",
-      "canonical": {
-        "title": "HeliosCorp LRV-15 \\\"Dust-Walker\\\" (Fahrzeug-ID: V-402)",
-        "summary": "Technisches Dokument 2082 — NOXIA-Universum. Mars-Technologie.",
-        "relatedCount": 0
-      },
-      "extracted": {
-        "title": "HeliosCorp LRV-15 \"Dust-Walker\" (Fahrzeug-ID: V-402)",
-        "author": null,
-        "classification": "TECHNISCHE SPEZIFIKATION / FAHRZEUG",
-        "excerpt": "----------------------- ----------------------------------------------- **DOC-ID** OTA-TEC-0015-2082-DE"
-      },
-      "titleReview": {
-        "tier": "OK",
-        "candidate": null,
-        "evidence": "canonical-title"
-      },
-      "candidates": {
-        "title": null,
-        "derivedTitle": null,
-        "summary": null,
-        "relations": [
-          {
-            "target": "OTA-NAR-0001-2087-DE",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-BIO-XXXX",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-ORG-0001",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-BIO-0007",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-TEC-0004",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-TEC-0016",
-            "evidence": "inline-reference",
-            "safe": false
-          }
-        ],
-        "count": 6
-      },
-      "metrics": {
-        "words": 843,
-        "headings": 0,
-        "images": 0,
-        "tables": 0,
-        "inlineReferenceTargets": 6
-      },
-      "quality": {
-        "substance": "KURZ",
-        "genericTitle": false,
-        "genericSummary": true,
-        "relationGap": true,
-        "flags": [
-          "GENERIC_SUMMARY",
-          "RELATION_GAP",
-          "NO_VISUAL",
-          "NO_HEADINGS"
-        ],
-        "priority": 6
-      }
-    },
-    {
       "file": "OTA-TEC-0018-2091-DE.md",
       "signature": "OTA-TEC-0018-2091-DE",
       "series": "TEC",
@@ -7182,55 +6910,6 @@
           "GENERIC_TITLE",
           "RELATION_GAP",
           "NO_VISUAL"
-        ],
-        "priority": 6
-      }
-    },
-    {
-      "file": "OTA-TEC-0019-2095-DE.md",
-      "signature": "OTA-TEC-0019-2095-DE",
-      "series": "TEC",
-      "year": "2095",
-      "language": "DE",
-      "canonical": {
-        "title": "Künstliche Schumann-Generatoren — Technische Spezifikation",
-        "summary": "Künstliche Schumann-Generatoren 2095 — Frequenztechnologie für Mars-Kolonien, NOXIA-Universum.",
-        "relatedCount": 3
-      },
-      "extracted": {
-        "title": null,
-        "author": null,
-        "classification": null,
-        "excerpt": "---------------------- ------------------------------------------------ **Dokumenttyp:** Technische Spezifikation"
-      },
-      "titleReview": {
-        "tier": "OK",
-        "candidate": null,
-        "evidence": "canonical-title"
-      },
-      "candidates": {
-        "title": null,
-        "derivedTitle": null,
-        "summary": null,
-        "relations": [],
-        "count": 0
-      },
-      "metrics": {
-        "words": 561,
-        "headings": 0,
-        "images": 0,
-        "tables": 0,
-        "inlineReferenceTargets": 3
-      },
-      "quality": {
-        "substance": "KURZ",
-        "genericTitle": false,
-        "genericSummary": true,
-        "relationGap": false,
-        "flags": [
-          "GENERIC_SUMMARY",
-          "NO_VISUAL",
-          "NO_HEADINGS"
         ],
         "priority": 6
       }
@@ -8785,6 +8464,65 @@
       }
     },
     {
+      "file": "OTA-RED-0016-2091-DE.md",
+      "signature": "OTA-RED-0016-2091-DE",
+      "series": "RED",
+      "year": "2091",
+      "language": "DE",
+      "canonical": {
+        "title": "Das 432-FREQ-ECHO-Signal — Unidentifizierte Transmission an Lena Kowalski",
+        "summary": "Klassifiziertes Dokument 2091 — NOXIA-Universum Stufe 3.",
+        "relatedCount": 4
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "+-----------------------------------------------------------------------+ | **▓▓ KLASSIFIZIERT ▓▓** | | | | Freigabestufe: [EXTENDED] | +-----------------------------------------------------------------------+"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": {
+          "value": "+-----------------------------------------------------------------------+ | **▓▓ KLASSIFIZIERT ▓▓** | | | | Freigabestufe: [EXTENDED] | +-----------------------------------------------------------------------+",
+          "evidence": "first-substantive-paragraph",
+          "safe": false
+        },
+        "relations": [
+          {
+            "target": "OTA-FND-0007-2025-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 2
+      },
+      "metrics": {
+        "words": 778,
+        "headings": 1,
+        "images": 0,
+        "tables": 1,
+        "inlineReferenceTargets": 5
+      },
+      "quality": {
+        "substance": "KURZ",
+        "genericTitle": false,
+        "genericSummary": true,
+        "relationGap": true,
+        "flags": [
+          "GENERIC_SUMMARY",
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 5
+      }
+    },
+    {
       "file": "OTA-RED-0025-2155-EN.md",
       "signature": "OTA-RED-0025-2155-EN",
       "series": "RED",
@@ -8889,6 +8627,221 @@
           "RELATION_GAP",
           "NO_VISUAL",
           "NO_HEADINGS"
+        ],
+        "priority": 5
+      }
+    },
+    {
+      "file": "OTA-TEC-0001-2196-DE.md",
+      "signature": "OTA-TEC-0001-2196-DE",
+      "series": "TEC",
+      "year": "2196",
+      "language": "DE",
+      "canonical": {
+        "title": "VEX — Volatile Environment eXplorer: VEX-47 Explorationsdrohne — Technische Spezifikation",
+        "summary": "Volatile Environment eXplorer (VEX) — Explorations-Technologie 2196, NOXIA-Universum.",
+        "relatedCount": 1
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "------------------------- ------------------------------------------------ **Dokumenttyp:** Technische Spezifikation"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-TEC-0037",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-BIO-HALBWACH-0001",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-BIO-0010",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-BIO-0011",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 4
+      },
+      "metrics": {
+        "words": 1215,
+        "headings": 1,
+        "images": 0,
+        "tables": 0,
+        "inlineReferenceTargets": 5
+      },
+      "quality": {
+        "substance": "SUBSTANZIELL",
+        "genericTitle": false,
+        "genericSummary": true,
+        "relationGap": true,
+        "flags": [
+          "GENERIC_SUMMARY",
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 5
+      }
+    },
+    {
+      "file": "OTA-TEC-0004-2087-DE.md",
+      "signature": "OTA-TEC-0004-2087-DE",
+      "series": "TEC",
+      "year": "2087",
+      "language": "DE",
+      "canonical": {
+        "title": "GD-9 Seeker — Gravimetrie-Drohne mit AVI-Gegenmaßnahmen",
+        "summary": "GD-9 SEEKER — Explorations-Sonde 2087, NOXIA-Universum. Mars-Exploration.",
+        "relatedCount": 5
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "------------------------- ------------------------------------------------ **Dokumenttyp:** Technische Spezifikation"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-TEC-0003",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-TEC-0015",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-SCI-0009",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 3
+      },
+      "metrics": {
+        "words": 1536,
+        "headings": 1,
+        "images": 0,
+        "tables": 0,
+        "inlineReferenceTargets": 8
+      },
+      "quality": {
+        "substance": "SUBSTANZIELL",
+        "genericTitle": false,
+        "genericSummary": true,
+        "relationGap": true,
+        "flags": [
+          "GENERIC_SUMMARY",
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 5
+      }
+    },
+    {
+      "file": "OTA-TEC-0015-2082-DE.md",
+      "signature": "OTA-TEC-0015-2082-DE",
+      "series": "TEC",
+      "year": "2082",
+      "language": "DE",
+      "canonical": {
+        "title": "HeliosCorp LRV-15 \\\"Dust-Walker\\\" (Fahrzeug-ID: V-402)",
+        "summary": "Technisches Dokument 2082 — NOXIA-Universum. Mars-Technologie.",
+        "relatedCount": 0
+      },
+      "extracted": {
+        "title": "HeliosCorp LRV-15 \"Dust-Walker\" (Fahrzeug-ID: V-402)",
+        "author": null,
+        "classification": "TECHNISCHE SPEZIFIKATION / FAHRZEUG",
+        "excerpt": "----------------------- ----------------------------------------------- **DOC-ID** OTA-TEC-0015-2082-DE"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-NAR-0001-2087-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-BIO-XXXX",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-ORG-0001",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-BIO-0007",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-TEC-0004",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-TEC-0016",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 6
+      },
+      "metrics": {
+        "words": 960,
+        "headings": 1,
+        "images": 0,
+        "tables": 0,
+        "inlineReferenceTargets": 6
+      },
+      "quality": {
+        "substance": "KURZ",
+        "genericTitle": false,
+        "genericSummary": true,
+        "relationGap": true,
+        "flags": [
+          "GENERIC_SUMMARY",
+          "RELATION_GAP",
+          "NO_VISUAL"
         ],
         "priority": 5
       }
@@ -12354,66 +12307,6 @@
       }
     },
     {
-      "file": "OTA-ORG-0001-2079-DE.md",
-      "signature": "OTA-ORG-0001-2079-DE",
-      "series": "ORG",
-      "year": "2079",
-      "language": "DE",
-      "canonical": {
-        "title": "Unit-7 — Die Schwarzen Architekten",
-        "summary": "Organisationsprofil der Unit-7 („Die Schwarzen Architekten“), der 2079 gegründeten Resource Protection & Crisis Management Unit von HeliosCorp Mars Division.",
-        "relatedCount": 3
-      },
-      "extracted": {
-        "title": null,
-        "author": null,
-        "classification": null,
-        "excerpt": "---------------------- ------------------------------------------------ **Dokumenttyp:** Organisationsprofil"
-      },
-      "titleReview": {
-        "tier": "OK",
-        "candidate": null,
-        "evidence": "canonical-title"
-      },
-      "candidates": {
-        "title": null,
-        "derivedTitle": null,
-        "summary": null,
-        "relations": [
-          {
-            "target": "OTA-BIO-XXXX",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-ORG-0002-20XX-DE",
-            "evidence": "inline-reference",
-            "safe": false
-          }
-        ],
-        "count": 2
-      },
-      "metrics": {
-        "words": 1093,
-        "headings": 0,
-        "images": 0,
-        "tables": 0,
-        "inlineReferenceTargets": 5
-      },
-      "quality": {
-        "substance": "KURZ",
-        "genericTitle": false,
-        "genericSummary": false,
-        "relationGap": true,
-        "flags": [
-          "RELATION_GAP",
-          "NO_VISUAL",
-          "NO_HEADINGS"
-        ],
-        "priority": 3
-      }
-    },
-    {
       "file": "OTA-RED-0019-2091-DE.md",
       "signature": "OTA-RED-0019-2091-DE",
       "series": "RED",
@@ -13130,14 +13023,14 @@
       }
     },
     {
-      "file": "OTA-TEC-0016-2063-DE.md",
-      "signature": "OTA-TEC-0016-2063-DE",
+      "file": "OTA-TEC-0019-2095-DE.md",
+      "signature": "OTA-TEC-0019-2095-DE",
       "series": "TEC",
-      "year": "2063",
+      "year": "2095",
       "language": "DE",
       "canonical": {
-        "title": "Helios KITE-Shuttle — Kinetic Interplanetary Transport Element",
-        "summary": "Technische Spezifikation des Helios KITE-Shuttle als modulares Mars-Orbit/Oberflächen-Shuttle ab 2063 mit Methan/LOX-Antrieb und redundanter Systemarchitektur.",
+        "title": "Künstliche Schumann-Generatoren — Technische Spezifikation",
+        "summary": "Künstliche Schumann-Generatoren 2095 — Frequenztechnologie für Mars-Kolonien, NOXIA-Universum.",
         "relatedCount": 3
       },
       "extracted": {
@@ -13155,46 +13048,24 @@
         "title": null,
         "derivedTitle": null,
         "summary": null,
-        "relations": [
-          {
-            "target": "OTA-TEC-0093",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-TEC-0019",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-BIO-0008",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-HIS-00XX",
-            "evidence": "inline-reference",
-            "safe": false
-          }
-        ],
-        "count": 4
+        "relations": [],
+        "count": 0
       },
       "metrics": {
-        "words": 1151,
-        "headings": 0,
+        "words": 702,
+        "headings": 1,
         "images": 0,
-        "tables": 1,
-        "inlineReferenceTargets": 7
+        "tables": 0,
+        "inlineReferenceTargets": 3
       },
       "quality": {
         "substance": "KURZ",
         "genericTitle": false,
-        "genericSummary": false,
-        "relationGap": true,
+        "genericSummary": true,
+        "relationGap": false,
         "flags": [
-          "RELATION_GAP",
-          "NO_VISUAL",
-          "NO_HEADINGS"
+          "GENERIC_SUMMARY",
+          "NO_VISUAL"
         ],
         "priority": 3
       }
@@ -15954,6 +15825,65 @@
         "images": 0,
         "tables": 1,
         "inlineReferenceTargets": 6
+      },
+      "quality": {
+        "substance": "SUBSTANZIELL",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 2
+      }
+    },
+    {
+      "file": "OTA-ORG-0001-2079-DE.md",
+      "signature": "OTA-ORG-0001-2079-DE",
+      "series": "ORG",
+      "year": "2079",
+      "language": "DE",
+      "canonical": {
+        "title": "Unit-7 — Die Schwarzen Architekten",
+        "summary": "Organisationsprofil der Unit-7 („Die Schwarzen Architekten“), der 2079 gegründeten Resource Protection & Crisis Management Unit von HeliosCorp Mars Division.",
+        "relatedCount": 3
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "---------------------- ------------------------------------------------ **Dokumenttyp:** Organisationsprofil"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-BIO-XXXX",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-ORG-0002-20XX-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 2
+      },
+      "metrics": {
+        "words": 1310,
+        "headings": 1,
+        "images": 0,
+        "tables": 0,
+        "inlineReferenceTargets": 5
       },
       "quality": {
         "substance": "SUBSTANZIELL",
@@ -19104,6 +19034,75 @@
       }
     },
     {
+      "file": "OTA-TEC-0016-2063-DE.md",
+      "signature": "OTA-TEC-0016-2063-DE",
+      "series": "TEC",
+      "year": "2063",
+      "language": "DE",
+      "canonical": {
+        "title": "Helios KITE-Shuttle — Kinetic Interplanetary Transport Element",
+        "summary": "Technische Spezifikation des Helios KITE-Shuttle als modulares Mars-Orbit/Oberflächen-Shuttle ab 2063 mit Methan/LOX-Antrieb und redundanter Systemarchitektur.",
+        "relatedCount": 3
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "---------------------- ------------------------------------------------ **Dokumenttyp:** Technische Spezifikation"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-TEC-0093",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-TEC-0019",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-BIO-0008",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-HIS-00XX",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 4
+      },
+      "metrics": {
+        "words": 1468,
+        "headings": 1,
+        "images": 0,
+        "tables": 1,
+        "inlineReferenceTargets": 7
+      },
+      "quality": {
+        "substance": "SUBSTANZIELL",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 2
+      }
+    },
+    {
       "file": "OTA-TEC-0023-2089-DE.md",
       "signature": "OTA-TEC-0023-2089-DE",
       "series": "TEC",
@@ -19697,19 +19696,24 @@
             "safe": false
           },
           {
+            "target": "OTA-TEC-0001",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
             "target": "OTA-TEC-0037-INST-01",
             "evidence": "inline-reference",
             "safe": false
           }
         ],
-        "count": 3
+        "count": 4
       },
       "metrics": {
-        "words": 2526,
-        "headings": 43,
+        "words": 2678,
+        "headings": 44,
         "images": 0,
         "tables": 0,
-        "inlineReferenceTargets": 3
+        "inlineReferenceTargets": 4
       },
       "quality": {
         "substance": "SUBSTANZIELL",

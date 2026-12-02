@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T13:36:25.029Z",
+  "generatedAt": "2026-12-02T13:42:26.958Z",
   "documents": [
     {
       "signature": "OTA-ART-0001-2087-DE",
@@ -2049,13 +2049,13 @@
     }
   ],
   "summary": {
-    "referenceCount": 1730,
+    "referenceCount": 1732,
     "openReferenceCount": 240,
     "openTargetCount": 126,
     "classifications": {
       "missing": 82,
       "shorthand-resolved": 10,
-      "base-id-resolved": 182,
+      "base-id-resolved": 183,
       "base-id-ambiguous": 19,
       "language-ambiguous": 1,
       "translation-missing": 2,
@@ -8611,7 +8611,7 @@
       "source": "OTA-TEC-0016-2063-DE",
       "target": "OTA-BIO-0008",
       "contexts": [
-        "--------------------------- 5.2 Flugdynamik (Simulator-relevant) Für Rashid Al-Mansouris Simulatortraining (OTA-BIO-0008) relevante Parameter: > • Eintrittsgeschwindigkeit: \\~8 km/s > > • Mars-Atmosphäre: 0,6% Erddruck → minimale aerodynamische Bremsung > > • Sichere L"
+        "--------------------------- 5.2 Flugdynamik (Simulator-relevant) Für Rashid Al-Mansouris Simulatortraining (OTA-BIO-0008) relevante Parameter: > • Eintrittsgeschwindigkeit: \\~3,5–4 km/s (Deorbit aus LMO; lokale > Fluchtgeschwindigkeit \\~5,03 km/s) \\[R\\] > > • Mars-Atmo"
       ],
       "status": "resolved-base-id",
       "classification": "base-id-resolved",
@@ -19646,7 +19646,7 @@
       "target": "OTA-ORG-0001-2079-DE",
       "contexts": [
         "\", \"R\"] tags: [\"GD-9 Seeker\", \"2087\", \"NOXIA\", \"Sonde\", \"Mars\", \"Exploration\"] relatedDocuments: - target: \"OTA-ORG-0001-2079-DE\" relation: \"related\" context: \"Im Dokument ausdrücklich unter den verwandten Dokumenten bzw. Querverweisen aufgeführt.\" descriptionStatus",
-        "] Fiktiv, \\[S\\] Spekulativ **Handlungszeitpunkt:** 2083-2087 n.Chr. **Betreiber:** Unit-7 (OTA-ORG-0001-2079-DE) **Version:** 1.0 **Status:** Declassified (2195) ------------------------- --------------------------------------",
+        "] Fiktiv, \\[S\\] Spekulativ **Handlungszeitpunkt:** 2083-2087 n.Chr. **Betreiber:** Unit-7 (OTA-ORG-0001-2079-DE) **Version:** 1.1 **Status:** Declassified (2195) ------------------------- --------------------------------------",
         "Teil des NOXIA-Universums* Die GD-9 Seeker ist eine spezialisierte Uberwachungsdrohne im Einsatz bei Unit-7 (OTA-ORG-0001-2079-DE). Im Gegensatz zu konventionellen Drohnen, die auf optische oder elektromagnetische Sensoren setzen, nutzt die GD-9 hochempfindliche Atom-Interferome",
         "* **Status** ----------------------- ------------------------------ ---------------- OTA-ORG-0001-2079-DE Unit-7: Die Schwarzen *Kanonisch* Architekten OTA-SCI-0009-2025-DE Planetare Schumann"
       ],
@@ -22168,8 +22168,8 @@
       "source": "OTA-RED-0016-2091-DE",
       "target": "OTA-SCI-0009-2025-DE",
       "contexts": [
-        "cStatus: [\"F\", \"W\"] tags: [\"Klassifiziert\", \"2091\", \"NOXIA\", \"RED\", \"Stufe 3\"] relatedDocuments: - target: \"OTA-SCI-0009-2025-DE\" relation: \"related\" context: \"Im Dokument ausdrücklich unter den verwandten Dokumenten bzw. Querverweisen aufgeführt.\" descriptionStatus",
-        "en) enthält einen konstanten Grundton bei **12 Hz** --- die fundamentale Baumeister-Frequenz, dokumentiert in OTA-SCI-0009-2025-DE. > **WARUM \\\"432\\\" IM NAMEN?** > > Die Absender-ID \\\"432-FREQ-ECHO\\\" ist **kein Zufall**. Die Zahl 432 > ist das Produkt aus: > > **36 Vektoren × 12",
+        "us: [\"F\", \"W\", \"R\"] tags: [\"Klassifiziert\", \"2091\", \"NOXIA\", \"RED\", \"Stufe 3\"] relatedDocuments: - target: \"OTA-SCI-0009-2025-DE\" relation: \"related\" context: \"Im Dokument ausdrücklich unter den verwandten Dokumenten bzw. Querverweisen aufgeführt.\" descriptionStatus",
+        "enthält eine konstante Grundfrequenz bei **12 Hz** --- die fundamentale Baumeister-Frequenz, dokumentiert in OTA-SCI-0009-2025-DE. > *\\[KN-05\\] Kuratornotiz (2026): \\[R-Anker\\] 12 Hz liegt im > Infraschall. Unterhalb von ca. 16–20 Hz entsteht beim Menschen keine > Tonhöhenempfi",
         "-------------------- -------------- **Signatur** **Titel** **Status** OTA-SCI-0009-2025-DE Planetare Schumann-Resonanzen (12 Kanonisch Hz) OTA-NAR-0001-2087-DE Der Weg in die"
       ],
       "status": "resolved",
@@ -30230,6 +30230,29 @@
       "targetFile": "src/content/documents/OTA-SOC-0001-2076-DE.md"
     },
     {
+      "source": "OTA-TEC-0037-2026-DE",
+      "target": "OTA-TEC-0001",
+      "contexts": [
+        "t Flugbetrieb: Die Drohne begleitet ihren Nutzer im Feld, minimale Systeme sind gesondert als Notmodus (18 h, OTA-TEC-0001) geführt. Mit realen Energieträgern trägt das nicht: Schwebeflug einer 4,2-kg-Plattform bräuchte grob 800–900 W elektrisch, 72 h also rund 60 kWh – b"
+      ],
+      "status": "resolved-base-id",
+      "classification": "base-id-resolved",
+      "candidates": [
+        {
+          "signature": "OTA-TEC-0001-2196-DE",
+          "title": "VEX — Volatile Environment eXplorer: VEX-47 Explorationsdrohne — Technische Spezifikation",
+          "file": "src/content/documents/OTA-TEC-0001-2196-DE.md"
+        }
+      ],
+      "resolvedTarget": "OTA-TEC-0001-2196-DE",
+      "sourceCount": 1,
+      "priority": 0,
+      "title": "VEX — Volatile Environment eXplorer: VEX-47 Explorationsdrohne — Technische Spezifikation",
+      "description": "Volatile Environment eXplorer (VEX) — Explorations-Technologie 2196, NOXIA-Universum.",
+      "descriptionStatus": "canonical",
+      "targetFile": "src/content/documents/OTA-TEC-0001-2196-DE.md"
+    },
+    {
       "source": "OTA-FND-0010-2026-DE",
       "target": "OTA-TEC-0001-2196-DE",
       "contexts": [
@@ -30482,7 +30505,8 @@
       "target": "OTA-TEC-0004-2087-DE",
       "contexts": [
         "\"W\"] tags: [\"Schwarze Architekten\", \"2079\", \"NOXIA\", \"Organisation\", \"Macht\"] relatedDocuments: - target: \"OTA-TEC-0004-2087-DE\" relation: \"related\" context: \"Im Dokument ausdrücklich unter den verwandten Dokumenten bzw. Querverweisen aufgeführt.\" descriptionStatus",
-        "osCorp-Inventar gefuhrt wird: **4.1 Drohnen** - GD-9 Seeker: Gravimetrie-Drohne zur Verfolgung (siehe OTA-TEC-0004-2087-DE) - SR-3 Shadow: Aufklarungsdrohne mit optischer Tarnung - KD-1 Interceptor: Kampfdrohne fur direkte Konfrontation **4.2 Fahrzeuge** - LRV-2",
+        "-Inventar gefuhrt wird: **4.1 Drohnen** - GD-9 Seeker: Gravimetrie-Drohne zur Verfolgung \\[F\\] (siehe OTA-TEC-0004-2087-DE) - SR-3 Shadow: Aufklarungsdrohne mit optischer Tarnung - KD-1 Interceptor: Kampfdrohne fur direkte Konfrontation **4.2 Fahrzeuge** - LRV-2",
+        "real tragfähig > sind Hohlraum-, Tunnel- und Anomaliekartierung sowie gravimetrische > Navigation (Näheres in OTA-TEC-0004-2087-DE, KN-05).* **\\[KN-03\\] Kuratornotiz** *Die Existenz von Unit-7 wurde erst 2195 im Rahmen der Declassification Initiative offiziell bestatigt. Bis da",
         "* **Status** ----------------------- ------------------------------ ---------------- OTA-TEC-0004-2087-DE GD-9 Seeker *Kanonisch* (Gravimetrie-Drohne) OTA-NAR-0001-2087-DE Der Weg in die Nac"
       ],
       "status": "resolved",
@@ -32807,6 +32831,29 @@
       "targetFile": "src/content/documents/OTA-TEC-0036-2026-DE.md"
     },
     {
+      "source": "OTA-TEC-0001-2196-DE",
+      "target": "OTA-TEC-0037",
+      "contexts": [
+        "g beruhen daher auf den fiktiven Setzungen Thorium-Mikrozelle und Casimir-Drift-Antrieb \\[F\\]; reale Anker in OTA-TEC-0037, Abschnitt 11. – T.P.K.* Der Blackpearl-Kondensator Die sekundäre Energiezelle ist ein Blackpearl-Kondensator --- ursprünglich für Trauma-Informati"
+      ],
+      "status": "resolved-base-id",
+      "classification": "base-id-resolved",
+      "candidates": [
+        {
+          "signature": "OTA-TEC-0037-2026-DE",
+          "title": "VEX-47 Explorationsdrohne — Korvus Dynamics Basistyp",
+          "file": "src/content/documents/OTA-TEC-0037-2026-DE.md"
+        }
+      ],
+      "resolvedTarget": "OTA-TEC-0037-2026-DE",
+      "sourceCount": 2,
+      "priority": 0,
+      "title": "VEX-47 Explorationsdrohne — Korvus Dynamics Basistyp",
+      "description": "Kanonisches OTA-Technikdossier des NOXIA-VEX-47-Basistyps samt Instanzreferenz Vex. Trennt real prüfbare Sensor-, Thermal- und Umweltanker von fiktionalem Antrieb, Energie- und Materialkanon sowie der individuellen Instanzgeschichte.",
+      "descriptionStatus": "canonical",
+      "targetFile": "src/content/documents/OTA-TEC-0037-2026-DE.md"
+    },
+    {
       "source": "OTA-TEC-0037-2026-DE",
       "target": "OTA-TEC-0037",
       "contexts": [
@@ -32825,7 +32872,7 @@
         }
       ],
       "resolvedTarget": "OTA-TEC-0037-2026-DE",
-      "sourceCount": 1,
+      "sourceCount": 2,
       "priority": 0,
       "title": "VEX-47 Explorationsdrohne — Korvus Dynamics Basistyp",
       "description": "Kanonisches OTA-Technikdossier des NOXIA-VEX-47-Basistyps samt Instanzreferenz Vex. Trennt real prüfbare Sensor-, Thermal- und Umweltanker von fiktionalem Antrieb, Energie- und Materialkanon sowie der individuellen Instanzgeschichte.",
