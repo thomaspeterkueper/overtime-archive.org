@@ -4,7 +4,7 @@ Status: open
 Datum: 2026-11-01
 Quelle: Begutachtung nach ECO-ARC-0037 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-01-OTA-LSC-0001-2048-DE.md`
-Claude-Status: wartet auf Thomas (nur Punkt 4 – Zeitmarker und χ-Feld-Kanon)
+Claude-Status: wartet auf Thomas – nur noch Punkt 4: Zeitmarker 2048 (Titel, `year`) gegen Inhalt bis 2096 und Verhältnis zum χ-Feld-Kanon (OTA-SCI-0023, OTA-LSC-0006, OTA-BIO-0022: wirksame OTA-Physik vs. hier falsifiziert) – Zeitmarker anpassen oder Widerspruchsregister. Punkte 1–3 sind am 2026-12-02 umgesetzt.
 Betrifft: Part I (Neurophysiologie, E1) und Literaturliste. χ-Feld-Hypothese, GANDHAKA-Setzung und Kritik-Teil bleiben unberührt.
 
 ## Befunde und Änderungsvorschlag
@@ -17,3 +17,9 @@ Betrifft: Part I (Neurophysiologie, E1) und Literaturliste. χ-Feld-Hypothese, G
 ## Wirkung
 
 Nur OTA-intern (siehe Punkt 4). Keine Wirkung auf andere Repositories.
+
+Teilweise erledigt: 2026-12-02 (Claude, mit Thomas) – In `OTA-LSC-0001-2048-DE` v1.1:
+- Punkt 1: Literatur [1] (Berger 1929) vervollständigt, [2] richtig als Canolty & Knight (2010), „The functional role of cross-frequency coupling“, Trends Cogn. Sci. 14(11), 506–515.
+- Punkt 2: Alpha-Aussage in 2.2 auf den etablierten Befund (funktionelle Hemmung) umformuliert, r-Wert gestrichen, Jensen & Mazaheri 2010 als Quelle [5] ergänzt.
+- Punkt 3: Unbelegter MI-Richtwert gestrichen, Methodenabhängigkeit mit Tort et al. 2010 als Quelle [6].
+- Revisionsvermerk neu angelegt. Offen: Zeitmarker 2048 gegen Inhalt bis 2096 und Verhältnis zum χ-Feld-Kanon anderer Dokumente (wartet auf Thomas).
