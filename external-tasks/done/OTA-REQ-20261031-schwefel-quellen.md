@@ -1,10 +1,10 @@
 # OTA-REQ-20261031-004 – OTA-LSC-0002-2026-DE (Schwefel im Bewusstsein) und OTA-SCI-0026-2026-DE: Quellen korrigieren
 
-Status: open
+Status: done
 Datum: 2026-10-31
 Quelle: Begutachtung nach ECO-ARC-0037 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-10-31-OTA-LSC-0002-2026-DE.md`
-Claude-Status: wartet auf Thomas (nur Punkt 5 – kuratorische Synthese KN-IV.1)
+Claude-Status: entschieden – Thomas-Entscheidung 02.12.2026 (OTA-Grundsatzregeln, claude-laeufe.md 2.5.0)
 Betrifft: [R]/[T]-Abschnitte I–II und Literatur. Spekulation (III) und GANDHAKA-Setzung bleiben unberührt.
 
 ## Befunde und Änderungsvorschlag
@@ -18,3 +18,13 @@ Betrifft: [R]/[T]-Abschnitte I–II und Literatur. Spekulation (III) und GANDHAK
 ## Wirkung
 
 OTA-intern: `OTA-SCI-0026-2026-DE` (Abschnitte um Z. 115 und 150) enthält dieselbe Thiophenol-/Meteoriten-Aussage und „92 Spektrallinien“ – bei Umsetzung mit korrigieren. Keine Wirkung auf andere Repositories.
+
+## Erledigt
+
+Status: done
+Erledigt: 2026-12-02 (Claude, mit Thomas; Thomas-Entscheidung 02.12.2026 (OTA-Grundsatzregeln, claude-laeufe.md 2.5.0))
+
+## Umgesetzt
+
+- `OTA-LSC-0002-2026-DE` v1.2: Primärquelle Araki et al. 2026 nachgetragen (Punkt 1); Thiophenol als Laborausgangssubstanz, Pfad als [T]-Rekonstruktion (Punkt 2); Fußnote 2 Martins et al. gestrichen (Punkt 3); „Parkinson“ beim Homocystein gestrichen, „92 Spektrallinien“ am Preprint arXiv:2511.23299 geprüft (92 im Labor gemessene Rotationslinien, 8–40 GHz) und präzisiert (Punkt 4); KN-IV.1 „62.000 Jahre Evolution“ minimal korrigiert zu „Milliarden Jahre Evolution (die OTA-Zeitlinie überblickt davon 62.000 Jahre)“, Kette ohne Murchison (Punkt 5); Status-Kopf AKTIV.
+- `OTA-SCI-0026-2026-DE` v1.1 (Wirkung): Thiophenol-/Meteoritenaussagen, Fußnote 4 (Martins), 92 Rotationslinien, Primärquelle, Status-Kopf entsprechend korrigiert.

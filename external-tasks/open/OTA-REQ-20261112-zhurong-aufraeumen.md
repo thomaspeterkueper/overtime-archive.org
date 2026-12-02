@@ -30,7 +30,7 @@ D. **Frontmatter:** `summary` ersetzen durch „Zhurong-Befunde zu Wasser im Ama
 
 ## Wartet auf Thomas
 
-E. Claude-Status: wartet auf Thomas
+E. Claude-Status: wartet auf Thomas – nur noch die Bestätigung, ob `relatedDocuments: ["OTA-SCI-0023-2025-DE"]` (Schwefel-/Neurotoxikologie-Dossier) so beabsichtigt ist (hydrothermale Systeme) oder ersetzt werden soll. Sachfehler in Anmerkung und Zusammenfassung sowie die Marker sind am 2026-12-02 umgesetzt.
    - **Anmerkung des Kurators** und **Zusammenfassung** enthalten dieselben Sachfehler („Januar 2025“, „750 Millionen Jahre später als bisher angenommen“, „+2,25 Mrd. Jahre“, „China-Dominanz (Daten ohne Validierung)“). Vorschlag: „Januar 2026“; „deutlich länger als bisher für Utopia Planitia belegt“; „+2,25 Mrd. Jahre“ streichen. Kuratorische Texte ändert die Begutachtung nur mit Entscheidung von Thomas.
    - **Marker:** `epistemicStatus: ["R"]` passt nicht zu den Werkteilen (OTA-Modellierung 2070, GANDHAKA-Wahrscheinlichkeiten, Mars-Kolonisation 2091). Vorschlag: um „S“ bzw. „F“ ergänzen – welche Marker, entscheidet Thomas. Ebenso Kopfzeile „Status: Kanonisch“ gegenüber Frontmatter `status: AKTIV`.
    - `relatedDocuments: ["OTA-SCI-0023-2025-DE"]` verweist auf das Schwefel-/Neurotoxikologie-Dossier; ob beabsichtigt (hydrothermale Systeme), bitte bestätigen.
@@ -42,3 +42,8 @@ Abschnitt VI (noχ¹ᐃ-Anwendungen), die Relikt-Fenster-Hypothese und die Werkd
 ## Wirkung
 
 `status/ota-kue-zuordnung.md` (kueper-ecosystem): Zeile OTA-SCI-0022 in Gruppe A aktualisiert. Weitere OTA-Dokumente mit Zhurong-Bezug (OTA-HIS-0004-2021, OTA-SCI-0090, OTA-SCI-0030-2025, OTA-SCI-0020) bei ihrer Begutachtung auf denselben KUE-Verweis prüfen; Sammel-Request `OTA-REQ-20261106-quellenpruefung.md` meldet dort bereits den Erstautorfehler zur Zhurong-Arbeit.
+
+Teilweise erledigt: 2026-12-02 (Claude, mit Thomas) – Punkt E in `OTA-SCI-0022-2025-DE` v1.2 (Punkte A–D waren am 2026-11-18 in v1.1 erledigt):
+- Anmerkung des Kurators: „Januar 2025“ → „Januar 2026“; „750 Millionen Jahre später als bisher angenommen“ → „deutlich länger als bisher für Utopia Planitia belegt“.
+- Zusammenfassung: „+2,25 Mrd. Jahre“ gestrichen; „China-Dominanz (Daten ohne Validierung)“ präzisiert (fehlende unabhängige Validierung durch Probenrückführung).
+- Marker: `epistemicStatus` um „S“ und „F“ ergänzt (OTA-Modellierung 2070, GANDHAKA-Wahrscheinlichkeiten, Mars-Kolonisation 2091); Kopfzeile „Status: Aktiv“ stimmt bereits mit dem Frontmatter überein (geprüft). Offen: Bestätigung, ob relatedDocuments OTA-SCI-0023-2025-DE so beabsichtigt ist (wartet auf Thomas).

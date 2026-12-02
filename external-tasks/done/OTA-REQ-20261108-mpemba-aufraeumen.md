@@ -1,12 +1,12 @@
 # OTA-REQ-20261108-002 – OTA-SCI-0062-2026-DE (Mpemba-Effekt): Realteil nach KUE auslagern, epistemische Brücke zu OTJIZE behalten
 
-Status: open
+Status: done
 Datum: 2026-11-08
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-08-OTA-SCI-0062-2026-DE.md`
 Zuordnung: Teile nach KUE – Abschnitte II–VII nach `kueper.com/external-tasks/open/EXT-OTA-KUE-20261108-002.md`; VIII und Kuratornotizen bleiben in OTA
 Voraussetzung: das neue KUE-Dokument aus EXT-OTA-KUE-20261108-002 ist in `kueper.com/main` gemergt (Signatur dort vergeben, im Folgenden `KUE-SCI-NNNN`). Erst danach umsetzen (Punkte A–D).
-Claude-Status: wartet auf Thomas (nur Punkt E – Leitsatz/KN-Formulierungen)
+Claude-Status: entschieden – Thomas-Entscheidung 02.12.2026 (OTA-Grundsatzregeln, claude-laeufe.md 2.5.0)
 Teilweise erledigt: 2026-11-17 – Punkte A–D umgesetzt in OTA-SCI-0062 v1.1 durch die Begutachtung (ECO-ARC-0038 §3b; KUE-SCI-0203 v0.1 in `kueper.com/main`). Offen bleibt Punkt E (wartet auf Thomas).
 
 ## Anlass
@@ -25,3 +25,15 @@ E. **Hinweis an Thomas (nicht umsetzen ohne Entscheidung):** Leitsatz und KN-1/K
 ## Wirkung
 
 Keine weiteren Repositories. Sammel-Request `OTA-REQ-20261106-quellenpruefung.md`: Punkte zu OTA-SCI-0062 werden mit diesem Request erledigt.
+
+## Erledigt
+
+Status: done
+Erledigt: 2026-12-02 (Claude, mit Thomas; Thomas-Entscheidung 02.12.2026 (OTA-Grundsatzregeln, claude-laeufe.md 2.5.0))
+
+## Umgesetzt
+
+Punkt E in `OTA-SCI-0062-2026-DE` v1.2 umgesetzt (Punkte A–D waren am 2026-11-17 in v1.1 erledigt):
+- Leitsatz: „Es war Physik. Das Wissen war korrekt.“ ersetzt durch „Mpemba hat etwas gesehen, das die Physik seiner Zeit nicht erklären konnte … In anderen Systemen ist der Effekt heute belegt; für Wasser bleibt die Befundlage strittig.“
+- Zusammenfassung I: „universelles physikalisches Prinzip … nachgewiesen in Wasser …“ ersetzt durch Belege in kontrollierten Modellsystemen, Wasser als `[OFFEN]`, Rahmen auf Markov-Systeme bezogen.
+- KN-1 und KN-2 entsprechend angepasst; OTJIZE-Motiv, Abschnitt VIII, KN-3 und KN-4 unverändert.

@@ -1,10 +1,10 @@
 # OTA-REQ-20261101-004 – OTA-LSC-0007-2026-DE (8-Wochen-Protokolle): Evidenzstatus und Sicherheitshinweis
 
-Status: open
+Status: done
 Datum: 2026-11-01
 Quelle: Begutachtung nach ECO-ARC-0037 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-01-OTA-LSC-0007-2026-DE.md`
-Claude-Status: wartet auf Thomas (nur Punkt 5 – EIQM-Kontraindikationen)
+Claude-Status: entschieden – Thomas-Entscheidung 02.12.2026 (OTA-Grundsatzregeln, claude-laeufe.md 2.5.0)
 Betrifft: [R]-Kennzeichnungen der Protokolle A und B, Kopfbereich. Λ-FSS-Anpassungen [S→F] und EIQM-Setzung bleiben unberührt.
 
 ## Befunde und Änderungsvorschlag
@@ -18,3 +18,18 @@ Betrifft: [R]-Kennzeichnungen der Protokolle A und B, Kopfbereich. Λ-FSS-Anpass
 ## Wirkung
 
 Nur OTA-intern. Keine Wirkung auf andere Repositories.
+
+## Erledigt
+
+Status: done
+Erledigt: 2026-12-02 (Claude, mit Thomas; Thomas-Entscheidung 02.12.2026 (OTA-Grundsatzregeln, claude-laeufe.md 2.5.0))
+
+## Umgesetzt
+
+In `OTA-LSC-0007-2026-DE` v1.1:
+- Punkt 1: Vibrationsparameter als [T]-Rekonstruktion, Petrigna et al. (2024) als Quelle, Hinweis zu < 20 Hz und knielockerer Haltung; Kopf-Epistemologie und Vorbemerkung angepasst.
+- Punkt 2: Mechanohormesis-Prinzip [R] → [T].
+- Punkt 3: PBM-Grundparameter [R/T] mit Zein et al. (2018) und Huang et al. (2009), Streuungshinweis; „nie über 40 J/cm²“ gestrichen.
+- Punkt 4: Sicherheitshinweis-Kasten im Kopf.
+- Punkt 5: Kontraindikationen Haloperidol/Sulthiame als [F] EIQM-Setzung mit Hinweis, dass keine reale medizinische Aussage vorliegt.
+- Status-Kopf AKTIV (Frontmatter gilt).
