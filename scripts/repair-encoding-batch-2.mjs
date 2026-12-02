@@ -11,7 +11,8 @@ const reviews = [
     signature: 'OTA-SCI-0030-2090-DE',
     title: 'Λ_Struktur und Gold-Geometrie: Korngrenzenkontrollierte χ-Feld-Kopplung',
     epistemicStatus: '["R", "T", "S", "F"]',
-    legacyRelations: ['OTA-SCI-0030-2025-DE'],
+    // v1.3.1 (OTA-REQ-20261127-002 A/B, 2026-12-02): irrtümlicher Querverweis auf OTA-SCI-0030-2025-DE entfernt; Erwartungswert nachgezogen.
+    legacyRelations: [],
     explicitRelations: [],
     sentinels: ['Λ_Struktur', 'χ-Feld-Kopplung', 'γ_eff', '± 0.08', 'Λ_max ≈ 2.0–2.5', '§1. Einleitung', '√2-Abstände'],
   },

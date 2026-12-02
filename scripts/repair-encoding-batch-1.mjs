@@ -18,7 +18,8 @@ const reviews = [
   {
     signature: 'OTA-SCI-0035-2026-DE',
     title: 'Hybride Aggregatzustände in Metall-Nanopartikeln — Wenn fest und flüssig zur selben Zeit existieren: Die Entdeckung eingesperrter unterkühlter Flüssigkeiten',
-    epistemicStatus: '["R", "T", "S"]',
+    // Begutachtung 2026-12-02 (OTA-REQ-20261202-001): epistemicStatus um F ergänzt; Erwartungswert nachgezogen.
+    epistemicStatus: '["R", "T", "S", "F"]',
     legacyRelations: ['OTA-SCI-0027-2025-DE'],
     explicitRelations: ['OTA-SCI-0019-2025-DE', 'OTA-RED-0012-2171-DE', 'OTA-TEC-0029-2026-DE'],
     sentinels: ['20–800 °C', 'χ-Felder', 'Partikelgröße', 'FLÜSSIGKEITEN', '— T.P.K.'],
