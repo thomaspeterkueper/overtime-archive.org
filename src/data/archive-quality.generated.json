@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-11-19T08:57:41.339Z",
+  "generatedAt": "2026-12-02T15:46:34.923Z",
   "summary": {
-    "documents": 337,
-    "substantial": 193,
+    "documents": 338,
+    "substantial": 194,
     "short": 102,
     "fragments": 42,
     "genericTitles": 69,
     "genericSummaries": 43,
-    "relationGaps": 246,
-    "withoutVisuals": 332,
+    "relationGaps": 248,
+    "withoutVisuals": 333,
     "titleReviewA": 0,
     "titleReviewB": 2,
     "titleReviewC": 67,
-    "titleReviewOK": 268,
+    "titleReviewOK": 269,
     "safeTitleCandidates": 0,
     "summaryCandidates": 19,
-    "relationCandidates": 1029,
+    "relationCandidates": 1033,
     "safeRelationCandidates": 0
   },
   "documents": [
@@ -3082,7 +3082,7 @@
       "language": "DE",
       "canonical": {
         "title": "OTA-FND-0004-2025-DE",
-        "summary": "Die Große Stille — kanonisches NOXIA-Ereignis. 8. Juni 2087, 42 Tage 12 Stunden. Fundament der Generation-Mars-Saga.",
+        "summary": "Die Große Stille — kanonisches NOXIA-Ereignis. 13. Januar 2087, 42 Tage 12 Stunden. Fundament der Generation-Mars-Saga.",
         "relatedCount": 0
       },
       "extracted": {
@@ -3150,7 +3150,7 @@
         "count": 9
       },
       "metrics": {
-        "words": 2675,
+        "words": 2695,
         "headings": 0,
         "images": 0,
         "tables": 1,
@@ -3377,7 +3377,7 @@
         "title": null,
         "author": null,
         "classification": null,
-        "excerpt": "| **Dokumenttyp:** | Foundational Document · Serienkonzept | | --- | --- | | **Signatur:** | OTA-FND-0022-2026-DE | | **Temporaler Marker:** | 2026 (Archivierungsjahr) · Handlung: 2075-76 | | **Quellenmarker:** | [F] Fiktiv · [R-Anker] Sanskrit / Alchemie / Epigenetik · [R] Omega (reales Projekt) | | **Version:** | 1.0 -- Erstarchivierung | | **Status:**…"
+        "excerpt": "| **Dokumenttyp:** | Foundational Document · Serienkonzept | | --- | --- | | **Signatur:** | OTA-FND-0022-2026-DE | | **Temporaler Marker:** | 2026 (Archivierungsjahr) · Handlung: 2075-76 | | **Quellenmarker:** | [F] Fiktiv · [R-Anker] Sanskrit / Alchemie / Epigenetik · [R] Omega (reales Projekt) | | **Version:** | 1.1 -- Datumsreconciliation Grosse Still…"
       },
       "titleReview": {
         "tier": "C",
@@ -3443,16 +3443,21 @@
             "target": "OTA-FND-0020-2026-DE",
             "evidence": "inline-reference",
             "safe": false
+          },
+          {
+            "target": "OTA-HIS-0003",
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
-        "count": 11
+        "count": 12
       },
       "metrics": {
-        "words": 1991,
+        "words": 2013,
         "headings": 0,
         "images": 0,
         "tables": 1,
-        "inlineReferenceTargets": 11
+        "inlineReferenceTargets": 12
       },
       "quality": {
         "substance": "SUBSTANZIELL",
@@ -7907,6 +7912,61 @@
       }
     },
     {
+      "file": "OTA-BIO-0012-2087-DE.md",
+      "signature": "OTA-BIO-0012-2087-DE",
+      "series": "BIO",
+      "year": "2087",
+      "language": "DE",
+      "canonical": {
+        "title": "James Nakamura — Der Mann, der das Muster verstand",
+        "summary": "James Nakamura — der Mann, der das Muster verstand. 2087, NOXIA-Generation-Mars-Saga.",
+        "relatedCount": 3
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "---------------------- ------------------------------------------------ **Dokumenttyp:** Biographisches Profil (posthum)"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-HIS-0003",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 1
+      },
+      "metrics": {
+        "words": 531,
+        "headings": 0,
+        "images": 0,
+        "tables": 1,
+        "inlineReferenceTargets": 4
+      },
+      "quality": {
+        "substance": "KURZ",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL",
+          "NO_HEADINGS"
+        ],
+        "priority": 5
+      }
+    },
+    {
       "file": "OTA-BIO-0016-2123-DE.md",
       "signature": "OTA-BIO-0016-2123-DE",
       "series": "BIO",
@@ -10778,54 +10838,6 @@
       },
       "metrics": {
         "words": 492,
-        "headings": 0,
-        "images": 0,
-        "tables": 1,
-        "inlineReferenceTargets": 3
-      },
-      "quality": {
-        "substance": "KURZ",
-        "genericTitle": false,
-        "genericSummary": false,
-        "relationGap": false,
-        "flags": [
-          "NO_VISUAL",
-          "NO_HEADINGS"
-        ],
-        "priority": 3
-      }
-    },
-    {
-      "file": "OTA-BIO-0012-2087-DE.md",
-      "signature": "OTA-BIO-0012-2087-DE",
-      "series": "BIO",
-      "year": "2087",
-      "language": "DE",
-      "canonical": {
-        "title": "James Nakamura — Der Mann, der das Muster verstand",
-        "summary": "James Nakamura — der Mann, der das Muster verstand. 2087, NOXIA-Generation-Mars-Saga.",
-        "relatedCount": 3
-      },
-      "extracted": {
-        "title": null,
-        "author": null,
-        "classification": null,
-        "excerpt": "---------------------- ------------------------------------------------ **Dokumenttyp:** Biographisches Profil (posthum)"
-      },
-      "titleReview": {
-        "tier": "OK",
-        "candidate": null,
-        "evidence": "canonical-title"
-      },
-      "candidates": {
-        "title": null,
-        "derivedTitle": null,
-        "summary": null,
-        "relations": [],
-        "count": 0
-      },
-      "metrics": {
-        "words": 513,
         "headings": 0,
         "images": 0,
         "tables": 1,
@@ -14639,6 +14651,65 @@
         "images": 0,
         "tables": 1,
         "inlineReferenceTargets": 5
+      },
+      "quality": {
+        "substance": "SUBSTANZIELL",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 2
+      }
+    },
+    {
+      "file": "OTA-META-0005-2076-DE.md",
+      "signature": "OTA-META-0005-2076-DE",
+      "series": "META",
+      "year": "2076",
+      "language": "DE",
+      "canonical": {
+        "title": "Kaiwu — Sozial- und Kulturgeschichte einer Marsstadt",
+        "summary": "Entwicklungsdossier zu Alltag, Migration, Arbeit, Sprache, Familien, institutionellem Wandel und Erinnerungskultur in Kaiwu. Unterscheidet gesicherten NOXIA-Kanon von narrativen Arbeitshypothesen.",
+        "relatedCount": 7
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "Dieses Dokument ergänzt OTA-META-0004-2076-DE, ohne dessen Kanonentscheidungen zu überschreiben. **[K]** bezeichnet in der bestehenden Arbeitskontinuität gesetzte Aussagen; **[P]** bezeichnet plausible, aber nicht bestätigte Entwicklung; **[O]** eine offene Entscheidung. Wissenschaftliche und historische Realweltbezüge sind von NOXIA-Fiktion zu trennen."
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-HIS-0005",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-TEC-0089",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 2
+      },
+      "metrics": {
+        "words": 1328,
+        "headings": 17,
+        "images": 0,
+        "tables": 0,
+        "inlineReferenceTargets": 6
       },
       "quality": {
         "substance": "SUBSTANZIELL",
@@ -20767,10 +20838,10 @@
         "count": 0
       },
       "metrics": {
-        "words": 1049,
-        "headings": 19,
+        "words": 2652,
+        "headings": 31,
         "images": 0,
-        "tables": 0,
+        "tables": 1,
         "inlineReferenceTargets": 0
       },
       "quality": {
