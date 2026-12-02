@@ -6,7 +6,7 @@ Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-01-OTA-SCI-0008-2096-DE.md`
 Zuordnung: Teile nach KUE – werkneutraler Realteil sind 1.1 (Lebenserwartung nach Geschlecht), 1.2 (etablierte Erklärungen) und 2.1 (Studien zu Singen und Gesundheit). Setzung bleibt vollständig: Bellmann-Studie 2096/2098 als Rahmen, Singen-Hypothese, 12-Hz-/Baumeister-Bezüge (Abstract „Sekundäre Beobachtung“, KN-01–03, IV), Resonanzkuppeln (V), 6.2, Revisionsverlauf 2096/2098. Neues KUE-Dokument per `kueper.com/external-tasks/open/EXT-OTA-KUE-20261201-001.md`.
 Voraussetzung: Punkt A sofort umsetzbar. Punkt B erst, wenn das KUE-Dokument aus EXT-OTA-KUE-20261201-001 in `kueper.com/main` gemergt ist (Signatur dort vergeben, im Folgenden `KUE-SCI-NNNN`). Punkt C von Thomas am 02.12.2026 entschieden (umgesetzt).
-Claude-Status: Punkt C entschieden und umgesetzt (Thomas-Entscheidung 02.12.2026, OTA-SCI-0008 v1.1); offen sind nur A und B (kein Thomas-Punkt; A sofort umsetzbar, B nach KUE-Merge)
+Claude-Status: Punkte A und C umgesetzt (OTA-SCI-0008 v1.2 bzw. v1.1); offen ist nur B (kein Thomas-Punkt, erst nach Merge von EXT-OTA-KUE-20261201-001 in kueper.com)
 Erfasst die fünf Einträge zu OTA-SCI-0008 aus `OTA-REQ-20261106-quellenpruefung.md` / `status/quellenpruefung-2026-11.md` (zu ungenau).
 
 ## Anlass
@@ -54,3 +54,5 @@ C. **Claude-Status: entschieden (Thomas, 02.12.2026), umgesetzt in v1.1** – Fi
 - `status/ota-kue-zuordnung.md` (kueper-ecosystem): Zeile OTA-SCI-0008 ergänzt.
 
 Teilweise erledigt: 2026-12-02 (Claude, mit Thomas) – Punkt C in OTA-SCI-0008-2096-DE v1.1 umgesetzt: Schwedische Chorstudie als [F] mit Kuratornote KN-04 (realer Stand Karlstad 2024); „Frauen singen (2-3×) häufiger“, 3.1 und kulturelle Konditionierung (6.1) als [H]; Abstract-Mortalitätsaussage korrigiert, Gender-Gap auf „rund 5 Jahre (weltweit)“ angeglichen; 12-Hz-Bezüge [F]/[S] mit Kuratornote KN-05 (Vickhoff 2013); epistemicStatus um H, S ergänzt. Offen: Punkte A (Realanker-Korrekturen, Realquellen) und B (KUE-Auslagerung nach Merge von EXT-OTA-KUE-20261201-001) – kein Thomas-Punkt, normale Bearbeitung; A sollte die Version dann auf v1.2 setzen.
+
+Teilweise erledigt: 2026-12-03 (Claude, Ökosystem-Kreislauf) – Punkt A in OTA-SCI-0008-2096-DE v1.2 umgesetzt (A.1–A.8: WHO-Indikator, Deutschland nach Destatis 2025 als Fußnote zur Tabelle, damit das Tabellenraster hält; historische Aussage, Bellmann-Schätzung [H], HUNT nach Løkken 2021, Frankfurt/Göteborg mit Studienangaben, Abschnitt „Realquellen (Kurator, 2026)“; Revisionszeile im bestehenden realen „Revisionsvermerk“ statt in der In-universe-Tabelle). Offen: Punkt B (dann v1.3).
