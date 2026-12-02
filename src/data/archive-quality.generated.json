@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-02T13:42:27.465Z",
+  "generatedAt": "2026-12-02T13:54:42.237Z",
   "summary": {
     "documents": 341,
-    "substantial": 196,
+    "substantial": 197,
     "short": 106,
-    "fragments": 39,
-    "genericTitles": 67,
+    "fragments": 38,
+    "genericTitles": 66,
     "genericSummaries": 41,
-    "relationGaps": 270,
+    "relationGaps": 272,
     "withoutVisuals": 335,
     "titleReviewA": 0,
-    "titleReviewB": 5,
-    "titleReviewC": 62,
-    "titleReviewOK": 274,
+    "titleReviewB": 7,
+    "titleReviewC": 59,
+    "titleReviewOK": 275,
     "safeTitleCandidates": 0,
     "summaryCandidates": 19,
-    "relationCandidates": 1129,
+    "relationCandidates": 1148,
     "safeRelationCandidates": 0
   },
   "documents": [
@@ -1256,7 +1256,7 @@
         "count": 10
       },
       "metrics": {
-        "words": 514,
+        "words": 515,
         "headings": 0,
         "images": 1,
         "tables": 1,
@@ -1270,67 +1270,6 @@
         "flags": [
           "GENERIC_TITLE",
           "RELATION_GAP",
-          "NO_HEADINGS"
-        ],
-        "priority": 9
-      }
-    },
-    {
-      "file": "OTA-SCI-0060-2026-DE.md",
-      "signature": "OTA-SCI-0060-2026-DE",
-      "series": "SCI",
-      "year": "2026",
-      "language": "DE",
-      "canonical": {
-        "title": "OTA-SCI-0060-2026-DE",
-        "summary": "Biogenes Magnetit im menschlichen Gehirn: Nachweis [R], Magnetorezeptions-Hypothesen [T/H].",
-        "relatedCount": 0
-      },
-      "extracted": {
-        "title": null,
-        "author": null,
-        "classification": null,
-        "excerpt": "| **Dokumenttyp:** | Scientific Publication · Wissenschaftliche Grundlage | | --- | --- | | **Signatur:** | OTA-SCI-0060-2026-DE | | **Arbeitsbezeichnung:** | OTA-SCI-HSS-B (Huter-der-Schwellen) | | **Temporaler Marker:** | 2026 | | **Epistemol. Marker:** | [R] Real · [T] Theoretisch · [S] Spekulativ | | **Version:** | 1.1 -- Realteil ausgelagert (2026-11…"
-      },
-      "titleReview": {
-        "tier": "C",
-        "candidate": null,
-        "evidence": "editorial-decision-required"
-      },
-      "candidates": {
-        "title": null,
-        "derivedTitle": null,
-        "summary": null,
-        "relations": [
-          {
-            "target": "OTA-SCI-HSS-B",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-REQ-20261113-001",
-            "evidence": "inline-reference",
-            "safe": false
-          }
-        ],
-        "count": 2
-      },
-      "metrics": {
-        "words": 653,
-        "headings": 0,
-        "images": 0,
-        "tables": 1,
-        "inlineReferenceTargets": 2
-      },
-      "quality": {
-        "substance": "KURZ",
-        "genericTitle": true,
-        "genericSummary": false,
-        "relationGap": true,
-        "flags": [
-          "GENERIC_TITLE",
-          "RELATION_GAP",
-          "NO_VISUAL",
           "NO_HEADINGS"
         ],
         "priority": 9
@@ -4113,92 +4052,6 @@
       }
     },
     {
-      "file": "OTA-SCI-0008-2096-DE.md",
-      "signature": "OTA-SCI-0008-2096-DE",
-      "series": "SCI",
-      "year": "2096",
-      "language": "DE",
-      "canonical": {
-        "title": "OTA-SCI-0008-2096-DE",
-        "summary": "Gender, Voice and Longevity — biomedizinische Studie 2096, NOXIA-Universum.",
-        "relatedCount": 0
-      },
-      "extracted": {
-        "title": null,
-        "author": null,
-        "classification": null,
-        "excerpt": "------------------------- ------------------------------------------------ **Dokumenttyp:** Wissenschaftliche Publikation"
-      },
-      "titleReview": {
-        "tier": "C",
-        "candidate": null,
-        "evidence": "editorial-decision-required"
-      },
-      "candidates": {
-        "title": null,
-        "derivedTitle": null,
-        "summary": null,
-        "relations": [
-          {
-            "target": "OTA-RED-0012",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-RED-0015",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-BIO-0004-2096",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-RED-0015-2156",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-RED-0012-2171",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-FND-0001",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-SCI-0018",
-            "evidence": "inline-reference",
-            "safe": false
-          }
-        ],
-        "count": 7
-      },
-      "metrics": {
-        "words": 1225,
-        "headings": 0,
-        "images": 0,
-        "tables": 0,
-        "inlineReferenceTargets": 7
-      },
-      "quality": {
-        "substance": "SUBSTANZIELL",
-        "genericTitle": true,
-        "genericSummary": false,
-        "relationGap": true,
-        "flags": [
-          "GENERIC_TITLE",
-          "RELATION_GAP",
-          "NO_VISUAL",
-          "NO_HEADINGS"
-        ],
-        "priority": 7
-      }
-    },
-    {
       "file": "OTA-SCI-0045-2026-DE.md",
       "signature": "OTA-SCI-0045-2026-DE",
       "series": "SCI",
@@ -4254,7 +4107,7 @@
         "count": 5
       },
       "metrics": {
-        "words": 3812,
+        "words": 3879,
         "headings": 0,
         "images": 0,
         "tables": 0,
@@ -5373,13 +5226,17 @@
         "excerpt": "*Biofeedback-Resonanz & Bewusstseins-Korrelationen: χ-Feld-Hypothese und experimentelle Falsifikation*"
       },
       "titleReview": {
-        "tier": "C",
-        "candidate": null,
-        "evidence": "editorial-decision-required"
+        "tier": "B",
+        "candidate": "Revisionsvermerk",
+        "evidence": "first-non-structural-heading"
       },
       "candidates": {
         "title": null,
-        "derivedTitle": null,
+        "derivedTitle": {
+          "value": "Revisionsvermerk",
+          "evidence": "first-non-structural-heading",
+          "safe": false
+        },
         "summary": null,
         "relations": [
           {
@@ -5396,16 +5253,21 @@
             "target": "OTA-NAR-0002",
             "evidence": "inline-reference",
             "safe": false
+          },
+          {
+            "target": "OTA-REQ-20261101-002",
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
-        "count": 3
+        "count": 5
       },
       "metrics": {
-        "words": 2081,
-        "headings": 37,
+        "words": 2256,
+        "headings": 38,
         "images": 0,
         "tables": 0,
-        "inlineReferenceTargets": 3
+        "inlineReferenceTargets": 4
       },
       "quality": {
         "substance": "SUBSTANZIELL",
@@ -5623,7 +5485,7 @@
         "title": null,
         "author": null,
         "classification": null,
-        "excerpt": "| **Feld** | **Inhalt** | |-----------------------|--------------------------------------------------------------------------------------------------| | Dokument-ID | OTA-LSC-0007-2026-DE | | Version | v1.0 | | Erstellt | 2026-02-28 | | Kategorie | LSC — Life Sciences Series | | Temporaler Marker | 2026 (OTA-Analyse) / gültig in-universe ab 2028 (EIQM-Sta…"
+        "excerpt": "| **Feld** | **Inhalt** | |-----------------------|--------------------------------------------------------------------------------------------------| | Dokument-ID | OTA-LSC-0007-2026-DE | | Version | v1.1 | | Erstellt | 2026-02-28 | | Kategorie | LSC — Life Sciences Series | | Temporaler Marker | 2026 (OTA-Analyse) / gültig in-universe ab 2028 (EIQM-Sta…"
       },
       "titleReview": {
         "tier": "C",
@@ -5656,12 +5518,12 @@
             "safe": false
           },
           {
-            "target": "OTA-SCI-0048",
+            "target": "OTA-SCI-0048-NACHTRAG",
             "evidence": "inline-reference",
             "safe": false
           },
           {
-            "target": "OTA-SCI-0048-NACHTRAG",
+            "target": "OTA-SCI-0048",
             "evidence": "inline-reference",
             "safe": false
           },
@@ -5674,16 +5536,21 @@
             "target": "OTA-TEC-0032",
             "evidence": "inline-reference",
             "safe": false
+          },
+          {
+            "target": "OTA-REQ-20261101-004",
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
-        "count": 8
+        "count": 9
       },
       "metrics": {
-        "words": 1571,
+        "words": 1459,
         "headings": 25,
         "images": 0,
         "tables": 1,
-        "inlineReferenceTargets": 8
+        "inlineReferenceTargets": 9
       },
       "quality": {
         "substance": "SUBSTANZIELL",
@@ -5911,6 +5778,100 @@
       }
     },
     {
+      "file": "OTA-SCI-0008-2096-DE.md",
+      "signature": "OTA-SCI-0008-2096-DE",
+      "series": "SCI",
+      "year": "2096",
+      "language": "DE",
+      "canonical": {
+        "title": "OTA-SCI-0008-2096-DE",
+        "summary": "Gender, Voice and Longevity — biomedizinische Studie 2096, NOXIA-Universum.",
+        "relatedCount": 0
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "------------------------- ------------------------------------------------ **Dokumenttyp:** Wissenschaftliche Publikation"
+      },
+      "titleReview": {
+        "tier": "B",
+        "candidate": "Revisionsvermerk",
+        "evidence": "first-non-structural-heading"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": {
+          "value": "Revisionsvermerk",
+          "evidence": "first-non-structural-heading",
+          "safe": false
+        },
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-RED-0012",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-RED-0015",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-BIO-0004-2096",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-RED-0015-2156",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-RED-0012-2171",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0001",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-SCI-0018",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-REQ-20261201-001",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 9
+      },
+      "metrics": {
+        "words": 1375,
+        "headings": 1,
+        "images": 0,
+        "tables": 0,
+        "inlineReferenceTargets": 8
+      },
+      "quality": {
+        "substance": "SUBSTANZIELL",
+        "genericTitle": true,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "GENERIC_TITLE",
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 6
+      }
+    },
+    {
       "file": "OTA-SCI-0013-2025-DE.md",
       "signature": "OTA-SCI-0013-2025-DE",
       "series": "SCI",
@@ -6007,7 +5968,7 @@
         "count": 1
       },
       "metrics": {
-        "words": 1483,
+        "words": 1639,
         "headings": 0,
         "images": 0,
         "tables": 1,
@@ -6082,8 +6043,8 @@
         "count": 5
       },
       "metrics": {
-        "words": 927,
-        "headings": 34,
+        "words": 1163,
+        "headings": 30,
         "images": 0,
         "tables": 0,
         "inlineReferenceTargets": 4
@@ -6097,71 +6058,6 @@
           "GENERIC_TITLE",
           "RELATION_GAP",
           "NO_VISUAL"
-        ],
-        "priority": 6
-      }
-    },
-    {
-      "file": "OTA-SCI-0044-2026-DE.md",
-      "signature": "OTA-SCI-0044-2026-DE",
-      "series": "SCI",
-      "year": "2026",
-      "language": "DE",
-      "canonical": {
-        "title": "Extragalaktische organische Chemie: JWST-Befunde in IRAS 07251-0248",
-        "summary": "Brückendokument: JWST-Befund organischer Moleküle in IRAS 07251-0248 als Realanker für die AVI-Übertragung in OTA-FND-0012; Realteil in KUE-SCI-0218.",
-        "relatedCount": 3
-      },
-      "extracted": {
-        "title": null,
-        "author": null,
-        "classification": null,
-        "excerpt": "**Dokumenttyp:** Scientific **Signatur:** OTA-SCI-0044-2026-DE **Status:** Aktiv **Version:** 1.2 · Realteil ausgelagert 2026-11-25 **Datum:** 2026-02-16 **Kurator:** The OverTime Archive"
-      },
-      "titleReview": {
-        "tier": "OK",
-        "candidate": null,
-        "evidence": "canonical-title"
-      },
-      "candidates": {
-        "title": null,
-        "derivedTitle": null,
-        "summary": null,
-        "relations": [
-          {
-            "target": "OTA-FND-0012-2026-DE",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-SCI-0019-2025-DE",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-REQ-20261122-001",
-            "evidence": "inline-reference",
-            "safe": false
-          }
-        ],
-        "count": 3
-      },
-      "metrics": {
-        "words": 344,
-        "headings": 8,
-        "images": 0,
-        "tables": 1,
-        "inlineReferenceTargets": 5
-      },
-      "quality": {
-        "substance": "FRAGMENT",
-        "genericTitle": false,
-        "genericSummary": false,
-        "relationGap": true,
-        "flags": [
-          "RELATION_GAP",
-          "NO_VISUAL",
-          "LOW_SUBSTANCE"
         ],
         "priority": 6
       }
@@ -8572,66 +8468,6 @@
       }
     },
     {
-      "file": "OTA-SCI-0026-2026-DE.md",
-      "signature": "OTA-SCI-0026-2026-DE",
-      "series": "SCI",
-      "year": "2026",
-      "language": "DE",
-      "canonical": {
-        "title": "Interstellare Schwefelchemie — Die Entdeckung von 2,5-Cyclohexadien-1-thion",
-        "summary": "Interstellare Schwefelchemie: astrochemische Grundlagen [R], Reaktionsmechanismen [T], Implikationen für Biogenese [S].",
-        "relatedCount": 3
-      },
-      "extracted": {
-        "title": null,
-        "author": null,
-        "classification": "Wissenschaftliche Publikation",
-        "excerpt": "----------------------------------- ----------------------------------- Dokumenttyp: Wissenschaftliche Publikation"
-      },
-      "titleReview": {
-        "tier": "OK",
-        "candidate": null,
-        "evidence": "canonical-title"
-      },
-      "candidates": {
-        "title": null,
-        "derivedTitle": null,
-        "summary": null,
-        "relations": [
-          {
-            "target": "OTA-BIO-XXXX",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-TEC-XXXX",
-            "evidence": "inline-reference",
-            "safe": false
-          }
-        ],
-        "count": 2
-      },
-      "metrics": {
-        "words": 646,
-        "headings": 0,
-        "images": 0,
-        "tables": 0,
-        "inlineReferenceTargets": 5
-      },
-      "quality": {
-        "substance": "KURZ",
-        "genericTitle": false,
-        "genericSummary": false,
-        "relationGap": true,
-        "flags": [
-          "RELATION_GAP",
-          "NO_VISUAL",
-          "NO_HEADINGS"
-        ],
-        "priority": 5
-      }
-    },
-    {
       "file": "OTA-TEC-0001-2196-DE.md",
       "signature": "OTA-TEC-0001-2196-DE",
       "series": "TEC",
@@ -9628,11 +9464,11 @@
         "count": 1
       },
       "metrics": {
-        "words": 505,
+        "words": 593,
         "headings": 11,
         "images": 0,
         "tables": 0,
-        "inlineReferenceTargets": 1
+        "inlineReferenceTargets": 2
       },
       "quality": {
         "substance": "KURZ",
@@ -9697,11 +9533,75 @@
         "count": 4
       },
       "metrics": {
-        "words": 470,
+        "words": 555,
         "headings": 18,
         "images": 0,
         "tables": 1,
         "inlineReferenceTargets": 4
+      },
+      "quality": {
+        "substance": "KURZ",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 4
+      }
+    },
+    {
+      "file": "OTA-SCI-0044-2026-DE.md",
+      "signature": "OTA-SCI-0044-2026-DE",
+      "series": "SCI",
+      "year": "2026",
+      "language": "DE",
+      "canonical": {
+        "title": "Extragalaktische organische Chemie: JWST-Befunde in IRAS 07251-0248",
+        "summary": "Brückendokument: JWST-Befund organischer Moleküle in IRAS 07251-0248 als Realanker für die AVI-Übertragung in OTA-FND-0012; Realteil in KUE-SCI-0218.",
+        "relatedCount": 3
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "**Dokumenttyp:** Scientific **Signatur:** OTA-SCI-0044-2026-DE **Status:** Aktiv **Version:** 1.3 · Kopfdaten und Referenzen geprüft 2026-12-02 **Datum:** 2026-02-16 **Kurator:** The OverTime Archive"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-FND-0012-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-SCI-0019-2025-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-REQ-20261122-001",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 3
+      },
+      "metrics": {
+        "words": 400,
+        "headings": 8,
+        "images": 0,
+        "tables": 1,
+        "inlineReferenceTargets": 5
       },
       "quality": {
         "substance": "KURZ",
@@ -9794,7 +9694,7 @@
         "title": null,
         "author": null,
         "classification": null,
-        "excerpt": "**Version:** 1.1 **Stand:** 30. November 2026 **Status:** wissenschaftlicher Grundlagenentwurf"
+        "excerpt": "**Version:** 1.1.1 **Stand:** 2. Dezember 2026 **Status:** wissenschaftlicher Grundlagenentwurf"
       },
       "titleReview": {
         "tier": "OK",
@@ -9815,7 +9715,7 @@
         "count": 1
       },
       "metrics": {
-        "words": 500,
+        "words": 583,
         "headings": 13,
         "images": 0,
         "tables": 1,
@@ -12057,16 +11957,21 @@
             "target": "OTA-REQ-20261106-",
             "evidence": "inline-reference",
             "safe": false
+          },
+          {
+            "target": "OTA-REQ-20261031-004",
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
-        "count": 2
+        "count": 3
       },
       "metrics": {
-        "words": 860,
+        "words": 1023,
         "headings": 0,
         "images": 0,
         "tables": 0,
-        "inlineReferenceTargets": 6
+        "inlineReferenceTargets": 7
       },
       "quality": {
         "substance": "KURZ",
@@ -12465,7 +12370,7 @@
         "count": 4
       },
       "metrics": {
-        "words": 1704,
+        "words": 1760,
         "headings": 0,
         "images": 0,
         "tables": 0,
@@ -12577,19 +12482,24 @@
         "summary": null,
         "relations": [
           {
+            "target": "OTA-SCI-0009",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
             "target": "OTA-REQ-20261118-002",
             "evidence": "inline-reference",
             "safe": false
           }
         ],
-        "count": 1
+        "count": 2
       },
       "metrics": {
-        "words": 1094,
+        "words": 879,
         "headings": 0,
         "images": 0,
         "tables": 0,
-        "inlineReferenceTargets": 5
+        "inlineReferenceTargets": 6
       },
       "quality": {
         "substance": "KURZ",
@@ -12672,7 +12582,7 @@
       "language": "DE",
       "canonical": {
         "title": "Superionisches Goldhydrid als Resonanzanker — Eine theoretische Erweiterung des AVI-Modells",
-        "summary": "Superionisches Goldhydrid unter Hochdruck: Entdeckungsdaten [R], Mechanismus [T], Anwendungshypothesen [H].",
+        "summary": "Superionisches Goldhydrid unter Hochdruck: Realteil als Grundinformation mit Verweis auf DOC:KUE:KUE-SCI-0183-2026-DE und DOC:KUE:KUE-SCI-0195-2026-DE, Mechanismus [T], Anwendungshypothesen [H].",
         "relatedCount": 2
       },
       "extracted": {
@@ -12702,22 +12612,27 @@
             "safe": false
           },
           {
+            "target": "OTA-REQ-20261103-001",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
             "target": "OTA-REQ-20261106-",
             "evidence": "inline-reference",
             "safe": false
           }
         ],
-        "count": 3
+        "count": 4
       },
       "metrics": {
-        "words": 1165,
+        "words": 1354,
         "headings": 0,
         "images": 0,
         "tables": 0,
-        "inlineReferenceTargets": 5
+        "inlineReferenceTargets": 6
       },
       "quality": {
-        "substance": "KURZ",
+        "substance": "SUBSTANZIELL",
         "genericTitle": false,
         "genericSummary": false,
         "relationGap": true,
@@ -12737,7 +12652,7 @@
       "language": "DE",
       "canonical": {
         "title": "Biotechnologische Grundlagen der Altsteinzeit — Eine wissenschaftliche Bewertung realer biologischer Phänomene",
-        "summary": "Biotechnologische Grundlagen 60.000 BCE: paläoanthropologische Basis [R], spekulative Extrapolationen [S], Saga-Einbindung [F].",
+        "summary": "Biotechnologische Grundlagen 60.000 BCE: paläoanthropologische Basis [R], spekulative Extrapolationen [S], umstrittene Deutungen [H].",
         "relatedCount": 4
       },
       "extracted": {
@@ -12765,7 +12680,7 @@
         "count": 1
       },
       "metrics": {
-        "words": 1405,
+        "words": 1453,
         "headings": 0,
         "images": 0,
         "tables": 1,
@@ -12880,7 +12795,7 @@
         "count": 1
       },
       "metrics": {
-        "words": 1666,
+        "words": 1851,
         "headings": 0,
         "images": 0,
         "tables": 1,
@@ -12948,6 +12863,76 @@
       }
     },
     {
+      "file": "OTA-SCI-0026-2026-DE.md",
+      "signature": "OTA-SCI-0026-2026-DE",
+      "series": "SCI",
+      "year": "2026",
+      "language": "DE",
+      "canonical": {
+        "title": "Interstellare Schwefelchemie — Die Entdeckung von 2,5-Cyclohexadien-1-thion",
+        "summary": "Interstellare Schwefelchemie: astrochemische Grundlagen [R], Reaktionsmechanismen [T], Implikationen für Biogenese [S].",
+        "relatedCount": 3
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": "Wissenschaftliche Publikation",
+        "excerpt": "----------------------------------- ----------------------------------- Dokumenttyp: Wissenschaftliche Publikation"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-BIO-XXXX",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-TEC-XXXX",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-REQ-20261031-004",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-REQ-20261201-003",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 4
+      },
+      "metrics": {
+        "words": 813,
+        "headings": 0,
+        "images": 0,
+        "tables": 0,
+        "inlineReferenceTargets": 7
+      },
+      "quality": {
+        "substance": "KURZ",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL",
+          "NO_HEADINGS"
+        ],
+        "priority": 3
+      }
+    },
+    {
       "file": "OTA-SCI-0037-2026-DE.md",
       "signature": "OTA-SCI-0037-2026-DE",
       "series": "SCI",
@@ -12998,16 +12983,21 @@
             "target": "OTA-BIO-0003",
             "evidence": "inline-reference",
             "safe": false
+          },
+          {
+            "target": "OTA-REQ-20261202-003",
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
-        "count": 5
+        "count": 6
       },
       "metrics": {
-        "words": 2126,
+        "words": 2212,
         "headings": 0,
         "images": 0,
         "tables": 0,
-        "inlineReferenceTargets": 5
+        "inlineReferenceTargets": 6
       },
       "quality": {
         "substance": "SUBSTANZIELL",
@@ -13296,7 +13286,7 @@
         "title": null,
         "author": null,
         "classification": null,
-        "excerpt": "| | | |---|---| | **Dokumenttyp:** | Biografie — Hauptfigur der Zereya-Saga | | **Signatur:** | OTA-BIO-0022-2026-DE | | **Temporaler Marker:** | 2003–2026 (Stand: Redaktionsschluss) | | **Epistemologie:** | [R] / [T] / [S] / [F] — durchgehend markiert | | **Version:** | 1.0 (Markdown-Entwurf) | | **Status:** | Kanonisch (Freigabe durch Kurator ausstehend…"
+        "excerpt": "| | | |---|---| | **Dokumenttyp:** | Biografie — Hauptfigur der Zereya-Saga | | **Signatur:** | OTA-BIO-0022-2026-DE | | **Temporaler Marker:** | 2003–2026 (Stand: Redaktionsschluss) | | **Epistemologie:** | [R] / [T] / [S] / [F] — durchgehend markiert | | **Version:** | 1.1 (Markdown-Entwurf) | | **Status:** | AKTIV (Frontmatter gilt) | | **Verwandte Dok…"
       },
       "titleReview": {
         "tier": "OK",
@@ -13342,16 +13332,26 @@
             "target": "OTA-BIO-XXXX",
             "evidence": "inline-reference",
             "safe": false
+          },
+          {
+            "target": "OTA-LSC-0001-2048-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-REQ-20261101-001",
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
-        "count": 7
+        "count": 9
       },
       "metrics": {
-        "words": 2952,
+        "words": 3145,
         "headings": 36,
         "images": 0,
         "tables": 1,
-        "inlineReferenceTargets": 7
+        "inlineReferenceTargets": 9
       },
       "quality": {
         "substance": "SUBSTANZIELL",
@@ -15040,7 +15040,7 @@
         "title": null,
         "author": null,
         "classification": null,
-        "excerpt": "| **Feld** | **Inhalt** | |-----------------------|---------------------------------------------------------------------------------------------| | Dokument-ID | OTA-LSC-0004-2026-DE | | Version | v1.0 | | Erstellt | 2026-02-28 | | Kategorie | LSC — Life Sciences Series | | Temporaler Marker | 2026 (OTA-Analyse) / gültig In-Universe für alle Epochen ab 20…"
+        "excerpt": "| **Feld** | **Inhalt** | |-----------------------|---------------------------------------------------------------------------------------------| | Dokument-ID | OTA-LSC-0004-2026-DE | | Version | v1.1 | | Erstellt | 2026-02-28 | | Kategorie | LSC — Life Sciences Series | | Temporaler Marker | 2026 (OTA-Analyse) / gültig In-Universe für alle Epochen ab 20…"
       },
       "titleReview": {
         "tier": "OK",
@@ -15066,16 +15066,21 @@
             "target": "OTA-SCI-0045",
             "evidence": "inline-reference",
             "safe": false
+          },
+          {
+            "target": "OTA-REQ-20261031-002",
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
-        "count": 3
+        "count": 4
       },
       "metrics": {
-        "words": 1370,
+        "words": 1642,
         "headings": 16,
         "images": 0,
         "tables": 1,
-        "inlineReferenceTargets": 7
+        "inlineReferenceTargets": 8
       },
       "quality": {
         "substance": "SUBSTANZIELL",
@@ -16058,6 +16063,60 @@
       }
     },
     {
+      "file": "OTA-SCI-0010-2025-DE.md",
+      "signature": "OTA-SCI-0010-2025-DE",
+      "series": "SCI",
+      "year": "2025",
+      "language": "DE",
+      "canonical": {
+        "title": "VON DER STRATIGRAPHIE ZUR FREQUENZANALYSE",
+        "summary": "Wissenschaftliches Draft-Dokument 2025 — Entwurf, noch nicht final kanonisiert.",
+        "relatedCount": 3
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "# VON DER STRATIGRAPHIE ZUR FREQUENZANALYSE ## Eine Geschichte der archäologischen Methodik"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-REQ-20261201-002",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 1
+      },
+      "metrics": {
+        "words": 5267,
+        "headings": 88,
+        "images": 0,
+        "tables": 1,
+        "inlineReferenceTargets": 4
+      },
+      "quality": {
+        "substance": "SUBSTANZIELL",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 2
+      }
+    },
+    {
       "file": "OTA-SCI-0019-2025-DE.md",
       "signature": "OTA-SCI-0019-2025-DE",
       "series": "SCI",
@@ -16182,7 +16241,7 @@
         "count": 4
       },
       "metrics": {
-        "words": 2600,
+        "words": 2632,
         "headings": 26,
         "images": 0,
         "tables": 0,
@@ -16251,7 +16310,7 @@
         "count": 4
       },
       "metrics": {
-        "words": 1751,
+        "words": 1885,
         "headings": 28,
         "images": 0,
         "tables": 1,
@@ -16284,7 +16343,7 @@
         "title": null,
         "author": null,
         "classification": null,
-        "excerpt": "| Metadaten | Details | |-----------|---------| | **Dokumenttyp:** | Wissenschaftliche Analyse | | **Signatur:** | **OTA-SCI-0026-2025-DE** | | **Temporaler Status:** | Gegenwärtig [2025] | | **Quellenmarker:** | [R] Real / [T] Theoretisch | | **χ-Index:** | 0.00 (konventionelle Physik) | | **Hard-SF-Rating:** | 9.5/10 | | **Version:** | 1.0 | | **Status:…"
+        "excerpt": "| Metadaten | Details | |-----------|---------| | **Dokumenttyp:** | Wissenschaftliche Analyse | | **Signatur:** | **OTA-SCI-0026-2025-DE** | | **Temporaler Status:** | Gegenwärtig [2025] | | **Quellenmarker:** | [R] Real / [T] Theoretisch / [F] Setzung (Weltlinie) | | **χ-Index:** | 0.00 (konventionelle Physik) | | **Hard-SF-Rating:** | 9.5/10 | | **Vers…"
       },
       "titleReview": {
         "tier": "OK",
@@ -16305,16 +16364,21 @@
             "target": "OTA-SCI-0029-2025-DE",
             "evidence": "inline-reference",
             "safe": false
+          },
+          {
+            "target": "OTA-REQ-20261030-001",
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
-        "count": 2
+        "count": 3
       },
       "metrics": {
-        "words": 1310,
-        "headings": 27,
+        "words": 1751,
+        "headings": 28,
         "images": 0,
         "tables": 1,
-        "inlineReferenceTargets": 4
+        "inlineReferenceTargets": 5
       },
       "quality": {
         "substance": "SUBSTANZIELL",
@@ -16374,7 +16438,7 @@
         "count": 3
       },
       "metrics": {
-        "words": 1062,
+        "words": 1169,
         "headings": 26,
         "images": 0,
         "tables": 1,
@@ -16399,7 +16463,7 @@
       "year": "2025",
       "language": "DE",
       "canonical": {
-        "title": "Aerostatische Staudüsen: Elektrostatische Lageregelung für Raumfahrzeuge",
+        "title": "Aerostatische Staudüsen: Elektrische Plasma-Mikrotriebwerke zur Lageregelung",
         "summary": "Physikalische Grundlagen aerostatischer Staudüsen und Plasma-Pulsing als Alternative zu chemischen Treibstoff-RCS-Systemen: Wirkprinzip, Energiebilanz, aktueller Entwicklungsstand und Grenzen bei niedrigen Orbithöhen.",
         "relatedCount": 2
       },
@@ -16438,7 +16502,7 @@
         "count": 3
       },
       "metrics": {
-        "words": 1325,
+        "words": 1454,
         "headings": 28,
         "images": 0,
         "tables": 1,
@@ -16571,7 +16635,7 @@
         "count": 4
       },
       "metrics": {
-        "words": 1766,
+        "words": 1817,
         "headings": 26,
         "images": 0,
         "tables": 1,
@@ -16817,16 +16881,21 @@
             "target": "OTA-TEC-0002-2095-DE",
             "evidence": "inline-reference",
             "safe": false
+          },
+          {
+            "target": "OTA-REQ-20261202-001",
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
-        "count": 3
+        "count": 4
       },
       "metrics": {
-        "words": 2306,
+        "words": 2391,
         "headings": 37,
         "images": 0,
         "tables": 1,
-        "inlineReferenceTargets": 6
+        "inlineReferenceTargets": 7
       },
       "quality": {
         "substance": "SUBSTANZIELL",
@@ -16848,7 +16917,7 @@
       "language": "DE",
       "canonical": {
         "title": "OMNIZEDENZ v2.3",
-        "summary": "Mathematische Fundamente der Omnizedenz v2.3: Frequenzvektor-Theorie, χ-Parameter (Kopplungsstärke 0–1), Resonanzgleichungen und empirische Verankerung im Protonenradius-Rätsel. Dreischichtig: Realphysik [R] → Hypothetische Erweiterungen [H] → Theoretisches Framework [T].",
+        "summary": "Mathematische Fundamente der Omnizedenz v2.3: R(a)-Feld-Gleichungen, χ-Parameter, Resonanzgleichungen und empirische Verankerung im Protonenradius-Rätsel. Dreischichtig: Realphysik [R] → Hypothetische Erweiterungen [H] → Testbare Vorhersagen [T, hier: „To Be Tested“].",
         "relatedCount": 2
       },
       "extracted": {
@@ -16911,16 +16980,21 @@
             "target": "OTA-FND-0008-2025-DE",
             "evidence": "inline-reference",
             "safe": false
+          },
+          {
+            "target": "OTA-REQ-20261202-002",
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
-        "count": 9
+        "count": 10
       },
       "metrics": {
-        "words": 1002,
+        "words": 1168,
         "headings": 33,
         "images": 0,
         "tables": 1,
-        "inlineReferenceTargets": 10
+        "inlineReferenceTargets": 11
       },
       "quality": {
         "substance": "SUBSTANZIELL",
@@ -16965,16 +17039,21 @@
             "target": "OTA-REQ-20261106-",
             "evidence": "inline-reference",
             "safe": false
+          },
+          {
+            "target": "OTA-REQ-20261126-001",
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
-        "count": 1
+        "count": 2
       },
       "metrics": {
-        "words": 5440,
+        "words": 5510,
         "headings": 54,
         "images": 0,
         "tables": 1,
-        "inlineReferenceTargets": 1
+        "inlineReferenceTargets": 2
       },
       "quality": {
         "substance": "SUBSTANZIELL",
@@ -17051,13 +17130,13 @@
       "canonical": {
         "title": "LLSVPs und die Kern-Mantel-Grenze: Evidenz, Geodynamo und offene Kopplungshypothesen",
         "summary": "Quellenaudit der LLSVP-Forschung: beobachtete Tiefmantelstruktur und Geodynamo-Randbedingungen werden von BECMO-Ursprungshypothesen, moderner regionaler säkularer Variation und werk-internen LOD-/Seismizitätskopplungen getrennt.",
-        "relatedCount": 6
+        "relatedCount": 5
       },
       "extracted": {
         "title": null,
         "author": null,
         "classification": null,
-        "excerpt": "**Dokumenttyp:** Wissenschaftliche Analyse mit getrennten Evidenzschichten **Version:** 1.1 · Quellenaudit 2026-09-19 **Ursprungsfassung:** 2026-02-09 **Kurator:** T. P. Küper **Klassifikation:** [R] Befund · [H] Hypothese/Modell · [S] werkinterne Spekulation · [OFFEN] nicht geschlossen"
+        "excerpt": "**Dokumenttyp:** Wissenschaftliche Analyse mit getrennten Evidenzschichten **Version:** 1.2 · Quellenaudit 2026-09-19, Ergänzung 2026-12-02 **Ursprungsfassung:** 2026-02-09 **Kurator:** T. P. Küper **Klassifikation:** [R] Befund · [H] Hypothese/Modell · [S] werkinterne Spekulation · [OFFEN] nicht geschlossen"
       },
       "titleReview": {
         "tier": "OK",
@@ -17075,11 +17154,6 @@
             "safe": false
           },
           {
-            "target": "OTA-SCI-0026",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
             "target": "OTA-SCI-0041",
             "evidence": "inline-reference",
             "safe": false
@@ -17093,16 +17167,26 @@
             "target": "OTA-SCI-0036",
             "evidence": "inline-reference",
             "safe": false
+          },
+          {
+            "target": "OTA-SCI-0082-2026-DE",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-REQ-20261202-004",
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
-        "count": 5
+        "count": 6
       },
       "metrics": {
-        "words": 2819,
+        "words": 2889,
         "headings": 39,
         "images": 0,
         "tables": 1,
-        "inlineReferenceTargets": 6
+        "inlineReferenceTargets": 8
       },
       "quality": {
         "substance": "SUBSTANZIELL",
@@ -17482,7 +17566,7 @@
         "title": null,
         "author": null,
         "classification": null,
-        "excerpt": "| **Dokumenttyp:** | Scientific Publication · Wissenschaftliche Grundlage | | --- | --- | | **Signatur:** | OTA-SCI-0059-2026-DE | | **Arbeitsbezeichnung:** | OTA-SCI-HSS-A (Huter-der-Schwellen) | | **Temporaler Marker:** | 2026 | | **Epistemol. Marker:** | [R] Real · [T] Theoretisch · [S] Spekulativ | | **Version:** | 1.1 -- Realteil korrigiert (OTA-REQ-…"
+        "excerpt": "| **Dokumenttyp:** | Scientific Publication · Wissenschaftliche Grundlage | | --- | --- | | **Signatur:** | OTA-SCI-0059-2026-DE | | **Arbeitsbezeichnung:** | OTA-SCI-HSS-A (Huter-der-Schwellen) | | **Temporaler Marker:** | 2026 | | **Epistemol. Marker:** | [R] Real · [T] Theoretisch · [S] Spekulativ · [F] Fiktiv | | **Version:** | 1.1.1 -- Magnetit- und…"
       },
       "titleReview": {
         "tier": "OK",
@@ -17513,11 +17597,124 @@
         "count": 3
       },
       "metrics": {
-        "words": 1378,
+        "words": 1657,
         "headings": 1,
         "images": 0,
         "tables": 1,
         "inlineReferenceTargets": 3
+      },
+      "quality": {
+        "substance": "SUBSTANZIELL",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 2
+      }
+    },
+    {
+      "file": "OTA-SCI-0060-2026-DE.md",
+      "signature": "OTA-SCI-0060-2026-DE",
+      "series": "SCI",
+      "year": "2026",
+      "language": "DE",
+      "canonical": {
+        "title": "Biogenes Magnetit im menschlichen Gehirn",
+        "summary": "Biogenes Magnetit im menschlichen Gehirn: Nachweis [R], Magnetorezeptions-Hypothesen [T/H].",
+        "relatedCount": 0
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "| **Dokumenttyp:** | Scientific Publication · Wissenschaftliche Grundlage | | --- | --- | | **Signatur:** | OTA-SCI-0060-2026-DE | | **Arbeitsbezeichnung:** | OTA-SCI-HSS-B (Huter-der-Schwellen) | | **Temporaler Marker:** | 2026 | | **Epistemol. Marker:** | [R] Real · [T] Theoretisch · [H] Hypothese · [S] Spekulativ · [F] Fiktion | | **Version:** | 1.2 --…"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-SCI-HSS-B",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-REQ-20261113-001",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 2
+      },
+      "metrics": {
+        "words": 713,
+        "headings": 1,
+        "images": 0,
+        "tables": 1,
+        "inlineReferenceTargets": 2
+      },
+      "quality": {
+        "substance": "KURZ",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL"
+        ],
+        "priority": 2
+      }
+    },
+    {
+      "file": "OTA-SCI-0061-2026-DE.md",
+      "signature": "OTA-SCI-0061-2026-DE",
+      "series": "SCI",
+      "year": "2026",
+      "language": "DE",
+      "canonical": {
+        "title": "Disulfidbrücken in Proteinen: Chemie, Strukturfunktion, Raman-Spektroskopie und Redox-Signaling",
+        "summary": "Wissenschaftliche Analyse der Disulfidbrücke (S-S-Bindung) in Proteinen: Bildungschemie, drei Konformationen (GGG/GGT/TGT) mit Raman-Signaturen, allosterische Funktion als Redox-Schalter, mechanochemische Aktivität und molekulare Elektronik. Publikation des [R][T]-Kerns; [F]-Abschnitte (GANDHAKA-Kontext) im OTA-Vollarchiv.",
+        "relatedCount": 3
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "# Disulfidbrücken in Proteinen ## Chemie · Strukturfunktion · Raman-Spektroskopie · Redox-Signaling"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-REQ-20261130-001",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 1
+      },
+      "metrics": {
+        "words": 1073,
+        "headings": 27,
+        "images": 0,
+        "tables": 1,
+        "inlineReferenceTargets": 1
       },
       "quality": {
         "substance": "SUBSTANZIELL",
@@ -17592,7 +17789,7 @@
         "count": 6
       },
       "metrics": {
-        "words": 924,
+        "words": 1029,
         "headings": 13,
         "images": 0,
         "tables": 1,
@@ -17666,7 +17863,7 @@
         "count": 5
       },
       "metrics": {
-        "words": 1353,
+        "words": 1440,
         "headings": 21,
         "images": 0,
         "tables": 1,
@@ -17829,7 +18026,7 @@
         "count": 6
       },
       "metrics": {
-        "words": 2546,
+        "words": 2723,
         "headings": 23,
         "images": 0,
         "tables": 1,
@@ -18699,7 +18896,7 @@
         "count": 9
       },
       "metrics": {
-        "words": 1393,
+        "words": 1428,
         "headings": 18,
         "images": 0,
         "tables": 1,
@@ -18793,7 +18990,7 @@
         "count": 9
       },
       "metrics": {
-        "words": 1072,
+        "words": 1121,
         "headings": 14,
         "images": 0,
         "tables": 1,
@@ -18897,7 +19094,7 @@
         "count": 11
       },
       "metrics": {
-        "words": 1323,
+        "words": 1396,
         "headings": 20,
         "images": 0,
         "tables": 1,
@@ -19295,7 +19492,7 @@
         "count": 7
       },
       "metrics": {
-        "words": 1402,
+        "words": 1523,
         "headings": 24,
         "images": 0,
         "tables": 1,
@@ -22299,100 +22496,6 @@
         "headings": 12,
         "images": 0,
         "tables": 0,
-        "inlineReferenceTargets": 0
-      },
-      "quality": {
-        "substance": "SUBSTANZIELL",
-        "genericTitle": false,
-        "genericSummary": false,
-        "relationGap": false,
-        "flags": [
-          "NO_VISUAL"
-        ],
-        "priority": 0
-      }
-    },
-    {
-      "file": "OTA-SCI-0010-2025-DE.md",
-      "signature": "OTA-SCI-0010-2025-DE",
-      "series": "SCI",
-      "year": "2025",
-      "language": "DE",
-      "canonical": {
-        "title": "VON DER STRATIGRAPHIE ZUR FREQUENZANALYSE",
-        "summary": "Wissenschaftliches Draft-Dokument 2025 — Entwurf, noch nicht final kanonisiert.",
-        "relatedCount": 3
-      },
-      "extracted": {
-        "title": null,
-        "author": null,
-        "classification": null,
-        "excerpt": "# VON DER STRATIGRAPHIE ZUR FREQUENZANALYSE ## Eine Geschichte der archäologischen Methodik"
-      },
-      "titleReview": {
-        "tier": "OK",
-        "candidate": null,
-        "evidence": "canonical-title"
-      },
-      "candidates": {
-        "title": null,
-        "derivedTitle": null,
-        "summary": null,
-        "relations": [],
-        "count": 0
-      },
-      "metrics": {
-        "words": 5098,
-        "headings": 88,
-        "images": 0,
-        "tables": 1,
-        "inlineReferenceTargets": 3
-      },
-      "quality": {
-        "substance": "SUBSTANZIELL",
-        "genericTitle": false,
-        "genericSummary": false,
-        "relationGap": false,
-        "flags": [
-          "NO_VISUAL"
-        ],
-        "priority": 0
-      }
-    },
-    {
-      "file": "OTA-SCI-0061-2026-DE.md",
-      "signature": "OTA-SCI-0061-2026-DE",
-      "series": "SCI",
-      "year": "2026",
-      "language": "DE",
-      "canonical": {
-        "title": "Disulfidbrücken in Proteinen: Chemie, Strukturfunktion, Raman-Spektroskopie und Redox-Signaling",
-        "summary": "Wissenschaftliche Analyse der Disulfidbrücke (S-S-Bindung) in Proteinen: Bildungschemie, drei Konformationen (GGG/GGT/TGT) mit Raman-Signaturen, allosterische Funktion als Redox-Schalter, mechanochemische Aktivität und molekulare Elektronik. Publikation des [R][T]-Kerns; [F]-Abschnitte (GANDHAKA-Kontext) im OTA-Vollarchiv.",
-        "relatedCount": 3
-      },
-      "extracted": {
-        "title": null,
-        "author": null,
-        "classification": null,
-        "excerpt": "# Disulfidbrücken in Proteinen ## Chemie · Strukturfunktion · Raman-Spektroskopie · Redox-Signaling"
-      },
-      "titleReview": {
-        "tier": "OK",
-        "candidate": null,
-        "evidence": "canonical-title"
-      },
-      "candidates": {
-        "title": null,
-        "derivedTitle": null,
-        "summary": null,
-        "relations": [],
-        "count": 0
-      },
-      "metrics": {
-        "words": 974,
-        "headings": 26,
-        "images": 0,
-        "tables": 1,
         "inlineReferenceTargets": 0
       },
       "quality": {

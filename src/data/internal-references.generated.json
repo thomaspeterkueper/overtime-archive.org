@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T13:42:26.958Z",
+  "generatedAt": "2026-12-02T13:54:41.765Z",
   "documents": [
     {
       "signature": "OTA-ART-0001-2087-DE",
@@ -1048,13 +1048,13 @@
     {
       "signature": "OTA-SCI-0017-2025-DE",
       "title": "Superionisches Goldhydrid als Resonanzanker — Eine theoretische Erweiterung des AVI-Modells",
-      "summary": "Superionisches Goldhydrid unter Hochdruck: Entdeckungsdaten [R], Mechanismus [T], Anwendungshypothesen [H].",
+      "summary": "Superionisches Goldhydrid unter Hochdruck: Realteil als Grundinformation mit Verweis auf DOC:KUE:KUE-SCI-0183-2026-DE und DOC:KUE:KUE-SCI-0195-2026-DE, Mechanismus [T], Anwendungshypothesen [H].",
       "file": "src/content/documents/OTA-SCI-0017-2025-DE.md"
     },
     {
       "signature": "OTA-SCI-0018-60000BCE-DE",
       "title": "Biotechnologische Grundlagen der Altsteinzeit — Eine wissenschaftliche Bewertung realer biologischer Phänomene",
-      "summary": "Biotechnologische Grundlagen 60.000 BCE: paläoanthropologische Basis [R], spekulative Extrapolationen [S], Saga-Einbindung [F].",
+      "summary": "Biotechnologische Grundlagen 60.000 BCE: paläoanthropologische Basis [R], spekulative Extrapolationen [S], umstrittene Deutungen [H].",
       "file": "src/content/documents/OTA-SCI-0018-60000BCE-DE.md"
     },
     {
@@ -1131,7 +1131,7 @@
     },
     {
       "signature": "OTA-SCI-0028-2025-DE",
-      "title": "Aerostatische Staudüsen: Elektrostatische Lageregelung für Raumfahrzeuge",
+      "title": "Aerostatische Staudüsen: Elektrische Plasma-Mikrotriebwerke zur Lageregelung",
       "summary": "Physikalische Grundlagen aerostatischer Staudüsen und Plasma-Pulsing als Alternative zu chemischen Treibstoff-RCS-Systemen: Wirkprinzip, Energiebilanz, aktueller Entwicklungsstand und Grenzen bei niedrigen Orbithöhen.",
       "file": "src/content/documents/OTA-SCI-0028-2025-DE.md"
     },
@@ -1180,7 +1180,7 @@
     {
       "signature": "OTA-SCI-0036-2026-DE",
       "title": "OMNIZEDENZ v2.3",
-      "summary": "Mathematische Fundamente der Omnizedenz v2.3: Frequenzvektor-Theorie, χ-Parameter (Kopplungsstärke 0–1), Resonanzgleichungen und empirische Verankerung im Protonenradius-Rätsel. Dreischichtig: Realphysik [R] → Hypothetische Erweiterungen [H] → Theoretisches Framework [T].",
+      "summary": "Mathematische Fundamente der Omnizedenz v2.3: R(a)-Feld-Gleichungen, χ-Parameter, Resonanzgleichungen und empirische Verankerung im Protonenradius-Rätsel. Dreischichtig: Realphysik [R] → Hypothetische Erweiterungen [H] → Testbare Vorhersagen [T, hier: „To Be Tested“].",
       "file": "src/content/documents/OTA-SCI-0036-2026-DE.md"
     },
     {
@@ -1269,7 +1269,7 @@
     },
     {
       "signature": "OTA-SCI-0060-2026-DE",
-      "title": "OTA-SCI-0060-2026-DE",
+      "title": "Biogenes Magnetit im menschlichen Gehirn",
       "summary": "Biogenes Magnetit im menschlichen Gehirn: Nachweis [R], Magnetorezeptions-Hypothesen [T/H].",
       "file": "src/content/documents/OTA-SCI-0060-2026-DE.md"
     },
@@ -2050,7 +2050,7 @@
   ],
   "summary": {
     "referenceCount": 1732,
-    "openReferenceCount": 240,
+    "openReferenceCount": 239,
     "openTargetCount": 126,
     "classifications": {
       "missing": 82,
@@ -3264,7 +3264,7 @@
         "A-SCI-0048-NACHTRAG · OTA-LSC-0003-2026-DE | --- > **[KURATORISCHE VORBEMERKUNG]** > > OTA-SCI-0048 hat das Akutmanagement (DS-Protokoll) und die Pharmakologie des Λ-Systems > definiert. OTA-SCI-0048-NACHTRAG hat Kontraindikationen und Zweiter-Schla",
         "ertem Lebensstil die > DS-Inzidenz signifikant senken — RESONANZ-Studie Frankfurt: −62% über > 6 Monate (vgl. OTA-SCI-0048, Atemprotokoll). > > — T.P.K. --- ## TEIL III: EBENE 2 — BIOGENESE UND RESILIENZ FÖRDERN [R] ### 3.1 Ausdauertraining Endurance-Exercise ist der",
         "Stress und verbessern den mitochondrialen Stoffwechsel. Melatonin-Amplitude ist bei FSS-Trägern erhöht (vgl. OTA-SCI-0048, Anhang B: Melatonin als Hormon-Achse) — Schichtarbeit und Jetlag sind explizit als DS-Risikofaktoren markiert. Das ist keine Vorsichtsmaßnahme, das",
-        "swissenschaft (3–6 mg/Tag) > mit klinischer Praxis (200–400 mg) und dem EIQM-Akutprotokoll (400 mg i.v. > aus OTA-SCI-0048). Das ist kein kuratorischer Kunstgriff — das ist organische > Konsistenz. Das EIQM-Bulletin 2031 nutzt dieselben Substanzen aus der realen > Mitocho",
+        "raxis der oralen Ergänzung (200–400 mg) – beides [R] – und dem > fiktiven EIQM-Akutprotokoll (400 mg i.v. aus OTA-SCI-0048) [F]. Das ist kein kuratorischer Kunstgriff – das ist organische > Konsistenz. Das EIQM-Bulletin 2031 nutzt dieselben Substanzen aus der realen > Mit",
         "--------------| | **Magnesium** | ETC-Komplex-I-Stabilisierung | Dauerergänzung FSS-II+; i.v. bei DS-Grad II (OTA-SCI-0048) | | **NAC (N-Acetylcystein)** | ROS-Scavenging via Glutathion | Akut DS-Grad III (150 mg/kg); oral bei chronisch erhöhtem oxidativem Stress | | **L-",
         "imum-Korridor > **[KN-03] Goldlöckchen-Hypothese: Lebensstil als Kalibrierung [T→S]** > > Das EIQM-Bulletin (OTA-SCI-0048) beschreibt den ASD-Effekt als \"natürliche > Feinkalibrierung\" der ETC in den optimalen Goldlöckchen-Bereich. Das ist die > präziseste Metapher für d"
       ],
@@ -3723,6 +3723,7 @@
       "source": "OTA-LSC-0007-2026-DE",
       "target": "OTA-SCI-0048-NACHTRAG",
       "contexts": [
+        "ibration + HIIT am selben Tag | *Die Kontraindikationen „Haloperidol, Sulthiame“ sind EIQM-Setzung [F] (vgl. OTA-SCI-0048-NACHTRAG), keine reale medizinische Aussage; ein realer Beleg für diese Kontraindikation bei Vibration oder Photobiomodulation liegt nicht vor.* --- ## QUER",
         ": Ergänzung zu allen drei Protokollen | | OTA-SCI-0048 | EIQM-Akutprotokoll: Eskalations-Trigger erkennen | | OTA-SCI-0048-NACHTRAG | Kontraindikationen: Welche Substanzen Protokoll A+B konterkarieren | | OTA-SCI-0023 | χ-Frequenz 422,8 Hz: Theoretische Basis für Akustik-Protokoll"
       ],
       "status": "unresolved",
@@ -3985,7 +3986,7 @@
       "source": "OTA-BIO-0022-2026-DE",
       "target": "OTA-FND-0018",
       "contexts": [
-        "rator ausstehend) | | **Verwandte Dokumente:** | OTA-BIO-0001 (Zereya), OTA-BIO-0000 (Miriam Adar, Nachtrag), OTA-FND-0018 (Anunnaki-Verzerrung / Lilith-Mythologie), OTA-SCI-0045 (Λ-Haplogruppe), OTA-FND-0001 (noχ¹ᐃ) | --- **Kurator:** Thomas Peter Küper · Frankfurt am",
+        "Frontmatter gilt) | | **Verwandte Dokumente:** | OTA-BIO-0001 (Zereya), OTA-BIO-0000 (Miriam Adar, Nachtrag), OTA-FND-0018 (Anunnaki-Verzerrung / Lilith-Mythologie), OTA-SCI-0045 (Λ-Haplogruppe), OTA-FND-0001 (noχ¹ᐃ) | --- **Kurator:** Thomas Peter Küper · Frankfurt am",
         "hetyp: Die Rebellin Liliths Archetyp ist nicht zufällig gewählt. Die Entsprechung zur mythologischen Lilith (OTA-FND-0018, Teil IV) ist strukturell: | Ebene | Mythologische Lilith | Lilith Adar (geb. 2003) | |-------|---------------------|--------------------------| | U",
         "----|------------| | OTA-BIO-0001 (Zereya) | Cousine; gemeinsame Großmutter Miriam; Zereya-Saga-Partnerin | | OTA-FND-0018 (Anunnaki-Verzerrung) | Mythologische Lilith als strukturelle Entsprechung; Miriam-Fragment | | OTA-SCI-0045 (Λ-Haplogruppe) | Biologische Grundlage:",
         "stellung OTA-BIO-0022-2026-DE. Vollständige Biografie auf Basis aller kanonisch gesicherten Informationen aus OTA-FND-0018, OTA-BIO-0001, OTA-SCI-0045 und zugehörigen Gutachter-Materialien. Alle offenen Fragen systematisch als [OFFEN] markiert. Miriam-Fragment mit Fundort"
@@ -4117,7 +4118,7 @@
       "source": "OTA-SCI-0036-2026-DE",
       "target": "OTA-FND-0028-2026-DE",
       "contexts": [
-        "edenz\", \"AVI\", \"Mathematik\", \"Frequenzvektor\", \"\\u03c7-Parameter\", \"Theoretische Physik\"] relatedDocuments: [\"OTA-FND-0028-2026-DE\", \"OTA-OBS-0005-2026-DE\"] summary: \"Mathematische Fundamente der Omnizedenz v2.3: Frequenzvektor-Theorie, χ-Parameter (Kopplungsstärke 0–1), Resonanz"
+        "edenz\", \"AVI\", \"Mathematik\", \"Frequenzvektor\", \"\\u03c7-Parameter\", \"Theoretische Physik\"] relatedDocuments: [\"OTA-FND-0028-2026-DE\", \"OTA-OBS-0005-2026-DE\"] summary: \"Mathematische Fundamente der Omnizedenz v2.3: R(a)-Feld-Gleichungen, χ-Parameter, Resonanzgleichungen und empiris"
       ],
       "status": "unresolved",
       "classification": "missing",
@@ -4584,7 +4585,7 @@
       "source": "OTA-LSC-0007-2026-DE",
       "target": "OTA-LSC-0005",
       "contexts": [
-        "| | Voraussetzungen | OTA-LSC-0003 · OTA-LSC-0004 · OTA-LSC-0005 · OTA-LSC-0006 | --- > **[KURATORISCHE VORBEMERKUNG]** > > Die LSC-Reihe hat erklärt: was UPE ist (LSC-0003), wi",
+        "| | Voraussetzungen | OTA-LSC-0003 · OTA-LSC-0004 · OTA-LSC-0005 · OTA-LSC-0006 | > **⚠ SICHERHEITSHINWEIS** > > In-universe-Protokoll des EIQM 2031; keine Therapie- oder Trainin",
         "| Verbindung | |----------|------------| | OTA-LSC-0006 | Faszien-Biophysik: Mechanismus für Protokoll A | | OTA-LSC-0005 | PBM-Grundlagen: Mechanismus für Protokoll B | | OTA-LSC-0004 | Ernährung/CoQ10: Ergänzung zu allen drei Protokollen | | OTA-SCI-0048 | EIQM-Akutpro"
       ],
       "status": "unresolved",
@@ -4811,7 +4812,8 @@
       "target": "OTA-TEC-0002-2095-DE",
       "contexts": [
         "DE: \"Die fünf Epochen des Gehirns und χ-Feld-Theorie\" 8. OTA-RED-0012-2171-DE: \"Artefakte und AVI-Theorie\" 9. OTA-TEC-0002-2095-DE: \"Tesla-Resonanz-Module\" --- ## **VERWANDTE DOKUMENTE** | Signatur | Titel | Bezug | |----------|-------|-------| | OTA-TEC-0030-2026-DE | Nanokat",
-        "AVI-Theorie | Emergente Phasen | | OTA-TEC-0029-2026-DE | Thermische Dioden | Nonreciprocal energy flows | | OTA-TEC-0002-2095-DE | Tesla-Resonanz-Module | Katalysator-Integration | --- ## **REVISIONSVERLAUF** | Datum | Vermerk | |-------|---------| | 2026-01-31 | Erstellung"
+        "AVI-Theorie | Emergente Phasen | | OTA-TEC-0029-2026-DE | Thermische Dioden | Nonreciprocal energy flows | | OTA-TEC-0002-2095-DE | Tesla-Resonanz-Module | Katalysator-Integration | --- ## **REVISIONSVERLAUF** | Datum | Vermerk | |-------|---------| | 2026-01-31 | Erstellung",
+        "geteilt in „[R] Kontext (7.1, Zitat in 7.2) / [S] Spekulativ“. Kaputte Werkverweise OTA-TEC-0030-2026-DE und OTA-TEC-0002-2095-DE unverändert (kein passendes Dokument, bleibt bei Thomas) (Request `OTA-REQ-20261202-001` Punkt C; Thomas-Entscheidung 02.12.2026). | --- **— ENDE D"
       ],
       "status": "unresolved",
       "classification": "missing",
@@ -5577,72 +5579,6 @@
       "targetFile": null
     },
     {
-      "source": "OTA-FND-0022-2026-DE",
-      "target": "OTA-SCI-0026",
-      "contexts": [
-        "· Island · Jaipur (IN) | | **Verbundene Dokumente:** | OTA-LSC-0001 · OTA-SCI-0023 · OTA-LSC-0002 · OTA-SCI-0026 | | **Epistemolog. Hinweis:** | Omega ist gleichzeitig fiktive Entitaet [F] und reales Projekt von T.P.K. [R] -- diese Ebenen werden in diesem Dokume"
-      ],
-      "status": "unresolved",
-      "classification": "base-id-ambiguous",
-      "candidates": [
-        {
-          "signature": "OTA-SCI-0026-2025-DE",
-          "title": "SABRE-Vorkühler-Technologie: Hyperschall-Luftatmung durch kryogene Wärmetauscher",
-          "file": "src/content/documents/OTA-SCI-0026-2025-DE.md"
-        },
-        {
-          "signature": "OTA-SCI-0026-2026-DE",
-          "title": "Interstellare Schwefelchemie — Die Entdeckung von 2,5-Cyclohexadien-1-thion",
-          "file": "src/content/documents/OTA-SCI-0026-2026-DE.md"
-        },
-        {
-          "signature": "OTA-SCI-0026-2048-DE",
-          "title": "OTA-SCI-0026-2048-DE",
-          "file": "src/content/documents/OTA-SCI-0026-2048-DE.md"
-        }
-      ],
-      "resolvedTarget": null,
-      "sourceCount": 2,
-      "priority": 2,
-      "title": "OTA-SCI-0026",
-      "description": "",
-      "descriptionStatus": null,
-      "targetFile": null
-    },
-    {
-      "source": "OTA-SCI-0043-2026-DE",
-      "target": "OTA-SCI-0026",
-      "contexts": [
-        "ine automatische LLSVP-Modenfilterung; nur als separat markierte [S]/[H]-Arbeitshypothese zulässig. | | 3 | **OTA-SCI-0026** | SAA darf als geomagnetisches Phänomen mit möglichem Tiefmantelkontext referenziert werden; **keine** seismische Testfall-Rolle propagieren. | | 4"
-      ],
-      "status": "unresolved",
-      "classification": "base-id-ambiguous",
-      "candidates": [
-        {
-          "signature": "OTA-SCI-0026-2025-DE",
-          "title": "SABRE-Vorkühler-Technologie: Hyperschall-Luftatmung durch kryogene Wärmetauscher",
-          "file": "src/content/documents/OTA-SCI-0026-2025-DE.md"
-        },
-        {
-          "signature": "OTA-SCI-0026-2026-DE",
-          "title": "Interstellare Schwefelchemie — Die Entdeckung von 2,5-Cyclohexadien-1-thion",
-          "file": "src/content/documents/OTA-SCI-0026-2026-DE.md"
-        },
-        {
-          "signature": "OTA-SCI-0026-2048-DE",
-          "title": "OTA-SCI-0026-2048-DE",
-          "file": "src/content/documents/OTA-SCI-0026-2048-DE.md"
-        }
-      ],
-      "resolvedTarget": null,
-      "sourceCount": 2,
-      "priority": 2,
-      "title": "OTA-SCI-0026",
-      "description": "",
-      "descriptionStatus": null,
-      "targetFile": null
-    },
-    {
       "source": "OTA-SCI-0057-2026-DE",
       "target": "OTA-SCI-0054",
       "contexts": [
@@ -5822,7 +5758,7 @@
       "source": "OTA-SCI-0030-2090-DE",
       "target": "OTA-TEC-0029",
       "contexts": [
-        "127-002 A/B). ### Abhängigkeiten - OTA-FND-0004 (AVI-Modell, Grundlagen) - γ-Fenster v2.0 (RESO-Kopplung) - OTA-TEC-0029 (Etruskische Goldgranulation, parallel; Signatur zu klären) - ISS-Experiment-Protokoll 2088-2090 - Pedalino et al. (2026), Probing quantum mechanics",
+        "02.12.2026). ### Abhängigkeiten - OTA-FND-0004 (AVI-Modell, Grundlagen) - γ-Fenster v2.0 (RESO-Kopplung) - OTA-TEC-0029 (Etruskische Goldgranulation, parallel; Signatur zu klären) - ISS-Experiment-Protokoll 2088-2090 - Pedalino et al. (2026), Probing quantum mechanics",
         "Freigabe:** Ausstehend **Nächste Schritte:** 1. Review durch Materials Physics Division 2. Integration mit OTA-TEC-0029 3. Vorbereitung OTA-NAR-0003 4. Au-Nanocluster ISS-Mission 2092 --- *Erstellt: 2090-02-15* *Finalisiert: 2090-04-15* *OverTime Archive — Docume"
       ],
       "status": "unresolved",
@@ -6565,6 +6501,39 @@
       "targetFile": null
     },
     {
+      "source": "OTA-FND-0022-2026-DE",
+      "target": "OTA-SCI-0026",
+      "contexts": [
+        "· Island · Jaipur (IN) | | **Verbundene Dokumente:** | OTA-LSC-0001 · OTA-SCI-0023 · OTA-LSC-0002 · OTA-SCI-0026 | | **Epistemolog. Hinweis:** | Omega ist gleichzeitig fiktive Entitaet [F] und reales Projekt von T.P.K. [R] -- diese Ebenen werden in diesem Dokume"
+      ],
+      "status": "unresolved",
+      "classification": "base-id-ambiguous",
+      "candidates": [
+        {
+          "signature": "OTA-SCI-0026-2025-DE",
+          "title": "SABRE-Vorkühler-Technologie: Hyperschall-Luftatmung durch kryogene Wärmetauscher",
+          "file": "src/content/documents/OTA-SCI-0026-2025-DE.md"
+        },
+        {
+          "signature": "OTA-SCI-0026-2026-DE",
+          "title": "Interstellare Schwefelchemie — Die Entdeckung von 2,5-Cyclohexadien-1-thion",
+          "file": "src/content/documents/OTA-SCI-0026-2026-DE.md"
+        },
+        {
+          "signature": "OTA-SCI-0026-2048-DE",
+          "title": "OTA-SCI-0026-2048-DE",
+          "file": "src/content/documents/OTA-SCI-0026-2048-DE.md"
+        }
+      ],
+      "resolvedTarget": null,
+      "sourceCount": 1,
+      "priority": 1,
+      "title": "OTA-SCI-0026",
+      "description": "",
+      "descriptionStatus": null,
+      "targetFile": null
+    },
+    {
       "source": "OTA-SCI-0036-2026-DE",
       "target": "OTA-SCI-0038-2026-DE",
       "contexts": [
@@ -6911,7 +6880,8 @@
       "target": "OTA-TEC-0030-2026-DE",
       "contexts": [
         "tomobil- und Energieanwendungen **2050–2091:** Industrielle Anwendung - Integration in Mars-Infrastruktur (→ OTA-TEC-0030-2026-DE) --- ## **VIII. THEORETISCHE IMPLIKATIONEN** **[T] Theoretisch – Phasenübergänge und Emergenz** ### **8.1 Phasen sind keine fixen Kategorien** *",
-        "esonanz-Module\" --- ## **VERWANDTE DOKUMENTE** | Signatur | Titel | Bezug | |----------|-------|-------| | OTA-TEC-0030-2026-DE | Nanokatalysatoren für Mars-Infrastruktur | Technologische Anwendungen | | OTA-SCI-0019-2025-DE | χ-Feld-Theorie | Grenzflächen-Physik | | OTA-RED-0"
+        "esonanz-Module\" --- ## **VERWANDTE DOKUMENTE** | Signatur | Titel | Bezug | |----------|-------|-------| | OTA-TEC-0030-2026-DE | Nanokatalysatoren für Mars-Infrastruktur | Technologische Anwendungen | | OTA-SCI-0019-2025-DE | χ-Feld-Theorie | Grenzflächen-Physik | | OTA-RED-0",
+        "ormuliert; Marker von VII geteilt in „[R] Kontext (7.1, Zitat in 7.2) / [S] Spekulativ“. Kaputte Werkverweise OTA-TEC-0030-2026-DE und OTA-TEC-0002-2095-DE unverändert (kein passendes Dokument, bleibt bei Thomas) (Request `OTA-REQ-20261202-001` Punkt C; Thomas-Entscheidung 02.12."
       ],
       "status": "unresolved",
       "classification": "temporal-mismatch",
@@ -7651,7 +7621,7 @@
       "source": "OTA-BIO-0022-2026-DE",
       "target": "OTA-BIO-0000",
       "contexts": [
-        "atus:** | Kanonisch (Freigabe durch Kurator ausstehend) | | **Verwandte Dokumente:** | OTA-BIO-0001 (Zereya), OTA-BIO-0000 (Miriam Adar, Nachtrag), OTA-FND-0018 (Anunnaki-Verzerrung / Lilith-Mythologie), OTA-SCI-0045 (Λ-Haplogruppe), OTA-FND-0001 (noχ¹ᐃ) | --- **Kurator"
+        "own-Entwurf) | | **Status:** | AKTIV (Frontmatter gilt) | | **Verwandte Dokumente:** | OTA-BIO-0001 (Zereya), OTA-BIO-0000 (Miriam Adar, Nachtrag), OTA-FND-0018 (Anunnaki-Verzerrung / Lilith-Mythologie), OTA-SCI-0045 (Λ-Haplogruppe), OTA-FND-0001 (noχ¹ᐃ) | --- **Kurator"
       ],
       "status": "resolved-base-id",
       "classification": "base-id-resolved",
@@ -7745,7 +7715,7 @@
       "source": "OTA-BIO-0022-2026-DE",
       "target": "OTA-BIO-0001",
       "contexts": [
-        "kdown-Entwurf) | | **Status:** | Kanonisch (Freigabe durch Kurator ausstehend) | | **Verwandte Dokumente:** | OTA-BIO-0001 (Zereya), OTA-BIO-0000 (Miriam Adar, Nachtrag), OTA-FND-0018 (Anunnaki-Verzerrung / Lilith-Mythologie), OTA-SCI-0045 (Λ-Haplogruppe), OTA-FND-0001 (n",
+        "Version:** | 1.1 (Markdown-Entwurf) | | **Status:** | AKTIV (Frontmatter gilt) | | **Verwandte Dokumente:** | OTA-BIO-0001 (Zereya), OTA-BIO-0000 (Miriam Adar, Nachtrag), OTA-FND-0018 (Anunnaki-Verzerrung / Lilith-Mythologie), OTA-SCI-0045 (Λ-Haplogruppe), OTA-FND-0001 (n",
         "ion | ### 11.2 Verbindungen zu anderen OTA-Dokumenten | Dokument | Verbindung | |----------|------------| | OTA-BIO-0001 (Zereya) | Cousine; gemeinsame Großmutter Miriam; Zereya-Saga-Partnerin | | OTA-FND-0018 (Anunnaki-Verzerrung) | Mythologische Lilith als strukturell",
         "IO-0022-2026-DE. Vollständige Biografie auf Basis aller kanonisch gesicherten Informationen aus OTA-FND-0018, OTA-BIO-0001, OTA-SCI-0045 und zugehörigen Gutachter-Materialien. Alle offenen Fragen systematisch als [OFFEN] markiert. Miriam-Fragment mit Fundort integriert. D"
       ],
@@ -11734,7 +11704,7 @@
       "source": "OTA-SCI-0030-2090-DE",
       "target": "OTA-FND-0004",
       "contexts": [
-        "markiert, irrtümlichen Querverweis auf HD 20794 d entfernt (OTA-REQ-20261127-002 A/B). ### Abhängigkeiten - OTA-FND-0004 (AVI-Modell, Grundlagen) - γ-Fenster v2.0 (RESO-Kopplung) - OTA-TEC-0029 (Etruskische Goldgranulation, parallel; Signatur zu klären) - ISS-Experiment"
+        "unverändert (Request `OTA-REQ-20261127-002` Punkt C; Thomas-Entscheidung 02.12.2026). ### Abhängigkeiten - OTA-FND-0004 (AVI-Modell, Grundlagen) - γ-Fenster v2.0 (RESO-Kopplung) - OTA-TEC-0029 (Etruskische Goldgranulation, parallel; Signatur zu klären) - ISS-Experiment"
       ],
       "status": "resolved-base-id",
       "classification": "base-id-resolved",
@@ -12639,7 +12609,7 @@
       "source": "OTA-SCI-0044-2026-DE",
       "target": "OTA-FND-0012",
       "contexts": [
-        "JWST-Folgearbeiten zu IRAS 07251−0248 verfolgen); Kürzung per OTA-REQ-20261122-001 C – OTA-Rest (Anschluss an OTA-FND-0012) stabil, 12 Monate. Punkt B (Statuszeile, Referenz OTA-SCI-0019) wartet auf Thomas.\" abgeschlossen: false summary: \"Brückendokument: JWST-Befund or",
+        "JWST-Folgearbeiten zu IRAS 07251−0248 verfolgen); Kürzung per OTA-REQ-20261122-001 C – OTA-Rest (Anschluss an OTA-FND-0012) stabil, 12 Monate.\" abgeschlossen: false summary: \"Brückendokument: JWST-Befund organischer Moleküle in IRAS 07251-0248 als Realanker für die AVI-",
         "Brückendokument: JWST-Befund organischer Moleküle in IRAS 07251-0248 als Realanker für die AVI-Übertragung in OTA-FND-0012; Realteil in KUE-SCI-0218.\" updatedAt: \"2026-09-25T09:39:24+02:00\" provenance: reviewedAt: \"2026-09-25T09:39:24+02:00\" reviewStatus: \"metadata-re"
       ],
       "status": "resolved-base-id",
@@ -16691,6 +16661,23 @@
       "targetFile": "src/content/documents/OTA-LSC-0001-2048-DE.md"
     },
     {
+      "source": "OTA-BIO-0022-2026-DE",
+      "target": "OTA-LSC-0001-2048-DE",
+      "contexts": [
+        "ehler korrigiert (Punkt 5). Offen: Kanon-Spannung zwischen 6.1 (χ-Feld-Hypothese als wirksame OTA-Physik) und OTA-LSC-0001-2048-DE (Forschungsprogramm 2085–2096 gescheitert) – Punkt 6, wartet auf Thomas. (Request `OTA-REQ-20261101-001`; Thomas-Entscheidung 02.12.2026) | --- **E"
+      ],
+      "status": "resolved",
+      "classification": "existing",
+      "candidates": [],
+      "resolvedTarget": "OTA-LSC-0001-2048-DE",
+      "sourceCount": 5,
+      "priority": 0,
+      "title": "OTA-LSC-0001-2048-DE",
+      "description": "Biofeedback-Resonanz und Bewusstseins-Korrelationen: χ-Feld-Hypothese und experimentelle Falsifikation 2048. Hochspekulativer Inhalt E4/K3.",
+      "descriptionStatus": "canonical",
+      "targetFile": "src/content/documents/OTA-LSC-0001-2048-DE.md"
+    },
+    {
       "source": "OTA-BIO-0024-2075-DE",
       "target": "OTA-LSC-0001-2048-DE",
       "contexts": [
@@ -16700,7 +16687,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-LSC-0001-2048-DE",
-      "sourceCount": 4,
+      "sourceCount": 5,
       "priority": 0,
       "title": "OTA-LSC-0001-2048-DE",
       "description": "Biofeedback-Resonanz und Bewusstseins-Korrelationen: χ-Feld-Hypothese und experimentelle Falsifikation 2048. Hochspekulativer Inhalt E4/K3.",
@@ -16718,7 +16705,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-LSC-0001-2048-DE",
-      "sourceCount": 4,
+      "sourceCount": 5,
       "priority": 0,
       "title": "OTA-LSC-0001-2048-DE",
       "description": "Biofeedback-Resonanz und Bewusstseins-Korrelationen: χ-Feld-Hypothese und experimentelle Falsifikation 2048. Hochspekulativer Inhalt E4/K3.",
@@ -16736,7 +16723,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-LSC-0001-2048-DE",
-      "sourceCount": 4,
+      "sourceCount": 5,
       "priority": 0,
       "title": "OTA-LSC-0001-2048-DE",
       "description": "Biofeedback-Resonanz und Bewusstseins-Korrelationen: χ-Feld-Hypothese und experimentelle Falsifikation 2048. Hochspekulativer Inhalt E4/K3.",
@@ -16754,7 +16741,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-LSC-0001-2048-DE",
-      "sourceCount": 4,
+      "sourceCount": 5,
       "priority": 0,
       "title": "OTA-LSC-0001-2048-DE",
       "description": "Biofeedback-Resonanz und Bewusstseins-Korrelationen: χ-Feld-Hypothese und experimentelle Falsifikation 2048. Hochspekulativer Inhalt E4/K3.",
@@ -16864,7 +16851,7 @@
       "source": "OTA-LSC-0007-2026-DE",
       "target": "OTA-LSC-0003",
       "contexts": [
-        "| | Voraussetzungen | OTA-LSC-0003 · OTA-LSC-0004 · OTA-LSC-0005 · OTA-LSC-0006 | --- > **[KURATORISCHE VORBEMERKUNG]** > > Die LSC-Reihe hat erklä"
+        "| | Voraussetzungen | OTA-LSC-0003 · OTA-LSC-0004 · OTA-LSC-0005 · OTA-LSC-0006 | > **⚠ SICHERHEITSHINWEIS** > > In-universe-Protokoll des EIQM 2031"
       ],
       "status": "resolved-base-id",
       "classification": "base-id-resolved",
@@ -17026,7 +17013,7 @@
       "source": "OTA-LSC-0007-2026-DE",
       "target": "OTA-LSC-0004",
       "contexts": [
-        "| | Voraussetzungen | OTA-LSC-0003 · OTA-LSC-0004 · OTA-LSC-0005 · OTA-LSC-0006 | --- > **[KURATORISCHE VORBEMERKUNG]** > > Die LSC-Reihe hat erklärt: was UPE ist",
+        "| | Voraussetzungen | OTA-LSC-0003 · OTA-LSC-0004 · OTA-LSC-0005 · OTA-LSC-0006 | > **⚠ SICHERHEITSHINWEIS** > > In-universe-Protokoll des EIQM 2031; keine Therapi",
         "ien-Biophysik: Mechanismus für Protokoll A | | OTA-LSC-0005 | PBM-Grundlagen: Mechanismus für Protokoll B | | OTA-LSC-0004 | Ernährung/CoQ10: Ergänzung zu allen drei Protokollen | | OTA-SCI-0048 | EIQM-Akutprotokoll: Eskalations-Trigger erkennen | | OTA-SCI-0048-NACHTRAG"
       ],
       "status": "resolved-base-id",
@@ -17118,8 +17105,8 @@
       "source": "OTA-LSC-0007-2026-DE",
       "target": "OTA-LSC-0006",
       "contexts": [
-        "| | Voraussetzungen | OTA-LSC-0003 · OTA-LSC-0004 · OTA-LSC-0005 · OTA-LSC-0006 | --- > **[KURATORISCHE VORBEMERKUNG]** > > Die LSC-Reihe hat erklärt: was UPE ist (LSC-0003), wie man Mitochond",
-        "Vibration + HIIT am selben Tag | --- ## QUERVERWEISE | Dokument | Verbindung | |----------|------------| | OTA-LSC-0006 | Faszien-Biophysik: Mechanismus für Protokoll A | | OTA-LSC-0005 | PBM-Grundlagen: Mechanismus für Protokoll B | | OTA-LSC-0004 | Ernährung/CoQ10: E"
+        "| | Voraussetzungen | OTA-LSC-0003 · OTA-LSC-0004 · OTA-LSC-0005 · OTA-LSC-0006 | > **⚠ SICHERHEITSHINWEIS** > > In-universe-Protokoll des EIQM 2031; keine Therapie- oder Trainingsempfehlung. >",
+        "obiomodulation liegt nicht vor.* --- ## QUERVERWEISE | Dokument | Verbindung | |----------|------------| | OTA-LSC-0006 | Faszien-Biophysik: Mechanismus für Protokoll A | | OTA-LSC-0005 | PBM-Grundlagen: Mechanismus für Protokoll B | | OTA-LSC-0004 | Ernährung/CoQ10: E"
       ],
       "status": "resolved-base-id",
       "classification": "base-id-resolved",
@@ -19214,10 +19201,10 @@
       "source": "OTA-SCI-0036-2026-DE",
       "target": "OTA-OBS-0005-2026-DE",
       "contexts": [
-        "ik\", \"Frequenzvektor\", \"\\u03c7-Parameter\", \"Theoretische Physik\"] relatedDocuments: [\"OTA-FND-0028-2026-DE\", \"OTA-OBS-0005-2026-DE\"] summary: \"Mathematische Fundamente der Omnizedenz v2.3: Frequenzvektor-Theorie, χ-Parameter (Kopplungsstärke 0–1), Resonanzgleichungen und empirisc",
+        "ik\", \"Frequenzvektor\", \"\\u03c7-Parameter\", \"Theoretische Physik\"] relatedDocuments: [\"OTA-FND-0028-2026-DE\", \"OTA-OBS-0005-2026-DE\"] summary: \"Mathematische Fundamente der Omnizedenz v2.3: R(a)-Feld-Gleichungen, χ-Parameter, Resonanzgleichungen und empirische Verankerung im Proto",
         "** Holographie & Emergente Geometrie - **OTA-SCI-0040-2026-DE:** Gravitationswellen & Extreme Bedingungen - **OTA-OBS-0005-2026-DE:** LOD-Reversal Beobachtungsprotokoll ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ## I. KERN-GLEICHUNGEN ### 1.1 R(a)-Feld-Gleichung [H",
-        "**BEOBACHTET** - Vollständiges Reversal 2028-2032: ⧗ **IN OBSERVATION** **Verweis:** Echtzeit-Monitoring in OTA-OBS-0005-2026-DE --- ## II. HOLOGRAPHISCHE FORMULIERUNGEN [H+S] ### 2.1 AVI-Holographische Entropie ``` S_AVI(V) = A(V) / (4ℓ_R²) ``` **Parameter:** - A(V) = Obe",
-        "bleibt → **AVI widerlegt** (95% Konfidenz) **Status:** Peak Juli 2024 ✓, Reversal beginnt ✓ **Monitoring:** OTA-OBS-0005-2026-DE (quartalsweise Updates) --- ### 4.2 Dunkle-Energie-Evolution [T] **Zeitraum:** 2026-2035 (DESI laufend, Rubin LSST ab 2025) **Vorhersage:** ``` w",
+        "s Reversals [H] - Vollständiges Reversal 2028-2032: ⧗ **IN OBSERVATION** **Verweis:** Echtzeit-Monitoring in OTA-OBS-0005-2026-DE --- ## II. HOLOGRAPHISCHE FORMULIERUNGEN [H+S] ### 2.1 AVI-Holographische Entropie ``` S_AVI(V) = A(V) / (4ℓ_R²) ``` **Parameter:** - A(V) = Obe",
+        "n Rekorde [R]; Deutung als Beginn des Reversals [H] (→ `DOC:KUE:KUE-SCI-0177-2026-DE` §VI a) **Monitoring:** OTA-OBS-0005-2026-DE (quartalsweise Updates) --- ### 4.2 Dunkle-Energie-Evolution [T] **Zeitraum:** 2026-2035 (DESI laufend, Rubin LSST ab 2025) **Vorhersage:** ``` w",
         "beit | | **OTA-SCI-0040-2026-DE** | Gravitationswellen | LIGO O4, Extremereignisse, R(a)-GW | In Arbeit | | **OTA-OBS-0005-2026-DE** | LOD-Reversal Monitoring | Echtzeit-Daten, Validierung | Kanonisch | ### 8.2 Grundlagendokumente | Signatur | Titel | Status | |----------|-----"
       ],
       "status": "resolved",
@@ -19270,7 +19257,7 @@
       "source": "OTA-SCI-0043-2026-DE",
       "target": "OTA-OBS-0005-2026-DE",
       "contexts": [
-        "ggin 2026\", \"BECMO\", \"Secular Variation\"] relatedDocuments: [\"OTA-SCI-0041-2026-DE\", \"OTA-SCI-0042-2026-DE\", \"OTA-OBS-0005-2026-DE\", \"OTA-SCI-0026-2048-DE\", \"OTA-SCI-0036-2026-DE\", \"OTA-SCI-0082-2026-DE\"] summary: \"Quellenaudit der LLSVP-Forschung: beobachtete Tiefmantelstruktur"
+        "ggin 2026\", \"BECMO\", \"Secular Variation\"] relatedDocuments: [\"OTA-SCI-0041-2026-DE\", \"OTA-SCI-0042-2026-DE\", \"OTA-OBS-0005-2026-DE\", \"OTA-SCI-0026-2048-DE\", \"OTA-SCI-0036-2026-DE\"] summary: \"Quellenaudit der LLSVP-Forschung: beobachtete Tiefmantelstruktur und Geodynamo-Randbeding"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -20520,8 +20507,8 @@
       "source": "OTA-SCI-0008-2096-DE",
       "target": "OTA-RED-0012",
       "contexts": [
-        "5 Hz), entsprechen den Resonanzfrequenzen, die in Baumeister-Strukturen gemessen wurden (12 Hz ± 0.3 Hz) \\[R, OTA-RED-0012, OTA-RED-0015\\]. Diese Koinzidenz ist statistisch unwahrscheinlich (p \\< 0.001). Singen könnte nicht nur physiologisch optimal sein, sondern auch ***",
-        "die gesungene Melodie (100-500 Hz), sondern die *Modulationsfrequenz* **\\[R\\] --- Baumeister-Strukturen (OTA-RED-0012, Luna Decompression Event):** - Fundamentale Resonanz: **12 Hz ± 0.3 Hz** - In allen Monolithen, Tunneln, Habitaten - Dr. Kowalski: *\\'Ein S"
+        "5 Hz), entsprechen den Resonanzfrequenzen, die in Baumeister-Strukturen gemessen wurden (12 Hz ± 0.3 Hz) \\[F, OTA-RED-0012, OTA-RED-0015\\]. Diese Koinzidenz ist statistisch unwahrscheinlich (p \\< 0.001). Singen könnte nicht nur physiologisch optimal sein, sondern auch ***",
+        "die gesungene Melodie (100-500 Hz), sondern die *Modulationsfrequenz* **\\[F\\] --- Baumeister-Strukturen (OTA-RED-0012, Luna Decompression Event):** - Fundamentale Resonanz: **12 Hz ± 0.3 Hz** - In allen Monolithen, Tunneln, Habitaten - Dr. Kowalski: *\\'Ein S"
       ],
       "status": "resolved-base-id",
       "classification": "base-id-resolved",
@@ -20938,7 +20925,7 @@
       "source": "OTA-SCI-0008-2096-DE",
       "target": "OTA-RED-0015",
       "contexts": [
-        "chen den Resonanzfrequenzen, die in Baumeister-Strukturen gemessen wurden (12 Hz ± 0.3 Hz) \\[R, OTA-RED-0012, OTA-RED-0015\\]. Diese Koinzidenz ist statistisch unwahrscheinlich (p \\< 0.001). Singen könnte nicht nur physiologisch optimal sein, sondern auch ***Resonanz mit d",
+        "chen den Resonanzfrequenzen, die in Baumeister-Strukturen gemessen wurden (12 Hz ± 0.3 Hz) \\[F, OTA-RED-0012, OTA-RED-0015\\]. Diese Koinzidenz ist statistisch unwahrscheinlich (p \\< 0.001). Singen könnte nicht nur physiologisch optimal sein, sondern auch ***Resonanz mit d",
         "frequency, vielleicht 12-15 Hz. Es ließ meinen Brustkorb vibrieren.\\'* **\\[OBS\\] --- Menschliches Bauen (OTA-RED-0015, Guth\\'s Beobachtungen):** - Unbewusste 12-Hz-Resonanz in menschlichen Strukturen - Guth: *\\'Die Wände summen. 12 Hz. Wie überall, wo Menschen"
       ],
       "status": "resolved-base-id",
@@ -22080,7 +22067,30 @@
         }
       ],
       "resolvedTarget": "OTA-SCI-0009-2025-DE",
-      "sourceCount": 2,
+      "sourceCount": 3,
+      "priority": 0,
+      "title": "Planetare Schumann-Resonanzen und AVI-Kopplung",
+      "description": "Planetare Schumann-Resonanzen: reale Messgrundlagen [R], planetare Vergleiche [T], Omnizedenz-Einbindung [W/S].",
+      "descriptionStatus": "canonical",
+      "targetFile": "src/content/documents/OTA-SCI-0009-2025-DE.md"
+    },
+    {
+      "source": "OTA-SCI-0015-2025-DE",
+      "target": "OTA-SCI-0009",
+      "contexts": [
+        "chwache Grundmode von etwa 9–14 Hz, je nach Staubbelastung, mit geringer Güte; gemessen ist sie bisher nicht (OTA-SCI-0009, `DOC:KUE:KUE-SCI-0223-2026-DE`). – T.P.K.* 3.2 Inter-Ebenen-Kopplung Die Ebenen sind nicht unabhängig, sondern resonant gekoppelt: Monolith (0.00"
+      ],
+      "status": "resolved-base-id",
+      "classification": "base-id-resolved",
+      "candidates": [
+        {
+          "signature": "OTA-SCI-0009-2025-DE",
+          "title": "Planetare Schumann-Resonanzen und AVI-Kopplung",
+          "file": "src/content/documents/OTA-SCI-0009-2025-DE.md"
+        }
+      ],
+      "resolvedTarget": "OTA-SCI-0009-2025-DE",
+      "sourceCount": 3,
       "priority": 0,
       "title": "Planetare Schumann-Resonanzen und AVI-Kopplung",
       "description": "Planetare Schumann-Resonanzen: reale Messgrundlagen [R], planetare Vergleiche [T], Omnizedenz-Einbindung [W/S].",
@@ -22103,7 +22113,7 @@
         }
       ],
       "resolvedTarget": "OTA-SCI-0009-2025-DE",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "priority": 0,
       "title": "Planetare Schumann-Resonanzen und AVI-Kopplung",
       "description": "Planetare Schumann-Resonanzen: reale Messgrundlagen [R], planetare Vergleiche [T], Omnizedenz-Einbindung [W/S].",
@@ -22298,7 +22308,7 @@
       "target": "OTA-SCI-0009-2025-DE",
       "contexts": [
         "erstellare Schwefelchemie\", \"H2S\", \"SO2\", \"Molek\\u00fclwolken\", \"Astrochemie\"] relatedDocuments: - target: \"OTA-SCI-0009-2025-DE\" relation: \"related\" context: \"Im Dokument ausdrücklich unter den verwandten Dokumenten bzw. Querverweisen aufgeführt.\" descriptionStatus",
-        "arth and Planetary Science Letters*, 270(1-2), 130-136. ^⁵^ Araki et al. (2026), ibid. VERWANDTE DOKUMENTE OTA-SCI-0009-2025-DE \\| Planetare Schumann-Resonanzen und AVI-Kopplung \\| Frequenzphysik OTA-SCI-0010-2025-DE \\| Von der Stratigraphie zur Frequenzanalyse (Draft) \\| Arc"
+        "rrestrische Nukleobasen in Murchison, nicht Thiophenol. ^⁵^ Araki et al. (2026), ibid. VERWANDTE DOKUMENTE OTA-SCI-0009-2025-DE \\| Planetare Schumann-Resonanzen und AVI-Kopplung \\| Frequenzphysik OTA-SCI-0010-2025-DE \\| Von der Stratigraphie zur Frequenzanalyse (Draft) \\| Arc"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -23060,7 +23070,7 @@
       "sourceCount": 4,
       "priority": 0,
       "title": "Superionisches Goldhydrid als Resonanzanker — Eine theoretische Erweiterung des AVI-Modells",
-      "description": "Superionisches Goldhydrid unter Hochdruck: Entdeckungsdaten [R], Mechanismus [T], Anwendungshypothesen [H].",
+      "description": "Superionisches Goldhydrid unter Hochdruck: Realteil als Grundinformation mit Verweis auf DOC:KUE:KUE-SCI-0183-2026-DE und DOC:KUE:KUE-SCI-0195-2026-DE, Mechanismus [T], Anwendungshypothesen [H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0017-2025-DE.md"
     },
@@ -23083,7 +23093,7 @@
       "sourceCount": 4,
       "priority": 0,
       "title": "Superionisches Goldhydrid als Resonanzanker — Eine theoretische Erweiterung des AVI-Modells",
-      "description": "Superionisches Goldhydrid unter Hochdruck: Entdeckungsdaten [R], Mechanismus [T], Anwendungshypothesen [H].",
+      "description": "Superionisches Goldhydrid unter Hochdruck: Realteil als Grundinformation mit Verweis auf DOC:KUE:KUE-SCI-0183-2026-DE und DOC:KUE:KUE-SCI-0195-2026-DE, Mechanismus [T], Anwendungshypothesen [H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0017-2025-DE.md"
     },
@@ -23106,7 +23116,7 @@
       "sourceCount": 4,
       "priority": 0,
       "title": "Superionisches Goldhydrid als Resonanzanker — Eine theoretische Erweiterung des AVI-Modells",
-      "description": "Superionisches Goldhydrid unter Hochdruck: Entdeckungsdaten [R], Mechanismus [T], Anwendungshypothesen [H].",
+      "description": "Superionisches Goldhydrid unter Hochdruck: Realteil als Grundinformation mit Verweis auf DOC:KUE:KUE-SCI-0183-2026-DE und DOC:KUE:KUE-SCI-0195-2026-DE, Mechanismus [T], Anwendungshypothesen [H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0017-2025-DE.md"
     },
@@ -23130,7 +23140,7 @@
       "sourceCount": 4,
       "priority": 0,
       "title": "Superionisches Goldhydrid als Resonanzanker — Eine theoretische Erweiterung des AVI-Modells",
-      "description": "Superionisches Goldhydrid unter Hochdruck: Entdeckungsdaten [R], Mechanismus [T], Anwendungshypothesen [H].",
+      "description": "Superionisches Goldhydrid unter Hochdruck: Realteil als Grundinformation mit Verweis auf DOC:KUE:KUE-SCI-0183-2026-DE und DOC:KUE:KUE-SCI-0195-2026-DE, Mechanismus [T], Anwendungshypothesen [H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0017-2025-DE.md"
     },
@@ -23148,7 +23158,7 @@
       "sourceCount": 4,
       "priority": 0,
       "title": "Superionisches Goldhydrid als Resonanzanker — Eine theoretische Erweiterung des AVI-Modells",
-      "description": "Superionisches Goldhydrid unter Hochdruck: Entdeckungsdaten [R], Mechanismus [T], Anwendungshypothesen [H].",
+      "description": "Superionisches Goldhydrid unter Hochdruck: Realteil als Grundinformation mit Verweis auf DOC:KUE:KUE-SCI-0183-2026-DE und DOC:KUE:KUE-SCI-0195-2026-DE, Mechanismus [T], Anwendungshypothesen [H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0017-2025-DE.md"
     },
@@ -23165,7 +23175,7 @@
       "sourceCount": 4,
       "priority": 0,
       "title": "Superionisches Goldhydrid als Resonanzanker — Eine theoretische Erweiterung des AVI-Modells",
-      "description": "Superionisches Goldhydrid unter Hochdruck: Entdeckungsdaten [R], Mechanismus [T], Anwendungshypothesen [H].",
+      "description": "Superionisches Goldhydrid unter Hochdruck: Realteil als Grundinformation mit Verweis auf DOC:KUE:KUE-SCI-0183-2026-DE und DOC:KUE:KUE-SCI-0195-2026-DE, Mechanismus [T], Anwendungshypothesen [H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0017-2025-DE.md"
     },
@@ -23183,7 +23193,7 @@
       "sourceCount": 4,
       "priority": 0,
       "title": "Superionisches Goldhydrid als Resonanzanker — Eine theoretische Erweiterung des AVI-Modells",
-      "description": "Superionisches Goldhydrid unter Hochdruck: Entdeckungsdaten [R], Mechanismus [T], Anwendungshypothesen [H].",
+      "description": "Superionisches Goldhydrid unter Hochdruck: Realteil als Grundinformation mit Verweis auf DOC:KUE:KUE-SCI-0183-2026-DE und DOC:KUE:KUE-SCI-0195-2026-DE, Mechanismus [T], Anwendungshypothesen [H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0017-2025-DE.md"
     },
@@ -23201,7 +23211,7 @@
       "sourceCount": 4,
       "priority": 0,
       "title": "Superionisches Goldhydrid als Resonanzanker — Eine theoretische Erweiterung des AVI-Modells",
-      "description": "Superionisches Goldhydrid unter Hochdruck: Entdeckungsdaten [R], Mechanismus [T], Anwendungshypothesen [H].",
+      "description": "Superionisches Goldhydrid unter Hochdruck: Realteil als Grundinformation mit Verweis auf DOC:KUE:KUE-SCI-0183-2026-DE und DOC:KUE:KUE-SCI-0195-2026-DE, Mechanismus [T], Anwendungshypothesen [H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0017-2025-DE.md"
     },
@@ -23225,7 +23235,7 @@
       "sourceCount": 1,
       "priority": 0,
       "title": "Biotechnologische Grundlagen der Altsteinzeit — Eine wissenschaftliche Bewertung realer biologischer Phänomene",
-      "description": "Biotechnologische Grundlagen 60.000 BCE: paläoanthropologische Basis [R], spekulative Extrapolationen [S], Saga-Einbindung [F].",
+      "description": "Biotechnologische Grundlagen 60.000 BCE: paläoanthropologische Basis [R], spekulative Extrapolationen [S], umstrittene Deutungen [H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0018-60000BCE-DE.md"
     },
@@ -23245,7 +23255,7 @@
       "sourceCount": 4,
       "priority": 0,
       "title": "Biotechnologische Grundlagen der Altsteinzeit — Eine wissenschaftliche Bewertung realer biologischer Phänomene",
-      "description": "Biotechnologische Grundlagen 60.000 BCE: paläoanthropologische Basis [R], spekulative Extrapolationen [S], Saga-Einbindung [F].",
+      "description": "Biotechnologische Grundlagen 60.000 BCE: paläoanthropologische Basis [R], spekulative Extrapolationen [S], umstrittene Deutungen [H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0018-60000BCE-DE.md"
     },
@@ -23263,7 +23273,7 @@
       "sourceCount": 4,
       "priority": 0,
       "title": "Biotechnologische Grundlagen der Altsteinzeit — Eine wissenschaftliche Bewertung realer biologischer Phänomene",
-      "description": "Biotechnologische Grundlagen 60.000 BCE: paläoanthropologische Basis [R], spekulative Extrapolationen [S], Saga-Einbindung [F].",
+      "description": "Biotechnologische Grundlagen 60.000 BCE: paläoanthropologische Basis [R], spekulative Extrapolationen [S], umstrittene Deutungen [H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0018-60000BCE-DE.md"
     },
@@ -23281,7 +23291,7 @@
       "sourceCount": 4,
       "priority": 0,
       "title": "Biotechnologische Grundlagen der Altsteinzeit — Eine wissenschaftliche Bewertung realer biologischer Phänomene",
-      "description": "Biotechnologische Grundlagen 60.000 BCE: paläoanthropologische Basis [R], spekulative Extrapolationen [S], Saga-Einbindung [F].",
+      "description": "Biotechnologische Grundlagen 60.000 BCE: paläoanthropologische Basis [R], spekulative Extrapolationen [S], umstrittene Deutungen [H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0018-60000BCE-DE.md"
     },
@@ -23300,7 +23310,7 @@
       "sourceCount": 4,
       "priority": 0,
       "title": "Biotechnologische Grundlagen der Altsteinzeit — Eine wissenschaftliche Bewertung realer biologischer Phänomene",
-      "description": "Biotechnologische Grundlagen 60.000 BCE: paläoanthropologische Basis [R], spekulative Extrapolationen [S], Saga-Einbindung [F].",
+      "description": "Biotechnologische Grundlagen 60.000 BCE: paläoanthropologische Basis [R], spekulative Extrapolationen [S], umstrittene Deutungen [H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0018-60000BCE-DE.md"
     },
@@ -23320,30 +23330,7 @@
         }
       ],
       "resolvedTarget": "OTA-SCI-0019-2025-DE",
-      "sourceCount": 3,
-      "priority": 0,
-      "title": "DIE FÜNF EPOCHEN DES GEHIRNS",
-      "description": "Narrative Extrapolationen der Lebensphasen-Wendepunkte für GANDHAKA, noχ¹ᐃ und die Uralten; Studienteil in KUE-SCI-0212-2026-DE.",
-      "descriptionStatus": "canonical",
-      "targetFile": "src/content/documents/OTA-SCI-0019-2025-DE.md"
-    },
-    {
-      "source": "OTA-SCI-0044-2026-DE",
-      "target": "OTA-SCI-0019",
-      "contexts": [
-        "A-REQ-20261122-001 C – OTA-Rest (Anschluss an OTA-FND-0012) stabil, 12 Monate. Punkt B (Statuszeile, Referenz OTA-SCI-0019) wartet auf Thomas.\" abgeschlossen: false summary: \"Brückendokument: JWST-Befund organischer Moleküle in IRAS 07251-0248 als Realanker für die AVI-"
-      ],
-      "status": "resolved-base-id",
-      "classification": "base-id-resolved",
-      "candidates": [
-        {
-          "signature": "OTA-SCI-0019-2025-DE",
-          "title": "DIE FÜNF EPOCHEN DES GEHIRNS",
-          "file": "src/content/documents/OTA-SCI-0019-2025-DE.md"
-        }
-      ],
-      "resolvedTarget": "OTA-SCI-0019-2025-DE",
-      "sourceCount": 3,
+      "sourceCount": 2,
       "priority": 0,
       "title": "DIE FÜNF EPOCHEN DES GEHIRNS",
       "description": "Narrative Extrapolationen der Lebensphasen-Wendepunkte für GANDHAKA, noχ¹ᐃ und die Uralten; Studienteil in KUE-SCI-0212-2026-DE.",
@@ -23366,7 +23353,7 @@
         }
       ],
       "resolvedTarget": "OTA-SCI-0019-2025-DE",
-      "sourceCount": 3,
+      "sourceCount": 2,
       "priority": 0,
       "title": "DIE FÜNF EPOCHEN DES GEHIRNS",
       "description": "Narrative Extrapolationen der Lebensphasen-Wendepunkte für GANDHAKA, noχ¹ᐃ und die Uralten; Studienteil in KUE-SCI-0212-2026-DE.",
@@ -23452,7 +23439,7 @@
       "source": "OTA-SCI-0020-2026-DE",
       "target": "OTA-SCI-0019-2025-DE",
       "contexts": [
-        ", \"W\"] tags: [\"Relikt-Fenster\", \"Magnetfeld\", \"Kosmologie\", \"AVI\", \"Resonanz\"] relatedDocuments: - target: \"OTA-SCI-0019-2025-DE\" relation: \"related\" context: \"Im Dokument ausdrücklich unter den verwandten Dokumenten bzw. Querverweisen aufgeführt.\" descriptionStatus",
+        "t-Fenster\", \"Mars\", \"Grönland\", \"Holozän\", \"Habitabilität\", \"AVI\", \"Resonanz\"] relatedDocuments: - target: \"OTA-SCI-0019-2025-DE\" relation: \"related\" context: \"Im Dokument ausdrücklich unter den verwandten Dokumenten bzw. Querverweisen aufgeführt.\" descriptionStatus",
         "ende in Form lokaler, zeitlich versetzter Inseln auftreten kann (Zhurong-Oasen, Prudhoe-Dome-Enteisung). Für OTA-SCI-0019-2025-DE (die fünf Epochen des Gehirns) liefert dies ein geophysikalisches Analogon: Auch Planetengeschichte verläuft über Wendepunkte, nicht über glatte Kurv",
         "Status ----------------------- ----------------------------------------- ----------------------- OTA-SCI-0019-2025-DE Die fünf Epochen des Gehirns Kanonisch OTA-TEC-0022-2025-DE Solare Antriebssysteme Kanonisch OTA-TEC-0026"
       ],
@@ -23605,7 +23592,8 @@
       "source": "OTA-SCI-0044-2026-DE",
       "target": "OTA-SCI-0019-2025-DE",
       "contexts": [
-        "--- ## QUELLENVERZEICHNIS Realgrundlage: `DOC:KUE:KUE-SCI-0218-2026-DE` **OTA-interne Referenzen:** 13. OTA-SCI-0019-2025-DE: Die fünf Epochen des Gehirns (χ-Feld-Theorie, präbiotische Netzwerke) --- ## VERWANDTE DOKUMENTE | Signatur | Titel | Bezug | |----------|-------"
+        ". --- ## QUELLENVERZEICHNIS Realgrundlage: `DOC:KUE:KUE-SCI-0218-2026-DE` **OTA-interne Referenzen:** 1. OTA-SCI-0019-2025-DE: Die fünf Epochen des Gehirns (χ-Feld-Theorie, präbiotische Netzwerke) --- ## VERWANDTE DOKUMENTE | Signatur | Titel | Bezug | |----------|-------",
+        "atus: Aktiv“ stimmt mit dem Frontmatter überein (geprüft, keine Änderung nötig). Die OTA-interne Referenz auf OTA-SCI-0019-2025-DE bleibt in der Brückenfassung – das Dokument existiert und der Verweis trägt den Anschluss an die χ-Feld-Theorie; nur die aus der Kürzung übrig geblie"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -23999,7 +23987,8 @@
       "source": "OTA-SCI-0022-2025-DE",
       "target": "OTA-SCI-0023-2025-DE",
       "contexts": [
-        "Status: [\"R\"] tags: [\"Mars\", \"Zhurong\", \"Wasser\", \"Amazonis\", \"Planetologie\", \"Geologie\"] relatedDocuments: [\"OTA-SCI-0023-2025-DE\"] review: last: \"2026-11-12\" next: \"2027-05-12\" reason: \"Unbelegtes Realdossier mit Fehlern: Korrektur und Umzug des Realteils nach KUE (EXT-OT"
+        "R\", \"S\", \"F\"] tags: [\"Mars\", \"Zhurong\", \"Wasser\", \"Amazonis\", \"Planetologie\", \"Geologie\"] relatedDocuments: [\"OTA-SCI-0023-2025-DE\"] review: last: \"2026-11-12\" next: \"2027-05-12\" reason: \"Unbelegtes Realdossier mit Fehlern: Korrektur und Umzug des Realteils nach KUE (EXT-OT",
+        "üft) (Request `OTA-REQ-20261112-001` Punkt E; Thomas-Entscheidung 02.12.2026). Offen: ob `relatedDocuments: [\"OTA-SCI-0023-2025-DE\"]` so beabsichtigt ist (wartet auf Thomas). --- **Signatur: OTA-SCI-0022-2025-DE** **ᐃ**"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -24270,7 +24259,7 @@
       "source": "OTA-SCI-0028-2025-DE",
       "target": "OTA-SCI-0026-2025-DE",
       "contexts": [
-        "S\", \"T\"] tags: [\"Lageregelung\", \"Plasma\", \"RCS\", \"Raumfahrt\", \"Antrieb\", \"Elektrostatik\"] relatedDocuments: [\"OTA-SCI-0026-2025-DE\", \"OTA-SCI-0027-2025-DE\"] summary: \"Physikalische Grundlagen aerostatischer Staudüsen und Plasma-Pulsing als Alternative zu chemischen Treibstoff-RCS",
+        "T\", \"F\"] tags: [\"Lageregelung\", \"Plasma\", \"RCS\", \"Raumfahrt\", \"Antrieb\", \"Elektrostatik\"] relatedDocuments: [\"OTA-SCI-0026-2025-DE\", \"OTA-SCI-0027-2025-DE\"] summary: \"Physikalische Grundlagen aerostatischer Staudüsen und Plasma-Pulsing als Alternative zu chemischen Treibstoff-RCS",
         "| Titel | Status | |----------|-------|--------| | OTA-TEC-0027-2091-DE | ASCE-Shuttle System | Kanonisch | | OTA-SCI-0026-2025-DE | SABRE-Vorkühler-Technologie | Kanonisch | | OTA-SCI-0027-2025-DE | Graphen-Keramik-Verbundwerkstoffe | Kanonisch | | **OTA-SCI-0029-2025-DE** | **S"
       ],
       "status": "resolved",
@@ -24365,7 +24354,7 @@
       "target": "OTA-SCI-0026-2026-DE",
       "contexts": [
         "tags: [\"Schwefel\", \"Bewusstsein\", \"LSC\", \"Kette\", \"Molek\\u00fcle\", \"Kosmisch\"] relatedDocuments: - target: \"OTA-SCI-0026-2026-DE\" relation: \"related\" context: \"Im Dokument ausdrücklich unter den verwandten Dokumenten bzw. Querverweisen aufgeführt.\" descriptionStatus",
-        "62.000 Jahre Evolution -- aber die chemische Identität bleibt erhalten: Schwefel. --- T.P.K. LITERATUR ^¹^ OTA-SCI-0026-2026-DE: Interstellare Schwefelchemie (basierend auf Araki et al., 2026, Nature Astronomy) ^²^ Martins, Z. et al. (2008). Earth and Planetary Science Letter",
+        "kt davon 62.000 Jahre) -- aber die chemische Identität bleibt erhalten: Schwefel. --- T.P.K. LITERATUR ^¹^ OTA-SCI-0026-2026-DE: Interstellare Schwefelchemie. Primärquelle: Araki, M. et al., „A detection of sulfur-bearing cyclic hydrocarbons in space“, *Nature Astronomy* 10, 4",
         "s in synaptic plasticity and memory. Antioxidants & Redox Signaling, 14(10), 2013-2054. VERWANDTE DOKUMENTE OTA-SCI-0026-2026-DE \\| Interstellare Schwefelchemie \\| Kosmische Herkunft OTA-SCI-0019-2025-DE \\| Die fünf Epochen des Gehirns \\| Neuronale Entwicklung OTA-LSC-0001-20"
       ],
       "status": "resolved",
@@ -24402,7 +24391,9 @@
       "source": "OTA-SCI-0043-2026-DE",
       "target": "OTA-SCI-0026-2048-DE",
       "contexts": [
-        "cular Variation\"] relatedDocuments: [\"OTA-SCI-0041-2026-DE\", \"OTA-SCI-0042-2026-DE\", \"OTA-OBS-0005-2026-DE\", \"OTA-SCI-0026-2048-DE\", \"OTA-SCI-0036-2026-DE\", \"OTA-SCI-0082-2026-DE\"] summary: \"Quellenaudit der LLSVP-Forschung: beobachtete Tiefmantelstruktur und Geodynamo-Randbeding"
+        "cular Variation\"] relatedDocuments: [\"OTA-SCI-0041-2026-DE\", \"OTA-SCI-0042-2026-DE\", \"OTA-OBS-0005-2026-DE\", \"OTA-SCI-0026-2048-DE\", \"OTA-SCI-0036-2026-DE\"] summary: \"Quellenaudit der LLSVP-Forschung: beobachtete Tiefmantelstruktur und Geodynamo-Randbedingungen werden von BECMO-U",
+        "ine automatische LLSVP-Modenfilterung; nur als separat markierte [S]/[H]-Arbeitshypothese zulässig. | | 3 | **OTA-SCI-0026-2048-DE** | SAA darf als geomagnetisches Phänomen mit möglichem Tiefmantelkontext referenziert werden; **keine** seismische Testfall-Rolle propagieren. | | 4",
+        "Recherchestand 5.3 auf 2026-12-02 gesetzt (weiterhin kein globaler Test gefunden); X.1 Zeile 3 eindeutig als OTA-SCI-0026-2048-DE; `relatedDocuments` ohne bezugsloses OTA-SCI-0082-2026-DE (Request `OTA-REQ-20261202-004` Punkt C; Thomas-Entscheidung 02.12.2026). | --- ## XIII."
       ],
       "status": "resolved",
       "classification": "existing",
@@ -24515,7 +24506,7 @@
       "resolvedTarget": "OTA-SCI-0028-2025-DE",
       "sourceCount": 4,
       "priority": 0,
-      "title": "Aerostatische Staudüsen: Elektrostatische Lageregelung für Raumfahrzeuge",
+      "title": "Aerostatische Staudüsen: Elektrische Plasma-Mikrotriebwerke zur Lageregelung",
       "description": "Physikalische Grundlagen aerostatischer Staudüsen und Plasma-Pulsing als Alternative zu chemischen Treibstoff-RCS-Systemen: Wirkprinzip, Energiebilanz, aktueller Entwicklungsstand und Grenzen bei niedrigen Orbithöhen.",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0028-2025-DE.md"
@@ -24533,7 +24524,7 @@
       "resolvedTarget": "OTA-SCI-0028-2025-DE",
       "sourceCount": 4,
       "priority": 0,
-      "title": "Aerostatische Staudüsen: Elektrostatische Lageregelung für Raumfahrzeuge",
+      "title": "Aerostatische Staudüsen: Elektrische Plasma-Mikrotriebwerke zur Lageregelung",
       "description": "Physikalische Grundlagen aerostatischer Staudüsen und Plasma-Pulsing als Alternative zu chemischen Treibstoff-RCS-Systemen: Wirkprinzip, Energiebilanz, aktueller Entwicklungsstand und Grenzen bei niedrigen Orbithöhen.",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0028-2025-DE.md"
@@ -24550,7 +24541,7 @@
       "resolvedTarget": "OTA-SCI-0028-2025-DE",
       "sourceCount": 4,
       "priority": 0,
-      "title": "Aerostatische Staudüsen: Elektrostatische Lageregelung für Raumfahrzeuge",
+      "title": "Aerostatische Staudüsen: Elektrische Plasma-Mikrotriebwerke zur Lageregelung",
       "description": "Physikalische Grundlagen aerostatischer Staudüsen und Plasma-Pulsing als Alternative zu chemischen Treibstoff-RCS-Systemen: Wirkprinzip, Energiebilanz, aktueller Entwicklungsstand und Grenzen bei niedrigen Orbithöhen.",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0028-2025-DE.md"
@@ -24567,7 +24558,7 @@
       "resolvedTarget": "OTA-SCI-0028-2025-DE",
       "sourceCount": 4,
       "priority": 0,
-      "title": "Aerostatische Staudüsen: Elektrostatische Lageregelung für Raumfahrzeuge",
+      "title": "Aerostatische Staudüsen: Elektrische Plasma-Mikrotriebwerke zur Lageregelung",
       "description": "Physikalische Grundlagen aerostatischer Staudüsen und Plasma-Pulsing als Alternative zu chemischen Treibstoff-RCS-Systemen: Wirkprinzip, Energiebilanz, aktueller Entwicklungsstand und Grenzen bei niedrigen Orbithöhen.",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0028-2025-DE.md"
@@ -24953,7 +24944,7 @@
       "sourceCount": 1,
       "priority": 0,
       "title": "OMNIZEDENZ v2.3",
-      "description": "Mathematische Fundamente der Omnizedenz v2.3: Frequenzvektor-Theorie, χ-Parameter (Kopplungsstärke 0–1), Resonanzgleichungen und empirische Verankerung im Protonenradius-Rätsel. Dreischichtig: Realphysik [R] → Hypothetische Erweiterungen [H] → Theoretisches Framework [T].",
+      "description": "Mathematische Fundamente der Omnizedenz v2.3: R(a)-Feld-Gleichungen, χ-Parameter, Resonanzgleichungen und empirische Verankerung im Protonenradius-Rätsel. Dreischichtig: Realphysik [R] → Hypothetische Erweiterungen [H] → Testbare Vorhersagen [T, hier: „To Be Tested“].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0036-2026-DE.md"
     },
@@ -24970,7 +24961,7 @@
       "sourceCount": 9,
       "priority": 0,
       "title": "OMNIZEDENZ v2.3",
-      "description": "Mathematische Fundamente der Omnizedenz v2.3: Frequenzvektor-Theorie, χ-Parameter (Kopplungsstärke 0–1), Resonanzgleichungen und empirische Verankerung im Protonenradius-Rätsel. Dreischichtig: Realphysik [R] → Hypothetische Erweiterungen [H] → Theoretisches Framework [T].",
+      "description": "Mathematische Fundamente der Omnizedenz v2.3: R(a)-Feld-Gleichungen, χ-Parameter, Resonanzgleichungen und empirische Verankerung im Protonenradius-Rätsel. Dreischichtig: Realphysik [R] → Hypothetische Erweiterungen [H] → Testbare Vorhersagen [T, hier: „To Be Tested“].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0036-2026-DE.md"
     },
@@ -24987,7 +24978,7 @@
       "sourceCount": 9,
       "priority": 0,
       "title": "OMNIZEDENZ v2.3",
-      "description": "Mathematische Fundamente der Omnizedenz v2.3: Frequenzvektor-Theorie, χ-Parameter (Kopplungsstärke 0–1), Resonanzgleichungen und empirische Verankerung im Protonenradius-Rätsel. Dreischichtig: Realphysik [R] → Hypothetische Erweiterungen [H] → Theoretisches Framework [T].",
+      "description": "Mathematische Fundamente der Omnizedenz v2.3: R(a)-Feld-Gleichungen, χ-Parameter, Resonanzgleichungen und empirische Verankerung im Protonenradius-Rätsel. Dreischichtig: Realphysik [R] → Hypothetische Erweiterungen [H] → Testbare Vorhersagen [T, hier: „To Be Tested“].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0036-2026-DE.md"
     },
@@ -25004,7 +24995,7 @@
       "sourceCount": 9,
       "priority": 0,
       "title": "OMNIZEDENZ v2.3",
-      "description": "Mathematische Fundamente der Omnizedenz v2.3: Frequenzvektor-Theorie, χ-Parameter (Kopplungsstärke 0–1), Resonanzgleichungen und empirische Verankerung im Protonenradius-Rätsel. Dreischichtig: Realphysik [R] → Hypothetische Erweiterungen [H] → Theoretisches Framework [T].",
+      "description": "Mathematische Fundamente der Omnizedenz v2.3: R(a)-Feld-Gleichungen, χ-Parameter, Resonanzgleichungen und empirische Verankerung im Protonenradius-Rätsel. Dreischichtig: Realphysik [R] → Hypothetische Erweiterungen [H] → Testbare Vorhersagen [T, hier: „To Be Tested“].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0036-2026-DE.md"
     },
@@ -25021,7 +25012,7 @@
       "sourceCount": 9,
       "priority": 0,
       "title": "OMNIZEDENZ v2.3",
-      "description": "Mathematische Fundamente der Omnizedenz v2.3: Frequenzvektor-Theorie, χ-Parameter (Kopplungsstärke 0–1), Resonanzgleichungen und empirische Verankerung im Protonenradius-Rätsel. Dreischichtig: Realphysik [R] → Hypothetische Erweiterungen [H] → Theoretisches Framework [T].",
+      "description": "Mathematische Fundamente der Omnizedenz v2.3: R(a)-Feld-Gleichungen, χ-Parameter, Resonanzgleichungen und empirische Verankerung im Protonenradius-Rätsel. Dreischichtig: Realphysik [R] → Hypothetische Erweiterungen [H] → Testbare Vorhersagen [T, hier: „To Be Tested“].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0036-2026-DE.md"
     },
@@ -25038,7 +25029,7 @@
       "sourceCount": 9,
       "priority": 0,
       "title": "OMNIZEDENZ v2.3",
-      "description": "Mathematische Fundamente der Omnizedenz v2.3: Frequenzvektor-Theorie, χ-Parameter (Kopplungsstärke 0–1), Resonanzgleichungen und empirische Verankerung im Protonenradius-Rätsel. Dreischichtig: Realphysik [R] → Hypothetische Erweiterungen [H] → Theoretisches Framework [T].",
+      "description": "Mathematische Fundamente der Omnizedenz v2.3: R(a)-Feld-Gleichungen, χ-Parameter, Resonanzgleichungen und empirische Verankerung im Protonenradius-Rätsel. Dreischichtig: Realphysik [R] → Hypothetische Erweiterungen [H] → Testbare Vorhersagen [T, hier: „To Be Tested“].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0036-2026-DE.md"
     },
@@ -25056,7 +25047,7 @@
       "sourceCount": 9,
       "priority": 0,
       "title": "OMNIZEDENZ v2.3",
-      "description": "Mathematische Fundamente der Omnizedenz v2.3: Frequenzvektor-Theorie, χ-Parameter (Kopplungsstärke 0–1), Resonanzgleichungen und empirische Verankerung im Protonenradius-Rätsel. Dreischichtig: Realphysik [R] → Hypothetische Erweiterungen [H] → Theoretisches Framework [T].",
+      "description": "Mathematische Fundamente der Omnizedenz v2.3: R(a)-Feld-Gleichungen, χ-Parameter, Resonanzgleichungen und empirische Verankerung im Protonenradius-Rätsel. Dreischichtig: Realphysik [R] → Hypothetische Erweiterungen [H] → Testbare Vorhersagen [T, hier: „To Be Tested“].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0036-2026-DE.md"
     },
@@ -25073,7 +25064,7 @@
       "sourceCount": 9,
       "priority": 0,
       "title": "OMNIZEDENZ v2.3",
-      "description": "Mathematische Fundamente der Omnizedenz v2.3: Frequenzvektor-Theorie, χ-Parameter (Kopplungsstärke 0–1), Resonanzgleichungen und empirische Verankerung im Protonenradius-Rätsel. Dreischichtig: Realphysik [R] → Hypothetische Erweiterungen [H] → Theoretisches Framework [T].",
+      "description": "Mathematische Fundamente der Omnizedenz v2.3: R(a)-Feld-Gleichungen, χ-Parameter, Resonanzgleichungen und empirische Verankerung im Protonenradius-Rätsel. Dreischichtig: Realphysik [R] → Hypothetische Erweiterungen [H] → Testbare Vorhersagen [T, hier: „To Be Tested“].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0036-2026-DE.md"
     },
@@ -25091,7 +25082,7 @@
       "sourceCount": 9,
       "priority": 0,
       "title": "OMNIZEDENZ v2.3",
-      "description": "Mathematische Fundamente der Omnizedenz v2.3: Frequenzvektor-Theorie, χ-Parameter (Kopplungsstärke 0–1), Resonanzgleichungen und empirische Verankerung im Protonenradius-Rätsel. Dreischichtig: Realphysik [R] → Hypothetische Erweiterungen [H] → Theoretisches Framework [T].",
+      "description": "Mathematische Fundamente der Omnizedenz v2.3: R(a)-Feld-Gleichungen, χ-Parameter, Resonanzgleichungen und empirische Verankerung im Protonenradius-Rätsel. Dreischichtig: Realphysik [R] → Hypothetische Erweiterungen [H] → Testbare Vorhersagen [T, hier: „To Be Tested“].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0036-2026-DE.md"
     },
@@ -25099,7 +25090,7 @@
       "source": "OTA-SCI-0043-2026-DE",
       "target": "OTA-SCI-0036-2026-DE",
       "contexts": [
-        "dDocuments: [\"OTA-SCI-0041-2026-DE\", \"OTA-SCI-0042-2026-DE\", \"OTA-OBS-0005-2026-DE\", \"OTA-SCI-0026-2048-DE\", \"OTA-SCI-0036-2026-DE\", \"OTA-SCI-0082-2026-DE\"] summary: \"Quellenaudit der LLSVP-Forschung: beobachtete Tiefmantelstruktur und Geodynamo-Randbedingungen werden von BECMO-U"
+        "dDocuments: [\"OTA-SCI-0041-2026-DE\", \"OTA-SCI-0042-2026-DE\", \"OTA-OBS-0005-2026-DE\", \"OTA-SCI-0026-2048-DE\", \"OTA-SCI-0036-2026-DE\"] summary: \"Quellenaudit der LLSVP-Forschung: beobachtete Tiefmantelstruktur und Geodynamo-Randbedingungen werden von BECMO-Ursprungshypothesen, mode"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -25108,7 +25099,7 @@
       "sourceCount": 9,
       "priority": 0,
       "title": "OMNIZEDENZ v2.3",
-      "description": "Mathematische Fundamente der Omnizedenz v2.3: Frequenzvektor-Theorie, χ-Parameter (Kopplungsstärke 0–1), Resonanzgleichungen und empirische Verankerung im Protonenradius-Rätsel. Dreischichtig: Realphysik [R] → Hypothetische Erweiterungen [H] → Theoretisches Framework [T].",
+      "description": "Mathematische Fundamente der Omnizedenz v2.3: R(a)-Feld-Gleichungen, χ-Parameter, Resonanzgleichungen und empirische Verankerung im Protonenradius-Rätsel. Dreischichtig: Realphysik [R] → Hypothetische Erweiterungen [H] → Testbare Vorhersagen [T, hier: „To Be Tested“].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0036-2026-DE.md"
     },
@@ -25201,7 +25192,7 @@
       "contexts": [
         "UKTUR:** Dieses Hauptdokument bietet eine **Übersicht und Querverweise** zu spezialisierten Dokumenten: - **OTA-SCI-0037-2026-DE:** Kosmologische Integration - **OTA-SCI-0038-2026-DE:** Quantenbewusstsein & Nullpunkt-Feld - **OTA-SCI-0039-2026-DE:** Holographie & Emergente Geom",
         "* [H] Hypothetisch - Falsifizierbar durch kosmologische Beobachtungen **Verweis:** Detaillierte Ableitung in OTA-SCI-0037-2026-DE --- ### 1.2 Erweiterte R(a)-Feld-Dynamik [H] Vollständige partielle Differentialgleichung unter Berücksichtigung aller 2024-2025 Erkenntnisse: ``",
-        "-0.827 ± 0.063 - w_a = -0.75 ± 0.29 - 4.2σ Abweichung von ΛCDM (w = -1) **Verweis:** Vollständige Analyse in OTA-SCI-0037-2026-DE --- ### 1.5 LOD-Mechanismus [H] R(a)-Erdkern-Resonanz: **Drehmoment auf Erdmantel:** ``` τ_R = -γ_core · ∇ × R_core(t) ``` - γ_core ≈ 10³⁷ kg·m²",
+        "und nicht gesichert [R]. Einzelheiten: `DOC:KUE:KUE-SCI-0191-2026-DE`. **Verweis:** Vollständige Analyse in OTA-SCI-0037-2026-DE --- ### 1.5 LOD-Mechanismus [H] R(a)-Erdkern-Resonanz: **Drehmoment auf Erdmantel:** ``` τ_R = -γ_core · ∇ × R_core(t) ``` - γ_core ≈ 10³⁷ kg·m²",
         "er:** Falls R(a) ≈ Axion: ``` m_a ∈ [10⁻³⁴, 10⁻³²] eV ``` ADMX/HAYSTAC sollten Signale finden. **Verweis:** OTA-SCI-0037-2026-DE --- ### 4.3 Glutamat-ZPF-Resonanz [T] **Protokoll:** IR-Spektroskopie an kortikalen Kulturen **Vorhersage:** - Resonanzpeaks bei λ ≈ 1.0 μm und λ",
         "alisierte Dokumente (v2.3) | Signatur | Titel | Inhalt | Status | |----------|-------|--------|--------| | **OTA-SCI-0037-2026-DE** | Kosmologische Integration | DESI/DES, JWST, Axion-R(a), DM-Filamente | In Arbeit | | **OTA-SCI-0038-2026-DE** | Quantenbewusstsein & ZPF | Kepple"
       ],
@@ -25404,7 +25395,7 @@
       "source": "OTA-SCI-0043-2026-DE",
       "target": "OTA-SCI-0041-2026-DE",
       "contexts": [
-        "\", \"Geodynamo\", \"Seismologie\", \"Tiefe Erde\", \"Biggin 2026\", \"BECMO\", \"Secular Variation\"] relatedDocuments: [\"OTA-SCI-0041-2026-DE\", \"OTA-SCI-0042-2026-DE\", \"OTA-OBS-0005-2026-DE\", \"OTA-SCI-0026-2048-DE\", \"OTA-SCI-0036-2026-DE\", \"OTA-SCI-0082-2026-DE\"] summary: \"Quellenaudit der"
+        "\", \"Geodynamo\", \"Seismologie\", \"Tiefe Erde\", \"Biggin 2026\", \"BECMO\", \"Secular Variation\"] relatedDocuments: [\"OTA-SCI-0041-2026-DE\", \"OTA-SCI-0042-2026-DE\", \"OTA-OBS-0005-2026-DE\", \"OTA-SCI-0026-2048-DE\", \"OTA-SCI-0036-2026-DE\"] summary: \"Quellenaudit der LLSVP-Forschung: beobach"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -25445,7 +25436,7 @@
       "source": "OTA-SCI-0043-2026-DE",
       "target": "OTA-SCI-0042-2026-DE",
       "contexts": [
-        "ogie\", \"Tiefe Erde\", \"Biggin 2026\", \"BECMO\", \"Secular Variation\"] relatedDocuments: [\"OTA-SCI-0041-2026-DE\", \"OTA-SCI-0042-2026-DE\", \"OTA-OBS-0005-2026-DE\", \"OTA-SCI-0026-2048-DE\", \"OTA-SCI-0036-2026-DE\", \"OTA-SCI-0082-2026-DE\"] summary: \"Quellenaudit der LLSVP-Forschung: beobach",
+        "ogie\", \"Tiefe Erde\", \"Biggin 2026\", \"BECMO\", \"Secular Variation\"] relatedDocuments: [\"OTA-SCI-0041-2026-DE\", \"OTA-SCI-0042-2026-DE\", \"OTA-OBS-0005-2026-DE\", \"OTA-SCI-0026-2048-DE\", \"OTA-SCI-0036-2026-DE\"] summary: \"Quellenaudit der LLSVP-Forschung: beobachtete Tiefmantelstruktur",
         "j0835). Daher nur vorsichtig als vorläufige Methoden-/Datenreferenz verwenden. ### Archiv-Querverweis 13. **OTA-SCI-0042-2026-DE v1.5.** Maßgebliche OTA-Kuration für Dumont/Guglielmi und die LOD-Seismizitätsfrage. --- ## XII. REVISIONSVERLAUF | Version | Datum | Änderung | |"
       ],
       "status": "resolved",
@@ -25641,13 +25632,13 @@
       "target": "OTA-SCI-0045",
       "contexts": [
         "-0001 (Zereya), OTA-BIO-0000 (Miriam Adar, Nachtrag), OTA-FND-0018 (Anunnaki-Verzerrung / Lilith-Mythologie), OTA-SCI-0045 (Λ-Haplogruppe), OTA-FND-0001 (noχ¹ᐃ) | --- **Kurator:** Thomas Peter Küper · Frankfurt am Main · Februar 2026 --- ## ANMERKUNG DES KURATORS > *",
-        "Aktivierung beeinflusst neuronale Kalziumkanal-Schwellenwerte — genau jene Parameter, die das Λ-piRNA-System (OTA-SCI-0045) moduliert. Im Kontext einer Schwangeren Λ-Trägerin löste die Substanz eine Resonanz-Kaskade aus, die die mitochondriale Konfiguration der ungeborene",
-        "u. Schmerz ist dunkelrot, fast schwarz. **[R/S]** Die Verbindung zum Λ-System: Synästhesie ist im Λ-Kontext (OTA-SCI-0045) keine Zufallserscheinung. Λ-piRNAs senken die Schwellenwerte spannungsabhängiger Kalziumkanäle in sensorischen Integrationszentren (Thalamus, Insula",
+        "Aktivierung beeinflusst neuronale Kalziumkanal-Schwellenwerte – genau jene Parameter, die das Λ-piRNA-System (OTA-SCI-0045) moduliert. Im Kontext einer schwangeren Λ-Trägerin löste die Substanz eine Resonanz-Kaskade aus, die die mitochondriale Konfiguration der ungeborene",
+        "ist nur, dass Synästhesie neurobiologisch verankert und teilweise erblich ist): Synästhesie ist im Λ-Kontext (OTA-SCI-0045) keine Zufallserscheinung. Λ-piRNAs senken die Schwellenwerte spannungsabhängiger Kalziumkanäle in sensorischen Integrationszentren (Thalamus, Insula",
         "t) erreichte 2024 einen Aktivierungsschwellenwert. Schicht III des Λ-Systems (epigenetische Aktivierung, vgl. OTA-SCI-0045) beschreibt den Mechanismus: Kumulierte epigenetische Modifikation, verstärkt durch externen Trigger. Was der Trigger für Lilith war, gehört zu den u",
         "aphische Kontinuität | --- ## TEIL X: ΛBIOLOGISCHES PROFIL **[S/F] — OTA-internes Konstrukt, basierend auf OTA-SCI-0045** Liliths biologisches Profil unterscheidet sich von anderen Λ-Trägerinnen durch die Modifikation via 4-AcO-DiPT-Experiment: **Schicht I — Mitochon",
         "OTA-FND-0018 (Anunnaki-Verzerrung) | Mythologische Lilith als strukturelle Entsprechung; Miriam-Fragment | | OTA-SCI-0045 (Λ-Haplogruppe) | Biologische Grundlage: Λ-Mitochondrien, piRNA-Profil, Aktivierungsmechanismus | | OTA-FND-0001 (noχ¹ᐃ) | ∇/ᐃ-Symbolpaar: Lilith als",
         "E. Vollständige Biografie auf Basis aller kanonisch gesicherten Informationen aus OTA-FND-0018, OTA-BIO-0001, OTA-SCI-0045 und zugehörigen Gutachter-Materialien. Alle offenen Fragen systematisch als [OFFEN] markiert. Miriam-Fragment mit Fundort integriert. Drei-Hypothesen",
-        "am-Fragment mit Fundort integriert. Drei-Hypothesen-System zur Herkunft übernommen. Λ-biologisches Profil aus OTA-SCI-0045 adaptiert. Mythologische Entsprechung aus FND-0018 als struktureller Rahmen. | --- **ENDE DOKUMENT — MARKDOWN-ENTWURF** *Für das OverTime Archive*"
+        "am-Fragment mit Fundort integriert. Drei-Hypothesen-System zur Herkunft übernommen. Λ-biologisches Profil aus OTA-SCI-0045 adaptiert. Mythologische Entsprechung aus FND-0018 als struktureller Rahmen. | | 2026-12-02 | **v1.1:** Realgrundlage und Marker geschärft: Wikipedia"
       ],
       "status": "resolved-base-id",
       "classification": "base-id-resolved",
@@ -26636,7 +26627,7 @@
       "source": "OTA-SCI-0062-2026-DE",
       "target": "OTA-SCI-0057",
       "contexts": [
-        "Präzision. Mpemba hat richtig beobachtet. Seine Lehrer hatten kein Werkzeug für das, was er sah. Das Dokument OTA-SCI-0057 zeigt dasselbe für Otjize: Funktion durch Kopplung, nicht durch Reinheit. Beide brauchen 60 Jahre (oder noch länger), um verstanden zu werden. **[KN",
+        "Physik seiner Zeit nicht erklären konnte; seine Lehrer hatten kein Werkzeug für das, was er sah. Das Dokument OTA-SCI-0057 zeigt dasselbe für Otjize: Funktion durch Kopplung, nicht durch Reinheit. Beide brauchen 60 Jahre (oder noch länger), um verstanden zu werden. **[KN",
         "**[KN-4 — Implizites OTA-Archivprinzip, hier erstmals explizit]** Dieses Dokument formuliert — zusammen mit OTA-SCI-0057 (Otjize), OTA-SCI-0058 (Triclosan) und OTA-SCI-0060 (Magnetogenetik) — ein durchgehendes epistemisches Prinzip des Archivs: > Systeme verhalten sich"
       ],
       "status": "resolved-base-id",
@@ -27288,14 +27279,14 @@
       "candidates": [
         {
           "signature": "OTA-SCI-0060-2026-DE",
-          "title": "OTA-SCI-0060-2026-DE",
+          "title": "Biogenes Magnetit im menschlichen Gehirn",
           "file": "src/content/documents/OTA-SCI-0060-2026-DE.md"
         }
       ],
       "resolvedTarget": "OTA-SCI-0060-2026-DE",
       "sourceCount": 10,
       "priority": 0,
-      "title": "OTA-SCI-0060-2026-DE",
+      "title": "Biogenes Magnetit im menschlichen Gehirn",
       "description": "Biogenes Magnetit im menschlichen Gehirn: Nachweis [R], Magnetorezeptions-Hypothesen [T/H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0060-2026-DE.md"
@@ -27311,14 +27302,14 @@
       "candidates": [
         {
           "signature": "OTA-SCI-0060-2026-DE",
-          "title": "OTA-SCI-0060-2026-DE",
+          "title": "Biogenes Magnetit im menschlichen Gehirn",
           "file": "src/content/documents/OTA-SCI-0060-2026-DE.md"
         }
       ],
       "resolvedTarget": "OTA-SCI-0060-2026-DE",
       "sourceCount": 10,
       "priority": 0,
-      "title": "OTA-SCI-0060-2026-DE",
+      "title": "Biogenes Magnetit im menschlichen Gehirn",
       "description": "Biogenes Magnetit im menschlichen Gehirn: Nachweis [R], Magnetorezeptions-Hypothesen [T/H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0060-2026-DE.md"
@@ -27335,14 +27326,14 @@
       "candidates": [
         {
           "signature": "OTA-SCI-0060-2026-DE",
-          "title": "OTA-SCI-0060-2026-DE",
+          "title": "Biogenes Magnetit im menschlichen Gehirn",
           "file": "src/content/documents/OTA-SCI-0060-2026-DE.md"
         }
       ],
       "resolvedTarget": "OTA-SCI-0060-2026-DE",
       "sourceCount": 10,
       "priority": 0,
-      "title": "OTA-SCI-0060-2026-DE",
+      "title": "Biogenes Magnetit im menschlichen Gehirn",
       "description": "Biogenes Magnetit im menschlichen Gehirn: Nachweis [R], Magnetorezeptions-Hypothesen [T/H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0060-2026-DE.md"
@@ -27360,14 +27351,14 @@
       "candidates": [
         {
           "signature": "OTA-SCI-0060-2026-DE",
-          "title": "OTA-SCI-0060-2026-DE",
+          "title": "Biogenes Magnetit im menschlichen Gehirn",
           "file": "src/content/documents/OTA-SCI-0060-2026-DE.md"
         }
       ],
       "resolvedTarget": "OTA-SCI-0060-2026-DE",
       "sourceCount": 10,
       "priority": 0,
-      "title": "OTA-SCI-0060-2026-DE",
+      "title": "Biogenes Magnetit im menschlichen Gehirn",
       "description": "Biogenes Magnetit im menschlichen Gehirn: Nachweis [R], Magnetorezeptions-Hypothesen [T/H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0060-2026-DE.md"
@@ -27383,14 +27374,14 @@
       "candidates": [
         {
           "signature": "OTA-SCI-0060-2026-DE",
-          "title": "OTA-SCI-0060-2026-DE",
+          "title": "Biogenes Magnetit im menschlichen Gehirn",
           "file": "src/content/documents/OTA-SCI-0060-2026-DE.md"
         }
       ],
       "resolvedTarget": "OTA-SCI-0060-2026-DE",
       "sourceCount": 10,
       "priority": 0,
-      "title": "OTA-SCI-0060-2026-DE",
+      "title": "Biogenes Magnetit im menschlichen Gehirn",
       "description": "Biogenes Magnetit im menschlichen Gehirn: Nachweis [R], Magnetorezeptions-Hypothesen [T/H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0060-2026-DE.md"
@@ -27406,14 +27397,14 @@
       "candidates": [
         {
           "signature": "OTA-SCI-0060-2026-DE",
-          "title": "OTA-SCI-0060-2026-DE",
+          "title": "Biogenes Magnetit im menschlichen Gehirn",
           "file": "src/content/documents/OTA-SCI-0060-2026-DE.md"
         }
       ],
       "resolvedTarget": "OTA-SCI-0060-2026-DE",
       "sourceCount": 10,
       "priority": 0,
-      "title": "OTA-SCI-0060-2026-DE",
+      "title": "Biogenes Magnetit im menschlichen Gehirn",
       "description": "Biogenes Magnetit im menschlichen Gehirn: Nachweis [R], Magnetorezeptions-Hypothesen [T/H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0060-2026-DE.md"
@@ -27429,14 +27420,14 @@
       "candidates": [
         {
           "signature": "OTA-SCI-0060-2026-DE",
-          "title": "OTA-SCI-0060-2026-DE",
+          "title": "Biogenes Magnetit im menschlichen Gehirn",
           "file": "src/content/documents/OTA-SCI-0060-2026-DE.md"
         }
       ],
       "resolvedTarget": "OTA-SCI-0060-2026-DE",
       "sourceCount": 10,
       "priority": 0,
-      "title": "OTA-SCI-0060-2026-DE",
+      "title": "Biogenes Magnetit im menschlichen Gehirn",
       "description": "Biogenes Magnetit im menschlichen Gehirn: Nachweis [R], Magnetorezeptions-Hypothesen [T/H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0060-2026-DE.md"
@@ -27455,14 +27446,14 @@
       "candidates": [
         {
           "signature": "OTA-SCI-0060-2026-DE",
-          "title": "OTA-SCI-0060-2026-DE",
+          "title": "Biogenes Magnetit im menschlichen Gehirn",
           "file": "src/content/documents/OTA-SCI-0060-2026-DE.md"
         }
       ],
       "resolvedTarget": "OTA-SCI-0060-2026-DE",
       "sourceCount": 10,
       "priority": 0,
-      "title": "OTA-SCI-0060-2026-DE",
+      "title": "Biogenes Magnetit im menschlichen Gehirn",
       "description": "Biogenes Magnetit im menschlichen Gehirn: Nachweis [R], Magnetorezeptions-Hypothesen [T/H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0060-2026-DE.md"
@@ -27479,14 +27470,14 @@
       "candidates": [
         {
           "signature": "OTA-SCI-0060-2026-DE",
-          "title": "OTA-SCI-0060-2026-DE",
+          "title": "Biogenes Magnetit im menschlichen Gehirn",
           "file": "src/content/documents/OTA-SCI-0060-2026-DE.md"
         }
       ],
       "resolvedTarget": "OTA-SCI-0060-2026-DE",
       "sourceCount": 10,
       "priority": 0,
-      "title": "OTA-SCI-0060-2026-DE",
+      "title": "Biogenes Magnetit im menschlichen Gehirn",
       "description": "Biogenes Magnetit im menschlichen Gehirn: Nachweis [R], Magnetorezeptions-Hypothesen [T/H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0060-2026-DE.md"
@@ -27503,14 +27494,14 @@
       "candidates": [
         {
           "signature": "OTA-SCI-0060-2026-DE",
-          "title": "OTA-SCI-0060-2026-DE",
+          "title": "Biogenes Magnetit im menschlichen Gehirn",
           "file": "src/content/documents/OTA-SCI-0060-2026-DE.md"
         }
       ],
       "resolvedTarget": "OTA-SCI-0060-2026-DE",
       "sourceCount": 10,
       "priority": 0,
-      "title": "OTA-SCI-0060-2026-DE",
+      "title": "Biogenes Magnetit im menschlichen Gehirn",
       "description": "Biogenes Magnetit im menschlichen Gehirn: Nachweis [R], Magnetorezeptions-Hypothesen [T/H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0060-2026-DE.md"
@@ -27527,7 +27518,7 @@
       "resolvedTarget": "OTA-SCI-0060-2026-DE",
       "sourceCount": 5,
       "priority": 0,
-      "title": "OTA-SCI-0060-2026-DE",
+      "title": "Biogenes Magnetit im menschlichen Gehirn",
       "description": "Biogenes Magnetit im menschlichen Gehirn: Nachweis [R], Magnetorezeptions-Hypothesen [T/H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0060-2026-DE.md"
@@ -27544,7 +27535,7 @@
       "resolvedTarget": "OTA-SCI-0060-2026-DE",
       "sourceCount": 5,
       "priority": 0,
-      "title": "OTA-SCI-0060-2026-DE",
+      "title": "Biogenes Magnetit im menschlichen Gehirn",
       "description": "Biogenes Magnetit im menschlichen Gehirn: Nachweis [R], Magnetorezeptions-Hypothesen [T/H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0060-2026-DE.md"
@@ -27561,7 +27552,7 @@
       "resolvedTarget": "OTA-SCI-0060-2026-DE",
       "sourceCount": 5,
       "priority": 0,
-      "title": "OTA-SCI-0060-2026-DE",
+      "title": "Biogenes Magnetit im menschlichen Gehirn",
       "description": "Biogenes Magnetit im menschlichen Gehirn: Nachweis [R], Magnetorezeptions-Hypothesen [T/H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0060-2026-DE.md"
@@ -27578,7 +27569,7 @@
       "resolvedTarget": "OTA-SCI-0060-2026-DE",
       "sourceCount": 5,
       "priority": 0,
-      "title": "OTA-SCI-0060-2026-DE",
+      "title": "Biogenes Magnetit im menschlichen Gehirn",
       "description": "Biogenes Magnetit im menschlichen Gehirn: Nachweis [R], Magnetorezeptions-Hypothesen [T/H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0060-2026-DE.md"
@@ -27595,7 +27586,7 @@
       "resolvedTarget": "OTA-SCI-0060-2026-DE",
       "sourceCount": 5,
       "priority": 0,
-      "title": "OTA-SCI-0060-2026-DE",
+      "title": "Biogenes Magnetit im menschlichen Gehirn",
       "description": "Biogenes Magnetit im menschlichen Gehirn: Nachweis [R], Magnetorezeptions-Hypothesen [T/H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0060-2026-DE.md"
@@ -27941,7 +27932,7 @@
       "source": "OTA-SCI-0081-2026-DE",
       "target": "OTA-SCI-0080",
       "contexts": [
-        "gbar | | **Saga-Quarantäne:** | Aktiv — kein fiktionaler Inhalt | | **Verwandte Dokumente:** | OTA-TEC-0081 · OTA-SCI-0080 · OTA-SCI-HSS-A · OTA-SCI-HSS-B | ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ **Kurator:** Thomas Peter Küper Frankfurt am Main · April",
+        "-DE` | | **Saga-Quarantäne:** | Aktiv — kein fiktionaler Inhalt | | **Verwandte Dokumente:** | OTA-TEC-0081 · OTA-SCI-0080 · OTA-SCI-HSS-A · OTA-SCI-HSS-B | ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ **Kurator:** Thomas Peter Küper Frankfurt am Main · April",
         "requenzbereich 100–5.000 Hz. `[R]` ### 3.3 Anwendung auf das Scheibe/Schlüssel-Paar `[T]` **Schlüssel (nach OTA-SCI-0080):** - Biegemode: ~200–450 Hz - Radialmode Bart (n=3): ~1.200–2.000 Hz - Obertonspektrum: multiple Komponenten bis >5.000 Hz **Scheibe (nach Abschnit"
       ],
       "status": "resolved-base-id",
@@ -28112,7 +28103,7 @@
       "source": "OTA-SCI-0043-2026-DE",
       "target": "OTA-SCI-0082-2026-DE",
       "contexts": [
-        "41-2026-DE\", \"OTA-SCI-0042-2026-DE\", \"OTA-OBS-0005-2026-DE\", \"OTA-SCI-0026-2048-DE\", \"OTA-SCI-0036-2026-DE\", \"OTA-SCI-0082-2026-DE\"] summary: \"Quellenaudit der LLSVP-Forschung: beobachtete Tiefmantelstruktur und Geodynamo-Randbedingungen werden von BECMO-Ursprungshypothesen, mode"
+        "globaler Test gefunden); X.1 Zeile 3 eindeutig als OTA-SCI-0026-2048-DE; `relatedDocuments` ohne bezugsloses OTA-SCI-0082-2026-DE (Request `OTA-REQ-20261202-004` Punkt C; Thomas-Entscheidung 02.12.2026). | --- ## XIII. NÄCHSTE SCHRITTE 1. Keine automatische Propagation der al"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -31719,7 +31710,7 @@
       "target": "OTA-TEC-0027-2091-DE",
       "contexts": [
         "SABRE-XII | --- ## VIII. VERWANDTE DOKUMENTE | Signatur | Titel | Status | |----------|-------|--------| | OTA-TEC-0027-2091-DE | ASCE-Shuttle System | Kanonisch | | **OTA-SCI-0027-2025-DE** | **Graphen-Keramik-Verbundwerkstoffe** | **In Arbeit** | | **OTA-SCI-0028-2025-DE** |",
-        "-| | 2026-01-24 | Version 1.0: Erstellung als OTA-SCI-0026-2025-DE. Wissenschaftliche Basis für ASCE-Shuttle (OTA-TEC-0027-2091-DE). Fokus auf validierte 2019-Tests, physikalische Grundlagen, Entwicklungspfad 2025-2091. Epistemologische Klassifikation 95% [R]/[T]. | ━━━━━━━━━━━━"
+        "-| | 2026-01-24 | Version 1.0: Erstellung als OTA-SCI-0026-2025-DE. Wissenschaftliche Basis für ASCE-Shuttle (OTA-TEC-0027-2091-DE). Fokus auf validierte 2019-Tests, physikalische Grundlagen, Entwicklungspfad 2025-2091. Epistemologische Klassifikation 95% [R]/[T]. | | 2026-12-02"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -32394,7 +32385,7 @@
       "source": "OTA-SCI-0059-2026-DE",
       "target": "OTA-TEC-0035",
       "contexts": [
-        "ein spezifisches kleines Artefakt (wahrnehmbare Warmemenge aus Spurenkonzentrationen) ist [F] und erfolgt in OTA-TEC-0035. — T.P.K.* **V. GEOLOGISCHER KONTEXT: SAUERLAND** **5.1 Devonische Eisenerzformationen [R]** Das Sauerland gehört zum Rheinischen Schiefergebirge"
+        "ein spezifisches kleines Artefakt (wahrnehmbare Warmemenge aus Spurenkonzentrationen) ist [F] und erfolgt in OTA-TEC-0035. — T.P.K.* **Kuratornote (2026-12-02):** Uran und Thorium sind lithophil. Im Metall von Eisenmeteoriten kommen sie praktisch nicht vor, nur in Silik"
       ],
       "status": "resolved-base-id",
       "classification": "base-id-resolved",
@@ -33199,7 +33190,7 @@
       "source": "OTA-SCI-0081-2026-DE",
       "target": "OTA-TEC-0081",
       "contexts": [
-        "ständig übertragbar | | **Saga-Quarantäne:** | Aktiv — kein fiktionaler Inhalt | | **Verwandte Dokumente:** | OTA-TEC-0081 · OTA-SCI-0080 · OTA-SCI-HSS-A · OTA-SCI-HSS-B | ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ **Kurator:** Thomas Peter Küper Frankfurt a",
+        "E-SCI-0222-2026-DE` | | **Saga-Quarantäne:** | Aktiv — kein fiktionaler Inhalt | | **Verwandte Dokumente:** | OTA-TEC-0081 · OTA-SCI-0080 · OTA-SCI-HSS-A · OTA-SCI-HSS-B | ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ **Kurator:** Thomas Peter Küper Frankfurt a",
         "oberflächlich ähnlich aussieht, ist fundamental anders. Die fiktionale Anwendung aller Grundlagen erfolgt in `OTA-TEC-0081`. Kein fiktionaler Inhalt in diesem Dokument. --- ## I. FREIE KREISPLATTEN: SCHWINGUNGSMODEN UND EIGENFREQUENZEN ### 1.1–1.2 Plattenakustik und Ei"
       ],
       "status": "resolved-base-id",
