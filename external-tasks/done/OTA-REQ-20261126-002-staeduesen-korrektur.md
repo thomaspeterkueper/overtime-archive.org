@@ -1,6 +1,6 @@
 # OTA-REQ-20261126-002 – OTA-SCI-0028-2025-DE (Aerostatische Staudüsen): Realteil und Quellen korrigieren, danach Realteil auf Verweis nach KUE kürzen
 
-Status: open
+Status: done
 Datum: 2026-11-26
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-26-OTA-SCI-0028-2025-DE.md`
@@ -57,3 +57,17 @@ C. **Claude-Status: wartet auf Thomas** – Setzung, Kuratornotizen und Kopf:
 - `kueper.com`: EXT-OTA-KUE-20261126-002 (neues KUE-Dokument).
 - `OTA-TEC-0027-2091-DE` (ASCE-Shuttle) und `OTA-SCI-0029-2025-DE` (Massenbudget) übernehmen ASD-Werte (42 kg, 48 kW, RCS-Reduktion); nach Entscheidung C4 bei ihrer Begutachtung abgleichen.
 - `status/ota-kue-zuordnung.md` (kueper-ecosystem): Zeile OTA-SCI-0028 aktualisieren.
+
+## Erledigt
+
+Status: done
+Erledigt: 2026-12-02 (Claude, mit Thomas; Thomas-Entscheidung 02.12.2026 (OTA-Grundsatzregeln, claude-laeufe.md 2.5.0))
+
+## Umgesetzt
+
+- C1: Titel und Untertitel → „Elektrische Plasma-Mikrotriebwerke zur Lageregelung“; „aerostatisch“ in 1.2 als Werkbegriff `[F]` gekennzeichnet.
+- C2: Kopfzitat als Kuratorparaphrase gekennzeichnet (kein belegtes Choueiri-Zitat; Ionenantriebe verbrauchen Stützmasse).
+- C3: 1.2 „Kein separater RCS-Treibstoff (verbraucht geringe Mengen des ohnehin mitgeführten H₂)“; „Unbegrenzte Schüsse“ → „Viele Schüsse (solange Strom und H₂ verfügbar)“.
+- C4: Massenstrom je Puls in 2.3 (und Skizze 3.1) auf ~0,1 ng gesetzt (5 mN Spitze / 0,05 mN Mittel bei 2 kV passen damit); KN-02 → Pulsen erlaubt feine Impulsbits, spart aber keine Energie je Impuls.
+- C5: Kopfzeile Status an Frontmatter angeglichen („Aktiv“); `F` im `epistemicStatus` ergänzt; Gesamtbewertung 30/40/30 und Revisionsvermerk „30 % [R], 70 % [T]/[S]“ stimmen überein, unverändert.
+- OTA-SCI-0028-2025-DE v1.3, Revisionsverlauf ergänzt.
