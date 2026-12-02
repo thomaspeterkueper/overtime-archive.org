@@ -5,7 +5,7 @@ Datum: 2026-11-27
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-27-OTA-SCI-0030-2090-DE.md`
 Zuordnung: bleibt OTA – das Dokument ist eine Kapitelübersicht ohne ausformulierten Realteil; die realen Anker (Korngrenzen, inverser Hall-Petch-Effekt, Kanazawa-Blattgold, etruskische Granulation, Pedalino et al.) stehen nur als Überschriften im Dienst des χ-Feld-/Λ-Modells (eigenes Modell von Thomas). Keine Abtrennung nach KUE.
-Voraussetzung: Punkte A und B sofort umsetzbar (bibliographisch bzw. Querverweise). Punkt C: **Claude-Status: wartet auf Thomas**.
+Voraussetzung: Punkte A und B sofort umsetzbar (bibliographisch bzw. Querverweise). Punkt C: Kuratornote zum realen Stand umgesetzt (Thomas-Entscheidung 02.12.2026); **Claude-Status: wartet auf Thomas** nur noch für die Modellfrage, ob Pedalino et al. Anker der Λ_Struktur-Kurve bleibt.
 Teilweise erledigt: 2026-12-02 – Punkte A und B umgesetzt in OTA-SCI-0030-2090-DE v1.3.1 durch die Begutachtung (ECO-ARC-0038 §3b); `relatedDocuments` danach leer. Offen bleibt Punkt C (wartet auf Thomas).
 Erfasst den Eintrag zu OTA-SCI-0030-2090 aus `OTA-REQ-20261106-quellenpruefung.md` (1 fehlerhaft).
 
@@ -21,8 +21,10 @@ A. **Literatur (sofort umsetzbar):** Unter „Abhängigkeiten“ die Zeile „Pe
 
 B. **Abhängigkeiten (sofort umsetzbar):** „OTA-TEC-0029-0650BCE-DE (Etruskische Goldgranulation, parallel)“ – das Dokument existiert nicht. Ersetzen durch „OTA-TEC-0029 (Etruskische Goldgranulation, parallel; Signatur zu klären)“; „Nächste Schritte“ bleibt unverändert. Frontmatter: `relatedDocuments`-Eintrag auf `OTA-SCI-0030-2025-DE` (HD 20794 d, nur gleiche Seriennummer) streichen; Kontext-Zeile entfällt damit. Versionsfeld im Frontmatter `version: "v1.0"` → `"v1.3.1"` (der Text führt v1.3), Revisionsvermerk unter „Revisionshistorie“: „**v1.3.1 (2026-xx-xx, Kuration):** Literaturangabe Pedalino et al. korrigiert, nicht vorhandene Abhängigkeit markiert, irrtümlichen Querverweis auf HD 20794 d entfernt (OTA-REQ-20261127-002 A/B).“
 
-C. **Claude-Status: wartet auf Thomas** – Weltlogik: Die Λ_Struktur-Kurve stützt sich auf den inversen Hall-Petch-Effekt (Härtemaximum bei Korngrößen um etwa 10–30 nm, real für nanokristalline Metalle belegt) und auf Pedalino et al. als „metallische Quantenkohärenz“. Pedalino zeigt Delokalisierung ganzer Natriumcluster im Vakuum, keine Kohärenz im Festkörper und keine Strukturabhängigkeit. Ob das Dokument diesen Anker so behält, entscheidet Thomas.
+C. **Claude-Status: wartet auf Thomas (nur Modellprämisse; Kuratornote in v1.3.2 umgesetzt)** – Weltlogik: Die Λ_Struktur-Kurve stützt sich auf den inversen Hall-Petch-Effekt (Härtemaximum bei Korngrößen um etwa 10–30 nm, real für nanokristalline Metalle belegt) und auf Pedalino et al. als „metallische Quantenkohärenz“. Pedalino zeigt Delokalisierung ganzer Natriumcluster im Vakuum, keine Kohärenz im Festkörper und keine Strukturabhängigkeit. Ob das Dokument diesen Anker so behält, entscheidet Thomas.
 
 ## Wirkung
 
 - keine anderen Repositories. `OTA-TEC-0029-2048-DE` und `OTA-NAR-0003-2026-DE` (in „Nächste Schritte“ genannt) bei ihrer Begutachtung abgleichen.
+
+Teilweise erledigt: 2026-12-02 (Claude, mit Thomas) – C teilweise umgesetzt in OTA-SCI-0030-2090-DE v1.3.2: Kuratornote zum realen Stand bei §2.3.3 (Pedalino: Natriumcluster im Vakuum, keine Festkörperkohärenz, keine Strukturabhängigkeit; inverser Hall-Petch real; Verknüpfung zur Λ_Struktur-Kurve ist Modellextrapolation). Offen: ob das χ-Feld-/Λ-Modell Pedalino et al. weiter als Anker der Λ_Struktur-Kurve führt oder die Argumentation umstellt (Modellprämisse, wartet auf Thomas).
