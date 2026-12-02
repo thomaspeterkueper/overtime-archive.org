@@ -1,6 +1,6 @@
 # OTA-REQ-20261124-002 – OTA-SCI-0030-2025-DE (HD 20794 d): Realangaben korrigieren, danach Realteil auf Verweis kürzen
 
-Status: open
+Status: done
 Datum: 2026-11-24
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-24-OTA-SCI-0030-2025-DE.md`
@@ -48,3 +48,16 @@ C. **Mit KUE-Dokument (ECO-ARC-0038 §3a):**
 - `kueper.com`: EXT-OTA-KUE-20261124-002 (neues Dokument).
 - `OTA-SCI-0031-2024-DE`, `OTA-SCI-0032-2024-DE` (20-Lj-Kohorte): bei ihrer Begutachtung die Kohortentabelle angleichen.
 - NOXIA-Bezüge zu HD 20794 nur prüfen, falls dort Realdaten übernommen wurden (nicht geprüft).
+
+## Erledigt
+
+Status: done
+Erledigt: 2026-12-02 (Claude, mit Thomas; Thomas-Entscheidung 02.12.2026 (OTA-Grundsatzregeln, claude-laeufe.md 2.5.0))
+
+## Umgesetzt
+
+- Kopfzeile Status: geprüft, steht bereits auf „Aktiv“ (Frontmatter gilt) – erledigt.
+- Kuratoranmerkung: „geschätzte Masse“ → „Mindestmasse von etwa 6 Erdmassen“; Entfernungsaussage unverändert (trifft zu).
+- KN-01: „e ≈ 0,45 (±0,1)“, „Ein Transit von HD 20794 d ist nicht bekannt“, „Mindestmasse“ statt „Masse“.
+- IX Kernaussage 6: „ANDES, HWO, ggf. LIFE“.
+- OTA-SCI-0030-2025-DE v1.4, Revisionsverlauf ergänzt.
