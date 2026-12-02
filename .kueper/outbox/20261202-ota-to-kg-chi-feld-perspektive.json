@@ -1,0 +1,11 @@
+{
+  "target": "KG",
+  "title": "χ-Feld-Perspektivdifferenz zwischen OTA-BIO-0022-2026-DE und OTA-LSC-0001-2048-DE als Relation/Vermerk erfassen",
+  "reason": "OTA-BIO-0022-2026-DE (Lilith Adar, 6.1) führt die χ-Feld-Hypothese (OTA-SCI-0023) als wirksame OTA-Physik; OTA-LSC-0001-2048-DE beschreibt dasselbe Forschungsprogramm 2085–2096 als gescheitert und falsifiziert. Thomas hat am 02.12.2026 entschieden, dass dies gewollte In-World-Perspektivdifferenz ist (kueper-ecosystem/docs/operations/claude-laeufe.md, Regel „χ-Feld-Perspektiven“). Beide Dokumente tragen seit v1.2 je eine Kuratornote mit Verweis auf das andere. Ein Widerspruchsregister existiert nicht; die Differenz soll daher im Wissensgraphen nachvollziehbar sein.",
+  "requested_change": "Zwischen DOC:OTA:OTA-BIO-0022-2026-DE und DOC:OTA:OTA-LSC-0001-2048-DE eine Relation bzw. einen Vermerk anlegen, der die Perspektivdifferenz zur χ-Feld-Hypothese benennt (BIO-0022: wirksame OTA-Physik; LSC-0001: Forschungsprogramm 2085–2096 gescheitert), mit Bezug auf OTA-SCI-0023 und dem Hinweis „gewollte In-World-Perspektivdifferenz, kein Kanonfehler (Thomas, 02.12.2026)“. Zeitmarker von OTA-LSC-0001-2048-DE: 2048 als Beginn, Inhalt bis 2096. Relationstyp nach KG-Katalog wählen, nicht lokal neu definieren.",
+  "expected_result": "Der Wissensgraph enthält die Relation/den Vermerk zwischen beiden Dokumenten (ggf. mit OTA-SCI-0023 als Bezugspunkt); Konsistenzprüfungen werten die Differenz nicht als Widerspruch.",
+  "priority": "normal",
+  "parent_task": "overtime-archive.org/external-tasks/done/OTA-REQ-20261101-lilith-adar-realgrundlage.md",
+  "depth": 1,
+  "affects": ["OTA", "KG"]
+}

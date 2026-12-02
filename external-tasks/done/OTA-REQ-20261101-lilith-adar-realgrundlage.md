@@ -1,10 +1,10 @@
 # OTA-REQ-20261101-001 – OTA-BIO-0022-2026-DE (Lilith Adar): Realgrundlage und Marker schärfen
 
-Status: open
+Status: done
 Datum: 2026-11-01
 Quelle: Begutachtung nach ECO-ARC-0037 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-01-OTA-BIO-0022-2026-DE.md`
-Claude-Status: wartet auf Thomas – nur noch Punkt 6: Kanon-Spannung zwischen 6.1 (χ-Feld-Hypothese als wirksame OTA-Physik) und OTA-LSC-0001-2048-DE (Forschungsprogramm 2085–2096 gescheitert/falsifiziert); gewollte Perspektivdifferenz oder Widerspruch (ggf. Eintrag im Widerspruchsregister). Punkt 3 (Marker [R/S] → [S/F]) ist am 2026-12-02 umgesetzt.
+Claude-Status: entschieden – Thomas-Entscheidung 02.12.2026 (OTA-Grundsatzregeln, claude-laeufe.md 2.5.0)
 Betrifft: [R]-Aussagen in 3.2 und 4.2, Marker in 4.2, Metadaten. Biografie, Genealogie, Miriam-Fragment und alle [F]-Setzungen bleiben unberührt.
 
 ## Befunde und Änderungsvorschlag
@@ -26,3 +26,14 @@ Teilweise erledigt: 2026-12-02 (Claude, mit Thomas) – In `OTA-BIO-0022-2026-DE
 - Punkt 3: Marker der Λ-Verbindung in 4.2 von [R/S] auf [S/F] gesetzt, mit Hinweis, was daran real ist.
 - Punkt 4: `knowledge.domains` von `KD:GEO-PLANET:N1` auf `KD:BIO:N1` aus dem KG-Katalog umgestellt.
 - Punkt 5: Status-Kopf auf AKTIV angeglichen (ein doppelter Kopfblock war nicht mehr vorhanden); Tippfehler „das größte Leerstelle“, „Serotoninerge“, „einer Schwangeren Λ-Trägerin“ korrigiert. Offen: Kanon-Spannung χ-Feld (6.1) gegen OTA-LSC-0001-2048-DE (wartet auf Thomas).
+
+## Erledigt
+
+Status: done
+Erledigt: 2026-12-02 (Claude, mit Thomas; Thomas-Entscheidung 02.12.2026 (OTA-Grundsatzregeln, claude-laeufe.md 2.5.0))
+
+## Umgesetzt
+
+- `OTA-BIO-0022-2026-DE` v1.2: Punkt 6 χ-Feld-Perspektiven – Kuratornote KN-10 in 6.1 und Zeile in 11.2 mit Verweis auf OTA-LSC-0001-2048-DE; die Differenz (χ-Feld als wirksame OTA-Physik hier, Forschungsprogramm 2085–2096 dort gescheitert) ist als gewollte In-World-Perspektivdifferenz benannt.
+- Gegennote in `OTA-LSC-0001-2048-DE` v1.2 (Request OTA-REQ-20261101-002 Punkt 4).
+- Statt Widerspruchsregister (existiert nicht): KG-Umschlag `.kueper/outbox/20261202-ota-to-kg-chi-feld-perspektive.json`, die Perspektivdifferenz als Relation/Vermerk zu erfassen.
