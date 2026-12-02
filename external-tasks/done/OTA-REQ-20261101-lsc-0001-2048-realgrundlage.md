@@ -1,10 +1,10 @@
 # OTA-REQ-20261101-002 – OTA-LSC-0001-2048-DE (Biofeedback-Resonanz): Realteil korrigieren
 
-Status: open
+Status: done
 Datum: 2026-11-01
 Quelle: Begutachtung nach ECO-ARC-0037 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-01-OTA-LSC-0001-2048-DE.md`
-Claude-Status: wartet auf Thomas – nur noch Punkt 4: Zeitmarker 2048 (Titel, `year`) gegen Inhalt bis 2096 und Verhältnis zum χ-Feld-Kanon (OTA-SCI-0023, OTA-LSC-0006, OTA-BIO-0022: wirksame OTA-Physik vs. hier falsifiziert) – Zeitmarker anpassen oder Widerspruchsregister. Punkte 1–3 sind am 2026-12-02 umgesetzt.
+Claude-Status: entschieden – Thomas-Entscheidung 02.12.2026 (OTA-Grundsatzregeln, claude-laeufe.md 2.5.0)
 Betrifft: Part I (Neurophysiologie, E1) und Literaturliste. χ-Feld-Hypothese, GANDHAKA-Setzung und Kritik-Teil bleiben unberührt.
 
 ## Befunde und Änderungsvorschlag
@@ -23,3 +23,13 @@ Teilweise erledigt: 2026-12-02 (Claude, mit Thomas) – In `OTA-LSC-0001-2048-DE
 - Punkt 2: Alpha-Aussage in 2.2 auf den etablierten Befund (funktionelle Hemmung) umformuliert, r-Wert gestrichen, Jensen & Mazaheri 2010 als Quelle [5] ergänzt.
 - Punkt 3: Unbelegter MI-Richtwert gestrichen, Methodenabhängigkeit mit Tort et al. 2010 als Quelle [6].
 - Revisionsvermerk neu angelegt. Offen: Zeitmarker 2048 gegen Inhalt bis 2096 und Verhältnis zum χ-Feld-Kanon anderer Dokumente (wartet auf Thomas).
+
+## Erledigt
+
+Status: done
+Erledigt: 2026-12-02 (Claude, mit Thomas; Thomas-Entscheidung 02.12.2026 (OTA-Grundsatzregeln, claude-laeufe.md 2.5.0))
+
+## Umgesetzt
+
+- `OTA-LSC-0001-2048-DE` v1.2: Punkt 4 – Zeitmarker 2048 bleibt und ist in den Metadaten als Beginn vermerkt (Inhalt bis 2096); Kuratornote zur Perspektivdifferenz am Ende von Abschnitt 13 mit Verweis auf OTA-BIO-0022-2026-DE (χ-Feld-Hypothese dort als wirksame OTA-Physik).
+- Gegennote KN-10 in `OTA-BIO-0022-2026-DE` v1.2; KG-Umschlag `.kueper/outbox/20261202-ota-to-kg-chi-feld-perspektive.json` statt Widerspruchsregister.
