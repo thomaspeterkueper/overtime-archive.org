@@ -5,10 +5,10 @@ series: "SCI"
 seriesNumber: 18
 year: 2026
 language: "DE"
-version: "v1.1"
+version: "v1.2"
 status: "AKTIV"
 accessLevel: 0
-epistemicStatus: ["R", "S", "F"]
+epistemicStatus: ["R", "H", "S"]
 tags: ["Biotechnologie", "60000 BCE", "Pal\u00e4oanthropologie", "Evolution", "Grundlagen"]
 relatedDocuments:
   - target: "OTA-OBS-0002-2026-DE"
@@ -32,7 +32,7 @@ review:
   next: "2027-11-19"
   reason: "Bleibt OTA; Korrektur des Realteils per OTA-REQ-20261119-001 (Mykorrhiza-Netzwerke umstritten, Quellenfehler); Grundlagen ändern sich langsam – Standardintervall 12 Monate."
   abgeschlossen: false
-summary: "Biotechnologische Grundlagen 60.000 BCE: paläoanthropologische Basis [R], spekulative Extrapolationen [S], Saga-Einbindung [F]."
+summary: "Biotechnologische Grundlagen 60.000 BCE: paläoanthropologische Basis [R], spekulative Extrapolationen [S], umstrittene Deutungen [H]."
 updatedAt: "2026-09-25T09:11:03+02:00"
 provenance:
   reviewedAt: "2026-09-25T09:11:03+02:00"
@@ -77,9 +77,9 @@ knowledge:
 
   **Temporaler Status:**  Retrospektiv \[2026\] / Bezug \~60.000 BCE
 
-  **Quellenmarker:**      \[R\] Real / \[S\] Spekulativ
+  **Quellenmarker:**      \[R\] Real / \[H\] Hypothese / \[S\] Spekulativ
 
-  **Version:**            1.1
+  **Version:**            1.2
 
   **Status:**             Aktiv    
   ----------------------- -----------------------------------------------
@@ -320,7 +320,8 @@ katalogisiert:
   ----------------------- -------------------------- ----------------------------
 
 > ***\[KN-5.1\]** Das wissenschaftliche Fundament ist solide. Alle vier
-> Phänomene existieren in der Natur. Die spekulative Extrapolation in
+> Phänomene existieren in der Natur – ihre weitergehenden Deutungen
+> sind teils umstritten. Die spekulative Extrapolation in
 > die Altsteinzeit ist biologisch plausibel --- aber eben nur das:
 > plausibel, nicht belegt. Das OverTime Archive trennt diese Ebenen
 > bewusst. Die reale Wissenschaft legitimiert narrative Extrapolationen,
@@ -402,6 +403,14 @@ REVISIONSVERLAUF
 | 2026-11-19   | Version 1.1: Realteil korrigiert – Myzel-Signale,      |
 |              | Mykorrhiza-Netzwerke, Biolumineszenz, Wurzelbrücken,   |
 |              | Quellen (OTA-REQ-20261119-001). Umgesetzt 2026-11-20.  |
++--------------+--------------------------------------------------------+
+| 2026-12-02   | Version 1.2: KN-5.1 um „ihre weitergehenden Deutungen  |
+|              | sind teils umstritten“ ergänzt; Marker geklärt: keine  |
+|              | Saga-Setzung im Text, daher `epistemicStatus` R/H/S    |
+|              | statt R/S/F, `summary` und Quellenmarker im Kopf       |
+|              | angepasst; Kopfstatus „Aktiv“ geprüft                  |
+|              | (OTA-REQ-20261119-001 Punkt H; Thomas-Entscheidung     |
+|              | 02.12.2026).                                           |
 +--------------+--------------------------------------------------------+
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
