@@ -1,12 +1,12 @@
 # OTA-REQ-20261130-004 – OTA-TEC-0084-2026-DE (PELICAN Lunar Shuttle): Quellen korrigieren, realen Landerstand nachtragen, Staub-Realteil auf DOC:KUE:KUE-SCI-0185 kürzen
 
-Status: open
+Status: done
 Datum: 2026-11-30
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-30-OTA-TEC-0084-2026-DE.md`
 Zuordnung: KUE-Gegenstück vorhanden. `KUE-SCI-0185-2026-DE` (Lunarer Staub, v0.2) deckt Korngrößen, Feinfraktion, Abrasion, Exposition und die Silikose-Abgrenzung ab, `KUE-SCI-0182-2026-DE` (Landearchitekturen, v0.2) PSI, Abort/Engine-out und den Artemis-Stand, `KUE-SCI-0173-2026-DE` LLO vs. NRHO. Das NOXIA-Fahrzeugdossier bleibt OTA. Drei fehlende Anker gehen per `kueper.com/external-tasks/open/EXT-OTA-KUE-20261130-003.md` nach KUE.
 Voraussetzung: Punkt A ist sofort umsetzbar (nur [R]-Realanker, Quellenliste, Dossier-Status). Punkt B erst, wenn KUE-SCI-0185 in der Fassung aus EXT-OTA-KUE-20261130-003 in `kueper.com/main` gemergt ist. Unverändert bleiben: die Setzungen [F] (Einführung 2052, Flotte 18/14–16, 20-min-Antriebsphase, Verkehrsfrequenzen, ~2.800 Flüge/Jahr, Ticketanteil), alle [H]/[OFFEN]-Punkte, §14 (Abortarchitektur und Apollo-5-Anker), §21 NOXIA-Referenz und §22 Relationen.
-Teilweise erledigt: 2026-12-01 – Punkt A (A1–A4) umgesetzt in OTA-TEC-0084-2026-DE v1.3 (Claude, Ökosystem-Kreislauf), Wortlaut wie vorgeschlagen. Offen: B (wartet auf KUE-SCI-0185 aus EXT-OTA-KUE-20261130-003 in `kueper.com/main`); die Status-Nachträge in `kueper-ecosystem` (Quellenprüfung, OTA-KUE-Zuordnung) laufen separat.
+Erledigt: Punkt A (A1–A4) am 2026-12-01 umgesetzt in OTA-TEC-0084-2026-DE v1.3 (Claude, Ökosystem-Kreislauf), Wortlaut wie vorgeschlagen. Punkt B am 2026-12-02 in v1.4 (Claude, Ökosystem-Kreislauf). Die Status-Nachträge in `kueper-ecosystem` (Quellenprüfung, OTA-KUE-Zuordnung) laufen separat.
 Erfasst die sechs Einträge zu OTA-TEC-0084-2026-DE aus `OTA-REQ-20261106-quellenpruefung.md` (4 „zu ungenau“) und `kueper-ecosystem/status/quellenpruefung-2026-11-offen.json` (2 „weiter_offen“).
 
 ## Anlass
@@ -60,3 +60,15 @@ B. **Nach KUE-Merge (EXT-OTA-KUE-20261130-003):** Realteil auf minimale Grundinf
 - `noxiagame`: keine Wirkung – `pelican-lunar-shuttle` übernimmt Typ und Kanonwerte, die sich nicht ändern.
 - `status/quellenpruefung-2026-11-offen.json` (kueper-ecosystem): die zwei Einträge zu OTA-TEC-0084 als geklärt markieren (CR-2007-214685 = Walton 2007; Rev. F/§6.2.8.3 korrekt).
 - `status/ota-kue-zuordnung.md` (kueper-ecosystem): Zeile OTA-TEC-0084 ergänzen.
+
+## Erledigt
+
+Status: done
+Erledigt: 2026-12-02 (Ökosystem-Kreislauf, Claude), Branch `claude/OTA-REQ-20261130-004-B`
+
+## Umgesetzt
+
+- Punkt A: OTA-TEC-0084-2026-DE v1.3 (2026-12-01).
+- Punkt B: OTA-TEC-0084-2026-DE v1.4 – B1–B5 im vorgeschlagenen Wortlaut. Voraussetzung erfüllt: KUE-SCI-0185 v0.3 aus `EXT-OTA-KUE-20261130-003` liegt auf `kueper.com/main` (2026-12-01). Den Nachtseitenwert „um −100 V“ führt KUE-SCI-0185 nicht mehr; OTA nennt deshalb nur „negativ auf der Nachtseite“. Werte (40–130 µm, ~70 µm, <45 µm, +10 V, 0,3 mg/m³, bis etwa 50 %, TRL 7) mit KUE-SCI-0185 v0.3 abgeglichen.
+- Unverändert nach B6: §2, übrige Punkte in §3, §4.1 erster Absatz, „Abgrenzung“ und Langzeittoxizität in §4.2, §5, §11, §13, §14, übrige Punkte in §17, Evidenzaudit v1.2 (einschließlich dessen historischer Nennung „~−100 V“).
+- Prüfungen: `tools/validate_ota_metadata.py`, Metadaten-Checks, `npm run verify` grün.
