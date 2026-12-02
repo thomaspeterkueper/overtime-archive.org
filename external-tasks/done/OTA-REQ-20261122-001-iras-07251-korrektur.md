@@ -1,6 +1,6 @@
 # OTA-REQ-20261122-001 – OTA-SCI-0044-2026-DE (IRAS 07251−0248): Quellen und unbelegte Zahlen korrigieren, danach zum Brückendokument kürzen
 
-Status: open
+Status: done
 Datum: 2026-11-22
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-22-OTA-SCI-0044-2026-DE.md`
@@ -48,3 +48,14 @@ C. **Mit KUE-Dokument (ECO-ARC-0038 §3a, vollständiger Umzug):** Abschnitte 1�
 - `kueper.com`: EXT-OTA-KUE-20261122-001 (neues Dokument).
 - `OTA-FND-0012`, `-0013`, `-0013A`, `-0014`, `-0015` und `OTA-INDEX-RKF` nennen IRAS 07251−0248; bei ihrer Begutachtung auf die korrigierten Angaben (Erstautor, keine Korrelationszahl) prüfen. Die AVI-Übertragung selbst bleibt unberührt.
 - `status/ota-kue-zuordnung.md` (kueper-ecosystem): Zeile OTA-SCI-0044 aktualisiert.
+
+## Erledigt
+
+Status: done
+Erledigt: 2026-12-02 (Claude, mit Thomas; Thomas-Entscheidung 02.12.2026 (OTA-Grundsatzregeln, claude-laeufe.md 2.5.0))
+
+## Umgesetzt
+
+- B, erster Punkt: Die Kopfzeile lautet bereits „Status: Aktiv“ und stimmt mit dem Frontmatter (`status: AKTIV`) überein – geprüft, keine Änderung nötig (Thomas-Regel: Frontmatter gilt).
+- B, zweiter Punkt: Die OTA-interne Referenz auf `OTA-SCI-0019-2025-DE` bleibt in der Brückenfassung. Das Dokument existiert, der Verweis stützt den Anschluss an die χ-Feld-Theorie, und es besteht kein Widerspruch zu realen Befunden. Nur die aus der Kürzung übrig gebliebene Listennummer „13.“ wurde auf „1.“ gesetzt.
+- OTA-SCI-0044 v1.3; `review.reason` um den erledigten Hinweis auf Punkt B gekürzt; Revisionsverlauf ergänzt.
