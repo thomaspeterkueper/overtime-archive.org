@@ -1,12 +1,12 @@
 # OTA-REQ-20261125-003 – OTA-SCI-0119-2026-DE (Lodestone: Magnetit-Eisenstein): Quellen und Realteil korrigieren, danach Realteil auf Verweis nach KUE kürzen
 
-Status: open
+Status: done
 Datum: 2026-11-25
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-25-OTA-SCI-0119-2026-DE.md`
 Zuordnung: Teile nach KUE – I, II, III, 4.1–4.2, 6.1–6.2 und 7.1–7.2 sind werkneutraler Realteil. Werkbezug: 4.3 (letzter Absatz, Halsband/Mittelhirn), 6.3 (Satz zum „Hör-Stein“, [T→F]), V („Die drei Sauerland-Magnetit-Träger“) vollständig, 7.3 („[R-Anker für F]“), in VIII die Zeilen zu Kette, Sediment und Sauerland, außerdem der Dreier-Cluster in der Vorbemerkung. Neues KUE-Dokument „Lodestone“ per `kueper.com/external-tasks/open/EXT-OTA-KUE-20261125-002.md`.
 Voraussetzung: Punkt A sofort umsetzbar. Punkt B erst, wenn das KUE-Dokument aus EXT-OTA-KUE-20261125-002 in `kueper.com/main` gemergt ist (Signatur dort vergeben: `KUE-SCI-0226-2026-DE`, im Folgenden `KUE-SCI-NNNN`). Punkt C wartet auf Thomas.
-Claude-Status: wartet auf Thomas (nur Punkt C – Lodestone-Träger in V)
+Claude-Status: entschieden – Thomas-Entscheidung 02.12.2026 (OTA-Grundsatzregeln, claude-laeufe.md 2.5.0)
 Erfasst den Eintrag zu OTA-SCI-0119 aus `OTA-REQ-20261106-quellenpruefung.md` (fehlerhaft, nicht auffindbar, zu ungenau).
 
 ## Anlass
@@ -57,3 +57,11 @@ C. **Claude-Status: wartet auf Thomas** – V („Die drei Sauerland-Magnetit-Tr
 - **Punkt B** vollständig mit `KUE-SCI-0226-2026-DE`: OTA-SCI-0119 v1.5, Abschnitte I–III, 4.1–4.2, 6.1–6.2 und 7.1–7.2 auf die Kurzfassungen gekürzt, Vorbemerkung und Quellen angepasst; Überschriften I–VIII bleiben. Abweichung: Quellen behalten neben Wasilewski & Kletetschka 1999 auch Schmitt et al. 2024, weil 6.3 (bleibt) daraus zitiert. In VIII ist die REM-Zeile von `[R]` auf `[OFFEN]` gesetzt, weil KUE-SCI-0226 den REM-Bereich der Lodestones bis zur Volltextprüfung nicht übernimmt (Hinweis aus EXT-KUE-OTA-20261127-002: nicht stärker kennzeichnen als KUE); V und VIII sonst wörtlich.
 - **Punkt C** offen, wartet auf Thomas.
 
+## Erledigt
+
+Status: done
+Erledigt: 2026-12-02 (Claude, mit Thomas; Thomas-Entscheidung 02.12.2026 (OTA-Grundsatzregeln, claude-laeufe.md 2.5.0))
+
+## Umgesetzt
+
+- C: In V den Lodestone-Träger (Hör-Stein) als Setzung `[F]` gekennzeichnet und eine Kuratornote zum realen Stand ergänzt (Schmitt et al. 2024: Sauerland-Erze überwiegend Hämatit, natürliche Lodestones dort nicht belegt); Setzung wörtlich erhalten. OTA-SCI-0119-2026-DE v1.6, Revisionsverlauf ergänzt.

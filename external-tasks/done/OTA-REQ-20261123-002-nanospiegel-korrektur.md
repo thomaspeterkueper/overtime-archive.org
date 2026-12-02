@@ -1,6 +1,6 @@
 # OTA-REQ-20261123-002 – OTA-TEC-0028-2025-DE (Nanospiegel-Metamaterial-Systeme): Realgrundlage korrigieren, nach KUE kürzen
 
-Status: open
+Status: done
 Datum: 2026-11-23
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-23-OTA-TEC-0028-2025-DE.md`
@@ -46,3 +46,17 @@ C. **Mit KUE-Dokument (ECO-ARC-0038 §3a):**
 - `kueper.com`: EXT-OTA-KUE-20261123-002 (neues KUE-Dokument).
 - `OTA-TEC-0027-2091-DE` und `OTA-ART-0001-2087-DE` (Nanospiegel/AXIS): bei ihrer Begutachtung auf übernommene Realwerte (Schaltzeiten, Speicherdichten) prüfen.
 - `status/ota-kue-zuordnung.md` (kueper-ecosystem): Zeile OTA-TEC-0028-2025-DE aktualisiert.
+
+## Erledigt
+
+Status: done
+Erledigt: 2026-12-02 (Claude, mit Thomas; Thomas-Entscheidung 02.12.2026 (OTA-Grundsatzregeln, claude-laeufe.md 2.5.0))
+
+## Umgesetzt
+
+- B.1: KN-01 an `DOC:KUE:KUE-SCI-0224-2026-DE` Abschnitt III.3 angeglichen (Project Silica: 25,6 Mbit/s je Strahl, 1,59 Gbit/mm³, rund 17 Stunden je cm³); Folgerung der Notiz unverändert.
+- B.2: §3.2 Vergleichszeilen korrigiert (SSD ~10¹⁴ als Gerätewert, Holographie ~10¹²–10¹³ mit Grenze etwa 1/λ³, Verweis KUE-SCI-0224 Abschnitt V); Setzung „10²¹ Bits im Monolithen“ [F] unverändert.
+- B.3: §5.1 Zeile 2025 → „ENZ-/plasmonische Schaltflächen im Labor (mm² bis cm²) [R]“.
+- B.4: §I um den Hinweis ergänzt, dass [T] hier abweichend vom OTA-Standardschema NOXIA-Framework-spezifische Modellannahmen bezeichnet; Klassifikation von §IV selbst unverändert.
+- B.5: Kopfzeile Status an Frontmatter angeglichen („Aktiv“).
+- OTA-TEC-0028-2025-DE v1.4, Revisionsverlauf ergänzt.

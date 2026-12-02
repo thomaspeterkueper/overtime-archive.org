@@ -40,7 +40,7 @@ A. **Korrekturen (sofort umsetzbar):** Punkt 11 (Kodierung) zuerst umsetzen; all
 
 B. **Kürzung nach ECO-ARC-0038 §3a: entfällt vorerst.** Kein KUE-Dokument zu LQG-Grundlagen; das Papier ist als geschlossenes Arbeitspapier von Thomas angelegt. Wird nach C3 ein KUE-Dokument angelegt und gemergt, folgt ein eigener Request; Modellteil, Vorhersagen und Falsifikationskriterien blieben dann vollständig.
 
-C. **Claude-Status: wartet auf Thomas**
+C. **Claude-Status: wartet auf Thomas (nur noch C1 Argumentation H1/H4, C3 Ort des Modells, C4 Verweise in OTA-SCI-0036 – kein vorhandenes Dokument passt eindeutig, auch in OTA-REQ-20261202-002 C8 –, C5 Literaturergänzung; C2 am 2026-12-02 umgesetzt)**
    1. **Stützbehauptung [11] (§1.2, §4.1 „existence proof"):** Menezes & Yokomizo finden für Standard-Kohärenzzustände nur kurzreichweitige Korrelationen über wenige Gitterabstände (Planck-Skala); langreichweitige 1/d²-Korrelationen gibt es nur für eigens konstruierte Zustände. Ob die Formulierung „existence proof that non-local geometric correlations are computable" bleibt oder auf „computable in principle; macroscopic range not shown" abgeschwächt wird, betrifft die Begründung von H1/H4.
    2. **[19] Chen & Alù 2011 (Graphen-Tarnkappe)** belegt nicht den in §3.5 genannten Verstärkungsfaktor „~3–10" durch fraktale Antennen/Metamaterialien. Vorschlag: Faktor als eigene Schätzung [ESTIMATED] kennzeichnen und Referenz streichen oder ersetzen.
    3. **Ort des Modells:** Zuordnung nach ECO-ARC-0038 „Nicht entschieden" – bleibt das Papier in OTA, wird es als gekennzeichnete Hypothese nach kueper.com übernommen, oder entsteht dort nur ein werkneutrales Grundlagendokument „Loop-Quantengravitation und Quantengravitations-Phänomenologie" (Spin-Netze, Flächenspektrum, Immirzi, Spinschaum, LIV-Grenzen, Holometer/GQuEST, Uhrennetze)? Optional `relatedDocuments` um `DOC:KUE:KUE-SCI-QUANTUM-GRAVITY-2026-DE` ergänzen.
@@ -52,3 +52,5 @@ C. **Claude-Status: wartet auf Thomas**
 - `kueper.com`: kein Request, bis Thomas zu C3 entscheidet.
 - `OTA-SCI-0036-2026-DE`: Verweise auf „OTA-SCI-0038-2026-DE" (C4) – bei der nächsten Begutachtung von OTA-SCI-0036 abgleichen.
 - `status/ota-kue-zuordnung.md` (kueper-ecosystem): Spalte „Stand" der Zeile OTA-SCI-0038 ergänzen (Hauptlauf).
+
+Teilweise erledigt: 2026-12-02 (Claude, mit Thomas) – C2: §3.5 Verstärkungsfaktor ~3–10 als eigene Schätzung [ESTIMATED] gekennzeichnet, Zitat [19] dort gestrichen, Referenz [19] mit Vermerk behalten (OTA-SCI-0038-2026-EN v1.0.2). Offen: C1 (Abschwächung der Stützbehauptung [11] berührt die Begründung von H1/H4), C3 (Ort des Modells), C4 (Verweise in OTA-SCI-0036 auf nicht existierendes OTA-SCI-0038-2026-DE, kein vorhandenes Dokument passt eindeutig), C5 (Ergänzung eines Fachaufsatzes zur gravitativen Dekohärenz, keine Quelle im Request benannt) (wartet auf Thomas).
