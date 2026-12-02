@@ -1,6 +1,6 @@
 # OTA-REQ-20261126-003 – OTA-SCI-0045-2026-DE (Λ-Haplogruppe): Realanker und Literatur korrigieren, UPE- und Methylierungsteil auf Verweis nach KUE kürzen
 
-Status: open
+Status: done
 Datum: 2026-11-26
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-26-OTA-SCI-0045-2026-DE.md`
@@ -62,3 +62,15 @@ C. **Claude-Status: wartet auf Thomas**
 - `kueper.com`: EXT-OTA-KUE-20261126-003 (Ergänzung KUE-SCI-0176 um Abschnitt maternale mtDNA-Vererbung).
 - Rund 20 OTA-Dokumente verweisen auf OTA-SCI-0045; piRNA-Realanker tragen u. a. OTA-SCI-0048-2031, OTA-BIO-0017 bis -0022, OTA-FND-0017/-0018/-0021, OTA-LSC-0004/-0006/-0007, OTA-TEC-0032/-0033. Bei ihrer nächsten Begutachtung den korrigierten piRNA-Anker (A3/A4) abgleichen; die Setzung (Λ-piRNA-Screening) bleibt unberührt.
 - `status/ota-kue-zuordnung.md` (kueper-ecosystem): Zeile OTA-SCI-0045 fehlt, vom Hauptlauf zu ergänzen.
+
+## Erledigt
+
+Status: done
+Erledigt: 2026-12-02 (Claude, mit Thomas; Thomas-Entscheidung 02.12.2026 (OTA-Grundsatzregeln, claude-laeufe.md 2.5.0))
+
+## Umgesetzt
+
+- C1: OTA-SCI-0045 v1.5, Teil IV „4. Wasser als Sonderfall“: Marker `[T]` → `[S]`, „Wasser ist ein elektromagnetisches Leitmedium.“ → „Ionenhaltiges Wasser leitet elektrische Ströme und koppelt elektromagnetische Felder anders als Luft.“; Rest des Absatzes als Setzung unverändert.
+- C2: KN-06: unbelegte Realaussage (Vorhofseptumdefekte ↔ mitochondriale Dysfunktion) als `[T]` gekennzeichnet; sonst wörtlich unverändert.
+- C3: keine Änderung hier; die Kanonfrage Minari Park → Hana Ra bleibt in `EXT-ECO-OTA-20261108-001.md`.
+- C4: keine Änderung; Omnizedenz/Bashert und χ-Feld-Brücke bleiben als eigene Modelle in OTA (ECO-ARC-0038 §1).
