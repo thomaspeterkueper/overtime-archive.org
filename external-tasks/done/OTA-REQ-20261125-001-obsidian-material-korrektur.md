@@ -1,6 +1,6 @@
 # OTA-REQ-20261125-001 – OTA-SCI-0117-2026-DE (Obsidian: Materialwissenschaft): Quellen und Realteil korrigieren, danach Realteil auf Verweis nach KUE kürzen
 
-Status: open
+Status: done
 Datum: 2026-11-25
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-25-OTA-SCI-0117-2026-DE.md`
@@ -49,3 +49,12 @@ C. **Claude-Status: wartet auf Thomas** – Hook 1 (IX, `[S→F]`) stützt sich 
 - `kueper.com`: EXT-OTA-KUE-20261125-001 (neues KUE-Dokument Obsidian).
 - `OTA-TEC-0124-2026-DE` (Splitterlupe) und `OTA-TEC-0035-2026-DE` nutzen Hook 1 und die Entmagnetisierungslogik; bei ihrer nächsten Begutachtung abgleichen.
 - `status/ota-kue-zuordnung.md` (kueper-ecosystem): Zeile OTA-SCI-0117 ergänzt.
+
+## Erledigt
+
+Status: done
+Erledigt: 2026-12-02 (Claude, mit Thomas; Thomas-Entscheidung 02.12.2026 (OTA-Grundsatzregeln, claude-laeufe.md 2.5.0))
+
+## Umgesetzt
+
+- C: IX Hook 1 „Fire Obsidian oder stark irisierender Rainbow Obsidian zeigen“ → „Fire Obsidian zeigt“ (Ma et al. 2001: Rainbow Obsidian irisiert nicht durch Magnetit); Setzung sonst unverändert. OTA-SCI-0117-2026-DE v1.4, Revisionsverlauf ergänzt.
