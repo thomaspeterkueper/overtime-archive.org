@@ -6,6 +6,7 @@ Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-30-OTA-SCI-0059-2026-DE.md`
 Zuordnung: KUE-Gegenstück vorhanden. Abschnitte I–III entsprechen weitgehend `DOC:KUE:KUE-SCI-0059-2026-DE` (v1.0, Kanonisch, gleicher Titel). 4.2/4.3 (radiogene Wärme, Monazit/Thorit) liegen in `DOC:KUE:KUE-SCI-0174-2026-DE`, die Erzmineralogie des Sauerlands in `DOC:KUE:KUE-SCI-0226-2026-DE` §V. 4.1 (kurzlebige Radionuklide) kommt per `kueper.com/external-tasks/open/KUE-REQ-20261029-sci-0059-meteoritisches-eisen.md` (Ergänzung 2026-11-30) neu nach KUE-SCI-0059. Die Inventur führte das Dokument in Gruppe B; faktisch ist es K. Werkbezug (KN-1.2, KN-2.3, KN-3.3, KN-4.3, KN-5.1, §V Hexenteich, die [S→F]/[F]-Zeilen in §VI, Serie „Die Kette vom Hexenteich“) bleibt in OTA.
 Voraussetzung: Punkt A ist sofort umsetzbar (nur [R]-Realteil und Quellen). Punkt B erst, wenn `KUE-SCI-0059-2026-DE` in v1.1 mit den Änderungen aus `KUE-REQ-20261029-001` und `KUE-REQ-20261029-001 (Ergänzung 2026-11-30)` in `kueper.com/main` gemergt ist. B.III und alle Punkte unter C warten auf Thomas. Fiktion [F], Spekulation [S→F] und die kuratorischen Notizen bleiben wörtlich.
+Teilweise erledigt: 2026-12-02 – Punkt A (1–11) umgesetzt in OTA-SCI-0059 v1.1 (Ökosystem-Kreislauf, Claude, Branch `claude/OTA-REQ-20261130-002-A`). Offen: B (wartet auf KUE-SCI-0059 v1.1 in `kueper.com/main`), B.III und C (warten auf Thomas).
 Erfasst die zwei offenen Einträge zu OTA-SCI-0059 aus `kueper-ecosystem/status/quellenpruefung-2026-11-offen.json` (WNA NORM, GK Menden; beide „ungeprüft“), auf die `OTA-REQ-20261106-quellenpruefung.md` verweist.
 
 ## Anlass
@@ -80,3 +81,13 @@ Die kuratorischen Notizen, die [S→F]/[F]-Zeilen in §VI, die Werkzuordnung und
 - `kueper.com`: KUE-REQ-20261029-001 (Ergänzung 2026-11-30) ergänzt den offenen `KUE-REQ-20261029-001` (KUE-SCI-0059 v1.1) und KUE-SCI-0174.
 - `OTA-TEC-0035-2026-DE`, `OTA-SCI-0119-2026-DE`, `OTA-TEC-0123-2026-DE`: Bei ihrer Begutachtung die Magnetit-Annahme (C.1) prüfen. Bei OTA-FND-0024 2.1 („meteoritisches Eisen“ als Kettenmaterial) besteht ein Zusammenhang mit `OTA-REQ-20261106-kette-hexenteich-romankanon.md` Pkt. 12.
 - `status/ota-kue-zuordnung.md` (kueper-ecosystem): Zeile OTA-SCI-0059 ergänzen; die Inventurgruppe B ist hier faktisch K.
+
+## Umgesetzt
+
+2026-12-02, Claude (Ökosystem-Kreislauf):
+
+- **Punkt A** vollständig: OTA-SCI-0059 v1.1 (Frontmatter, Kopftabelle, Endzeile), A1–A10 im vorgeschlagenen Wortlaut, Revisionsverlauf neu angelegt.
+- A11: Umlaute in I–V (ohne KN-Notizen), Tabelle VI und Literatur repariert; kuratorische Notizen, Kopfblock und Untertitel unverändert. Eine eigene Liste der Einzelstellen enthält der Prüfbericht nicht (die vier Tippfehler dort waren schon am 2026-11-30 direkt korrigiert).
+- Abweichungen: Jambon 2017 mit Zusatz „Band/Seiten am DOI noch zu prüfen“, weil der DOI aus diesem Lauf nicht abrufbar war. Cook et al. 2021 (*ApJ* 917, 59) als Literatureintrag ergänzt, weil A6 die Arbeit im Text zitiert; Titel nicht geprüft.
+- §5.1 nur im ersten Satzteil geändert (A9); Karstwasser- und Monazit-Aussage bleiben für C.
+- Prüfungen: `tools/validate_ota_metadata.py`, Metadaten- und Kodierungs-Checks, `npm run verify` grün.
