@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T14:30:03.685Z",
+  "generatedAt": "2026-12-02T23:50:22.042Z",
   "documents": [
     {
       "signature": "OTA-ART-0001-2087-DE",
@@ -29770,7 +29770,7 @@
       "contexts": [
         "cular Variation\"] relatedDocuments: [\"OTA-SCI-0041-2026-DE\", \"OTA-SCI-0042-2026-DE\", \"OTA-OBS-0005-2026-DE\", \"OTA-SCI-0026-2048-DE\", \"OTA-SCI-0036-2026-DE\"] summary: \"Quellenaudit der LLSVP-Forschung: beobachtete Tiefmantelstruktur und Geodynamo-Randbedingungen werden von BECMO-U",
         "ine automatische LLSVP-Modenfilterung; nur als separat markierte [S]/[H]-Arbeitshypothese zulässig. | | 3 | **OTA-SCI-0026-2048-DE** | SAA darf als geomagnetisches Phänomen mit möglichem Tiefmantelkontext referenziert werden; **keine** seismische Testfall-Rolle propagieren. | | 4",
-        "Recherchestand 5.3 auf 2026-12-02 gesetzt (weiterhin kein globaler Test gefunden); X.1 Zeile 3 eindeutig als OTA-SCI-0026-2048-DE; `relatedDocuments` ohne bezugsloses OTA-SCI-0082-2026-DE (Request `OTA-REQ-20261202-004` Punkt C; Thomas-Entscheidung 02.12.2026). | --- ## XIII."
+        "Recherchestand 5.3 auf 2026-12-02 gesetzt (weiterhin kein globaler Test gefunden); X.1 Zeile 3 eindeutig als OTA-SCI-0026-2048-DE; `relatedDocuments` ohne bezugsloses OTA-SCI-0082-2026-DE (Request `OTA-REQ-20261202-004` Punkt C; Thomas-Entscheidung 02.12.2026). | | v1.3 | 2026-1"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -30764,7 +30764,7 @@
       "target": "OTA-SCI-0042-2026-DE",
       "contexts": [
         "ogie\", \"Tiefe Erde\", \"Biggin 2026\", \"BECMO\", \"Secular Variation\"] relatedDocuments: [\"OTA-SCI-0041-2026-DE\", \"OTA-SCI-0042-2026-DE\", \"OTA-OBS-0005-2026-DE\", \"OTA-SCI-0026-2048-DE\", \"OTA-SCI-0036-2026-DE\"] summary: \"Quellenaudit der LLSVP-Forschung: beobachtete Tiefmantelstruktur",
-        "j0835). Daher nur vorsichtig als vorläufige Methoden-/Datenreferenz verwenden. ### Archiv-Querverweis 13. **OTA-SCI-0042-2026-DE v1.5.** Maßgebliche OTA-Kuration für Dumont/Guglielmi und die LOD-Seismizitätsfrage. --- ## XII. REVISIONSVERLAUF | Version | Datum | Änderung | |"
+        "ie CMB. Daher nur vorsichtig als vorläufige Methoden-/Datenreferenz verwenden. ### Archiv-Querverweis 13. **OTA-SCI-0042-2026-DE v1.5.** Maßgebliche OTA-Kuration für Dumont/Guglielmi und die LOD-Seismizitätsfrage. --- ## XII. REVISIONSVERLAUF | Version | Datum | Änderung | |"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -33495,7 +33495,7 @@
       "source": "OTA-SCI-0043-2026-DE",
       "target": "OTA-SCI-0082-2026-DE",
       "contexts": [
-        "globaler Test gefunden); X.1 Zeile 3 eindeutig als OTA-SCI-0026-2048-DE; `relatedDocuments` ohne bezugsloses OTA-SCI-0082-2026-DE (Request `OTA-REQ-20261202-004` Punkt C; Thomas-Entscheidung 02.12.2026). | --- ## XIII. NÄCHSTE SCHRITTE 1. Keine automatische Propagation der al"
+        "globaler Test gefunden); X.1 Zeile 3 eindeutig als OTA-SCI-0026-2048-DE; `relatedDocuments` ohne bezugsloses OTA-SCI-0082-2026-DE (Request `OTA-REQ-20261202-004` Punkt C; Thomas-Entscheidung 02.12.2026). | | v1.3 | 2026-12-03 | Literatur präzisiert (Dannberg et al. 2021, DOIs Ko"
       ],
       "status": "resolved",
       "classification": "existing",
