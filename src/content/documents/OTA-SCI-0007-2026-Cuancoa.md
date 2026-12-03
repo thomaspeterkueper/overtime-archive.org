@@ -7,7 +7,7 @@ series: "SCI"
 seriesNumber: 7
 year: 2026
 language: "DE"
-version: "v1.2"
+version: "v1.3"
 status: "AKTIV"
 accessLevel: 0
 epistemicStatus: ["R", "T", "S"]
@@ -145,9 +145,9 @@ Planetenentstehung und atmosphaerischen Physik aufwirft. Messungen im
 sichtbaren Licht mit CHEOPS deuten auf eine sehr hohe geometrische
 Albedo nahe 0,8 hin, waehrend phasenaufgeloeste Analysen ueber mehrere
 Wellenlaengenbereiche konsistent zeigen, dass Cuancoas Tagseite zu den
-reflektierendsten bisher bekannten Exoplanetenatmosphaeren gehoert - ein
-kosmischer Fluessigmetall-Spiegel, der einen Grossteil des Sternenlichts
-zurueckwirft.
+reflektierendsten bisher bekannten Exoplanetenatmosphaeren gehoert - bildlich
+gesprochen ein kosmischer Fluessigmetall-Spiegel, der einen Grossteil des
+Sternenlichts zurueckwirft.
 
 Die sogenannte \'Neptunische Wueste\' - eine Region im Parameterraum, in
 der Gasplaneten mittlerer Groesse statistisch fast nie vorkommen -
@@ -308,9 +308,9 @@ dessen westliche Hemisphaere deutlich heller ist als die oestliche.
   -----------------------------------------------------------------------
   **Objekt**                          **Geometrische Albedo**
   ----------------------------------- -----------------------------------
-  Venus                               \~0,75
+  Venus                               \~0,69 (Bond-Albedo 0,77)
 
-  Erde                                \~0,30
+  Erde                                \~0,43 (Bond-Albedo 0,29)
 
   Typischer Heisser Jupiter           \< 0,1
 
@@ -370,13 +370,13 @@ weniger reflektierend oder haben ihre Atmosphaere bereits verloren.
 
 **4. Atmosphaerische Zusammensetzung**
 
-**4.1 Metallische Wolken**
+**4.1 Silikatwolken**
 
 Die extreme Reflektivitaet von LTT 9779 b laesst sich am besten durch
 eine einzigartige atmosphaerische Zusammensetzung erklaeren. Bei
 Temperaturen ueber 2.000 K koennen keine konventionellen Wolken aus
 Wasser oder Ammoniak existieren. Stattdessen bilden sich nach aktuellem
-Verstaendnis metallische Silikatwolken, bestehend aus:
+Verstaendnis Silikat-Mineralwolken (Coulombe et al. 2025), bestehend aus:
 
 \- Enstatit (MgSiO3)
 
@@ -432,8 +432,10 @@ ermoeglicht verstaerkte Wolkenbildung -\> Albedo \~0,79
 Albedo \~0,41
 
 Zusaetzlich wurde Wasserdampf in der Atmosphaere nachgewiesen
-(Absorptionsmerkmal bei 1,4 um), was auf eine sauerstoffreiche
-Zusammensetzung hindeutet.
+(Absorptionsmerkmal bei 1,4 um). Die JWST/NIRSpec-Phasenkurve (Ashtari
+et al. 2026) zeigt CO und CO2 in allen Phasen, H2O nur moderat und SO2
+tentativ - C/O nahe 1, kohlenstoffreiches Gasinventar [R Messung, T
+Deutung].
 
 **4.5 Metallizitaet**
 
@@ -453,6 +455,9 @@ Elementinventar.
   2025                                            
 
   Radica et al. 2024      JWST/NIRISS             20-850
+
+  Ashtari et al. 2026     JWST/NIRSpec            \> 500
+                          (Phasenkurve)           
   -----------------------------------------------------------------------
 
 > **\[KN-4.1\]**
@@ -472,7 +477,9 @@ Ueberleben des Planeten sein. Indem LTT 9779 b einen Grossteil der
 einfallenden Strahlung reflektiert, reduziert er die absorbierte Energie
 erheblich. In diesem Szenario fungiert die metallreiche, wolkenbedeckte
 Atmosphaere als thermischer Schutzschild, der den atmosphaerischen
-Masseverlust begrenzt.
+Masseverlust begrenzt. Als zusaetzlichen Rueckhaltemechanismus nennen
+Ashtari et al. (2026) die hohe mittlere Molekuelmasse der metallreichen
+Atmosphaere, die ihr Entweichen erschwert [T].
 
 **Quantifizierung des Massenverlusts**
 
@@ -556,6 +563,8 @@ und Instrumentenkalibrierungen.
   2025                    JWST/NIRISS              Phasenaufgeloeste Albedo
 
   2025                    VLT/ESPRESSO             Metallizitaets-Eingrenzung
+
+  2026                    JWST/NIRSpec             CO/CO2, C/O \~ 1
   -----------------------------------------------------------------------------
 
 **8. Offene Fragen und Zukunft der Forschung**
@@ -600,8 +609,10 @@ Klimamechanismen dienen.
 Aufgrund seiner extremen Helligkeit ist LTT 9779 b ein erstklassiges
 Ziel fuer:
 
-\- Direkte Abbildungsversuche mit dem ELT und zukuenftigen
-Weltraumteleskopen
+\- Hochaufloesende Spektroskopie des reflektierten Lichts (z. B.
+ESPRESSO, kuenftig ELT/ANDES); eine direkte Abbildung ist bei rund
+0,2 Millibogensekunden Bahnabstand nicht moeglich (ELT-Beugungslimit
+etwa 6 mas bei 1 um; eigene Abschaetzung)
 
 \- Detailliertere JWST-Spektren zur Identifikation weiterer
 atmosphaerischer Bestandteile
@@ -609,7 +620,9 @@ atmosphaerischer Bestandteile
 \- Langzeit-Monitoring zur Detektion moeglicher atmosphaerischer
 Variabilitaet
 
-\- Suche nach moeglichen Exomonden oder Ringen
+\- \[S\] Suche nach moeglichen Exomonden oder Ringen (Hill-Radius nur
+etwa 2,7 Planetenradien, eigene Abschaetzung - stabile Monde praktisch
+ausgeschlossen)
 
 **9. Fazit**
 
@@ -676,7 +689,12 @@ Hoyer, S. et al. (2023). The extremely high albedo of LTT 9779 b
 revealed by CHEOPS. Astronomy & Astrophysics, 675, A81.
 
 Coulombe, L.-P. et al. (2025). Highly-reflective clouds on the western
-dayside of an exo-Neptune. Nature Astronomy.
+dayside of an exo-Neptune. Nature Astronomy. DOI:
+10.1038/s41550-025-02488-9.
+
+Ashtari et al. (2026). Heat Reveals What Clouds Conceal: Global
+Carbon and Longitudinally Asymmetric Chemistry on LTT 9779 b. The
+Astronomical Journal, 171, 215. DOI: 10.3847/1538-3881/ae4494.
 
 Ramirez Reyes, R. et al. (2025). A closer look at LTT 9779b: The
 ESPRESSO endeavour. Astronomy & Astrophysics, 695, A26.
@@ -741,7 +759,7 @@ kann zum jetzigen Zeitpunkt nicht beantwortet werden.
 
 \-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\--
 
-Stand: Dezember 2025
+Stand: Dezember 2025, Realteil aktualisiert Dezember 2026
 
 *Dieses Dokument gibt den aktuellen Forschungsstand wieder.*
 
@@ -769,4 +787,13 @@ Stand: Dezember 2025
                            al. 2024 korrigiert, Autoren und arXiv
                            ergaenzt; ESA-Pressemitteilung mit Titel und
                            Datum. Inhalt unveraendert.
+
+  v1.3        2026-12-03   Realgrundlage nach OTA-REQ-20261031-003
+                           (ECO-ARC-0038 §3b): Ashtari et al. 2026
+                           (CO/CO2, C/O ~ 1, Metallizitaet > 500x
+                           solar) in 4.4, 4.5, 5, 7 und Quellen;
+                           ELT-Abbildung durch Spektroskopie ersetzt;
+                           Exomonde [S]; Albedo Venus/Erde geometrisch;
+                           "metallische" Wolken -> Silikat-Mineralwolken,
+                           Spiegel als Bild; Coulombe-DOI. KN-* unveraendert.
   -----------------------------------------------------------------------
