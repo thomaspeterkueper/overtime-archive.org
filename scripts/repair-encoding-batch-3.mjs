@@ -10,7 +10,7 @@ const reviews = [
   {
     signature: 'OTA-SCI-0010-2025-DE',
     title: 'VON DER STRATIGRAPHIE ZUR FREQUENZANALYSE',
-    epistemicStatus: '["R", "T", "S", "F"]',
+    epistemicStatus: '["R", "T", "H", "S", "F"]',
     legacyRelations: [],
     promotedRelations: [
       { target: 'OTA-SCI-0009-2025-DE', relation: 'related', evidence: 'explicit-related-section' },
