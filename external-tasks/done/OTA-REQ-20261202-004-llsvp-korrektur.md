@@ -1,12 +1,12 @@
 # OTA-REQ-20261202-004 – OTA-SCI-0043-2026-DE (LLSVPs und Kern-Mantel-Grenze): Literatur und Realteil ergänzen, danach Realteil auf Verweis nach KUE kürzen
 
-Status: open
+Status: done
 Datum: 2026-12-02
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-02-OTA-SCI-0043-2026-DE.md`
 Zuordnung: Teile nach KUE – werkneutraler Realteil sind I, II, III, IV, VI.1, VIII (ohne Seismizitätsbezug), IX Fragen 1–4 und 6. Werkbezug bleibt vollständig: 0, V, VI.2, VII (AVI/Omnizedenz [S]), IX Frage 5, X, XIII. Neues KUE-Dokument per `kueper.com/external-tasks/open/EXT-OTA-KUE-20261202-004.md`; kein KUE-Gegenstück (KUE-SCI-0235 gehört zu OTA-SCI-0041).
 Voraussetzung: Punkt A sofort umsetzbar. Punkt B erst, wenn das KUE-Dokument aus EXT-OTA-KUE-20261202-004 in `kueper.com/main` gemergt ist (Signatur dort vergeben, im Folgenden `KUE-SCI-NNNN`). Punkt C am 02.12.2026 entschieden und umgesetzt.
-Claude-Status: Punkte A und C umgesetzt (OTA-SCI-0043 v1.3 bzw. v1.2); offen ist nur B (kein Thomas-Punkt, erst nach Merge von EXT-OTA-KUE-20261202-004 in kueper.com)
+Claude-Status: erledigt – A, B und C umgesetzt (OTA-SCI-0043 v1.3, v1.4, v1.2); KUE-Signatur `KUE-SCI-0249-2026-DE`
 Erfasst die beiden Einträge zu OTA-SCI-0043-2026 aus `OTA-REQ-20261106-quellenpruefung.md` / `status/quellenpruefung-2026-11.md` (Dannberg/Cottaar 2021 „zu ungenau“; Wang & Klemperer 2026 „browser_pruefen“ – Angabe bestätigt).
 
 ## Anlass
@@ -68,3 +68,19 @@ C. **Claude-Status: entschieden (Thomas, 02.12.2026), umgesetzt in v1.2:**
 Teilweise erledigt: 2026-12-02 (Claude, mit Thomas) – Punkt C in OTA-SCI-0043-2026-DE v1.2 umgesetzt: Wang & Klemperer in 5.3 nur als Methodenbeispiel für Katalogarbeit (oberster Mantel, nicht CMB), Literatur-Eintrag bleibt (C.1); Recherchestand 5.3 auf 2026-12-02 (C.2); X.1 „OTA-SCI-0026-2048-DE“ (C.3); OTA-SCI-0082-2026-DE aus `relatedDocuments` entfernt, kein Bezug im Text (C.4). Offen: Punkte A (Literatur und Realteil; dann v1.3) und B (KUE-Auslagerung nach Merge von EXT-OTA-KUE-20261202-004) – kein Thomas-Punkt, normale Bearbeitung.
 
 Teilweise erledigt: 2026-12-03 (Claude, Ökosystem-Kreislauf) – Punkt A in OTA-SCI-0043-2026-DE v1.3 umgesetzt (A.1–A.9: Dichte-Zeile mit Richards 2023, Volumen/Masse, Dannberg-Wert, Rogers-Absatz in 1.3, Ursprungsalternativen in 2.3, Wang & Klemperer in 5.3 mit dem Wortlaut aus C zusammengeführt, IX Frage 4, LITERATUR 8/10/11/12 und neu 14–16, Kopf und Revisionsverlauf). Offen: Punkt B (dann v1.4).
+
+## Erledigt
+
+Status: done
+Erledigt: 2026-12-04 – Ökosystem-Kreislauf (Claude), Branch `claude/OTA-REQ-20261202-004-B`.
+
+## Umgesetzt
+
+- Punkt B in OTA-SCI-0043-2026-DE v1.4 (`NNNN` = `0249`, `KUE-SCI-0249-2026-DE` seit 2026-12-04 in `kueper.com/main`, EXT-OTA-KUE-20261202-004 erledigt):
+  - I–IV durch „I. REALGRUNDLAGE (KURZ)“ im Wortlaut von B ersetzt; 6.1 auf einen Verweis gekürzt (Überschrift bleibt für die Nummerierung von 6.2).
+  - VIII auf „Sekunden–Minuten“ und „Jahre–Jahrzehnte“ gekürzt, Verweis für die übrigen Zeitskalen.
+  - IX: Fragen 1–4 und 6 durch Verweis ersetzt, Frage 5 wörtlich.
+  - LITERATUR auf „Realgrundlage“ plus Nr. 2, 5, 11, 12 und 13 gekürzt.
+  - `epistemicStatus` unverändert; Kopf, Frontmatter-Version, `review.reason` und Revisionsverlauf (v1.4).
+- Prüfungen: `tools/validate_ota_metadata.py` (nur bekannte Warnungen anderer Dokumente), `npm run verify` mit Linkprüfung grün.
+
