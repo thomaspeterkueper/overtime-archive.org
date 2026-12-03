@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T08:49:20.073Z",
+  "generatedAt": "2026-12-03T17:50:26.917Z",
   "documents": [
     {
       "signature": "OTA-ART-0001-2087-DE",
@@ -1414,7 +1414,7 @@
     {
       "signature": "OTA-SCI-0061-2026-DE",
       "title": "Disulfidbrücken in Proteinen: Chemie, Strukturfunktion, Raman-Spektroskopie und Redox-Signaling",
-      "summary": "Wissenschaftliche Analyse der Disulfidbrücke (S-S-Bindung) in Proteinen: Bildungschemie, drei Konformationen (GGG/GGT/TGT) mit Raman-Signaturen, allosterische Funktion als Redox-Schalter, mechanochemische Aktivität und molekulare Elektronik. Publikation des [R][T]-Kerns; [F]-Abschnitte (GANDHAKA-Kontext) im OTA-Vollarchiv.",
+      "summary": "Wissenschaftliche Analyse der Disulfidbrücke (S-S-Bindung) in Proteinen: Bildungschemie, drei Konformationen (GGG/GGT/TGT) mit Raman-Signaturen, allosterische Funktion als Redox-Schalter, mechanochemische Aktivität und molekulare Elektronik. Publikation des [R][T]-Kerns; [F]-Abschnitte (GANDHAKA-Kontext) im OTA-Vollarchiv. Realgrundlage in DOC:KUE:KUE-SCI-0236-2026-DE.",
       "file": "src/content/documents/OTA-SCI-0061-2026-DE.md"
     },
     {
@@ -29453,7 +29453,7 @@
       "source": "OTA-SCI-0061-2026-DE",
       "target": "OTA-SCI-0023-2025-DE",
       "contexts": [
-        "ing\", \"Biochemie\", \"Schwefel\", \"Cystein\"] relatedDocuments: [\"OTA-SCI-0058-2026-DE\", \"OTA-SCI-0057-2026-DE\", \"OTA-SCI-0023-2025-DE\"] summary: \"Wissenschaftliche Analyse der Disulfidbrücke (S-S-Bindung) in Proteinen: Bildungschemie, drei Konformationen (GGG/GGT/TGT) mit Raman-Sign"
+        "ing\", \"Biochemie\", \"Schwefel\", \"Cystein\"] relatedDocuments: [\"OTA-SCI-0058-2026-DE\", \"OTA-SCI-0057-2026-DE\", \"OTA-SCI-0023-2025-DE\", \"DOC:KUE:KUE-SCI-0236-2026-DE\"] summary: \"Wissenschaftliche Analyse der Disulfidbrücke (S-S-Bindung) in Proteinen: Bildungschemie, drei Konformatio"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -32120,7 +32120,7 @@
       "source": "OTA-SCI-0061-2026-DE",
       "target": "OTA-SCI-0057-2026-DE",
       "contexts": [
-        "roskopie\", \"Redox-Signaling\", \"Biochemie\", \"Schwefel\", \"Cystein\"] relatedDocuments: [\"OTA-SCI-0058-2026-DE\", \"OTA-SCI-0057-2026-DE\", \"OTA-SCI-0023-2025-DE\"] summary: \"Wissenschaftliche Analyse der Disulfidbrücke (S-S-Bindung) in Proteinen: Bildungschemie, drei Konformationen (GGG"
+        "roskopie\", \"Redox-Signaling\", \"Biochemie\", \"Schwefel\", \"Cystein\"] relatedDocuments: [\"OTA-SCI-0058-2026-DE\", \"OTA-SCI-0057-2026-DE\", \"OTA-SCI-0023-2025-DE\", \"DOC:KUE:KUE-SCI-0236-2026-DE\"] summary: \"Wissenschaftliche Analyse der Disulfidbrücke (S-S-Bindung) in Proteinen: Bildungs"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -32288,7 +32288,7 @@
       "source": "OTA-SCI-0061-2026-DE",
       "target": "OTA-SCI-0058-2026-DE",
       "contexts": [
-        "\"Protein\", \"Raman-Spektroskopie\", \"Redox-Signaling\", \"Biochemie\", \"Schwefel\", \"Cystein\"] relatedDocuments: [\"OTA-SCI-0058-2026-DE\", \"OTA-SCI-0057-2026-DE\", \"OTA-SCI-0023-2025-DE\"] summary: \"Wissenschaftliche Analyse der Disulfidbrücke (S-S-Bindung) in Proteinen: Bildungschemie,"
+        "\"Protein\", \"Raman-Spektroskopie\", \"Redox-Signaling\", \"Biochemie\", \"Schwefel\", \"Cystein\"] relatedDocuments: [\"OTA-SCI-0058-2026-DE\", \"OTA-SCI-0057-2026-DE\", \"OTA-SCI-0023-2025-DE\", \"DOC:KUE:KUE-SCI-0236-2026-DE\"] summary: \"Wissenschaftliche Analyse der Disulfidbrücke (S-S-Bindung"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -33031,7 +33031,7 @@
       "sourceCount": 1,
       "priority": 0,
       "title": "Disulfidbrücken in Proteinen: Chemie, Strukturfunktion, Raman-Spektroskopie und Redox-Signaling",
-      "description": "Wissenschaftliche Analyse der Disulfidbrücke (S-S-Bindung) in Proteinen: Bildungschemie, drei Konformationen (GGG/GGT/TGT) mit Raman-Signaturen, allosterische Funktion als Redox-Schalter, mechanochemische Aktivität und molekulare Elektronik. Publikation des [R][T]-Kerns; [F]-Abschnitte (GANDHAKA-Kontext) im OTA-Vollarchiv.",
+      "description": "Wissenschaftliche Analyse der Disulfidbrücke (S-S-Bindung) in Proteinen: Bildungschemie, drei Konformationen (GGG/GGT/TGT) mit Raman-Signaturen, allosterische Funktion als Redox-Schalter, mechanochemische Aktivität und molekulare Elektronik. Publikation des [R][T]-Kerns; [F]-Abschnitte (GANDHAKA-Kontext) im OTA-Vollarchiv. Realgrundlage in DOC:KUE:KUE-SCI-0236-2026-DE.",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0061-2026-DE.md"
     },

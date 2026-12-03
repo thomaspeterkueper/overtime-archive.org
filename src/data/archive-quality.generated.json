@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T08:49:20.825Z",
+  "generatedAt": "2026-12-03T17:50:27.463Z",
   "summary": {
     "documents": 367,
     "substantial": 217,
@@ -7,7 +7,7 @@
     "fragments": 38,
     "genericTitles": 65,
     "genericSummaries": 41,
-    "relationGaps": 299,
+    "relationGaps": 300,
     "withoutVisuals": 361,
     "titleReviewA": 0,
     "titleReviewB": 8,
@@ -15,7 +15,7 @@
     "titleReviewOK": 302,
     "safeTitleCandidates": 0,
     "summaryCandidates": 19,
-    "relationCandidates": 1430,
+    "relationCandidates": 1431,
     "safeRelationCandidates": 0
   },
   "documents": [
@@ -6185,6 +6185,61 @@
       }
     },
     {
+      "file": "OTA-SCI-0101-2026-DE.md",
+      "signature": "OTA-SCI-0101-2026-DE",
+      "series": "SCI",
+      "year": "2026",
+      "language": "DE",
+      "canonical": {
+        "title": "CHIME-21-cm-Autokorrelation bei z ~ 1 — unabhängiger HI-Strukturkanal und Standardmodellierungs-Kontrollfall",
+        "summary": "CHIME-Nachweis des kosmologischen 21-cm-Autopowerspektrums bei z ~ 1 als unabhängiger HI-Strukturkanal und Standardmodellierungs-Kontrollfall für spätere Cross-Channel-Tests.",
+        "relatedCount": 3
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "Die CHIME Collaboration berichtet im *Astrophysical Journal* (28. September 2026) den ersten Nachweis des kosmologischen 21-cm-Intensity-Mapping-Signals bei z ~ 1 in Autokorrelation mit CHIME allein."
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-REQ-20261203-002",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 1
+      },
+      "metrics": {
+        "words": 343,
+        "headings": 13,
+        "images": 0,
+        "tables": 1,
+        "inlineReferenceTargets": 1
+      },
+      "quality": {
+        "substance": "FRAGMENT",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL",
+          "LOW_SUBSTANCE"
+        ],
+        "priority": 6
+      }
+    },
+    {
       "file": "OTA-SCI-0102-2026-DE.md",
       "signature": "OTA-SCI-0102-2026-DE",
       "series": "SCI",
@@ -10111,54 +10166,6 @@
       "metrics": {
         "words": 110,
         "headings": 6,
-        "images": 0,
-        "tables": 0,
-        "inlineReferenceTargets": 0
-      },
-      "quality": {
-        "substance": "FRAGMENT",
-        "genericTitle": false,
-        "genericSummary": false,
-        "relationGap": false,
-        "flags": [
-          "NO_VISUAL",
-          "LOW_SUBSTANCE"
-        ],
-        "priority": 4
-      }
-    },
-    {
-      "file": "OTA-SCI-0101-2026-DE.md",
-      "signature": "OTA-SCI-0101-2026-DE",
-      "series": "SCI",
-      "year": "2026",
-      "language": "DE",
-      "canonical": {
-        "title": "CHIME-21-cm-Autokorrelation bei z ~ 1 — unabhängiger HI-Strukturkanal und Standardmodellierungs-Kontrollfall",
-        "summary": "CHIME-Nachweis des kosmologischen 21-cm-Autopowerspektrums bei z ~ 1 als unabhängiger HI-Strukturkanal und Standardmodellierungs-Kontrollfall für spätere Cross-Channel-Tests.",
-        "relatedCount": 3
-      },
-      "extracted": {
-        "title": null,
-        "author": null,
-        "classification": null,
-        "excerpt": "Die CHIME Collaboration berichtet im *Astrophysical Journal* (28. September 2026) den ersten Nachweis des kosmologischen 21-cm-Intensity-Mapping-Signals bei z ~ 1 in Autokorrelation mit CHIME allein."
-      },
-      "titleReview": {
-        "tier": "OK",
-        "candidate": null,
-        "evidence": "canonical-title"
-      },
-      "candidates": {
-        "title": null,
-        "derivedTitle": null,
-        "summary": null,
-        "relations": [],
-        "count": 0
-      },
-      "metrics": {
-        "words": 245,
-        "headings": 12,
         "images": 0,
         "tables": 0,
         "inlineReferenceTargets": 0
@@ -20295,8 +20302,8 @@
       "language": "DE",
       "canonical": {
         "title": "Disulfidbrücken in Proteinen: Chemie, Strukturfunktion, Raman-Spektroskopie und Redox-Signaling",
-        "summary": "Wissenschaftliche Analyse der Disulfidbrücke (S-S-Bindung) in Proteinen: Bildungschemie, drei Konformationen (GGG/GGT/TGT) mit Raman-Signaturen, allosterische Funktion als Redox-Schalter, mechanochemische Aktivität und molekulare Elektronik. Publikation des [R][T]-Kerns; [F]-Abschnitte (GANDHAKA-Kontext) im OTA-Vollarchiv.",
-        "relatedCount": 3
+        "summary": "Wissenschaftliche Analyse der Disulfidbrücke (S-S-Bindung) in Proteinen: Bildungschemie, drei Konformationen (GGG/GGT/TGT) mit Raman-Signaturen, allosterische Funktion als Redox-Schalter, mechanochemische Aktivität und molekulare Elektronik. Publikation des [R][T]-Kerns; [F]-Abschnitte (GANDHAKA-Kontext) im OTA-Vollarchiv. Realgrundlage in DOC:KUE:KUE-SCI-0236-2026-DE.",
+        "relatedCount": 4
       },
       "extracted": {
         "title": null,
@@ -20328,8 +20335,8 @@
         "count": 2
       },
       "metrics": {
-        "words": 1629,
-        "headings": 27,
+        "words": 750,
+        "headings": 14,
         "images": 0,
         "tables": 1,
         "inlineReferenceTargets": 2
