@@ -1,6 +1,6 @@
 # OTA-REQ-20261203-002 – OTA-SCI-0101-2026-DE (CHIME-21-cm-Autokorrelation): Literatur vervollständigen, Begleitarbeit belegen
 
-Status: open
+Status: done
 Datum: 2026-12-03
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-03-OTA-SCI-0101-2026-DE.md`
@@ -29,3 +29,14 @@ Versionssprung v1.0 → v1.0.1 mit Revisionsvermerk (Datum, „Literatur vervoll
 ## Wirkung
 
 Keine Wirkung auf andere Repositories erkannt. KUE-SCI-0192 (FRB-Baryonenkanal) ist thematisch verwandt, aber nicht betroffen.
+
+## Erledigt
+
+Status: done
+Erledigt: 2026-12-03 (Ökosystem-Kreislauf, Claude, Branch `claude/EXT-KG-OTA-20261202-005`, zusammen mit EXT-KG-OTA-20261202-005/-006/-007 am selben Dokument)
+
+## Umgesetzt
+
+- Punkt A.1–A.3 in `OTA-SCI-0101-2026-DE` v1.1 (gemeinsamer Versionssprung auf v1.1 statt v1.0.1, weil die KG-Requests zugleich Abschnitte 2, 3 und 7 berühren). Wortlaut sinngemäß übernommen; TNG-Abweichung (3,1σ / 4,0σ) und Begründung der Autoren in 4 gegen arXiv:2603.25680 v1 geprüft.
+- Abweichung von „Nicht ändern: 2, 3, 7“: Die Änderungen dort stammen aus EXT-KG-OTA-20261202-005/-006 (Kennzeichnung `[H]`, Systematikliste); AVI-P-Triggerprüfung, T2-Rolle und AVI-P-Fazit bleiben unverändert.
+- Eintrag zu OTA-SCI-0101 in `OTA-REQ-20261106-quellenpruefung.md` als erledigt vermerkt.
