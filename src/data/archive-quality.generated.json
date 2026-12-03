@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-02T23:52:29.398Z",
+  "generatedAt": "2026-12-03T08:47:22.680Z",
   "summary": {
     "documents": 367,
     "substantial": 217,
     "short": 112,
     "fragments": 38,
-    "genericTitles": 66,
+    "genericTitles": 65,
     "genericSummaries": 41,
     "relationGaps": 299,
     "withoutVisuals": 361,
     "titleReviewA": 0,
     "titleReviewB": 8,
-    "titleReviewC": 58,
-    "titleReviewOK": 301,
+    "titleReviewC": 57,
+    "titleReviewOK": 302,
     "safeTitleCandidates": 0,
     "summaryCandidates": 19,
-    "relationCandidates": 1429,
+    "relationCandidates": 1430,
     "safeRelationCandidates": 0
   },
   "documents": [
@@ -3955,16 +3955,21 @@
             "target": "OTA-REQ-20261106-",
             "evidence": "inline-reference",
             "safe": false
+          },
+          {
+            "target": "OTA-REQ-20261031-003",
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
-        "count": 3
+        "count": 4
       },
       "metrics": {
-        "words": 2652,
+        "words": 2824,
         "headings": 0,
         "images": 0,
         "tables": 0,
-        "inlineReferenceTargets": 3
+        "inlineReferenceTargets": 4
       },
       "quality": {
         "substance": "SUBSTANZIELL",
@@ -4246,77 +4251,6 @@
       },
       "quality": {
         "substance": "SUBSTANZIELL",
-        "genericTitle": true,
-        "genericSummary": false,
-        "relationGap": true,
-        "flags": [
-          "GENERIC_TITLE",
-          "RELATION_GAP",
-          "NO_VISUAL",
-          "NO_HEADINGS"
-        ],
-        "priority": 7
-      }
-    },
-    {
-      "file": "OTA-SCI-0065-2026-DE.md",
-      "signature": "OTA-SCI-0065-2026-DE",
-      "series": "SCI",
-      "year": "2026",
-      "language": "DE",
-      "canonical": {
-        "title": "OTA-SCI-0065-2026-DE",
-        "summary": "Biopiraterie: Rechtslage, Fallstudien und epistemologische Dimension des Wissensdiebstahls. [R/T]",
-        "relatedCount": 0
-      },
-      "extracted": {
-        "title": null,
-        "author": null,
-        "classification": null,
-        "excerpt": "| **Signatur:** | OTA-SCI-0065-2026-DE | | --- | --- | | **Dokumenttyp:** | Scientific Publication | | **Version:** | 1.0 — Erstarchivierung | | **Epistemol. Marker:** | [R] Real · [R-Anker] Gesichert · [T] Theoretisch | | **kueper.com-Status:** | Publikationsfähig (alle Abschnitte) | | **Bezug-Dokumente:** | OTA-SCI-0057 (Otjize) · OTA-FND-0023 (OTJIZE-S…"
-      },
-      "titleReview": {
-        "tier": "C",
-        "candidate": null,
-        "evidence": "editorial-decision-required"
-      },
-      "candidates": {
-        "title": null,
-        "derivedTitle": null,
-        "summary": null,
-        "relations": [
-          {
-            "target": "OTA-SCI-0057",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-FND-0023",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-BIO-0026",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-FND-0023-2026-DE",
-            "evidence": "inline-reference",
-            "safe": false
-          }
-        ],
-        "count": 4
-      },
-      "metrics": {
-        "words": 932,
-        "headings": 0,
-        "images": 0,
-        "tables": 1,
-        "inlineReferenceTargets": 4
-      },
-      "quality": {
-        "substance": "KURZ",
         "genericTitle": true,
         "genericSummary": false,
         "relationGap": true,
@@ -13418,6 +13352,71 @@
       }
     },
     {
+      "file": "OTA-SCI-0065-2026-DE.md",
+      "signature": "OTA-SCI-0065-2026-DE",
+      "series": "SCI",
+      "year": "2026",
+      "language": "DE",
+      "canonical": {
+        "title": "Biopiraterie – Systematik, Rechtslage, Präzedenzfälle, Afrika",
+        "summary": "Biopiraterie: Rechtslage, Fallstudien und epistemologische Dimension des Wissensdiebstahls. [R/T]",
+        "relatedCount": 3
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": null,
+        "excerpt": "| **Signatur:** | OTA-SCI-0065-2026-DE | | --- | --- | | **Dokumenttyp:** | Scientific Publication | | **Version:** | 1.0 — Erstarchivierung | | **Epistemol. Marker:** | [R] Real · [R-Anker] Gesichert · [T] Theoretisch | | **kueper.com-Status:** | Publikationsfähig (alle Abschnitte) | | **Bezug-Dokumente:** | OTA-SCI-0057 (Otjize) · OTA-FND-0023 (OTJIZE-S…"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-SCI-0057",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-FND-0023",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-BIO-0026",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 3
+      },
+      "metrics": {
+        "words": 932,
+        "headings": 0,
+        "images": 0,
+        "tables": 1,
+        "inlineReferenceTargets": 4
+      },
+      "quality": {
+        "substance": "KURZ",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL",
+          "NO_HEADINGS"
+        ],
+        "priority": 3
+      }
+    },
+    {
       "file": "OTA-TEC-0019-2095-DE.md",
       "signature": "OTA-TEC-0019-2095-DE",
       "series": "TEC",
@@ -18707,8 +18706,8 @@
         "count": 1
       },
       "metrics": {
-        "words": 5267,
-        "headings": 88,
+        "words": 5659,
+        "headings": 89,
         "images": 0,
         "tables": 1,
         "inlineReferenceTargets": 4
@@ -19426,16 +19425,21 @@
             "target": "OTA-SCI-0007-2026-",
             "evidence": "inline-reference",
             "safe": false
+          },
+          {
+            "target": "OTA-REQ-20261030-002",
+            "evidence": "inline-reference",
+            "safe": false
           }
         ],
-        "count": 1
+        "count": 2
       },
       "metrics": {
-        "words": 2081,
+        "words": 2357,
         "headings": 30,
         "images": 0,
         "tables": 1,
-        "inlineReferenceTargets": 4
+        "inlineReferenceTargets": 5
       },
       "quality": {
         "substance": "SUBSTANZIELL",
@@ -20232,14 +20236,14 @@
       "language": "DE",
       "canonical": {
         "title": "Biogenes Magnetit im menschlichen Gehirn",
-        "summary": "Biogenes Magnetit im menschlichen Gehirn: Nachweis [R], Magnetorezeptions-Hypothesen [T/H].",
+        "summary": "Magnetit/Maghemit im menschlichen Hirngewebe: Anwesenheit [R], biogene Herkunft offen [H]; Magnetorezeptions-Hypothesen [T/H].",
         "relatedCount": 0
       },
       "extracted": {
         "title": null,
         "author": null,
         "classification": null,
-        "excerpt": "| **Dokumenttyp:** | Scientific Publication · Wissenschaftliche Grundlage | | --- | --- | | **Signatur:** | OTA-SCI-0060-2026-DE | | **Arbeitsbezeichnung:** | OTA-SCI-HSS-B (Huter-der-Schwellen) | | **Temporaler Marker:** | 2026 | | **Epistemol. Marker:** | [R] Real · [T] Theoretisch · [H] Hypothese · [S] Spekulativ · [F] Fiktion | | **Version:** | 1.2 --…"
+        "excerpt": "| **Dokumenttyp:** | Scientific Publication · Wissenschaftliche Grundlage | | --- | --- | | **Signatur:** | OTA-SCI-0060-2026-DE | | **Arbeitsbezeichnung:** | OTA-SCI-HSS-B (Huter-der-Schwellen) | | **Temporaler Marker:** | 2026 | | **Epistemol. Marker:** | [R] Real · [T] Theoretisch · [H] Hypothese · [S] Spekulativ · [F] Fiktion · [OFFEN] ungeklärt | | *…"
       },
       "titleReview": {
         "tier": "OK",
@@ -20265,7 +20269,7 @@
         "count": 2
       },
       "metrics": {
-        "words": 713,
+        "words": 859,
         "headings": 1,
         "images": 0,
         "tables": 1,
@@ -21216,7 +21220,7 @@
         "count": 1
       },
       "metrics": {
-        "words": 822,
+        "words": 1135,
         "headings": 15,
         "images": 0,
         "tables": 1,

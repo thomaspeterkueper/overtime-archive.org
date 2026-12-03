@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T23:52:28.744Z",
+  "generatedAt": "2026-12-03T08:47:22.041Z",
   "documents": [
     {
       "signature": "OTA-ART-0001-2087-DE",
@@ -1408,7 +1408,7 @@
     {
       "signature": "OTA-SCI-0060-2026-DE",
       "title": "Biogenes Magnetit im menschlichen Gehirn",
-      "summary": "Biogenes Magnetit im menschlichen Gehirn: Nachweis [R], Magnetorezeptions-Hypothesen [T/H].",
+      "summary": "Magnetit/Maghemit im menschlichen Hirngewebe: Anwesenheit [R], biogene Herkunft offen [H]; Magnetorezeptions-Hypothesen [T/H].",
       "file": "src/content/documents/OTA-SCI-0060-2026-DE.md"
     },
     {
@@ -1437,7 +1437,7 @@
     },
     {
       "signature": "OTA-SCI-0065-2026-DE",
-      "title": "OTA-SCI-0065-2026-DE",
+      "title": "Biopiraterie – Systematik, Rechtslage, Präzedenzfälle, Afrika",
       "summary": "Biopiraterie: Rechtslage, Fallstudien und epistemologische Dimension des Wissensdiebstahls. [R/T]",
       "file": "src/content/documents/OTA-SCI-0065-2026-DE.md"
     },
@@ -2205,7 +2205,7 @@
     }
   ],
   "summary": {
-    "referenceCount": 1974,
+    "referenceCount": 1976,
     "openReferenceCount": 244,
     "openTargetCount": 127,
     "classifications": {
@@ -3371,7 +3371,7 @@
       "target": "OTA-SCI-0007-2026",
       "contexts": [
         "--- signature: \"OTA-SCI-0007-2026-Cuancoa\" validatorId: \"OTA-SCI-0007-2026-DE\" canonicalId: \"OTA-SCI-0007-2026-DE\" title: \"OTA-SCI-0007-2026-Cuancoa\" series: \"SCI\" seriesNumber: 7 yea",
-        ": \"OTA-SCI-0007-2026-Cuancoa\" validatorId: \"OTA-SCI-0007-2026-DE\" canonicalId: \"OTA-SCI-0007-2026-DE\" title: \"OTA-SCI-0007-2026-Cuancoa\" series: \"SCI\" seriesNumber: 7 year: 2026 language: \"DE\" version: \"v1.2\" status: \"AKTIV\" accessLevel: 0 epistemicStatus: [\"R\", \"T\", \"S\"] tags",
+        ": \"OTA-SCI-0007-2026-Cuancoa\" validatorId: \"OTA-SCI-0007-2026-DE\" canonicalId: \"OTA-SCI-0007-2026-DE\" title: \"OTA-SCI-0007-2026-Cuancoa\" series: \"SCI\" seriesNumber: 7 year: 2026 language: \"DE\" version: \"v1.3\" status: \"AKTIV\" accessLevel: 0 epistemicStatus: [\"R\", \"T\", \"S\"] tags",
         "on mit NOXIA-Universum-Einbindung [F].\" kg: schema: KXF-0.2 master: kueper-knowledge-graph documentId: \"OTA-SCI-0007-2026-Cuancoa\" graphId: \"DOC:OTA:OTA-SCI-0007-2026-Cuancoa\" system: SYS:OTA:overtimearchive sourceOfTruth: false knowledge: domains: - id: \"KD:",
         "chema: KXF-0.2 master: kueper-knowledge-graph documentId: \"OTA-SCI-0007-2026-Cuancoa\" graphId: \"DOC:OTA:OTA-SCI-0007-2026-Cuancoa\" system: SYS:OTA:overtimearchive sourceOfTruth: false knowledge: domains: - id: \"KD:PHYS-THERM:N1\" level: \"N1\" purpose:",
         "llenverzeichnis \\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-- **OTA-SCI-0007-2026** Erste Auflage: 2026 OverTime Archive Frankfurt am Main, Deutschland **Anmerkung des Kurators** Das vorliegende Dokument fasst den Wissensstand"
@@ -6923,8 +6923,8 @@
       "source": "OTA-SCI-0007-2026-Cuancoa",
       "target": "OTA-SCI-0007-2026-DE",
       "contexts": [
-        "--- signature: \"OTA-SCI-0007-2026-Cuancoa\" validatorId: \"OTA-SCI-0007-2026-DE\" canonicalId: \"OTA-SCI-0007-2026-DE\" title: \"OTA-SCI-0007-2026-Cuancoa\" series: \"SCI\" seriesNumber: 7 year: 2026 language: \"DE\" version: \"v1.2\" statu",
-        "--- signature: \"OTA-SCI-0007-2026-Cuancoa\" validatorId: \"OTA-SCI-0007-2026-DE\" canonicalId: \"OTA-SCI-0007-2026-DE\" title: \"OTA-SCI-0007-2026-Cuancoa\" series: \"SCI\" seriesNumber: 7 year: 2026 language: \"DE\" version: \"v1.2\" status: \"AKTIV\" accessLevel: 0 epistemicS",
+        "--- signature: \"OTA-SCI-0007-2026-Cuancoa\" validatorId: \"OTA-SCI-0007-2026-DE\" canonicalId: \"OTA-SCI-0007-2026-DE\" title: \"OTA-SCI-0007-2026-Cuancoa\" series: \"SCI\" seriesNumber: 7 year: 2026 language: \"DE\" version: \"v1.3\" statu",
+        "--- signature: \"OTA-SCI-0007-2026-Cuancoa\" validatorId: \"OTA-SCI-0007-2026-DE\" canonicalId: \"OTA-SCI-0007-2026-DE\" title: \"OTA-SCI-0007-2026-Cuancoa\" series: \"SCI\" seriesNumber: 7 year: 2026 language: \"DE\" version: \"v1.3\" status: \"AKTIV\" accessLevel: 0 epistemicS",
         "9779 b (Phasenkurven, Chemie-Asymmetrie); jährlich neue Befunde einarbeiten.\" abgeschlossen: false --- <!-- OTA-SCI-0007-2026-DE --> **THE OVERTIME ARCHIVE** *Scientific Publication Series* \\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-"
       ],
       "status": "unresolved",
@@ -10628,7 +10628,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-BIO-0026-2026-DE",
-      "sourceCount": 3,
+      "sourceCount": 4,
       "priority": 0,
       "title": "OTA-BIO-0026-2026-DE",
       "description": "Uazuva Katjivikunua, genannt Zuva. Charakterdossier NOXIA/OTJIZE-Universum.",
@@ -10645,7 +10645,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-BIO-0026-2026-DE",
-      "sourceCount": 3,
+      "sourceCount": 4,
       "priority": 0,
       "title": "OTA-BIO-0026-2026-DE",
       "description": "Uazuva Katjivikunua, genannt Zuva. Charakterdossier NOXIA/OTJIZE-Universum.",
@@ -10662,7 +10662,24 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-BIO-0026-2026-DE",
-      "sourceCount": 3,
+      "sourceCount": 4,
+      "priority": 0,
+      "title": "OTA-BIO-0026-2026-DE",
+      "description": "Uazuva Katjivikunua, genannt Zuva. Charakterdossier NOXIA/OTJIZE-Universum.",
+      "descriptionStatus": "canonical",
+      "targetFile": "src/content/documents/OTA-BIO-0026-2026-DE.md"
+    },
+    {
+      "source": "OTA-SCI-0065-2026-DE",
+      "target": "OTA-BIO-0026-2026-DE",
+      "contexts": [
+        "nobotanik\", \"Wissen\", \"Recht\", \"Patente\"] relatedDocuments: [\"OTA-SCI-0057-2026-DE\", \"OTA-FND-0023-2026-DE\", \"OTA-BIO-0026-2026-DE\"] summary: \"Biopiraterie: Rechtslage, Fallstudien und epistemologische Dimension des Wissensdiebstahls. [R/T]\" kg: schema: KXF-0.2 master: kueper"
+      ],
+      "status": "resolved",
+      "classification": "existing",
+      "candidates": [],
+      "resolvedTarget": "OTA-BIO-0026-2026-DE",
+      "sourceCount": 4,
       "priority": 0,
       "title": "OTA-BIO-0026-2026-DE",
       "description": "Uazuva Katjivikunua, genannt Zuva. Charakterdossier NOXIA/OTJIZE-Universum.",
@@ -15757,6 +15774,7 @@
       "source": "OTA-SCI-0065-2026-DE",
       "target": "OTA-FND-0023-2026-DE",
       "contexts": [
+        "s: [\"Biopiraterie\", \"Ethnobotanik\", \"Wissen\", \"Recht\", \"Patente\"] relatedDocuments: [\"OTA-SCI-0057-2026-DE\", \"OTA-FND-0023-2026-DE\", \"OTA-BIO-0026-2026-DE\"] summary: \"Biopiraterie: Rechtslage, Fallstudien und epistemologische Dimension des Wissensdiebstahls. [R/T]\" kg: schema:",
         "ches Problem.** [F] ** **V. KURATORNOTIZ** **[KN-1] ***Dieses Dokument schließt die [OFFEN]-Markierung aus OTA-FND-0023-2026-DE. Es ist das wissenschaftliche Fundament für alle Gerichtsszenen in OTJIZE und kueper.com-fähig. Die Grenze zwischen [R] und [F] liegt präzise: Das Re"
       ],
       "status": "resolved",
@@ -26111,7 +26129,7 @@
       "contexts": [
         "nline-Liste des Ausgangsdokuments als relatedDocuments hinterlegt; beim Encoding-Pass erhalten.\" - target: \"OTA-RED-0012-2171-DE\" relation: \"related\" context: \"Im Dokument ausdrücklich unter den verwandten Dokumenten bzw. Querverweisen aufgeführt.\" descriptionStatus",
         "1 Mrd. Jahre? | **Spekulation:** Falls \"Die Ersten\" 2 Milliarden Jahre nach dem Urknall entstanden (wie in OTA-RED-0012-2171-DE postuliert), wären Galaxien wie MoM-z14 ihre **Vorgänger** – die \"Wiegen\" der Materie, aus der später Sterne, Planeten, Leben entstanden. ### **6.2",
-        "t\" 3. scinexx.de (2026): \"Rekordgalaxie verschiebt Grenze des Beobachtbaren\" **OTA-interne Referenzen:** 4. OTA-RED-0012-2171-DE: \"Artefakte und AVI-Theorie\" 5. OTA-SCI-0019-2025-DE: \"Die fünf Epochen des Gehirns und χ-Feld-Theorie\" 6. OTA-BIO-0010-2025-DE: \"Mars-Demographie 20",
+        "/) 3. scinexx.de (2026): \"Rekordgalaxie verschiebt Grenze des Beobachtbaren\" **OTA-interne Referenzen:** 4. OTA-RED-0012-2171-DE: \"Artefakte und AVI-Theorie\" 5. OTA-SCI-0019-2025-DE: \"Die fünf Epochen des Gehirns und χ-Feld-Theorie\" 6. OTA-BIO-0010-2025-DE: \"Mars-Demographie 20",
         "phie 2042-2092\" --- ## **VERWANDTE DOKUMENTE** | Signatur | Titel | Bezug | |----------|-------|-------| | OTA-RED-0012-2171-DE | AVI-Theorie | \"Die Ersten\", kosmisches Schweigen | | OTA-SCI-0019-2025-DE | χ-Feld-Theorie | 0,0027 Hz Basisfrequenz | | OTA-BIO-0010-2025-DE | Mar"
       ],
       "status": "resolved",
@@ -27499,9 +27517,9 @@
       "source": "OTA-SCI-0010-2025-DE",
       "target": "OTA-SCI-0009-2025-DE",
       "contexts": [
-        "tatus: [\"R\", \"T\", \"S\", \"F\"] tags: [\"Draft\", \"Wissenschaft\", \"2025\", \"Entwurf\"] relatedDocuments: - target: \"OTA-SCI-0009-2025-DE\" relation: \"related\" context: \"Im Dokument ausdrücklich unter den verwandten Dokumenten bzw. Querverweisen aufgeführt.\" descriptionStatus",
+        ": [\"R\", \"T\", \"H\", \"S\", \"F\"] tags: [\"Draft\", \"Wissenschaft\", \"2025\", \"Entwurf\"] relatedDocuments: - target: \"OTA-SCI-0009-2025-DE\" relation: \"related\" context: \"Im Dokument ausdrücklich unter den verwandten Dokumenten bzw. Querverweisen aufgeführt.\" descriptionStatus",
         "r - **Gasriesen-Monde:** Wechselwirkung mit planetarem Magnetfeld dominiert (Für Mars-Schumann-Details siehe OTA-SCI-0009-2025-DE) ### 6.3 Das Erkennungsproblem > **[KN-03] Kuratornotiz** > > *Die fundamentale Frage der Astro-Archäologie: Woran erkennt man ein Artefakt, wenn",
-        "> *— T.P.K.* --- ## Verwandte Dokumente | Signatur | Titel | Relevanz | |----------|-------|----------| | OTA-SCI-0009-2025-DE | Planetare Schumann-Resonanzen | Mars-Resonanz, AVI-Kopplung | | OTA-OBS-0001-2025-DE | Maya Danava | Konkan-Petroglyphen, Archäoakustik | | OTA-FND"
+        "aqy.2016.258. --- ## Verwandte Dokumente | Signatur | Titel | Relevanz | |----------|-------|----------| | OTA-SCI-0009-2025-DE | Planetare Schumann-Resonanzen | Mars-Resonanz, AVI-Kopplung | | OTA-OBS-0001-2025-DE | Maya Danava | Konkan-Petroglyphen, Archäoakustik | | OTA-FND"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -32073,7 +32091,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-SCI-0057-2026-DE",
-      "sourceCount": 6,
+      "sourceCount": 7,
       "priority": 0,
       "title": "Otjize als funktionales Materialsystem: Mineralogie, Nanophotophysik und kulturelle Dimension",
       "description": "Brücke zwischen der Ocker-Fett-Paste der Himba und dem OTJIZE-Motiv Isolation vs. Kopplung; Realteil in KUE-SCI-0209-2026-DE.",
@@ -32091,7 +32109,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-SCI-0057-2026-DE",
-      "sourceCount": 6,
+      "sourceCount": 7,
       "priority": 0,
       "title": "Otjize als funktionales Materialsystem: Mineralogie, Nanophotophysik und kulturelle Dimension",
       "description": "Brücke zwischen der Ocker-Fett-Paste der Himba und dem OTJIZE-Motiv Isolation vs. Kopplung; Realteil in KUE-SCI-0209-2026-DE.",
@@ -32108,7 +32126,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-SCI-0057-2026-DE",
-      "sourceCount": 6,
+      "sourceCount": 7,
       "priority": 0,
       "title": "Otjize als funktionales Materialsystem: Mineralogie, Nanophotophysik und kulturelle Dimension",
       "description": "Brücke zwischen der Ocker-Fett-Paste der Himba und dem OTJIZE-Motiv Isolation vs. Kopplung; Realteil in KUE-SCI-0209-2026-DE.",
@@ -32126,7 +32144,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-SCI-0057-2026-DE",
-      "sourceCount": 6,
+      "sourceCount": 7,
       "priority": 0,
       "title": "Otjize als funktionales Materialsystem: Mineralogie, Nanophotophysik und kulturelle Dimension",
       "description": "Brücke zwischen der Ocker-Fett-Paste der Himba und dem OTJIZE-Motiv Isolation vs. Kopplung; Realteil in KUE-SCI-0209-2026-DE.",
@@ -32143,7 +32161,7 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-SCI-0057-2026-DE",
-      "sourceCount": 6,
+      "sourceCount": 7,
       "priority": 0,
       "title": "Otjize als funktionales Materialsystem: Mineralogie, Nanophotophysik und kulturelle Dimension",
       "description": "Brücke zwischen der Ocker-Fett-Paste der Himba und dem OTJIZE-Motiv Isolation vs. Kopplung; Realteil in KUE-SCI-0209-2026-DE.",
@@ -32161,7 +32179,24 @@
       "classification": "existing",
       "candidates": [],
       "resolvedTarget": "OTA-SCI-0057-2026-DE",
-      "sourceCount": 6,
+      "sourceCount": 7,
+      "priority": 0,
+      "title": "Otjize als funktionales Materialsystem: Mineralogie, Nanophotophysik und kulturelle Dimension",
+      "description": "Brücke zwischen der Ocker-Fett-Paste der Himba und dem OTJIZE-Motiv Isolation vs. Kopplung; Realteil in KUE-SCI-0209-2026-DE.",
+      "descriptionStatus": "canonical",
+      "targetFile": "src/content/documents/OTA-SCI-0057-2026-DE.md"
+    },
+    {
+      "source": "OTA-SCI-0065-2026-DE",
+      "target": "OTA-SCI-0057-2026-DE",
+      "contexts": [
+        "icStatus: [\"R\", \"T\"] tags: [\"Biopiraterie\", \"Ethnobotanik\", \"Wissen\", \"Recht\", \"Patente\"] relatedDocuments: [\"OTA-SCI-0057-2026-DE\", \"OTA-FND-0023-2026-DE\", \"OTA-BIO-0026-2026-DE\"] summary: \"Biopiraterie: Rechtslage, Fallstudien und epistemologische Dimension des Wissensdiebstahl"
+      ],
+      "status": "resolved",
+      "classification": "existing",
+      "candidates": [],
+      "resolvedTarget": "OTA-SCI-0057-2026-DE",
+      "sourceCount": 7,
       "priority": 0,
       "title": "Otjize als funktionales Materialsystem: Mineralogie, Nanophotophysik und kulturelle Dimension",
       "description": "Brücke zwischen der Ocker-Fett-Paste der Himba und dem OTJIZE-Motiv Isolation vs. Kopplung; Realteil in KUE-SCI-0209-2026-DE.",
@@ -32679,7 +32714,7 @@
       "sourceCount": 10,
       "priority": 0,
       "title": "Biogenes Magnetit im menschlichen Gehirn",
-      "description": "Biogenes Magnetit im menschlichen Gehirn: Nachweis [R], Magnetorezeptions-Hypothesen [T/H].",
+      "description": "Magnetit/Maghemit im menschlichen Hirngewebe: Anwesenheit [R], biogene Herkunft offen [H]; Magnetorezeptions-Hypothesen [T/H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0060-2026-DE.md"
     },
@@ -32702,7 +32737,7 @@
       "sourceCount": 10,
       "priority": 0,
       "title": "Biogenes Magnetit im menschlichen Gehirn",
-      "description": "Biogenes Magnetit im menschlichen Gehirn: Nachweis [R], Magnetorezeptions-Hypothesen [T/H].",
+      "description": "Magnetit/Maghemit im menschlichen Hirngewebe: Anwesenheit [R], biogene Herkunft offen [H]; Magnetorezeptions-Hypothesen [T/H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0060-2026-DE.md"
     },
@@ -32726,7 +32761,7 @@
       "sourceCount": 10,
       "priority": 0,
       "title": "Biogenes Magnetit im menschlichen Gehirn",
-      "description": "Biogenes Magnetit im menschlichen Gehirn: Nachweis [R], Magnetorezeptions-Hypothesen [T/H].",
+      "description": "Magnetit/Maghemit im menschlichen Hirngewebe: Anwesenheit [R], biogene Herkunft offen [H]; Magnetorezeptions-Hypothesen [T/H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0060-2026-DE.md"
     },
@@ -32751,7 +32786,7 @@
       "sourceCount": 10,
       "priority": 0,
       "title": "Biogenes Magnetit im menschlichen Gehirn",
-      "description": "Biogenes Magnetit im menschlichen Gehirn: Nachweis [R], Magnetorezeptions-Hypothesen [T/H].",
+      "description": "Magnetit/Maghemit im menschlichen Hirngewebe: Anwesenheit [R], biogene Herkunft offen [H]; Magnetorezeptions-Hypothesen [T/H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0060-2026-DE.md"
     },
@@ -32774,7 +32809,7 @@
       "sourceCount": 10,
       "priority": 0,
       "title": "Biogenes Magnetit im menschlichen Gehirn",
-      "description": "Biogenes Magnetit im menschlichen Gehirn: Nachweis [R], Magnetorezeptions-Hypothesen [T/H].",
+      "description": "Magnetit/Maghemit im menschlichen Hirngewebe: Anwesenheit [R], biogene Herkunft offen [H]; Magnetorezeptions-Hypothesen [T/H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0060-2026-DE.md"
     },
@@ -32797,7 +32832,7 @@
       "sourceCount": 10,
       "priority": 0,
       "title": "Biogenes Magnetit im menschlichen Gehirn",
-      "description": "Biogenes Magnetit im menschlichen Gehirn: Nachweis [R], Magnetorezeptions-Hypothesen [T/H].",
+      "description": "Magnetit/Maghemit im menschlichen Hirngewebe: Anwesenheit [R], biogene Herkunft offen [H]; Magnetorezeptions-Hypothesen [T/H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0060-2026-DE.md"
     },
@@ -32820,7 +32855,7 @@
       "sourceCount": 10,
       "priority": 0,
       "title": "Biogenes Magnetit im menschlichen Gehirn",
-      "description": "Biogenes Magnetit im menschlichen Gehirn: Nachweis [R], Magnetorezeptions-Hypothesen [T/H].",
+      "description": "Magnetit/Maghemit im menschlichen Hirngewebe: Anwesenheit [R], biogene Herkunft offen [H]; Magnetorezeptions-Hypothesen [T/H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0060-2026-DE.md"
     },
@@ -32846,7 +32881,7 @@
       "sourceCount": 10,
       "priority": 0,
       "title": "Biogenes Magnetit im menschlichen Gehirn",
-      "description": "Biogenes Magnetit im menschlichen Gehirn: Nachweis [R], Magnetorezeptions-Hypothesen [T/H].",
+      "description": "Magnetit/Maghemit im menschlichen Hirngewebe: Anwesenheit [R], biogene Herkunft offen [H]; Magnetorezeptions-Hypothesen [T/H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0060-2026-DE.md"
     },
@@ -32870,7 +32905,7 @@
       "sourceCount": 10,
       "priority": 0,
       "title": "Biogenes Magnetit im menschlichen Gehirn",
-      "description": "Biogenes Magnetit im menschlichen Gehirn: Nachweis [R], Magnetorezeptions-Hypothesen [T/H].",
+      "description": "Magnetit/Maghemit im menschlichen Hirngewebe: Anwesenheit [R], biogene Herkunft offen [H]; Magnetorezeptions-Hypothesen [T/H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0060-2026-DE.md"
     },
@@ -32894,7 +32929,7 @@
       "sourceCount": 10,
       "priority": 0,
       "title": "Biogenes Magnetit im menschlichen Gehirn",
-      "description": "Biogenes Magnetit im menschlichen Gehirn: Nachweis [R], Magnetorezeptions-Hypothesen [T/H].",
+      "description": "Magnetit/Maghemit im menschlichen Hirngewebe: Anwesenheit [R], biogene Herkunft offen [H]; Magnetorezeptions-Hypothesen [T/H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0060-2026-DE.md"
     },
@@ -32911,7 +32946,7 @@
       "sourceCount": 5,
       "priority": 0,
       "title": "Biogenes Magnetit im menschlichen Gehirn",
-      "description": "Biogenes Magnetit im menschlichen Gehirn: Nachweis [R], Magnetorezeptions-Hypothesen [T/H].",
+      "description": "Magnetit/Maghemit im menschlichen Hirngewebe: Anwesenheit [R], biogene Herkunft offen [H]; Magnetorezeptions-Hypothesen [T/H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0060-2026-DE.md"
     },
@@ -32928,7 +32963,7 @@
       "sourceCount": 5,
       "priority": 0,
       "title": "Biogenes Magnetit im menschlichen Gehirn",
-      "description": "Biogenes Magnetit im menschlichen Gehirn: Nachweis [R], Magnetorezeptions-Hypothesen [T/H].",
+      "description": "Magnetit/Maghemit im menschlichen Hirngewebe: Anwesenheit [R], biogene Herkunft offen [H]; Magnetorezeptions-Hypothesen [T/H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0060-2026-DE.md"
     },
@@ -32945,7 +32980,7 @@
       "sourceCount": 5,
       "priority": 0,
       "title": "Biogenes Magnetit im menschlichen Gehirn",
-      "description": "Biogenes Magnetit im menschlichen Gehirn: Nachweis [R], Magnetorezeptions-Hypothesen [T/H].",
+      "description": "Magnetit/Maghemit im menschlichen Hirngewebe: Anwesenheit [R], biogene Herkunft offen [H]; Magnetorezeptions-Hypothesen [T/H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0060-2026-DE.md"
     },
@@ -32962,7 +32997,7 @@
       "sourceCount": 5,
       "priority": 0,
       "title": "Biogenes Magnetit im menschlichen Gehirn",
-      "description": "Biogenes Magnetit im menschlichen Gehirn: Nachweis [R], Magnetorezeptions-Hypothesen [T/H].",
+      "description": "Magnetit/Maghemit im menschlichen Hirngewebe: Anwesenheit [R], biogene Herkunft offen [H]; Magnetorezeptions-Hypothesen [T/H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0060-2026-DE.md"
     },
@@ -32979,7 +33014,7 @@
       "sourceCount": 5,
       "priority": 0,
       "title": "Biogenes Magnetit im menschlichen Gehirn",
-      "description": "Biogenes Magnetit im menschlichen Gehirn: Nachweis [R], Magnetorezeptions-Hypothesen [T/H].",
+      "description": "Magnetit/Maghemit im menschlichen Hirngewebe: Anwesenheit [R], biogene Herkunft offen [H]; Magnetorezeptions-Hypothesen [T/H].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0060-2026-DE.md"
     },
