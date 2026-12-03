@@ -6,7 +6,7 @@ Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-01-OTA-SCI-0010-2025-DE.md`
 Zuordnung: Teile nach KUE – werkneutraler Realteil sind I (Stratigraphie, Typologie, Seriation), II (C-14, Kalibrierung, weitere radiometrische Methoden), III.1–III.3 (Prospektion, LiDAR) und der Faktenteil von III.4, außerdem IV.1–IV.2 (Archäoakustik) und IV.4 „Entdeckung/Fakten“ (Konkan-Petroglyphen). Für die Schumann-Grundwerte in IV.3 gibt es KUE-Gegenstücke (`KUE-SCI-0012-2026-DE`, `KUE-SCI-0223-2026-DE`). Setzung/Spekulation bleiben vollständig: IV.3 Kontroverse, IV.4 Frequenz-Hypothese, IV.5, V–VII, Anhänge A/B (Entropie-Index, AVI-/χ-Bezüge, NOXIA), KN, Epilog. Neue KUE-Dokumente per `kueper.com/external-tasks/open/EXT-OTA-KUE-20261201-002.md`.
 Voraussetzung: Punkt A sofort umsetzbar. Punkt B erst, wenn die KUE-Dokumente aus EXT-OTA-KUE-20261201-002 in `kueper.com/main` gemergt sind (Signaturen dort vergeben, im Folgenden `KUE-SCI-MMMM` für die Methodengeschichte und `KUE-SCI-NNNN` für Archäoakustik/Konkan). Punkt C von Thomas am 02.12.2026 entschieden (umgesetzt).
-Claude-Status: Punkt C entschieden und umgesetzt (Thomas-Entscheidung 02.12.2026, OTA-SCI-0010 v1.2); offen sind nur A und B (kein Thomas-Punkt; A sofort umsetzbar, B nach KUE-Merge)
+Claude-Status: Punkte A und C umgesetzt (OTA-SCI-0010 v1.3 bzw. v1.2); offen ist nur B (kein Thomas-Punkt, erst nach Merge von EXT-OTA-KUE-20261201-002 in kueper.com)
 Erfasst die beiden Einträge zu OTA-SCI-0010 aus `OTA-REQ-20261106-quellenpruefung.md` / `status/quellenpruefung-2026-11.md` (zu ungenau).
 
 ## Anlass
@@ -63,3 +63,5 @@ C. **Claude-Status: entschieden (Thomas, 02.12.2026), umgesetzt in v1.2** – al
 - `status/ota-kue-zuordnung.md` (kueper-ecosystem): Zeile OTA-SCI-0010 ergänzt.
 
 Teilweise erledigt: 2026-12-02 (Claude, mit Thomas) – Punkt C in OTA-SCI-0010-2025-DE v1.2 umgesetzt: Motto [F]; III.4 „Weekend Surveyors“ [F], Peru/Bolivien [S] mit Kuratornote; Anhang B Gizeh/Enceladus [S], Mond/Mars [T] (Mars ohne „InSight-Daten“, Verweis KUE-SCI-0223) mit Kuratornote; 8.2 Sagan-Urheberschaft gestrichen; Dank als [F] gekennzeichnet. Offen: Punkte A (Realteil-Korrekturen, Quellen; dann Version 1.3) und B (KUE-Auslagerung nach Merge von EXT-OTA-KUE-20261201-002) – kein Thomas-Punkt, normale Bearbeitung.
+
+Teilweise erledigt: 2026-12-03 (Claude, Ökosystem-Kreislauf) – Punkt A in OTA-SCI-0010-2025-DE v1.3 umgesetzt (A.1–A.13 wörtlich; A.14 als neuer Abschnitt „Quellen (Auswahl)“ mit den sieben genannten Titeln plus Cook u. a. 2008 und Till 2017; Marker `[H]` in Legende und `epistemicStatus`; Header-Version; Revisionsvermerk). Die Versionsnummern verschieben sich um eins, weil Punkt C bereits v1.2 belegt: A = v1.3, B wird v1.4. Offen: Punkt B.
