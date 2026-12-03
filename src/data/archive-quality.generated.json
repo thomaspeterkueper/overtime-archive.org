@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T17:50:27.463Z",
+  "generatedAt": "2026-12-03T17:56:48.429Z",
   "summary": {
     "documents": 367,
     "substantial": 217,
@@ -8515,6 +8515,76 @@
       }
     },
     {
+      "file": "OTA-SCI-0026-2026-DE.md",
+      "signature": "OTA-SCI-0026-2026-DE",
+      "series": "SCI",
+      "year": "2026",
+      "language": "DE",
+      "canonical": {
+        "title": "Interstellare Schwefelchemie — Die Entdeckung von 2,5-Cyclohexadien-1-thion",
+        "summary": "Interstellare Schwefelchemie: Nachweis von 2,5-Cyclohexadien-1-thion (Araki et al. 2026) [R], Deutung zum Schwefelrätsel [T], Werkbezüge [S].",
+        "relatedCount": 3
+      },
+      "extracted": {
+        "title": null,
+        "author": null,
+        "classification": "Wissenschaftliche Publikation",
+        "excerpt": "----------------------------------- ----------------------------------- Dokumenttyp: Wissenschaftliche Publikation"
+      },
+      "titleReview": {
+        "tier": "OK",
+        "candidate": null,
+        "evidence": "canonical-title"
+      },
+      "candidates": {
+        "title": null,
+        "derivedTitle": null,
+        "summary": null,
+        "relations": [
+          {
+            "target": "OTA-BIO-XXXX",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-TEC-XXXX",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-REQ-20261031-004",
+            "evidence": "inline-reference",
+            "safe": false
+          },
+          {
+            "target": "OTA-REQ-20261201-003",
+            "evidence": "inline-reference",
+            "safe": false
+          }
+        ],
+        "count": 4
+      },
+      "metrics": {
+        "words": 626,
+        "headings": 0,
+        "images": 0,
+        "tables": 0,
+        "inlineReferenceTargets": 7
+      },
+      "quality": {
+        "substance": "KURZ",
+        "genericTitle": false,
+        "genericSummary": false,
+        "relationGap": true,
+        "flags": [
+          "RELATION_GAP",
+          "NO_VISUAL",
+          "NO_HEADINGS"
+        ],
+        "priority": 5
+      }
+    },
+    {
       "file": "OTA-TEC-0001-2196-DE.md",
       "signature": "OTA-TEC-0001-2196-DE",
       "series": "TEC",
@@ -13202,76 +13272,6 @@
         "genericSummary": false,
         "relationGap": false,
         "flags": [
-          "NO_VISUAL",
-          "NO_HEADINGS"
-        ],
-        "priority": 3
-      }
-    },
-    {
-      "file": "OTA-SCI-0026-2026-DE.md",
-      "signature": "OTA-SCI-0026-2026-DE",
-      "series": "SCI",
-      "year": "2026",
-      "language": "DE",
-      "canonical": {
-        "title": "Interstellare Schwefelchemie — Die Entdeckung von 2,5-Cyclohexadien-1-thion",
-        "summary": "Interstellare Schwefelchemie: Nachweis von 2,5-Cyclohexadien-1-thion (Araki et al. 2026) [R], Deutung zum Schwefelrätsel [T], Werkbezüge [S].",
-        "relatedCount": 3
-      },
-      "extracted": {
-        "title": null,
-        "author": null,
-        "classification": "Wissenschaftliche Publikation",
-        "excerpt": "----------------------------------- ----------------------------------- Dokumenttyp: Wissenschaftliche Publikation"
-      },
-      "titleReview": {
-        "tier": "OK",
-        "candidate": null,
-        "evidence": "canonical-title"
-      },
-      "candidates": {
-        "title": null,
-        "derivedTitle": null,
-        "summary": null,
-        "relations": [
-          {
-            "target": "OTA-BIO-XXXX",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-TEC-XXXX",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-REQ-20261031-004",
-            "evidence": "inline-reference",
-            "safe": false
-          },
-          {
-            "target": "OTA-REQ-20261201-003",
-            "evidence": "inline-reference",
-            "safe": false
-          }
-        ],
-        "count": 4
-      },
-      "metrics": {
-        "words": 945,
-        "headings": 0,
-        "images": 0,
-        "tables": 0,
-        "inlineReferenceTargets": 7
-      },
-      "quality": {
-        "substance": "KURZ",
-        "genericTitle": false,
-        "genericSummary": false,
-        "relationGap": true,
-        "flags": [
-          "RELATION_GAP",
           "NO_VISUAL",
           "NO_HEADINGS"
         ],

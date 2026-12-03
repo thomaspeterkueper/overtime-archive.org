@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T17:50:26.917Z",
+  "generatedAt": "2026-12-03T17:56:47.910Z",
   "documents": [
     {
       "signature": "OTA-ART-0001-2087-DE",
@@ -27628,7 +27628,7 @@
       "target": "OTA-SCI-0009-2025-DE",
       "contexts": [
         "elchemie\", \"Thiophenol\", \"G+0.693-0.027\", \"Molek\\u00fclwolken\", \"Astrochemie\"] relatedDocuments: - target: \"OTA-SCI-0009-2025-DE\" relation: \"related\" context: \"Im Dokument ausdrücklich unter den verwandten Dokumenten bzw. Querverweisen aufgeführt.\" descriptionStatus",
-        "(2023): Gas phase Elemental abundances in Molecular cloudS (GEMS) VII. *A&A* 670, A114. VERWANDTE DOKUMENTE OTA-SCI-0009-2025-DE \\| Planetare Schumann-Resonanzen und AVI-Kopplung \\| Frequenzphysik OTA-SCI-0010-2025-DE \\| Von der Stratigraphie zur Frequenzanalyse (Draft) \\| Arc"
+        "*Nature Astronomy* 10, 401. DOI 10.1038/s41550-025-02749-7. Preprint arXiv:2511.23299. VERWANDTE DOKUMENTE OTA-SCI-0009-2025-DE \\| Planetare Schumann-Resonanzen und AVI-Kopplung \\| Frequenzphysik OTA-SCI-0010-2025-DE \\| Von der Stratigraphie zur Frequenzanalyse (Draft) \\| Arc"
       ],
       "status": "resolved",
       "classification": "existing",
