@@ -1,6 +1,7 @@
 # OTA-REQ-20261031-003 – OTA-SCI-0007-2026-Cuancoa (LTT 9779 b): Realgrundlage aktualisieren
 
-Status: open
+Status: done
+Erledigt: 2026-12-03 (Begutachtung, ECO-ARC-0038 §3b) – Punkte 1–6 in OTA-SCI-0007-2026-Cuancoa v1.3 umgesetzt (1: Wasserdampf-Satz um C/O nahe 1 ergänzt statt gestrichen; 3: als [S] markiert statt gestrichen; 5: Spiegel als „bildlich gesprochen“ gekennzeichnet). KN-* unverändert.
 Datum: 2026-10-31
 Quelle: Begutachtung nach ECO-ARC-0037 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-10-31-OTA-SCI-0007-2026-DE.md`

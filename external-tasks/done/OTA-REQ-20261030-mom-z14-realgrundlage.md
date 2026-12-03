@@ -1,6 +1,7 @@
 # OTA-REQ-20261030-002 – OTA-SCI-0034-2026-DE (MoM-z14): Realgrundlage aktualisieren
 
-Status: open
+Status: done
+Erledigt: 2026-12-03 (Begutachtung, ECO-ARC-0038 §3b) – Punkte 1–8 in OTA-SCI-0034-2026-DE v1.2 umgesetzt (3: Vergleichszeile als [I] gekennzeichnet statt gestrichen; 6: im Kopf-Metadatum; 7: NASA-Mitteilung mit URL belegt, Datum 28.01.2026 statt 30.01.). Punkt 9 war bereits erfüllt (Kopf „Status: Aktiv“ = Frontmatter). Fiktion und Kuratornotizen unverändert; Kuratornotiz KN-08 und Kernaussage 2 nennen weiter die ältere Lesart – nicht Gegenstand des Requests.
 Datum: 2026-10-30
 Quelle: Begutachtung nach ECO-ARC-0037 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-10-30-OTA-SCI-0034-2026-DE.md`
