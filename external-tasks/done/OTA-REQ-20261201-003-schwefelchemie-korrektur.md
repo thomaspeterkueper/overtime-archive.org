@@ -1,12 +1,12 @@
 # OTA-REQ-20261201-003 – OTA-SCI-0026-2026-DE (Interstellare Schwefelchemie, 2,5-Cyclohexadien-1-thion): Quellen und Realteil korrigieren, danach Realteil auf Verweis nach KUE kürzen
 
-Status: open
+Status: done
 Datum: 2026-12-01
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-01-OTA-SCI-0026-2026-DE.md`
 Zuordnung: Teile nach KUE – werkneutraler Realteil sind 1.1, 1.2, 2.1, 2.2, der erste Satz von 2.3 und III. Werkbezug bleibt vollständig: KN-IV.1 (Zereya-Timeline, GENERATION MARS, AVI-Frequenzphysik, GANDHAKA) und der Resonator-Gedanke in 2.3. Neues KUE-Dokument per `kueper.com/external-tasks/open/EXT-OTA-KUE-20261201-003.md`.
 Voraussetzung: Punkt A sofort umsetzbar. Punkt B erst, wenn das KUE-Dokument aus EXT-OTA-KUE-20261201-003 in `kueper.com/main` gemergt ist (Signatur dort vergeben, im Folgenden `KUE-SCI-NNNN`). Punkt C von Thomas am 02.12.2026 entschieden (umgesetzt).
-Claude-Status: Punkte A und C umgesetzt (OTA-SCI-0026 v1.3 bzw. v1.2); offen ist nur B (kein Thomas-Punkt, erst nach Merge von EXT-OTA-KUE-20261201-003 in kueper.com)
+Claude-Status: erledigt – A, B und C umgesetzt (OTA-SCI-0026 v1.4)
 Erfasst die beiden Einträge zu OTA-SCI-0026-2026 aus `OTA-REQ-20261106-quellenpruefung.md` / `status/quellenpruefung-2026-11.md` (zu ungenau).
 
 ## Anlass
@@ -56,3 +56,13 @@ C. **Claude-Status: entschieden (Thomas, 02.12.2026), umgesetzt in v1.1** – 2.
 Teilweise erledigt: 2026-12-02 (Claude, mit Thomas) – Punkt C in OTA-SCI-0026-2026-DE v1.1 umgesetzt: 2.3 „Schwingungsmoden“ → Rotationsübergänge, Resonator-Satz als [S]; KN-IV.1 Nr. 3 „92 Spektrallinien“ → „92 Rotationslinien“ (Messprinzip, Regel 1), AVI-Brücke als Setzung unverändert. Kopf-„Status: Kanonisch“ vs. Frontmatter AKTIV: Frontmatter gilt (Regel 2). Offen: Punkte A (Realteil, Literatur, Metadaten; dann v1.2) und B (KUE-Auslagerung nach Merge von EXT-OTA-KUE-20261201-003) – kein Thomas-Punkt, normale Bearbeitung.
 
 Teilweise erledigt: 2026-12-03 (Claude, Ökosystem-Kreislauf) – Punkt A in OTA-SCI-0026-2026-DE v1.3 umgesetzt (Realteil 1.1, 1.2, 2.1, 2.2, III; Legende [T]/[H]/[S]; `epistemicStatus` um H; Tags, `summary`, Header-Version; LITERATUR ersetzt; Revisionsvermerk). Die Versionsnummern verschieben sich um eins, weil Punkt C bereits v1.2 belegt: A = v1.3, B wird v1.4. Offen: Punkt B.
+
+## Erledigt
+
+Status: done
+Erledigt: 2026-12-03 (Ökosystem-Kreislauf, Claude, Branch `claude/OTA-REQ-20261201-003-B`)
+
+## Umgesetzt
+
+- Punkt B in `OTA-SCI-0026-2026-DE` v1.4: KUE-Dokument ist `KUE-SCI-0247-2026-DE` (kueper.com, aus EXT-OTA-KUE-20261201-003, gemergt 2026-12-03). I durch den vorgegebenen Absatz mit Verweis ersetzt; 2.1, 2.2 und III auf je einen Satz mit `→ DOC:KUE:KUE-SCI-0247-2026-DE` gekürzt, ohne Zahlen; LITERATUR auf „Realgrundlage“ plus Araki et al. 2026 (*Nature Astronomy* 10, 401). 2.3 und KN-IV.1 wörtlich unverändert. Kennzeichnung nicht stärker als in KUE.
+- Punkte A (v1.3) und C (v1.2) waren bereits umgesetzt.
