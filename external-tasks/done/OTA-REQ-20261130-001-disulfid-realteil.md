@@ -1,6 +1,6 @@
 # OTA-REQ-20261130-001 – OTA-SCI-0061-2026-DE (Disulfidbrücken in Proteinen): Realaussagen und Quellen korrigieren, danach Realteil auf Verweis nach KUE kürzen
 
-Status: open
+Status: done
 Datum: 2026-11-30
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-30-OTA-SCI-0061-2026-DE.md`
@@ -72,3 +72,15 @@ C. **Claude-Status: entschieden (Thomas-Entscheidung 02.12.2026) – C1/C2 umges
 Teilweise erledigt: 2026-12-02 (Claude, mit Thomas) – C1 und C2 umgesetzt in OTA-SCI-0061 v1.1.1-partial: TGT-Kopplungsthese (6.1, IX) `[T]` → `[S]` mit Kuratornote (kein Beleg, allosterische Disulfide vor allem −RHStaple); 6.3 zweiter Satz als `[T]`-Analogie ohne S–S-Bindungen umformuliert; `epistemicStatus` und Kopftabelle um S ergänzt. C3 entschieden (Wortkorrektur nach Regel 1), aber erst sinnvoll nach B. Offen: A (sofort umsetzbar, nicht Gegenstand dieses Laufs), B nach Merge des KUE-Dokuments aus EXT-OTA-KUE-20261130-001 (noch offen in kueper.com) und C3 (KN-1-Wortlaut) zusammen mit B; nichts davon wartet noch auf Thomas.
 
 Teilweise erledigt: 2026-12-03 (Claude, Ökosystem-Kreislauf) – Punkt A in OTA-SCI-0061-2026-DE v1.2-partial umgesetzt (A.1–A.16 wörtlich; Matthews et al. 1992 mit 20(15), 3821–3830 ergänzt; Version in Frontmatter, Kopftabelle und Fußzeile; Revisionsvermerk). Leitsatz, `[T]`/`[S]`-Aussagen und KN-1/KN-2 unverändert. Offen: B nach Merge des KUE-Dokuments aus EXT-OTA-KUE-20261130-001 (dann v1.3-partial) und C3 zusammen mit B; „Beleg nachtragen“ (Redox-Potential Cystin/Cystein) und die Volltextprüfung von Wang et al. 2016 (§4.2, [1]) bleiben als Prüfhinweise im Dokument.
+
+## Erledigt
+
+Status: done
+Erledigt: 2026-12-03 (Ökosystem-Kreislauf, Claude), Branch `claude/OTA-REQ-20261130-001-B`
+
+## Umgesetzt
+
+- Punkt A: OTA-SCI-0061-2026-DE v1.2-partial (2026-12-03).
+- Punkt B: OTA-SCI-0061-2026-DE v1.3-partial im vorgeschlagenen Wortlaut. Voraussetzung erfüllt: `KUE-SCI-0236-2026-DE` aus `EXT-OTA-KUE-20261130-001` liegt auf `kueper.com/main`; `KUE-SCI-NNNN` überall durch diese Signatur ersetzt, `relatedDocuments` und `summary` ergänzt. Wang et al. 2016 steht nur noch in KUE, weil §4.2 entfallen ist. In IX bleiben neben den `[R/T]`-, `[T/R]`- und `[S]`-Zeilen auch die `[R]`-Zeilen zu Gold-Thiol-Kontakten und MoS₂/WS₂, weil 6.2/6.3 im Text bleiben und sie nicht Chemie, Konformation, Raman oder Redox-Funktion der S-S-Brücke betreffen.
+- Punkt C3: KN-1 zweiter Satz nach dem Vorschlag angepasst (Thomas-Entscheidung 02.12.2026). Leitsatz, `[T]`/`[S]`-Aussagen, KN-2 und die Kuratornote zu 6.1 unverändert.
+- Prüfungen: `tools/validate_ota_metadata.py` (nur vorbestehende Warnungen anderer Dokumente), `npm run verify` grün.
