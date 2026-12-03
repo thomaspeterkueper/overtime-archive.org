@@ -69,3 +69,5 @@ C. **Claude-Status: C.1–C.4 entschieden (Thomas, 02.12.2026); C.2–C.4 in v1.
 Teilweise erledigt: 2026-12-02 (Claude, mit Thomas) – C.2–C.4 in OTA-SCI-0035-2026-DE v1.1 umgesetzt: KN-02 „stabil“ → „metastabil“, Thermodynamik-Halbsatz korrigiert; Kuratoranmerkung an „may herald a new form of matter“ angeglichen; Marker VII geteilt („[R] Kontext / [S] Spekulativ“); Kopf „Status: Aktiv“ entspricht Frontmatter (Regel 2). Offen: C.1 kaputte Werkverweise OTA-TEC-0030-2026-DE und OTA-TEC-0002-2095-DE (wartet auf Thomas); A und B normale Bearbeitung (A dann v1.2).
 
 Teilweise erledigt: 2026-12-02 (Claude, mit Thomas) – C.1 in OTA-SCI-0035-2026-DE v1.2 umgesetzt: kaputte Werkverweise OTA-TEC-0030-2026-DE (7.3, VERWANDTE DOKUMENTE) und OTA-TEC-0002-2095-DE (QUELLEN 9, VERWANDTE DOKUMENTE) gestrichen, Revisionsvermerk ergänzt. Offen: A und B normale Bearbeitung (A dann v1.3, B erst nach KUE-Merge); nichts mehr wartet auf Thomas.
+
+Hinweis: 2026-12-04 (Claude, Ökosystem-Kreislauf) – EXT-OTA-KUE-20261202-001 erledigt, `KUE-SCI-0250-2026-DE` v0.1 in `kueper.com/main`. Für Punkt B gilt `NNNN` = `0250`. Offen: Punkte A und B.
