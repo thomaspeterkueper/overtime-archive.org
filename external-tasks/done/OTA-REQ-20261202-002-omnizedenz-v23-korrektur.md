@@ -1,6 +1,6 @@
 # OTA-REQ-20261202-002 – OTA-SCI-0036-2026-DE (OMNIZEDENZ v2.3): Realanker korrigieren und belegen, Modellpunkte mit Thomas klären
 
-Status: open
+Status: done
 Datum: 2026-12-02
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-02-OTA-SCI-0036-2026-DE.md`
@@ -75,3 +75,14 @@ Teilweise erledigt: 2026-12-02 (Claude, mit Thomas) – OTA-SCI-0036-2026-DE v1.
 - C.5-Rest: Δw-Kriterium (DR2: w₀ + 1 ≈ 0.16/0.25/0.33 ≥ 0.15) als „durch DESI DR2 vorläufig erfüllt [H]“ gekennzeichnet (4.2, Roadmap); DESI-Entsprechung und Normierung von ΔΛ_R bleiben [OFFEN] (1.4 unverändert).
 - C.6: Escolà-Gascón-Zwillingsdaten als illustrativ gekennzeichnet (2.2 Sachhinweis: 106 Paare, keine Distanzvariable; 4.4 Datenbasis neu zu erheben).
 - C.11: Abschnitt 8.3 „Schwesterfassungen“ mit `DOC:KUE:KUE-SCI-0001-2026-DE` (v1.4.1, im kueper.com-Repo unter src/content/kue/sci geprüft) und omnizedenz.org (ECO-ARC-0010). Offen: A (Realaussagen, Literatur, Metadaten außer A2/A5) normale Bearbeitung; kein Punkt wartet mehr auf Thomas.
+
+## Erledigt
+
+Status: done
+Erledigt: 2026-12-04 – Ökosystem-Kreislauf (Claude), Branch `claude/OTA-REQ-20261202-002-A`.
+
+## Umgesetzt
+
+- Punkt A in `OTA-SCI-0036-2026-DE` v1.4: A1 (Executive Summary Nr. 1), A3 (ΛCDM-Zeile VI.1), A4 (Modified-Gravity-Zeilen inkl. GW170817), A6 (Rubin LSST seit Mitte 2026), A7 (GW231123, 190–265 M☉), A8 (neuer Abschnitt VIII a „Realanker (Quellen)“, Keppler-/Mikrotubuli-/Xenon-Angaben als „vom Kurator zu ergänzen“), A9 (`summary` ohne Protonenradius-Rätsel) – jeweils wie gewünscht; A2 war durch B gegenstandslos, A5 in v1.2 umgesetzt.
+- Quellen stichprobenartig geprüft (arXiv:2507.08219 und 2503.14738, Nature Astronomy 10, 573); Revisionsvermerk v1.4. Modell, Vorhersagen, Bewertungen und Kuratorische Anmerkung unverändert.
+- Alle Punkte A–C erledigt; nichts wartet auf Thomas.
