@@ -1,6 +1,7 @@
 # OTA-REQ-20261202-001 – OTA-SCI-0035-2026-DE (Hybride Aggregatzustände in Metall-Nanopartikeln): Realteil an Leist et al. 2025 angleichen, Literatur korrigieren, danach Realteil auf Verweis nach KUE kürzen
 
-Status: open
+Status: done
+Erledigt: 2026-12-04
 Datum: 2026-12-02
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-02-OTA-SCI-0035-2026-DE.md`
@@ -71,3 +72,12 @@ Teilweise erledigt: 2026-12-02 (Claude, mit Thomas) – C.2–C.4 in OTA-SCI-003
 Teilweise erledigt: 2026-12-02 (Claude, mit Thomas) – C.1 in OTA-SCI-0035-2026-DE v1.2 umgesetzt: kaputte Werkverweise OTA-TEC-0030-2026-DE (7.3, VERWANDTE DOKUMENTE) und OTA-TEC-0002-2095-DE (QUELLEN 9, VERWANDTE DOKUMENTE) gestrichen, Revisionsvermerk ergänzt. Offen: A und B normale Bearbeitung (A dann v1.3, B erst nach KUE-Merge); nichts mehr wartet auf Thomas.
 
 Hinweis: 2026-12-04 (Claude, Ökosystem-Kreislauf) – EXT-OTA-KUE-20261202-001 erledigt, `KUE-SCI-0250-2026-DE` v0.1 in `kueper.com/main`. Für Punkt B gilt `NNNN` = `0250`. Offen: Punkte A und B.
+
+## Erledigt
+
+2026-12-04 – Claude (Begutachtung, ECO-ARC-0038 §3b), Branch `claude/review-2026-12-04`; Voraussetzung KUE-SCI-0250-2026-DE v0.1 in `kueper.com/main` erfüllt.
+
+- **A** in OTA-SCI-0035-2026-DE v1.3: A.1–A.17 im vorgeschlagenen Wortlaut (Versionsnummer um zwei verschoben, weil C bereits v1.1/v1.2 belegte).
+- **B** in v1.4: I–VI durch die vorgeschlagene Kurzfassung ersetzt (neue Sammelüberschrift „I.–VI. Realgrundlage (Kurzfassung)“; KN-01 bis KN-04 wörtlich erhalten), 7.1 auf einen Satz, IX auf einen Satz mit Verweis (Wortlaut nach A), X Nr. 1–6 und 8 zu einem Absatz, Nr. 7 bleibt; QUELLEN auf Realgrundlage plus Leist et al. 2025 gekürzt, OTA-interne Referenzen bleiben.
+- Unverändert: Kuratoranmerkung, 7.2, 7.3, VIII (8.1 in der Fassung nach A), KN-05, Werkverweise, `relatedDocuments`.
+- `npm run verify` grün.
