@@ -1,6 +1,6 @@
 # OTA-REQ-20261203-003 – OTA-SCI-0100-2026-DE (Primordiale Gezeitenmomente): Publikation belegen, Vorarbeit ergänzen
 
-Status: open
+Status: done
 Datum: 2026-12-03
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-03-OTA-SCI-0100-2026-DE.md`
@@ -31,3 +31,14 @@ Versionssprung v1.0 → v1.0.1 mit Revisionsvermerk (Datum, „Publikation beleg
 ## Wirkung
 
 Keine Wirkung auf andere Repositories erkannt.
+
+## Erledigt
+
+Status: done
+Erledigt: 2026-12-04 – Ökosystem-Kreislauf (Claude), Branch `claude/OTA-REQ-20261203-003`.
+
+## Umgesetzt
+
+- Punkt A.1–A.5 in `OTA-SCI-0100-2026-DE` v1.0.1: Datengrundlage (MaNGA/ELUCID) präzisiert, Hinweis auf Motloch et al. (2021) in Abschnitt 1, vollständiger Publikationsnachweis mit DOI und Preprint, Zeile „Vorarbeit“ mit DOI, Zusatz bei Xi Kang.
+- Am 2026-12-04 geprüft: DOI 10.1038/s41550-020-01262-3 (Motloch et al., „An observed correlation between galaxy spins and initial conditions“) existiert; der News & Views von Xi Kang ließ sich erneut nicht bestätigen, daher Zusatz „DOI nachtragen“ statt DOI.
+- Abschnitte 3–9 unverändert; Revisionsvermerk ergänzt.
