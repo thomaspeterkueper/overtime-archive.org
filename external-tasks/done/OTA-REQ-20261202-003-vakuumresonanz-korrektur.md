@@ -1,6 +1,6 @@
 # OTA-REQ-20261202-003 – OTA-SCI-0037-2026-DE (Vakuumresonanz, STAR-Λ–Λ̄-Spinkorrelation): Realteil und Literatur korrigieren, danach Realteil auf Verweis nach KUE-SCI-0168 kürzen
 
-Status: open
+Status: done
 Datum: 2026-12-02
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-02-OTA-SCI-0037-2026-DE.md`
@@ -98,3 +98,15 @@ Teilweise erledigt: 2026-12-02 (Claude, mit Thomas) – OTA-SCI-0037-2026-DE v1.
 Teilweise erledigt: 2026-12-02 (Claude, mit Thomas) – C.9: Signaturkollision „OTA-SCI-0037-2026-DE: Kosmologische Integration“ nach der Regel „Kaputte Werkverweise“ aufgelöst – Verweise gestrichen in OTA-SCI-0036-2026-DE v1.2 (Executive Summary, 1.1, 1.2, 1.4, 4.2, 8.1) und OTA-SCI-0041-2026-DE v1.1.3 (XI). Offen: C.3 Teil 8.2 (Omnizedenz-Begriffsdefinitionen, wartet auf Thomas); C.8 mit B; A und B normale Bearbeitung.
 
 Teilweise erledigt: 2026-12-02 (Claude, mit Thomas) – - C.3 Teil 8.2: OTA-SCI-0037-2026-DE v1.2.1 – Begriffsdefinitionen „Vakuumresonanz“ und „Feldkondensation“ konditional als Modellbegriffe der Omnizedenz gefasst („Modellbegriff der Omnizedenz, kein Befund: Wenn man … liest, …“); Terminologie-Mapping und Modell unverändert. Offen: C.8 (Status-Übersicht) zusammen mit Punkt B; A und B normale Bearbeitung (kein Thomas-Punkt mehr).
+
+## Erledigt
+
+Status: done
+Erledigt: 2026-12-04 – Ökosystem-Kreislauf (Claude), Branch `claude/OTA-REQ-20261202-003-AB`.
+
+## Umgesetzt
+
+- Punkt B in `OTA-SCI-0037-2026-DE` v1.3: II (2.1–2.4) auf Grundinformation mit Verweis `DOC:KUE:KUE-SCI-0168-2026-DE` gekürzt (KN-2.1 wörtlich; Deutung der STAR-Autoren als [THEORETICAL] nach C.1), CMS-Absatz in 5.1 als [ESTABLISHED, vorläufig] mit Verweis, Casimir-Absatz in III.3 mit Verweis `DOC:KUE:KUE-SCI-0012-2026-DE` §6.1, IX „Primärliteratur“ auf Realgrundlage + STAR-Eintrag gekürzt (BNL- und CMS-Eintrag entfallen).
+- Punkt A: A1 (Prolog), A5 (RHIC-Ende 06.02.2026, SPD/NICA), A7 (DESI-Kontext), A8 (VII), A9 (Quellen: STAR *Nature* 650, Yang et al. PRL 121, 212001, Rubrik „Kosmologische Konstante und Dunkle Energie“ mit DESI DR2, Popper), A10 (`relatedDocuments`, alle Ziele geprüft) wie gewünscht; A2–A4 und A6 betrafen Text in II bzw. im CMS-Absatz, der durch B ersetzt ist.
+- C.8: Status-Übersicht nach B neu geschätzt ([THEORETICAL] ergänzt).
+- `npm run verify` und `tools/validate_ota_metadata.py` grün. Alle Punkte A–C erledigt; nichts wartet auf Thomas.
