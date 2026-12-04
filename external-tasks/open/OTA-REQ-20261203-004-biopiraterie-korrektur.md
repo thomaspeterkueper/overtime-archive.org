@@ -6,6 +6,7 @@ Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-03-OTA-SCI-0065-2026-DE.md`
 Zuordnung: Teile nach KUE – I, II und III sind werkneutral (Begriff, internationales Recht, Präzedenzfälle) und haben kein KUE-Gegenstück. Werkbezug bleibt vollständig: die Zitatzeilen in I–II (Romanbezug), IV (OTJIZE, Sarah Kapuuo, Zuva) und V (KN-1, KN-2). Neues KUE-Dokument per `kueper.com/external-tasks/open/EXT-OTA-KUE-20261203-002.md`.
 Voraussetzung: Punkt A sofort umsetzbar (nur [R]-Aussagen in I–III). Punkt B erst, wenn das KUE-Dokument aus EXT-OTA-KUE-20261203-002 in `kueper.com/main` gemergt ist (Signatur dort vergeben, im Folgenden `KUE-SCI-NNNN`). Keine Thomas-Punkte.
+Claude-Status: Punkt A umgesetzt (OTA-SCI-0065 v1.1, 2026-12-04, Branch `claude/OTA-REQ-20261203-004`; Jahreszahlen Neem (EPA T 0416/01, 08.03.2005), Hoodia (NutraIngredients 18.11.2008, mit Beleg für „mehr als 20 Mio. €“) und Rooibos-Abkommen (gov.za, 01.11.2019) an Quellen bestätigt; Nestlé-Ausgang („Rückzug“) weiter unbelegt, Text unverändert); offen ist nur B (kein Thomas-Punkt, erst nach Merge von EXT-OTA-KUE-20261203-002 in kueper.com)
 Erfasst den Eintrag zu OTA-SCI-0065-2026 aus `OTA-REQ-20261106-quellenpruefung.md` / `status/quellenpruefung-2026-11.md` (JWIP-Studie 2025 „zu ungenau“).
 
 ## Anlass
