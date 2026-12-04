@@ -42,3 +42,7 @@ Erledigt: 2026-12-04 – Ökosystem-Kreislauf (Claude), Branch `claude/OTA-REQ-2
 - Punkt A.1–A.5 in `OTA-SCI-0100-2026-DE` v1.0.1: Datengrundlage (MaNGA/ELUCID) präzisiert, Hinweis auf Motloch et al. (2021) in Abschnitt 1, vollständiger Publikationsnachweis mit DOI und Preprint, Zeile „Vorarbeit“ mit DOI, Zusatz bei Xi Kang.
 - Am 2026-12-04 geprüft: DOI 10.1038/s41550-020-01262-3 (Motloch et al., „An observed correlation between galaxy spins and initial conditions“) existiert; der News & Views von Xi Kang ließ sich erneut nicht bestätigen, daher Zusatz „DOI nachtragen“ statt DOI.
 - Abschnitte 3–9 unverändert; Revisionsvermerk ergänzt.
+
+## Nachtrag 2026-12-04 (EXT-KG-OTA-20261203-002)
+
+Punkt A.5 aufgelöst: Der News & Views von Xi Kang ist per Crossref bestätigt – *Persistent primordial signature in present-day galaxies*, Nature Astronomy 10, 1602–1603, online 28.09.2026, DOI 10.1038/s41550-026-02979-3 (https://api.crossref.org/works/10.1038/s41550-026-02979-3, abgerufen 2026-12-04). In `OTA-SCI-0100-2026-DE` v1.0.2 steht die DOI statt des Zusatzes „DOI nachtragen“.
