@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T20:49:22.217Z",
+  "generatedAt": "2026-12-04T02:47:14.384Z",
   "documents": [
     {
       "signature": "OTA-ART-0001-2087-DE",
@@ -1312,7 +1312,7 @@
     {
       "signature": "OTA-SCI-0035-2026-DE",
       "title": "Hybride Aggregatzustände in Metall-Nanopartikeln — Wenn fest und flüssig zur selben Zeit existieren: Die Entdeckung eingesperrter unterkühlter Flüssigkeiten",
-      "summary": "Hybride Aggregatzustände in Metall-Nanopartikeln: gleichzeitige Koexistenz fester und flüssiger Phasen durch eingesperrte unterkühlte Flüssigkeiten. Experimentalbefunde [R], Mechanismusmodelle [T], Anwendungshypothesen [S].",
+      "summary": "Hybride Aggregatzustände in Metall-Nanopartikeln: stationäre Atome und eingeschlossene unterkühlte Pt-Flüssigkeit auf Graphen (Leist et al. 2025) [R], Mechanismus und MD-Modell [T], Katalyse- und Werkbezüge [S]/[F].",
       "file": "src/content/documents/OTA-SCI-0035-2026-DE.md"
     },
     {
@@ -26148,7 +26148,7 @@
       "target": "OTA-RED-0012-2171-DE",
       "contexts": [
         "nter den verwandten Dokumenten bzw. Querverweisen aufgeführt.\" descriptionStatus: \"explicit\" - target: \"OTA-RED-0012-2171-DE\" relation: \"related\" context: \"Im Dokument ausdrücklich unter den verwandten Dokumenten bzw. Querverweisen aufgeführt.\" descriptionStatus",
-        "\" **OTA-interne Referenzen:** 7. OTA-SCI-0019-2025-DE: \"Die fünf Epochen des Gehirns und χ-Feld-Theorie\" 8. OTA-RED-0012-2171-DE: \"Artefakte und AVI-Theorie\" --- ## **VERWANDTE DOKUMENTE** | Signatur | Titel | Bezug | |----------|-------|-------| | OTA-SCI-0019-2025-DE | χ-F",
+        ". **OTA-interne Referenzen:** 7. OTA-SCI-0019-2025-DE: \"Die fünf Epochen des Gehirns und χ-Feld-Theorie\" 8. OTA-RED-0012-2171-DE: \"Artefakte und AVI-Theorie\" --- ## **VERWANDTE DOKUMENTE** | Signatur | Titel | Bezug | |----------|-------|-------| | OTA-SCI-0019-2025-DE | χ-F",
         "itel | Bezug | |----------|-------|-------| | OTA-SCI-0019-2025-DE | χ-Feld-Theorie | Grenzflächen-Physik | | OTA-RED-0012-2171-DE | AVI-Theorie | Emergente Phasen | | OTA-TEC-0029-2026-DE | Thermische Dioden | Nonreciprocal energy flows | --- ## **REVISIONSVERLAUF** | Datum |"
       ],
       "status": "resolved",
@@ -28894,7 +28894,7 @@
       "contexts": [
         "nline-Liste des Ausgangsdokuments als relatedDocuments hinterlegt; beim Encoding-Pass erhalten.\" - target: \"OTA-SCI-0019-2025-DE\" relation: \"related\" context: \"Im Dokument ausdrücklich unter den verwandten Dokumenten bzw. Querverweisen aufgeführt.\" descriptionStatus",
         "ateriedichte, sondern an **Materiedichte-Gradienten** - → Grenzflächen sind Orte erhöhter χ-Feld-Aktivität (→ OTA-SCI-0019-2025-DE) ### **8.3 Numerologie: 72 Hz und Ordnung** **[F] Fiktiv – NOXIA-Integration** **Hypothese:** Falls χ-Felder existieren, könnten hybride Aggrega",
-        "hexatic phase: Ultra-thin 2D materials in a state between solid and liquid.\" **OTA-interne Referenzen:** 7. OTA-SCI-0019-2025-DE: \"Die fünf Epochen des Gehirns und χ-Feld-Theorie\" 8. OTA-RED-0012-2171-DE: \"Artefakte und AVI-Theorie\" --- ## **VERWANDTE DOKUMENTE** | Signatur",
+        ", online 09.12.2025. DOI: 10.1021/acsnano.5c08201. Open Access: PMC12752686. **OTA-interne Referenzen:** 7. OTA-SCI-0019-2025-DE: \"Die fünf Epochen des Gehirns und χ-Feld-Theorie\" 8. OTA-RED-0012-2171-DE: \"Artefakte und AVI-Theorie\" --- ## **VERWANDTE DOKUMENTE** | Signatur",
         "nd AVI-Theorie\" --- ## **VERWANDTE DOKUMENTE** | Signatur | Titel | Bezug | |----------|-------|-------| | OTA-SCI-0019-2025-DE | χ-Feld-Theorie | Grenzflächen-Physik | | OTA-RED-0012-2171-DE | AVI-Theorie | Emergente Phasen | | OTA-TEC-0029-2026-DE | Thermische Dioden | Nonre"
       ],
       "status": "resolved",
@@ -30280,7 +30280,7 @@
       "sourceCount": 3,
       "priority": 0,
       "title": "Hybride Aggregatzustände in Metall-Nanopartikeln — Wenn fest und flüssig zur selben Zeit existieren: Die Entdeckung eingesperrter unterkühlter Flüssigkeiten",
-      "description": "Hybride Aggregatzustände in Metall-Nanopartikeln: gleichzeitige Koexistenz fester und flüssiger Phasen durch eingesperrte unterkühlte Flüssigkeiten. Experimentalbefunde [R], Mechanismusmodelle [T], Anwendungshypothesen [S].",
+      "description": "Hybride Aggregatzustände in Metall-Nanopartikeln: stationäre Atome und eingeschlossene unterkühlte Pt-Flüssigkeit auf Graphen (Leist et al. 2025) [R], Mechanismus und MD-Modell [T], Katalyse- und Werkbezüge [S]/[F].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0035-2026-DE.md"
     },
@@ -30298,7 +30298,7 @@
       "sourceCount": 3,
       "priority": 0,
       "title": "Hybride Aggregatzustände in Metall-Nanopartikeln — Wenn fest und flüssig zur selben Zeit existieren: Die Entdeckung eingesperrter unterkühlter Flüssigkeiten",
-      "description": "Hybride Aggregatzustände in Metall-Nanopartikeln: gleichzeitige Koexistenz fester und flüssiger Phasen durch eingesperrte unterkühlte Flüssigkeiten. Experimentalbefunde [R], Mechanismusmodelle [T], Anwendungshypothesen [S].",
+      "description": "Hybride Aggregatzustände in Metall-Nanopartikeln: stationäre Atome und eingeschlossene unterkühlte Pt-Flüssigkeit auf Graphen (Leist et al. 2025) [R], Mechanismus und MD-Modell [T], Katalyse- und Werkbezüge [S]/[F].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0035-2026-DE.md"
     },
@@ -30316,7 +30316,7 @@
       "sourceCount": 3,
       "priority": 0,
       "title": "Hybride Aggregatzustände in Metall-Nanopartikeln — Wenn fest und flüssig zur selben Zeit existieren: Die Entdeckung eingesperrter unterkühlter Flüssigkeiten",
-      "description": "Hybride Aggregatzustände in Metall-Nanopartikeln: gleichzeitige Koexistenz fester und flüssiger Phasen durch eingesperrte unterkühlte Flüssigkeiten. Experimentalbefunde [R], Mechanismusmodelle [T], Anwendungshypothesen [S].",
+      "description": "Hybride Aggregatzustände in Metall-Nanopartikeln: stationäre Atome und eingeschlossene unterkühlte Pt-Flüssigkeit auf Graphen (Leist et al. 2025) [R], Mechanismus und MD-Modell [T], Katalyse- und Werkbezüge [S]/[F].",
       "descriptionStatus": "canonical",
       "targetFile": "src/content/documents/OTA-SCI-0035-2026-DE.md"
     },
@@ -33408,7 +33408,7 @@
       "source": "OTA-SCI-0059-2026-DE",
       "target": "OTA-SCI-0080-2026-DE",
       "contexts": [
-        "Meteoritisches Eisen\",\"Meteorit\",\"Archäometallurgie\",\"Bronzezeit\",\"Materialwissenschaft\"] relatedDocuments: [\"OTA-SCI-0080-2026-DE\",\"OTA-SCI-0081-2026-DE\"] summary: \"Meteoritisches Eisen: Herkunft, Zusammensetzung und archäometallurgische Nutzung in der Bronzezeit.\" kg: schema:"
+        "Meteoritisches Eisen\",\"Meteorit\",\"Archäometallurgie\",\"Bronzezeit\",\"Materialwissenschaft\"] relatedDocuments: [\"OTA-SCI-0080-2026-DE\",\"OTA-SCI-0081-2026-DE\",\"DOC:KUE:KUE-SCI-0059-2026-DE\",\"DOC:KUE:KUE-SCI-0174-2026-DE\",\"DOC:KUE:KUE-SCI-0226-2026-DE\"] summary: \"Meteoritisches Eisen:"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -33478,7 +33478,7 @@
       "source": "OTA-SCI-0059-2026-DE",
       "target": "OTA-SCI-0081-2026-DE",
       "contexts": [
-        "Meteorit\",\"Archäometallurgie\",\"Bronzezeit\",\"Materialwissenschaft\"] relatedDocuments: [\"OTA-SCI-0080-2026-DE\",\"OTA-SCI-0081-2026-DE\"] summary: \"Meteoritisches Eisen: Herkunft, Zusammensetzung und archäometallurgische Nutzung in der Bronzezeit.\" kg: schema: KXF-0.2 master: kuep"
+        "Meteorit\",\"Archäometallurgie\",\"Bronzezeit\",\"Materialwissenschaft\"] relatedDocuments: [\"OTA-SCI-0080-2026-DE\",\"OTA-SCI-0081-2026-DE\",\"DOC:KUE:KUE-SCI-0059-2026-DE\",\"DOC:KUE:KUE-SCI-0174-2026-DE\",\"DOC:KUE:KUE-SCI-0226-2026-DE\"] summary: \"Meteoritisches Eisen: Herkunft, Zusammensetz"
       ],
       "status": "resolved",
       "classification": "existing",
@@ -37721,7 +37721,7 @@
       "source": "OTA-TEC-0034-2026-DE",
       "target": "OTA-TEC-0034",
       "contexts": [
-        "mars-typ-m\" role: \"buildable\" knowledge: domains: - id: \"KD:SPACE-ISRU:N1\" level: \"N1\" --- # OTA-TEC-0034 — Wasserextraktor Typ M **Regolith-Sublimationsanlage · Mars-Standardtyp · NOXIA-Technikobjekt** > **Evidenz- und Ableitungsregel:** [R]/[R-Anker]"
+        "ch KUE auslagern (EXT-OTA-KUE-20261204-001, OTA-REQ-20261204-002) – 12 Monate.\" abgeschlossen: false --- # OTA-TEC-0034 — Wasserextraktor Typ M **Regolith-Sublimationsanlage · Mars-Standardtyp · NOXIA-Technikobjekt** > **Evidenz- und Ableitungsregel:** [R]/[R-Anker]"
       ],
       "status": "resolved-base-id",
       "classification": "base-id-resolved",
@@ -39528,7 +39528,7 @@
       "source": "OTA-TEC-0085-2026-DE",
       "target": "OTA-TEC-0085",
       "contexts": [
-        "werk\" role: \"component\" knowledge: domains: - id: \"KD:SPACE-PROPULSION:N2\" level: \"N2\" --- # OTA-TEC-0085 — RL-25-Triebwerksklasse ## Hydrolox-Oberstufentriebwerk *Nach OTA-TEC-Komponentenschema v1.0 — Vorschlag, nicht eingefroren; erster Testfall.* >"
+        "Kanonisierung offen, Realteil-Abgleich mit KUE-SCI-0179 ausstehend – 6 Monate.\" abgeschlossen: false --- # OTA-TEC-0085 — RL-25-Triebwerksklasse ## Hydrolox-Oberstufentriebwerk *Nach OTA-TEC-Komponentenschema v1.0 — Vorschlag, nicht eingefroren; erster Testfall.* >"
       ],
       "status": "resolved-base-id",
       "classification": "base-id-resolved",

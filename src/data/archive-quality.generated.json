@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-03T20:49:22.677Z",
+  "generatedAt": "2026-12-04T02:47:14.903Z",
   "summary": {
     "documents": 367,
-    "substantial": 217,
-    "short": 112,
+    "substantial": 216,
+    "short": 113,
     "fragments": 38,
     "genericTitles": 65,
     "genericSummaries": 41,
@@ -19468,7 +19468,7 @@
       "language": "DE",
       "canonical": {
         "title": "Hybride Aggregatzustände in Metall-Nanopartikeln — Wenn fest und flüssig zur selben Zeit existieren: Die Entdeckung eingesperrter unterkühlter Flüssigkeiten",
-        "summary": "Hybride Aggregatzustände in Metall-Nanopartikeln: gleichzeitige Koexistenz fester und flüssiger Phasen durch eingesperrte unterkühlte Flüssigkeiten. Experimentalbefunde [R], Mechanismusmodelle [T], Anwendungshypothesen [S].",
+        "summary": "Hybride Aggregatzustände in Metall-Nanopartikeln: stationäre Atome und eingeschlossene unterkühlte Pt-Flüssigkeit auf Graphen (Leist et al. 2025) [R], Mechanismus und MD-Modell [T], Katalyse- und Werkbezüge [S]/[F].",
         "relatedCount": 4
       },
       "extracted": {
@@ -19511,8 +19511,8 @@
         "count": 4
       },
       "metrics": {
-        "words": 2414,
-        "headings": 37,
+        "words": 1504,
+        "headings": 17,
         "images": 0,
         "tables": 1,
         "inlineReferenceTargets": 7
@@ -19756,7 +19756,7 @@
         "title": null,
         "author": null,
         "classification": null,
-        "excerpt": "**Dokumenttyp:** Wissenschaftliche Analyse mit getrennten Evidenzschichten **Version:** 1.3 · Quellenaudit 2026-09-19, Ergänzung 2026-12-03 **Ursprungsfassung:** 2026-02-09 **Kurator:** T. P. Küper **Klassifikation:** [R] Befund · [H] Hypothese/Modell · [S] werkinterne Spekulation · [OFFEN] nicht geschlossen"
+        "excerpt": "**Dokumenttyp:** Wissenschaftliche Analyse mit getrennten Evidenzschichten **Version:** 1.4 · Quellenaudit 2026-09-19, Ergänzung 2026-12-03, Auslagerung 2026-12-04 **Ursprungsfassung:** 2026-02-09 **Kurator:** T. P. Küper **Klassifikation:** [R] Befund · [H] Hypothese/Modell · [S] werkinterne Spekulation · [OFFEN] nicht geschlossen"
       },
       "titleReview": {
         "tier": "OK",
@@ -19802,8 +19802,8 @@
         "count": 6
       },
       "metrics": {
-        "words": 3221,
-        "headings": 39,
+        "words": 1622,
+        "headings": 22,
         "images": 0,
         "tables": 1,
         "inlineReferenceTargets": 8
@@ -20180,13 +20180,13 @@
       "canonical": {
         "title": "Meteoritisches Eisen",
         "summary": "Meteoritisches Eisen: Herkunft, Zusammensetzung und archäometallurgische Nutzung in der Bronzezeit.",
-        "relatedCount": 2
+        "relatedCount": 5
       },
       "extracted": {
         "title": null,
         "author": null,
         "classification": null,
-        "excerpt": "| **Dokumenttyp:** | Scientific Publication · Wissenschaftliche Grundlage | | --- | --- | | **Signatur:** | OTA-SCI-0059-2026-DE | | **Arbeitsbezeichnung:** | OTA-SCI-HSS-A (Huter-der-Schwellen) | | **Temporaler Marker:** | 2026 | | **Epistemol. Marker:** | [R] Real · [T] Theoretisch · [S] Spekulativ · [F] Fiktiv | | **Version:** | 1.1.1 -- Magnetit- und…"
+        "excerpt": "| **Dokumenttyp:** | Scientific Publication · Wissenschaftliche Grundlage | | --- | --- | | **Signatur:** | OTA-SCI-0059-2026-DE | | **Arbeitsbezeichnung:** | OTA-SCI-HSS-A (Huter-der-Schwellen) | | **Temporaler Marker:** | 2026 | | **Epistemol. Marker:** | [R] Real · [T] Theoretisch · [S] Spekulativ · [F] Fiktiv | | **Version:** | 1.2 -- Realteil nach KU…"
       },
       "titleReview": {
         "tier": "OK",
@@ -20217,14 +20217,14 @@
         "count": 3
       },
       "metrics": {
-        "words": 1657,
+        "words": 1164,
         "headings": 1,
         "images": 0,
         "tables": 1,
         "inlineReferenceTargets": 3
       },
       "quality": {
-        "substance": "SUBSTANZIELL",
+        "substance": "KURZ",
         "genericTitle": false,
         "genericSummary": false,
         "relationGap": true,

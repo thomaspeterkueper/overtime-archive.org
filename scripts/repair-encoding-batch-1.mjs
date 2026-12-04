@@ -22,7 +22,8 @@ const reviews = [
     epistemicStatus: '["R", "T", "S", "F"]',
     legacyRelations: ['OTA-SCI-0027-2025-DE'],
     explicitRelations: ['OTA-SCI-0019-2025-DE', 'OTA-RED-0012-2171-DE', 'OTA-TEC-0029-2026-DE'],
-    sentinels: ['20–800 °C', 'χ-Felder', 'Partikelgröße', 'FLÜSSIGKEITEN', '— T.P.K.'],
+    // v1.4 (OTA-REQ-20261202-001 B): Realteil nach KUE-SCI-0250-2026-DE ausgelagert; Überschrift „FLÜSSIGKEITEN“ entfällt, Sentinel ersetzt.
+    sentinels: ['20–800 °C', 'χ-Felder', 'Partikelgröße', 'KUE-SCI-0250-2026-DE', '— T.P.K.'],
   },
   {
     signature: 'OTA-SCI-0034-2026-DE',
