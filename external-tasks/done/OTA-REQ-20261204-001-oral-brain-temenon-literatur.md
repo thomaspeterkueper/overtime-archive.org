@@ -1,7 +1,8 @@
 # OTA-REQ-20261204-001 – OTA-SCI-0085-2164-EN (Oral Pathobiont Translocation …): reale Referenzen korrigieren und vervollständigen
 
-Status: open
+Status: done
 Datum: 2026-12-04
+Erledigt: 2026-12-05
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-04-OTA-SCI-0085-2164-EN.md`
 Zuordnung: bleibt OTA – fiktiver Fachartikel im Temenon-Universum [F]; der Realteil besteht nur aus den drei „historical reference“-Einträgen [R] (Nr. 3, 4, 9). Kein abtrennbarer Realtext, kein KUE-Umzug.
@@ -30,3 +31,7 @@ KN-0.1 nennt die reale Gingipain-Translokation als „aktuell diskutiertes Forsc
 ## Wirkung
 
 - `status/ota-kue-zuordnung.md` (kueper-ecosystem): Zeile OTA-SCI-0085-2164-EN ergänzt (Gruppe C).
+
+## Umgesetzt
+
+Erledigt: 2026-12-05 (Claude, Begutachtung nach ECO-ARC-0038 §3b) – A.1–A.3 in OTA-SCI-0085-2164-EN umgesetzt (Referenzliste, Revisionsverlauf; kein Versionssprung). Titel und DOI aller drei Arbeiten online bestätigt (PubMed 22674585, nature.com, JoVE/PMC6103256); Band/Seiten von Nr. 3 und 4 sowie die JoVE-Heftnummer (136) waren nicht direkt bestätigbar und wurden nach der Prüfstand-Vorgabe weggelassen.
