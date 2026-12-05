@@ -6,6 +6,7 @@ Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-04-OTA-TEC-0034-2026-DE.md`
 Zuordnung: Teile nach KUE – die [R]-/[R-Anker]-Aussagen in §3 (Vorkommen, Sublimation, Dampfdiffusion, Mikrowellenbelege an Simulanten, massive Eislager) und die realen Energie- und Perchloratanker sind werkneutral, ohne KUE-Gegenstück. Typ-M-Identität, Designbänder [H], Standortschwellen, Epoche, Störungen, Ökonomie, NOXIA-Referenz (§1–§2, §4–§22 ohne Realanker) bleiben OTA. Neues KUE-Dokument per `kueper.com/external-tasks/open/EXT-OTA-KUE-20261204-001.md`.
 Voraussetzung: Punkt A sofort umsetzbar (nur Quellenangaben und Kennzeichnung unbenannter Quellen). Punkt B erst, wenn das KUE-Dokument aus EXT-OTA-KUE-20261204-001 in `kueper.com/main` gemergt ist (Signatur dort vergeben, im Folgenden `KUE-SCI-NNNN`). Keine Thomas-Punkte; NOXIA-Balancing und Designbänder bleiben unverändert.
+Teilweise erledigt: 2026-12-05 (Claude, Begutachtung nach ECO-ARC-0038 §3b) – Punkt A (1–6) umgesetzt in OTA-TEC-0034-2026-DE v1.3.1; A.4 und A.5: Quellen nicht am Volltext bestätigbar, daher „[OFFEN – Quelle nicht benannt]“ gesetzt, Zahlen unverändert. Offen: B (wartet auf das KUE-Dokument aus EXT-OTA-KUE-20261204-001 in `kueper.com/main`).
 Erfasst die Einträge zu OTA-TEC-0034-2026-DE aus `OTA-REQ-20261106-quellenpruefung.md` (1 zu ungenau: Ethridge/NTRS; 1 im Browser zu prüfen: Inglezakis 2026).
 
 ## Anlass
