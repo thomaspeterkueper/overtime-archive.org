@@ -1,6 +1,6 @@
 # OTA-REQ-20261204-003 – OTA-TEC-0085-2026-DE (RL-25-Triebwerksklasse): Realanker präzisieren und aktualisieren, danach auf Verweis nach KUE kürzen
 
-Status: open
+Status: open (Punkt A umgesetzt, Punkt B wartet auf KUE-SCI-0179 v0.3)
 Datum: 2026-12-04
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-04-OTA-TEC-0085-2026-DE.md`
@@ -44,3 +44,9 @@ B. **Nach Merge von KUE-SCI-0179 v0.3 (ECO-ARC-0038 §3a):**
 
 - `kueper.com`: EXT-OTA-KUE-20261204-002 (Ergänzung KUE-SCI-0179).
 - `status/ota-kue-zuordnung.md` (kueper-ecosystem): Zeile OTA-TEC-0085-2026-DE ergänzt (Gruppe K).
+
+## Bearbeitungsstand
+
+- 2026-12-05 (Claude, Ökosystem-Kreislauf): **Punkt A umgesetzt** in `OTA-TEC-0085-2026-DE` v1.4.1 (A1–A5 wie angefordert; die beiden unbenannten Quellen als „[OFFEN – Quelle nicht benannt]“, Apollo-6-Dauer als „rund eine Minute länger als geplant [R, Zahl ungeprüft]“).
+- Der in „Zuordnung“ genannte KUE-Request `EXT-OTA-KUE-20261204-002` existierte nicht; als Umschlag nachgereicht: `.kueper/outbox/20261205-ota-to-kue-sci-0179-praezedenzfaelle.json`.
+- **Punkt B** bleibt offen, bis `KUE-SCI-0179-2026-DE` v0.3 auf `kueper.com/main` liegt.
