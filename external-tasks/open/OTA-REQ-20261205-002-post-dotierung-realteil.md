@@ -1,6 +1,6 @@
 # OTA-REQ-20261205-002 – OTA-TEC-0028-2048-DE (Post-Dotierungs-Halbleitertechnologie): Realteil §1.1/§1.2 nach KUE-Merge auf Grundinformation und Verweis kürzen
 
-Status: open
+Status: open (Punkt A umgesetzt, Punkt B wartet auf das KUE-Dokument)
 Datum: 2026-12-05
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-05-OTA-TEC-0028-2048-DE.md`
@@ -34,3 +34,9 @@ Part II (AVI-Modell-Integration [H]), Kontrollhypothesen, Rauschbudget, AVI-LOD-
 
 - `kueper.com`: EXT-OTA-KUE-20261205-001 (neues KUE-Dokument).
 - `status/ota-kue-zuordnung.md` (kueper-ecosystem): Zeile OTA-TEC-0028-2048-DE aktualisiert (Gruppe B).
+
+## Bearbeitungsstand
+
+- 2026-12-06 (Claude, Ökosystem-Kreislauf): **Punkt A umgesetzt** in `OTA-TEC-0028-2048-DE` (Literatur Nr. 1 um „Preprint: arXiv:2506.17023.“ ergänzt, Vermerk in „Evidenzanwendung“, kein Versionssprung).
+- Der in „Zuordnung“ genannte KUE-Request `EXT-OTA-KUE-20261205-001` existierte nicht; als Umschlag nachgereicht: `.kueper/outbox/20261206-ota-to-kue-geometrische-nichtreziprozitaet.json`.
+- **Punkt B** bleibt offen, bis das KUE-Dokument mit Signatur auf `kueper.com/main` liegt.
