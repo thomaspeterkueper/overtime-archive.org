@@ -1,6 +1,6 @@
 # OTA-REQ-20261205-003 – OTA-TEC-0037-2026-DE (VEX-47 Explorationsdrohne): reale Thermal- und Umweltanker mit Fundstellen belegen
 
-Status: open
+Status: done
 Datum: 2026-12-05
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-05-OTA-TEC-0037-2026-DE.md`
@@ -27,3 +27,14 @@ Der Text in §5 („Huygens maß an der Oberfläche rund 93,7 K und etwa 1,467 b
 
 - `status/ota-kue-zuordnung.md` (kueper-ecosystem): Zeile OTA-TEC-0037-2026-DE ergänzt (Gruppe C).
 - Keine Requests an andere Repositories.
+
+## Erledigt
+
+2026-12-06 (Claude, Ökosystem-Kreislauf).
+
+## Umgesetzt
+
+- A.1: Huygens-Eintrag durch Fulchignoni et al. (2005), Nature 438, 785–791, DOI 10.1038/nature04314 (HASI; 93,65 ± 0,25 K, 1467 ± 1 hPa) ersetzt.
+- A.2: Wiens et al. (2021), Space Sci Rev 217, 4, DOI 10.1007/s11214-020-00777-5 übernommen – TEC-Kühlung der Spektrometer-CCDs im Volltext (PMC7752893, Bildunterschrift Fig. 2: „CCDs cooled by thermoelectric coolers (TECs)“) bestätigt. Konvektive Wärmeverluste an die Marsatmosphäre ließen sich im Volltext nicht wörtlich bestätigen – im Eintrag als „[OFFEN – Fundstelle nicht bestätigt]“ markiert; §5 und §8 unverändert. Maurice et al. (2021) nicht übernommen.
+- A.3: Revisionsvermerk v1.5.1, Frontmatter `version: "v1.5.1"`.
+- `npm run verify` und OTA-Metadatenvalidator grün.
