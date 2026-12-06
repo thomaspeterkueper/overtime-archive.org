@@ -1,6 +1,8 @@
 # OTA-REQ-20261204-002 – OTA-TEC-0034-2026-DE (Wasserextraktor Typ M): Realanker präzisieren, danach Realteil auf Verweis nach KUE kürzen
 
-Status: open
+Status: done
+Erledigt: 2026-12-06 (Claude, Ökosystem-Kreislauf)
+Umgesetzt: Punkt A in OTA-TEC-0034-2026-DE v1.3.1 (2026-12-05); Punkt B in v1.4 (2026-12-06) mit `DOC:KUE:KUE-SCI-0171-2026-DE` als Realgrundlage.
 Datum: 2026-12-04
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-04-OTA-TEC-0034-2026-DE.md`
@@ -40,3 +42,7 @@ Designbänder (2–40 Gew.-%, > 5 Gew.-%, < 2 Gew.-%, Overburden < 2 m), Epoche,
 
 - `kueper.com`: EXT-OTA-KUE-20261204-001 (neues KUE-Dokument).
 - `status/ota-kue-zuordnung.md` (kueper-ecosystem): Zeile OTA-TEC-0034-2026-DE ergänzt (Gruppe B).
+
+## Bearbeitungsstand
+
+- 2026-12-06 (Claude, Ökosystem-Kreislauf): **Punkt B umgesetzt** in `OTA-TEC-0034-2026-DE` v1.4 (B1–B4 wie angefordert). Abweichung von der Voraussetzung: Ein KUE-Gegenstück existiert bereits – `kueper.com/src/content/kue/sci/kue-sci-0171-2026-de.md` („Wassergewinnung auf dem Mars – Eisressourcen, Energiebilanzen und ISRU-Verfahren“, v0.2) deckt Poreneis, massive Eislager (Dundas 2018), Tripelpunkt/Sublimation, Dampfdiffusion, Mikrowellenbelege an lunaren Simulanten (Cole 2023, Cheng 2026), Energiebilanz (Inglezakis 2026) und Perchlorat ab. `KUE-SCI-NNNN` ist daher durch `KUE-SCI-0171-2026-DE` ersetzt; der im Prüfbericht genannte Request `EXT-OTA-KUE-20261204-001` (neues KUE-Dokument) entfällt und wurde nie angelegt.
