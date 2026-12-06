@@ -17,7 +17,8 @@ const reviews = [
       { target: 'OTA-OBS-0001-2025-DE', relation: 'related', evidence: 'explicit-related-section' },
       { target: 'OTA-FND-0002-2025-DE', relation: 'related', evidence: 'explicit-related-section' },
     ],
-    sentinels: ['Wissenschaftliche Übersicht / Methodenhandbuch', 'Gegenwärtig → Prospektiv', '1800–1950', 'Maßbänder', 'N(t) = N₀ · e^(-λt)', '⁴⁰K → ⁴⁰Ar'],
+    // v1.4 (OTA-REQ-20261201-002 B): Realteile nach KUE-SCI-0252/0253 ausgelagert; Sentinels 'Maßbänder', 'N(t) = N₀ · e^(-λt)', '⁴⁰K → ⁴⁰Ar' entfielen mit dem gekürzten Text.
+    sentinels: ['Wissenschaftliche Übersicht / Methodenhandbuch', 'Gegenwärtig → Prospektiv', '1800–1950', 'Stratigraphie (Steno 1669, Smith 1815)', 'Radiometrie (1950–1980)', 'Archäologie entwickelt sich von der visuellen'],
   },
   {
     signature: 'OTA-SCI-0019-2025-DE',
