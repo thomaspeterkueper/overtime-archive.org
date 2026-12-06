@@ -1,6 +1,6 @@
 # OTA-REQ-20261205-001 – OTA-TEC-0090-2074-DE (Kaiwu 2074/75 – Reparaturfall der Wasserförderung): Quellenbasis präzisieren
 
-Status: open
+Status: done
 Datum: 2026-12-05
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-05-OTA-TEC-0090-2074-DE.md`
@@ -32,3 +32,15 @@ Fehlerbild und Reparaturkette (§4–§6) sind [F/ENG] und bleiben wörtlich, au
 
 - `status/ota-kue-zuordnung.md` (kueper-ecosystem): Zeile OTA-TEC-0090-2074-DE ergänzt (Gruppe C).
 - Keine Requests an andere Repositories.
+
+## Erledigt
+
+2026-12-06 (Claude, Ökosystem-Kreislauf).
+
+## Umgesetzt
+
+- A.1–A.2: RedWater (Mank, Zacny et al. 2021), Bruckner & Manco (2014, NTRS 20150004079) und Rodriguez & Krutilek (2026, NTRS 20260002986) wie vorgeschlagen in §10 übernommen.
+- A.3: Kleinhenz & Paz (2017) an NTRS bestätigt (Dokument 20170001421, AIAA SciTech Forum 2017, Grapevine); Titel und Autoren stimmen, Papiernummer AIAA 2017-0423 laut veröffentlichter Fassung.
+- A.4: [R]-Sätze zur ISS-Pumpenerfahrung in §2 nach „… setzt aber verfügbare Ersatzmodule voraus.“ eingefügt.
+- A.5: Revisionsvermerk v1.1.1 neu angelegt, Frontmatter und Kopfzeile auf 1.1.1.
+- `npm run verify` und OTA-Metadatenvalidator grün.
