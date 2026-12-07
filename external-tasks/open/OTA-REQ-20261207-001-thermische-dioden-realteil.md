@@ -50,3 +50,7 @@ IV (Roadmap, Prozentangaben [S]), V (AVI-Theorie, χ-Dioden [T]), 5.2 (Baumeiste
 
 - `kueper.com`: EXT-OTA-KUE-20261207-001 (neues KUE-Dokument „Nichtreziproke Wärmestrahlung und radiative thermische Dioden“).
 - `status/ota-kue-zuordnung.md` (kueper-ecosystem): Zeile OTA-TEC-0029-2026-DE ergänzt (Gruppe B).
+
+## Hinweis zur Nummer (2026-12-07)
+
+Der KUE-Request zu diesem Dokument liegt in `kueper.com` als `EXT-OTA-KUE-20261207-004`, nicht `-001`: Die Nummer `-001` war dort schon für KUE-SCI-0179 vergeben.
