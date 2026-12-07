@@ -1,6 +1,6 @@
 # OTA-REQ-20261205-004 – OTA-TEC-0031-2150-DE (Vakuumresonanz-Synthese): Realanker §1.1 korrigieren und auf KUE-SCI-0168 verweisen
 
-Status: open
+Status: open (Punkt A umgesetzt, Punkt B wartet auf Thomas)
 Datum: 2026-12-05
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-05-OTA-TEC-0031-2150-DE.md`
@@ -36,3 +36,8 @@ Kuratornotizen KN-0.1 bis KN-6.2, die VRS-Architektur, Betriebsmodi, Materie-Der
 
 - `kueper.com`: keine Abweichung, die KUE-SCI-0168 fehlt; kein Request.
 - `status/ota-kue-zuordnung.md` (kueper-ecosystem): Zeile OTA-TEC-0031-2150-DE ergänzt.
+
+## Bearbeitungsstand
+
+- 2026-12-07 (Claude, Begutachtung nach ECO-ARC-0038 §3b): **Punkt A (1–6) umgesetzt** in OTA-TEC-0031-2150-DE v1.1, Wortlaut wie vorgeschlagen; Voraussetzung KUE-SCI-0168 v0.3 in `kueper.com/main` erfüllt.
+- **Punkt B** bleibt offen (wartet auf Thomas, Omnizedenz-Deutung §1.2).
