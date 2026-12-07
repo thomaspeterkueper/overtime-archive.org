@@ -1,6 +1,6 @@
 # OTA-REQ-20261204-004 – OTA-TEC-0030-2091-DE (Molekulare Spektroskopie für Mars-Exploration): Realteil korrigieren und auf Verweis nach KUE kürzen, Literatur präzisieren
 
-Status: open
+Status: open (Punkte A und B umgesetzt, Punkt C wartet auf Thomas)
 Datum: 2026-12-04
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-04-OTA-TEC-0030-2091-DE.md`
@@ -37,3 +37,8 @@ C. **Claude-Status: wartet auf Thomas** – VERWANDTE DOKUMENTE nennt „OTA-TEC
 
 - `status/ota-kue-zuordnung.md` (kueper-ecosystem): Zeile OTA-TEC-0030-2091-DE ergänzt (Gruppe K).
 - Keine neue KUE-Aufgabe: KUE-SCI-0247 enthält bereits alle Angaben der Grundinformation.
+
+## Bearbeitungsstand
+
+- 2026-12-07 (Claude, Begutachtung nach ECO-ARC-0038 §3b): **Punkte A und B umgesetzt** in OTA-TEC-0030-2091-DE v1.1 – Abschnitt 1.1 durch die vorgeschlagene Grundinformation mit Verweis `DOC:KUE:KUE-SCI-0247-2026-DE` ersetzt; Literatur ¹ wie vorgeschlagen; ² und ³ durch die drei Instrumentenarbeiten ersetzt (Titel und Fundstellen am 2026-12-07 über OSTI/Springer, NASA ADS und NASA GSFC/PMC bestätigt; MOMA-Titel mit vollständigem Untertitel) plus Verweis auf KUE-SCI-0184; Versionssprung v1.1 (Frontmatter und Kopftabelle), Revisionsvermerk. Voraussetzung KUE-SCI-0247 v0.1 in `kueper.com/main` erfüllt.
+- **Punkt C** bleibt offen (wartet auf Thomas).
