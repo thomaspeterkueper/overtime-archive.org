@@ -1,6 +1,7 @@
 # OTA-REQ-20261207-002 – OTA-TEC-0086-2026-DE (Wasseraufbereitungsanlage): Quellenanker präzisieren
 
-Status: open
+Status: done
+Erledigt: 2026-12-08 – umgesetzt durch die Begutachtung (ECO-ARC-0038 §3b), Punkte 1, 2 und 4; Punkt 3 (Wu et al.) unverändert.
 Datum: 2026-12-07
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-07-OTA-TEC-0086-2026-DE.md`
