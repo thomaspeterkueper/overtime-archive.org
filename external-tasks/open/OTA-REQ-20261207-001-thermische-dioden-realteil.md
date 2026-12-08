@@ -1,11 +1,12 @@
 # OTA-REQ-20261207-001 – OTA-TEC-0029-2026-DE (Thermische Dioden und nichtreziproke Wärmeströme): Realteil korrigieren, später auf Verweis nach KUE kürzen
 
-Status: open
+Status: open (Punkt A umgesetzt, B wartet auf KUE-Merge, C wartet auf Thomas)
 Datum: 2026-12-07
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-07-OTA-TEC-0029-2026-DE.md`
 Zuordnung: Teile nach KUE – Abschnitte I (Kirchhoff, Lorentz-Reziprozität), II (Experimente) und III (Mechanismus) sind ein werkneutrales Realdossier ohne KUE-Gegenstück. Neues KUE-Dokument per `kueper.com/external-tasks/open/EXT-OTA-KUE-20261207-001.md`. IV (Roadmap [S]), V (AVI/χ-Feld [T]), VI, VIII ([F]), VII ([R/S]-Tabelle) und Kernaussagen 4–7 bleiben OTA. AVI und χ-Feld wandern nicht nach KUE.
 Voraussetzung: Punkt A sofort umsetzbar (nur [R]-Abschnitte und Quellen). Punkt B erst, wenn das KUE-Dokument aus EXT-OTA-KUE-20261207-001 in `kueper.com/main` gemergt ist (Signatur dort vergeben, im Folgenden `KUE-SCI-NNNN`). Punkt C: **Claude-Status: wartet auf Thomas** (kuratorische Anmerkung und KN-02).
+Teilweise erledigt: 2026-12-08 (Claude, Begutachtung nach ECO-ARC-0038 §3b) – Punkt A (1–7) umgesetzt in OTA-TEC-0029-2026-DE v1.2; KN-02 und Kurator-Anmerkung unverändert. Offen: B (KUE-Dokument aus EXT-OTA-KUE-20261207-004 noch nicht in `kueper.com/main`) und C (wartet auf Thomas).
 Erfasst den Eintrag zu OTA-TEC-0029-2026-DE aus `OTA-REQ-20261106-quellenpruefung.md` (1 ungeprüft: Ingenieur.de 2026) – am 2026-12-07 bestätigt.
 
 ## Anlass
