@@ -1,6 +1,8 @@
 # OTA-REQ-20261207-003 – OTA-SCI-0092-2026-DE (Fast Radio Bursts – Baryonenverteilung): Realteil auf Verweis nach KUE-SCI-0192 kürzen
 
-Status: open
+Status: done
+Erledigt: 2026-12-08 (Claude, Ökosystem-Kreislauf)
+Umgesetzt: OTA-SCI-0092-2026-DE v1.1, Punkte 1–4; Kurzfassung als [R/T] statt [R] gekennzeichnet (nicht stärker als KUE), Legende in §1 entsprechend ergänzt; §6–10 und §12 unverändert.
 Datum: 2026-12-07
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-07-OTA-SCI-0092-2026-DE.md`
