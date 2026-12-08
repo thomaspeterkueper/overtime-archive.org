@@ -41,3 +41,7 @@ A provisional sizing case uses ~25 t dry + ~8 t payload/crew provisions and give
 3. Do not reuse CYGNUS RL-25 as Pioneer landing engine without a new landing-throttle/geometry closure.
 4. Preserve exact dry/wet mass, engine count, tank volume, reserve and surface-stay duration as open until requirements are fixed.
 5. Preserve Variant C (separable transfer + lander) as contingency if the integrated design fails later mass/landing closure.
+
+## OTA-Zwischenentscheidung — 2026-12-08
+
+OTA-TEC-0092 v1.3 (`dbcc0e07fbd66e8680b47e71fe032666777877b8`) übernimmt Variante B bedingt. Die Chronologie und Identität des frühen Serviceknotens bleiben offen. NXU-Rückfrage: `external-tasks/open/EXT-OTA-NXU-20261208-pioneer-service-node-chronology.md` im Repository noxia-universe (Commit 44fac825664e305a17d4cc5533dee28fca6a288a). Dieser Request bleibt bis zur Chronologieentscheidung offen. Keine Gateway-Rückdatierung und keine kanonischen Massenwerte.
