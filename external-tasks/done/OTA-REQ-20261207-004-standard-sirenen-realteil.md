@@ -1,6 +1,8 @@
 # OTA-REQ-20261207-004 – OTA-SCI-0093-2026-DE (Standard-Sirenen – Umgebungsbeschleunigung): Realteil nach KUE-Merge auf Grundinformation und Verweis kürzen
 
-Status: open
+Status: done
+Erledigt: 2026-12-08 (Claude, Ökosystem-Kreislauf)
+Umgesetzt: OTA-SCI-0093-2026-DE v1.1, Punkte 1–4, Verweis auf KUE-SCI-0256-2026-DE; §5–9 und „Fassungen“ unverändert.
 Datum: 2026-12-07
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-07-OTA-SCI-0093-2026-DE.md`
