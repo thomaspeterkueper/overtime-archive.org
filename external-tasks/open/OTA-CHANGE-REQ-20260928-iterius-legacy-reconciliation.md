@@ -89,3 +89,8 @@ An older document labelled canonical does not automatically override a newer pri
 ## Standing process
 
 Whenever a future audit discovers a material inconsistency in an older document, create a concrete change request for that legacy document in addition to documenting the new target state.
+
+
+## Zwischenstand 2026-12-09
+
+ORG-0002 v1.3 (761949e4), BIO-0009 v1.1 (fdba1037), RED-0017 v1.4 (c4706e4c), TEC-0025-2091 v1.1 (839b1815): Altwerte quarantänisiert bzw. Gültigkeitshinweise ergänzt. BIO-0010 bereits ARCHIVIERT; aktiver Nachfolger BIO-0037-2092 setzt Iteratio Prime Alpha, Sektor B, SYELP 2092 und anderen Vater; B-12/2091-Audit darf nicht ungeprüft auf diese jüngere Biografie übertragen werden. TEC-0025-2050 enthält lediglich einen ORG-0002-Verweis und eigenständige 72-h-Angaben (Transit/Wartung/Streik), nicht die Dauer der Großen Stille. Weitere Abhängigkeiten und NXU-Identitäts-/Epochenabgleich offen. Originalmanuskript nicht erneut eingesehen. Request bleibt offen.
