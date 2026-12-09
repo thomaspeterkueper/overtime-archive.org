@@ -1,6 +1,6 @@
 # OTA-REQ-20261208-004 – OTA-SCI-0099-2026-DE (Károlyházy-Dekohärenzmodell): Befund präzisieren
 
-Status: open
+Status: done
 Datum: 2026-12-08
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-08-OTA-SCI-0099-2026-DE.md`
@@ -18,3 +18,9 @@ Der Befund stimmt mit arXiv:2601.00651v1 überein (R_K > 4,64 m bei 95 % gegen R
 3. Versionssprung auf v1.1 (Frontmatter); am Dokumentende: „Revisionsvermerk <Datum>: v1.1 – Annahmen und Messdaten des Ausschlusses ergänzt (OTA-REQ-20261208-004).“
 
 „Evidenzgrenze“, Triggerprüfung, AVI-Retention und Fazit bleiben wörtlich.
+
+## Erledigt
+
+Status: done
+Erledigt: 2026-12-09 (Claude, Ökosystem-Kreislauf)
+Umgesetzt: OTA-SCI-0099-2026-DE v1.1 mit dem Wortlaut des Requests. Originale in diesem Lauf nicht erneut geöffnet (Abruf nicht freigegeben); Angaben nach dem Prüfbericht vom 2026-12-08.

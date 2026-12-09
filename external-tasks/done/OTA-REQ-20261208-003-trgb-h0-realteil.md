@@ -1,6 +1,6 @@
 # OTA-REQ-20261208-003 – OTA-SCI-0094-2026-DE (Lokale Zustandsrekonstruktion und H0): Realteil nach KUE-Ergänzung auf Grundinformation kürzen
 
-Status: open
+Status: done
 Datum: 2026-12-08
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-08-OTA-SCI-0094-2026-DE.md`
@@ -19,3 +19,9 @@ Der Realteil stimmt mit arXiv:2609.29996 (v1, 24.09.2026) überein. Er gehört n
    Die Abschnittsnummern 4–12 bleiben.
 2. §12: „Realgrundlage: `DOC:KUE:KUE-SCI-0198-2026-DE`.“ voranstellen.
 3. Versionssprung auf v1.1 (Frontmatter, Kopfzeilen „Version“ und „Stand“); am Ende „## Revisionsverlauf – <Datum>: v1.1 – Realteil §2–3 nach DOC:KUE:KUE-SCI-0198-2026-DE ausgelagert (OTA-REQ-20261208-003).“
+
+## Erledigt
+
+Status: done
+Erledigt: 2026-12-09 (Claude, Ökosystem-Kreislauf)
+Umgesetzt: OTA-SCI-0094-2026-DE v1.1; KUE-Ergänzung liegt als KUE-SCI-0198-2026-DE v0.3 vor. AVI-Abschnitte wörtlich unverändert.
