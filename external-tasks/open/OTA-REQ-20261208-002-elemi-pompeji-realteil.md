@@ -1,11 +1,12 @@
 # OTA-REQ-20261208-002 – OTA-SCI-0066-2026-DE (Elemi-Harz): Wiedergabe der Pompeji-Studie korrigieren, Limes-Route als Setzung kennzeichnen, später auf Verweis nach KUE kürzen
 
-Status: open
+Status: open (Punkt A umgesetzt, B wartet auf KUE-Merge, C wartet auf Thomas)
 Datum: 2026-12-08
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-08-OTA-SCI-0066-2026-DE.md`
 Zuordnung: Teile nach KUE – Abschnitt I (Studie, Botanik, Gefäß) ist werkneutral, ein KUE-Gegenstück fehlt (neu per `kueper.com/external-tasks/open/EXT-OTA-KUE-20261208-002.md`). II–VI (Molekülweg, Okuruuo, Otjize, Romanszenen, Notizen) bleiben OTA.
 Voraussetzung: Punkt A sofort umsetzbar (nur [R]-Wiedergabe der Studie). Punkt B erst, wenn das KUE-Dokument aus EXT-OTA-KUE-20261208-002 in `kueper.com/main` liegt (im Folgenden `KUE-XXX-NNNN`). Punkt C: **Claude-Status: wartet auf Thomas** (Weltlogik des Elemi-Bogens).
+Teilweise erledigt: 2026-12-09 (Claude, Begutachtung nach ECO-ARC-0038 §3b) – A (1–7) umgesetzt in OTA-SCI-0066-2026-DE v1.2; II–VI unverändert. Offen: B (KUE-Dokument aus EXT-OTA-KUE-20261208-002 noch nicht in `kueper.com/main`) und C (wartet auf Thomas).
 
 ## Anlass
 
