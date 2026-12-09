@@ -1,11 +1,12 @@
 # OTA-REQ-20261208-001 – OTA-SCI-0046-2026-DE (Neuronales Monitoring: EEG und UPE): UPE-Realteil auf Verweis nach KUE-SCI-0175 kürzen, Studienangaben korrigieren
 
-Status: open
+Status: open (Punkte A und B umgesetzt, Punkt C wartet auf Thomas)
 Datum: 2026-12-08
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-08-OTA-SCI-0046-2026-DE.md`
 Zuordnung: KUE-Gegenstück vorhanden – Teil II (2.1–2.3) ist durch `DOC:KUE:KUE-SCI-0175-2026-DE` (v0.2.1, vor allem §III, §IV, §IVa) abgedeckt. Teil I (EEG-Grundlagen) ist kurzes Lehrbuchwissen und bleibt als Grundinformation. Teile III–V, DE-Protokoll, Λ-Profiling und alle kuratorischen Notizen bleiben OTA.
 Voraussetzung: Punkte A und B sofort umsetzbar (KUE-SCI-0175 v0.2.1 liegt in `kueper.com/main`). Grundlage für die Markerteilung ist die Entscheidung von Thomas vom 2026-11-06 in `external-tasks/done/OTA-REQ-20261106-biophotonen-kopf-korrektur.md` (pEEG bleibt im Kanon als künftige Technik [S→F], nicht als Fortsetzung eines heutigen Befunds). Punkt C: **Claude-Status: wartet auf Thomas**.
+Teilweise erledigt: 2026-12-09 (Claude, Begutachtung nach ECO-ARC-0038 §3b) – A und B (1–5) umgesetzt in OTA-SCI-0046-2026-DE v1.1; kuratorische Notizen, 3.2 und 4.2 unverändert. Offen: C (wartet auf Thomas).
 
 ## Anlass
 
