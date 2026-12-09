@@ -168,7 +168,8 @@ const reviews = [
     title: 'Iterius Prime — Kolonie-Struktur & Sektoreneinteilung',
     reviewedAt: '2026-10-06T07:41:00+02:00',
     expectedSummary: 'Iterius Prime — KI-Organisation 2091, NOXIA-Universum.',
-    summary: 'Organisationsdokument zu Iterius Prime 2091: vertikale Lavaröhrenstruktur, Sektoreneinteilung, Bevölkerung sowie die klassifizierten Bereiche 7-Tief und Omega im NOXIA-Universum.',
+    // v1.3 (Thomas, 09.12.2026, 761949e): Iterius-Altfassung quarantänisiert, Summary bewusst neu gefasst.
+    summary: 'Revidierter Organisationsrahmen Iterius Prime 2091: ca. 5.000 Einwohner, mehrkernige Untergrundstadt; historische Organisationsfassung ausdrücklich quarantänisiert.',
     relations: ['OTA-ORG-0001-2079-DE','OTA-HIS-0003-2087-DE','OTA-BIO-0007-2025-DE'],
   },
   {
