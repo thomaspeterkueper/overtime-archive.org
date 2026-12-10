@@ -1,6 +1,6 @@
 # OTA-REQ-20261209-003 – OTA-SCI-0120-2026-DE (LHCb: B⁰→μ⁺μ⁻): Realteil auf Verweis nach KUE-SCI-0205 kürzen
 
-Status: open
+Status: done
 Datum: 2026-12-09
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-09-OTA-SCI-0120-2026-DE.md`
@@ -20,3 +20,11 @@ Die Angaben stimmen mit der Fachquelle überein (arXiv:2611.00230v1, bei Physica
 4. Frontmatter `relatedDocuments` unverändert; Version v1.1; am Ende „## Revisionsvermerk – <Datum> (v1.1): Realteil nach DOC:KUE:KUE-SCI-0205-2026-DE ausgelagert (OTA-REQ-20261209-003).“
 
 Alle anderen Abschnitte bleiben wörtlich.
+
+## Erledigt
+
+2026-12-10 (Claude, Ökosystem-Kreislauf).
+
+## Umgesetzt
+
+`src/content/documents/OTA-SCI-0120-2026-DE.md` v1.1: Befund auf Kurzfassung mit Verweis auf `DOC:KUE:KUE-SCI-0205-2026-DE` §2.3 gekürzt, arXiv:2611.00230 als erster Provenienzpunkt, offene Prüfpunkte 1 und 2 angepasst, Revisionsvermerk ergänzt. Übrige Abschnitte wörtlich.
