@@ -13,7 +13,8 @@ const reviews = [
     epistemicStatus: '["R", "T", "S", "F"]',
     legacyRelations: ['OTA-TEC-0027-2091-DE', 'OTA-TEC-0028-2025-DE'],
     explicitRelations: ['OTA-SCI-0019-2025-DE', 'OTA-RED-0012-2171-DE', 'OTA-BIO-0010-2025-DE', 'OTA-TEC-0025-2091-DE'],
-    sentinels: ['2030–2100', 'χ-Feld-Resonatoren', 'ε(λ,θ) = α(λ,θ)', 'fließen', '→'],
+    // v1.3 (OTA-REQ-20261207-001 B): Realteil I–III nach KUE-SCI-0257-2026-DE ausgelagert; Formel-Sentinel ersetzt.
+    sentinels: ['2030–2100', 'χ-Feld-Resonatoren', 'KUE-SCI-0257-2026-DE', 'fließen', '→'],
   },
   {
     signature: 'OTA-SCI-0035-2026-DE',
