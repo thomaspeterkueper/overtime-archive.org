@@ -1,6 +1,6 @@
 # OTA-REQ-20261209-001 – OTA-SCI-0121-2026-DE (Magnetokalorische Kühlung): Anwendungsstand korrigieren, später zum Brückendokument kürzen
 
-Status: open
+Status: open (Punkt A umgesetzt; B wartet auf KUE-Merge, C auf Thomas)
 Datum: 2026-12-09
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-09-OTA-SCI-0121-2026-DE.md`
@@ -31,3 +31,8 @@ B. **Nach KUE-Merge (ECO-ARC-0038 §3a):** I–IV ersetzen durch:
    Anmerkung des Kurators, Querverbindungen und Revisionsverlauf bleiben. Versionssprung mit Vermerk „Realteil nach DOC:KUE:… ausgelagert“.
 
 C. **Claude-Status: wartet auf Thomas** – Anmerkung des Kurators: „relevant für jedes geschlossene technische System, in dem Leckage, Nachschub oder bewegte Fluide ein Problem darstellen“. Bewegte Fluide bleiben nötig. Vorschlag: „… in dem Leckage oder Nachschub von Kältemittel ein Problem darstellt“.
+
+## Umsetzungsstand
+
+- Festgestellt 2026-12-11 (Claude, Begutachtung nach ECO-ARC-0038 §3b): Punkt A ist bereits am 2026-12-09 in OTA-SCI-0121-2026-DE v1.2 umgesetzt (Commit 78f11ca, „Revisionsnachtrag v1.2“); hier nur nachgetragen.
+- Punkt B offen: KUE-Dokument aus EXT-OTA-KUE-20261209-001 liegt noch nicht in `kueper.com/main`. Punkt C wartet auf Thomas.

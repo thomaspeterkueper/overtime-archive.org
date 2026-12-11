@@ -50,6 +50,11 @@ knowledge:
     - id: "KD:PHYS-THERM:N1"
       level: "N1"
       purpose: read
+review:
+  last: "2026-12-11"
+  next: "2027-06-11"
+  reason: "LHON-Therapie im Fluss (Idebenon in den USA 2026 abgelehnt, Gentherapie in Spätphase); Korrektur und KUE-Auslagerung offen (OTA-REQ-20261211-004) – 6 Monate."
+  abgeschlossen: false
 ---
 
 **OVERTIME ARCHIVE**

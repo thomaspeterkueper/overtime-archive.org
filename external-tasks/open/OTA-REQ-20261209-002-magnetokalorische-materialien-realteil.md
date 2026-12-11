@@ -1,6 +1,6 @@
 # OTA-REQ-20261209-002 – OTA-SCI-0122-2026-DE (Magnetokalorische Materialien): Kennwerte und Quellen korrigieren, später zum Brückendokument kürzen
 
-Status: open
+Status: open (Punkt A umgesetzt; B wartet auf KUE-Merge, C auf Thomas)
 Datum: 2026-12-09
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-09-OTA-SCI-0122-2026-DE.md`
@@ -33,3 +33,8 @@ B. **Nach KUE-Merge (ECO-ARC-0038 §3a):** I–IV ersetzen durch:
    Anmerkung des Kurators, V (Temenon), Querverbindungen und Revisionsverlauf bleiben wörtlich. Versionssprung mit Vermerk.
 
 C. **Claude-Status: wartet auf Thomas** – V sagt, Temenon sei nur als Begriff bekannt. Mit OTA-SCI-0084-2163-EN und OTA-SCI-0085-2164-EN liegen inzwischen Temenon-Dokumente im Archiv. Soll die Verbindung geprüft oder der Abschnitt gestrichen werden?
+
+## Umsetzungsstand
+
+- Festgestellt 2026-12-11 (Claude, Begutachtung nach ECO-ARC-0038 §3b): Punkt A ist bereits am 2026-12-09 in OTA-SCI-0122-2026-DE v1.2 umgesetzt (Commit 34e7280, „Revisionsnachtrag v1.2“); hier nur nachgetragen.
+- Punkt B offen: KUE-Dokument aus EXT-OTA-KUE-20261209-001 liegt noch nicht in `kueper.com/main`. Punkt C wartet auf Thomas.
