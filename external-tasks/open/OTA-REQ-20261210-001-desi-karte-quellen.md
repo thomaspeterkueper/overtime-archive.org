@@ -1,6 +1,6 @@
 # OTA-REQ-20261210-001 – OTA-SCI-0123-2026-DE (Die große Karte – DESI Legacy Imaging Surveys): Realanker belegen, Werkverweise und Status klären
 
-Status: open
+Status: open (Punkt A umgesetzt, Punkt B wartet auf Thomas)
 Datum: 2026-12-10
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-10-OTA-SCI-0123-2026-DE.md`
@@ -26,3 +26,8 @@ B. **Claude-Status: wartet auf Thomas**
 ## Nicht Teil dieses Requests
 
 II (kanonische Einordnung [F]), KN-01, III (symbolische Lesart) und der alte Revisionsverlauf bleiben wörtlich.
+
+## Umsetzungsstand
+
+- Teilweise erledigt: 2026-12-11 (Claude, Begutachtung nach ECO-ARC-0038 §3b) – Punkt A (1–4) umgesetzt in OTA-SCI-0123-2026-DE v1.1, Wortlaut wie vorgeschlagen; II, KN-01, III und alter Revisionsverlauf unverändert.
+- Punkt B bleibt offen (wartet auf Thomas: Werkverweise, Status).
