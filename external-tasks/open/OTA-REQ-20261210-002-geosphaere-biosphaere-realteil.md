@@ -1,6 +1,6 @@
 # OTA-REQ-20261210-002 – OTA-SCI-0125-2026-DE (Geosphäre und Biosphäre): Realteil nach KUE auslagern
 
-Status: open
+Status: open (Punkt A umgesetzt, Punkt B wartet auf KUE-Merge)
 Datum: 2026-12-10
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-10-OTA-SCI-0125-2026-DE.md`
@@ -23,3 +23,8 @@ B. **Nach KUE-Merge (ECO-ARC-0038 §3a):** Die Abschnitte „Forschungsanker und
 ## Nicht Teil dieses Requests
 
 „Beobachtungsvertrag“ und „NOXIA/SSF-Anschluss“ bleiben wörtlich.
+
+## Umsetzungsstand
+
+- Teilweise erledigt: 2026-12-11 (Claude, Begutachtung nach ECO-ARC-0038 §3b) – Punkt A umgesetzt in OTA-SCI-0125-2026-DE v0.2. DOI 10.1016/j.epsl.2026.120330 über die Crossref-API bestätigt (Titel, Band 695, Artikel 120330); Nature-Studie mit „(Zuordnung ungeprüft)“ versehen.
+- Punkt B offen: KUE-Dokument aus dem genannten KUE-Request liegt noch nicht in `kueper.com/main`.
