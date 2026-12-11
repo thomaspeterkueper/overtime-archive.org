@@ -1,6 +1,6 @@
 # OTA-REQ-20261210-004 – OTA-SCI-0089-2026-DE (Human Adaptation by Gravity Environment): Realstand mit Verweis auf KUE-SCI-0187 verankern
 
-Status: open
+Status: done
 Datum: 2026-12-10
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-10-OTA-SCI-0089-2026-DE.md`
@@ -25,3 +25,11 @@ Seit Erstellung des Dossiers liegen erstmals Dosis-Wirkungs-Daten zu künstliche
 ## Wirkung
 
 Keine Abweichung, die KUE fehlt: KUE-SCI-0187 enthält MHU-8 bereits (§VIII, Quelle 23).
+
+## Erledigt
+
+2026-12-11 (Claude, Ökosystem-Kreislauf).
+
+## Umgesetzt
+
+`src/content/documents/OTA-SCI-0089-2026-DE.md` v1.1: §2 um MHU-8-Satz mit [R]/[OFFEN] und Verweis auf `DOC:KUE:KUE-SCI-0187-2026-DE` ergänzt, §12 erster Punkt auf `DOC:KUE:KUE-SCI-0187-2026-DE` (kueper.com) umgestellt, Revisionsvermerk ergänzt. §1, §3–§11 und §13 wörtlich.
