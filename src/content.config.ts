@@ -32,6 +32,8 @@ const documents = defineCollection({
     language: z.enum(['DE', 'EN']),
     version: z.string().default('v1.0'),
     status: z.enum(['AKTIV', 'ARCHIVIERT', 'ENTWURF', 'GESPERRT']).default('AKTIV'),
+    // Publication availability is independent of editorial status.
+    publicationStatus: z.enum(['PUBLIC', 'RESERVED']).optional(),
     accessLevel: z.number().int().min(0).max(5).default(0),
     epistemicStatus: z.array(z.string()),
     universe: z.array(z.string()).optional(),
