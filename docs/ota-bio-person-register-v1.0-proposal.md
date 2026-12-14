@@ -24,6 +24,9 @@ Lebenszeit (auch relative/ungefähre Ereignisse), Werk-/Erzählzeit, tatsächlic
 ## Status und Veröffentlichung
 Pro Aussage unterscheiden: bestätigt, im Werk belegt, Entwurf, offen, verworfen. Fiktionalität ist davon unabhängig; auch bestätigte fiktive Aussagen bleiben fiktiv. Keine Übernahme realer Vorbilder als Identität, keine Kontaktanzeigen, Originalbilder, Handles oder Kontaktdaten. Private Autorennotizen, nicht freigegebene Biografie und Spoiler bleiben in privater Authoring-Stufe. Öffentliches Git ist öffentlich, auch bei ENTWURF oder accessLevel > 0. Nur ausdrücklich freigegebene Inhalte in die öffentliche Archivprojektion.
 
+## Vorgemerkte Dokumente
+`publicationStatus: RESERVED` ist unabhängig vom redaktionellen `status`. Signatur, Titel und ausdrücklich freigegebene Metadaten bleiben öffentlich auffindbar. Die öffentliche Datei enthält keinen Volltext; die Website zeigt eine neutrale Vormerkungsnachricht und der Suchindex keinen Dokumenttext. Freigabe erfordert einen bewussten Export; das öffentliche Repository ist keine Zugriffskontrolle. Weitere Publikationszustände (EMBARGOED, RESTRICTED, REDACTED) bleiben ein getrennt zu prüfender Ausbau; bestehendes redacted bleibt unverändert. Pilot: OTA-BIO-0039-2026-DE.
+
 ## Rollout
 - Bestehende BIO-Reihe inventarisieren, Identitäten und Alias-/Variantenkandidaten zur KG-Prüfung vorbereiten.
 - Private Personendossiers als OTA-Exportentwürfe vorbereiten; nach Freigabe eindeutige BIO-Signatur, KG-Mapping und Archivaufnahme.
