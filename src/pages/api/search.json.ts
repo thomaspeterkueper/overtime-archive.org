@@ -42,10 +42,11 @@ export const GET: APIRoute = async () => {
 
   const index = docs.map(doc => {
     const restricted = (doc.data.accessLevel ?? 0) > 0 || doc.data.redacted;
+    const reserved = doc.data.publicationStatus === 'RESERVED';
     const rawBody = typeof (doc as any).body === 'string' ? (doc as any).body : '';
     const canonicalTitle = doc.data.title ?? doc.data.signature;
     const genericTitle = canonicalTitle === doc.data.signature || /^OTA-[A-Z]+-[A-Z0-9-]+$/i.test(canonicalTitle);
-    const extractedTitle = genericTitle ? explicitDocumentTitle(rawBody) : '';
+    const extractedTitle = genericTitle && !reserved ? explicitDocumentTitle(rawBody) : '';
     const displayTitle = extractedTitle || canonicalTitle;
 
     return {
@@ -54,7 +55,8 @@ export const GET: APIRoute = async () => {
       displayTitle: restricted ? '[GESPERRT]' : displayTitle,
       titleEvidence: restricted ? null : (extractedTitle ? 'explicit-labeled-field' : 'canonical'),
       summary: restricted ? null : (doc.data.summary ?? ''),
-      text: restricted ? '' : searchableBody(rawBody),
+      text: restricted || reserved ? '' : searchableBody(rawBody),
+      publicationStatus: doc.data.publicationStatus ?? null,
       series: doc.data.series,
       year: doc.data.year,
       lang: doc.data.language,
