@@ -1,6 +1,6 @@
 # OTA-REQ-20261210-003 – OTA-SCI-0126-2026-DE (Mykologie, Substratentwicklung und Ecopoiesis): Beleg präzisieren, Realanker nach KUE auslagern
 
-Status: open
+Status: open (Punkt A umgesetzt; B wartet auf KUE-Merge, C auf Thomas)
 Datum: 2026-12-10
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-10-OTA-SCI-0126-2026-DE.md`
@@ -25,3 +25,7 @@ C. **Claude-Status: wartet auf Thomas** – Satz „Sauerland-Kaiserling (Amanit
 ## Nicht Teil dieses Requests
 
 „Bestehende Architektur“, „Ecopoiesis – vorgeschlagene Reifestufen“ und „Betriebsvertrag“ bleiben wörtlich.
+
+## Bearbeitungsstand
+
+- 2026-12-16 (Claude, Begutachtung nach ECO-ARC-0038 §3b): **Punkt A umgesetzt** in OTA-SCI-0126-2026-DE v0.2, Wortlaut wie vorgeschlagen; übrige Abschnitte unverändert. Offen: B (KUE-Dokument aus `EXT-OTA-KUE-20261209-geobiosphere-mycology-real-review.md` noch nicht in `kueper.com/main`) und C (wartet auf Thomas).
