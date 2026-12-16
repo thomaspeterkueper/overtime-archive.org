@@ -1,6 +1,6 @@
 # OTA-REQ-20261211-001 – OTA-SCI-0013-2025-DE (Frequenz-Sensitivität): Kennzeichnung der Schwerkraft-Tabelle und der Cochlea-Hypothese
 
-Status: open
+Status: open (A.1 umgesetzt; A.2 und B warten auf Thomas)
 Datum: 2026-12-11
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-11-OTA-SCI-0013-2025-DE.md`
@@ -25,3 +25,7 @@ B. **Claude-Status: wartet auf Thomas** – 2.2, Unterzeile „*[S] Spekulativ -
 ## Wirkung
 
 Nur OTA-intern.
+
+## Bearbeitungsstand
+
+- 2026-12-16 (Claude, Begutachtung nach ECO-ARC-0038 §3b): **A.1 umgesetzt** in OTA-SCI-0013-2025-DE v1.4 (A.3 sinngemäß: Versionssprung und Revisionsvermerk nur für A.1). **A.2 nicht umgesetzt:** Der Beleg soll in die Kuratornotiz unter Tabelle 2.1 eingefügt werden; kuratorische Notizen ändert die Umsetzung nach §3b nur mit einer Entscheidung von Thomas. **Claude-Status: wartet auf Thomas** (A.2: Einfügung in die Kuratornotiz freigeben? und B).
