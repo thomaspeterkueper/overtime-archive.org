@@ -1,6 +1,6 @@
 # OTA-REQ-20261211-004 – OTA-SCI-0048-NACHTRAG-2026-DE (Λ-Ergänzungsmodule): LHON- und Arzneimittelangaben korrigieren, UPE-Sockel auf KUE verweisen
 
-Status: open
+Status: open (Punkt A umgesetzt; B wartet auf KUE-Merge, C auf Thomas)
 Datum: 2026-12-11
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-11-OTA-SCI-0048-NACHTRAG-2026-DE.md`
@@ -32,3 +32,7 @@ C. **Claude-Status: wartet auf Thomas** – Reale Wirkstoffe als Λ-FSS-Risiko (
 ## Wirkung
 
 - `kueper.com`: EXT-OTA-KUE-20261211-002 (neues KUE-Dokument LHON und Arzneimittel).
+
+## Umsetzungsstand
+
+- 2026-12-18 (Claude, Begutachtung nach ECO-ARC-0038 §3b): **Punkt A umgesetzt** in OTA-SCI-0048-NACHTRAG-2026-DE v1.1. Offen bleiben B (KUE-Dokument aus EXT-OTA-KUE-20261211-002 liegt noch nicht in `kueper.com/main`) und C (**Claude-Status: wartet auf Thomas**).
