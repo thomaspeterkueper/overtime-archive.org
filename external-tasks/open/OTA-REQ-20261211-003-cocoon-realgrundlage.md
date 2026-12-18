@@ -1,6 +1,6 @@
 # OTA-REQ-20261211-003 – OTA-TEC-0033-2026-DE (Cocoon-System): Vibrationswerte nachrechnen, Evidenzlage nennen, später auf KUE verweisen
 
-Status: open
+Status: open (Punkt A umgesetzt; B wartet auf Thomas, C auf KUE-Merge)
 Datum: 2026-12-11
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-11-OTA-TEC-0033-2026-DE.md`
@@ -35,3 +35,7 @@ Frontmatter `version` auf v1.1 (wie Kopf und Revisionstabelle), `title` von der 
 ## Wirkung
 
 - `kueper.com`: EXT-OTA-KUE-20261211-001 (Evidenzübersicht).
+
+## Umsetzungsstand
+
+- 2026-12-18 (Claude, Begutachtung nach ECO-ARC-0038 §3b): **Punkt A umgesetzt** in OTA-TEC-0033-2026-DE v1.2. Offen bleiben B (**Claude-Status: wartet auf Thomas**) und C (KUE-Dokument aus EXT-OTA-KUE-20261211-001 liegt noch nicht in `kueper.com/main`).
