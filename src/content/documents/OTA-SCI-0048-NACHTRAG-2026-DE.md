@@ -5,7 +5,7 @@ series: "SCI"
 seriesNumber: 48
 year: 2026
 language: "DE"
-version: "v1.0"
+version: "v1.1"
 status: "AKTIV"
 accessLevel: 0
 epistemicStatus: ["R", "T", "S", "F"]
@@ -74,7 +74,7 @@ Nachtrag zu OTA-SCI-0048-2031-DE
 | **Feld**           | **Inhalt**                                                                                       |
 |--------------------|--------------------------------------------------------------------------------------------------|
 | Dokument-ID        | OTA-SCI-0048-NACHTRAG-2026-DE                                                                   |
-| Version            | v1.0                                                                                             |
+| Version            | v1.1                                                                                             |
 | Erstellt           | 2026-02-28                                                                                       |
 | Kategorie          | SCI — Scientific Document Series · Nachtrag                                                     |
 | Ergänzt            | OTA-SCI-0048-2031-DE (Λ-Haplogruppe: Klinische Kodierung 2031)                                 |
@@ -115,15 +115,14 @@ Nachtrag zu OTA-SCI-0048-2031-DE
 
 ### A.1 Realweltlicher Sockel [R]
 
-Ultra-schwache Photonenemission ist heute mit gekühlten EMCCD-/ICCD-Kameras
-oder Photomultipliern in abgeschirmten Setups messbar — als Ganzkörper- oder
-Kopfscanning mit anatomisch reproduzierbaren Verteilungsmustern. Brain-UPE/pEEG-
-Protokolle zeigen, dass Gehirn-UPE spektral und entropisch vom Hintergrund
-unterscheidbar ist, auf Stimulation reagiert und mit EEG-Rhythmen korreliert.
+Ultraschwache Photonenemission des Menschen ist mit gekühlten Kameras oder
+Photomultipliern in völliger Dunkelheit messbar. Ob am Kopf gemessene Signale
+Hirnaktivität abbilden, ist strittig. `[R]`/`[H]` Stand, Werte und Quellen:
+`DOC:KUE:KUE-SCI-0175-2026-DE`.
 
-**Realweltliche Basisparameter [R]:**
+**Bezugswerte der Λ-Setzung [S] (ohne Literaturbeleg):**
 
-| Parameter | Normwert (Literatur) | Messtechnik |
+| Parameter | Bezugswert | Messtechnik |
 |-----------|---------------------|-------------|
 | Gesamtintensität Kopf | ~200–800 Photonen/s·cm² | EMCCD, abgedunkelter Raum |
 | Kopfanteil an Körper-UPE | ~28–32% | Anatomische Verteilungsstudie |
@@ -224,7 +223,7 @@ was ein Arzt sieht, bevor er die molekulare Bestätigung hat.
 | **Geschlechtspenetranz** | Männer 40–50%, Frauen 10–15% | Frauen häufiger manifest (12,3% vs. 4,1% männliche Λ-Träger, RESONANZ-Studie) |
 | **Diagnostik** | Ophthalmoskopie, OCT, VEP, Gesichtsfeld, mtDNA-Test (ND1/4/6-Primärmutationen) | Λ-piRNA-Panel, mtDNA-Λ-Signatur (andere Varianten-Kombination), UPE, Neurofrequenz-Provokation |
 | **Therapeutisches Ziel** | Sehnerv schützen, Visusverlust verlangsamen | Mitochondriale Resonanz stabilisieren, Überempfindlichkeit regulieren |
-| **Primäre Pharmakotherapie** | Idebenon (zugelassen), CoQ10 | Mg²⁺ i.v., CoQ10, NAC bei DS-Grad II+ |
+| **Primäre Pharmakotherapie** | Idebenon (EU-Zulassung 2015; USA: Complete Response Letter der FDA 2026), CoQ10 | Mg²⁺ i.v., CoQ10, NAC bei DS-Grad II+ |
 
 ### B.3 Koinzidenz-Szenario [T→S]
 
@@ -258,24 +257,29 @@ bestehender Charakterkanon.
 
 2021 wurden zwei Kinder (8 und 11 Jahre) mit fokaler Epilepsie beschrieben,
 die kurz nach Beginn von Sulthiame (STM) einen akuten Visusverlust entwickelten.
-In beiden Fällen lag eine LHON-Mutation vor. In-vitro: STM reduzierte die
+In beiden Fällen lag eine LHON-Mutation vor (m.14484T>C bzw. m.3460G>A). In-vitro: STM reduzierte die
 Sauerstoffverbrauchsrate in LHON-Fibroblasten drastisch, in Kontrollfibroblasten
-kaum messbar. Das ist der mechanistische Beweis für selektive Mito-Toxizität
-bei vorbelasteten Mitochondrien.
+kaum messbar. Das ist ein In-vitro-Hinweis auf selektive Mito-Toxizität
+bei vorbelasteten Mitochondrien; ob Sulthiam den Visusverlust auslöste, halten
+die Autoren für schwer beurteilbar.
 
-**Epistemologie: [R] — publizierter klinischer Befund, peer-reviewed.**
+**Epistemologie: [R] Fallbericht (n = 2) und In-vitro-Befund · [H] Kausalität**
+
+Quelle: Reinert, M.-C. et al. (2021). *Orphanet J. Rare Dis.* 16, 64. DOI 10.1186/s13023-021-01690-y
 
 ### C.2 Substanzkategorien mit Λ-Relevanz [R für LHON / T→S für FSS-Übertragung]
 
-| Kategorie | Substanzen (Auswahl) | LHON-Status [R] | FSS-Λ-Relevanz [T→S] |
+| Kategorie | Substanzen (Auswahl) | Realer Befund [R/H] | FSS-Λ-Relevanz [T→S] |
 |-----------|---------------------|-----------------|----------------------|
-| **Antiepileptika** | Sulthiame, Valproinsäure | Dokumentierter LHON-Trigger | DS-Risiko-Verstärker bei FSS-III+ |
+| **Antiepileptika** | Sulthiame, Valproinsäure | Sulthiam: Fallbericht (Reinert 2021); Valproat: bei POLG kontraindiziert, für LHON kein Beleg genannt | DS-Risiko-Verstärker bei FSS-III+ |
 | **Antibiotika (mito-toxisch)** | Ethambutol, Linezolid, Chloramphenicol | LHON-Manifestions-Trigger | Können Λ-ETC-Kohärenz destabilisieren |
-| **Komplex-I-Inhibitoren** | Amiodaron, Metformin, Rosiglitazon, Haloperidol | Komplex-I-Hemmung dokumentiert | FSS: Tunneling-Profil-Störung theoretisch |
+| **Komplex-I-Inhibitoren** | Amiodaron, Metformin, Rosiglitazon, Haloperidol | Komplex-I-Hemmung präklinisch; klinisch laut Konsens bei Mitochondriopathien sicher einsetzbar (De Vries 2020) | FSS: Tunneling-Profil-Störung theoretisch |
 | **Komplex-III/IV/V** | Tamoxifen, Chlorpromazin | Atmungsketten-Hemmung | Sekundäre Kohärenz-Destabilisierung |
 | **Entkoppler** | Diclofenac, Fluoxetin, Propofol | OXPHOS-Entkopplung | Protonengradient-Störung = ETC-Resonanzverlust |
 | **NRTI-Antiretrovirale** | Stavudin, Didanosin (alt) | mtDNA-Depletion | Bei Λ: irreversibler Sequenzschaden theoretisch möglich |
 | **Anthrazykline** | Doxorubicin, Epirubicin | Membran + mtDNA-Schaden | Höchste Λ-Vulnerabilität — nur bei vital indizierter Therapie |
+
+*Realer Rahmen [R]: Ein internationaler Delphi-Konsens bewertet die meisten Arzneimittel bei primären Mitochondriopathien als grundsätzlich sicher, mit Einschränkungen für bestimmte Genotypen (De Vries et al. 2020, J. Inherit. Metab. Dis. 43, 800–818, DOI 10.1002/jimd.12196). Die übrigen Einträge dieser Spalte sind nicht einzeln belegt.*
 
 > **[KN-C.1] Narrative Konsequenz für EIQM 2031 [F]**
 >
@@ -288,14 +292,14 @@ bei vorbelasteten Mitochondrien.
 >
 > — T.P.K.
 
-### C.3 Protektive Substanzen [R]
+### C.3 Protektive Substanzen [R/H]
 
 Dieselbe realweltliche Evidenz benennt Schutzsubstanzen: CoQ10 und Riboflavin
 (Komplex-I-Bypass und Elektronentransfer-Stabilisierung), Vitamin B12 und
 Folsäure (mitochondriale Ein-Kohlenstoff-Metabolismus), Magnesium (ETC-
-Komplex-I-Stabilisierung, klinisch validiert). Alle sind bereits im EIQM-
-Akutprotokoll (OTA-SCI-0048, Abschnitt 5.2) enthalten. Der Nachtrag
-bestätigt ihre [R]-Basis.
+Komplex-I-Stabilisierung, klinisch nicht belegt). Alle sind bereits im EIQM-
+Akutprotokoll (OTA-SCI-0048, Abschnitt 5.2) enthalten. Ein klinischer
+Wirksamkeitsnachweis bei LHON liegt für diese Substanzen nicht vor [OFFEN].
 
 ---
 
@@ -314,6 +318,7 @@ bestätigt ihre [R]-Basis.
 | **Version** | **Datum**   | **Beschreibung** | **Autor** |
 |-------------|-------------|------------------|-----------|
 | v1.0 | 2026-02-28 | Erstfassung. Drei Module: UPE-FSS-Protokoll mit Parametertabelle, LHON/FSS-Differentialdiagnose, Zweiter-Schlag-Pharmakologie mit Sulthiame-Anker [R]. | T.P.Küper / OTA-Kurator |
+| v1.1 | 2026-12-18 | LHON-, Arzneimittel- und UPE-Angaben korrigiert, UPE-Sockel auf DOC:KUE:KUE-SCI-0175-2026-DE verwiesen (OTA-REQ-20261211-004 A). | Claude (Begutachtung) |
 
 ---
 
