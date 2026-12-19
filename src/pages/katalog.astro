@@ -43,7 +43,7 @@ const series = [...new Set(allDocs.map(d => d.data.series))].sort();
           language={doc.data.language}
           epistemicStatus={doc.data.epistemicStatus}
           accessLevel={doc.data.accessLevel}
-          status={doc.data.status}
+          status={doc.data.publicationStatus === 'RESERVED' ? 'VORGEMERKT' : doc.data.status}
           slug={doc.id}
           redacted={doc.data.redacted ?? false}
           data-series={doc.data.series}
@@ -62,7 +62,7 @@ const series = [...new Set(allDocs.map(d => d.data.series))].sort();
             <td>{doc.data.year}</td>
             <td style="color:var(--ink-faint)">{doc.data.epistemicStatus.map(e => `[${e}]`).join(' ')}</td>
             <td class={doc.data.status === 'AKTIV' ? 'status-ok' : doc.data.status === 'GESPERRT' ? 'status-red' : 'status-amr'}>{doc.data.status}</td>
-            <td style="color:var(--ink-faint)">{doc.data.accessLevel === 0 ? 'PUBLIC' : `TIER-${doc.data.accessLevel}`}</td>
+            <td style="color:var(--ink-faint)">{doc.data.publicationStatus === 'RESERVED' ? 'VORGEMERKT' : doc.data.accessLevel === 0 ? 'PUBLIC' : `TIER-${doc.data.accessLevel}`}</td>
           </tr>
         ))}
       </tbody>
