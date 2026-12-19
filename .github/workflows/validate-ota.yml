@@ -7,12 +7,99 @@ on:
       - master
 
 permissions:
-  contents: write
-  actions: write
+  contents: read
 
 jobs:
   validate-ota:
+    if: github.event_name == 'pull_request'
+    permissions:
+      contents: read
     name: Validate OTA metadata and links
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.x"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: "24"
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Validate reviewed SCI/FND curation plan
+        run: node scripts/apply-reviewed-sci-fnd-metadata.mjs --check
+
+      - name: Validate reviewed cross-series curation plan
+        run: node scripts/apply-reviewed-cross-series-metadata.mjs --check
+
+      - name: Validate Hayashi marker migration
+        run: node scripts/migrate-hayashi-markers.mjs --check
+
+      - name: Validate RED-0022 encoding and metadata repair
+        run: node scripts/repair-red0022-encoding.mjs --check
+
+      - name: Validate SCI-0048 Nachtrag legacy metadata normalization
+        run: node scripts/normalize-sci0048-nachtrag-metadata.mjs --check
+
+      - name: Validate encoding repair batch 1
+        run: node scripts/repair-encoding-batch-1.mjs --check
+
+      - name: Validate encoding repair batch 2
+        run: node scripts/repair-encoding-batch-2.mjs --check
+
+      - name: Validate encoding repair batch 3
+        run: node scripts/repair-encoding-batch-3.mjs --check
+
+      - name: Validate SCI-0031 encoding and metadata repair
+        run: node scripts/repair-sci0031-encoding.mjs --check
+
+      - name: Run OTA metadata validator
+        run: python tools/validate_ota_metadata.py .
+
+      - name: Build site and validate internal links
+        run: npm run verify
+
+      - name: Annotate explicit relation candidates
+        if: always()
+        run: node scripts/annotate-explicit-relations.mjs
+
+      - name: Analyze epistemic metadata
+        if: always()
+        run: node scripts/analyze-epistemic-metadata.mjs
+
+      - name: Publish archive quality report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ota-archive-quality
+          path: src/data/archive-quality.generated.json
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Publish epistemic quality report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ota-epistemic-quality
+          path: src/data/epistemic-quality.generated.json
+          if-no-files-found: error
+          retention-days: 30
+
+  apply-fixes:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/master'
+    permissions:
+      contents: write
+      actions: write
+    name: Validate OTA and apply reviewed fixes (master only)
     runs-on: ubuntu-latest
 
     steps:
