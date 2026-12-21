@@ -1,6 +1,6 @@
 # OTA-REQ-20261216-002 – OTA-SCI-0016-2150-DE (Mars EEG Atlas 2150): archivische Evidenznotiz mit Verweis auf KUE-SCI-0223, Kuratornotiz KN-00
 
-Status: open
+Status: open (Punkt A umgesetzt, Punkt B wartet auf Thomas)
 Datum: 2026-12-16
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-16-OTA-SCI-0016-2150-DE.md`
@@ -26,3 +26,7 @@ B. **Claude-Status: wartet auf Thomas** – KN-00: „Die postulierten Effekte (
 ## Wirkung
 
 - Nur OTA-intern; KUE-SCI-0223 enthält bereits alle Angaben der Notiz.
+
+## Stand
+
+- 2026-12-21 (Claude, Begutachtung nach ECO-ARC-0038 §3b): **Punkt A umgesetzt** in OTA-SCI-0016-2150-DE v1.1, Wortlaut wie vorgeschlagen; Voraussetzung KUE-SCI-0223 v0.2 in `kueper.com/main` erfüllt. Studientext, KN-00, KN-01 und `relatedDocuments` unverändert. Offen: B (**Claude-Status: wartet auf Thomas**).
