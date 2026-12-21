@@ -1,6 +1,7 @@
 # OTA-REQ-20261216-003 – OTA-SCI-0087-2026-DE (Kinder von Ceres): Evidenzstatus um MHU-8 (0,33 g / 0,67 g) ergänzen
 
-Status: open
+Status: done
+Erledigt: 2026-12-21
 Datum: 2026-12-16
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-16-OTA-SCI-0087-2026-DE.md`
@@ -21,3 +22,7 @@ Voraussetzung: sofort umsetzbar (nur [R]-Zeile in §11 und Quellenzeile; KUE-SCI
 ## Nicht Teil dieses Requests
 
 §1–§10 und §12 (Kanon, Engineering-Robustheitspfad, offene Fragen) bleiben wörtlich.
+
+## Erledigt
+
+- 2026-12-21 (Claude, Begutachtung nach ECO-ARC-0038 §3b): Punkte 1–3 umgesetzt in OTA-SCI-0087-2026-DE v1.3, Wortlaut wie vorgeschlagen; Voraussetzung KUE-SCI-0187 v0.5 (enthält MHU-8) in `kueper.com/main` erfüllt. §1–§10 und §12 unverändert; Revisionsvermerk am Ende von §12.
