@@ -24,6 +24,8 @@ A. **Sofort umsetzbar:** Vor „## Revisionsvermerk“ einfügen:
 
 B. **Claude-Status: wartet auf Thomas** – „CURATORIAL NOTE [R]“ → „CURATORIAL NOTE [F]“, wie in OTA-SCI-0004-2087-DE. Derselbe Marker steht auch in OTA-TEC-0015-2082-DE.
 
+- Ergänzung 2026-12-21 (Begutachtung OTA-TEC-0015-2082-DE): Punkt B gilt gleichlautend für die „CURATORIAL NOTE \[R\]“ in OTA-TEC-0015-2082-DE (Binnenereignis nach der Flucht 2087, also Setzung). Bei der Entscheidung beide Dokumente zusammen umsetzen (OTA-TEC-0015: Version v1.5 bzw. die dann nächste).
+
 ## Quellen
 
 - Spohn, T. et al. (2024): Mars Soil Temperature and Thermal Properties From InSight HP3 Data. *Geophys. Res. Lett.* 51, e2024GL108600, DOI 10.1029/2024GL108600.
