@@ -1,0 +1,15 @@
+# Astronomische Beobachtungen und Ereignisse – Forschungsaufnahme
+Stand 2026-12-13. Arbeitsdokument, keine Freigabe als kanonischer OTA-Datensatz.
+
+## TOI-2535 b
+Originalarbeit: Yee et al., ApJL 1011 L60, 10.11.2026, https://doi.org/10.3847/2041-8213/aeb4a4 . Institution: https://newsroom.ucla.edu/releases/first-known-disappearing-planet-neighbor-wobble-like-top . Medienbericht 11.12.2026: https://www.focus.de/wissen/weltraum/weltraum-verborgener-nachbar-laesst-jupitergrossen-exoplaneten-vom-himmel-verschwinden_2ac2e729-3d4c-438e-a8da-c1c36c5b708a.html .
+TESS-Beobachtungen April 2019 bis März 2026: bestätigter heißer Jupiter, Umlaufzeit ca. 8,25 Tage; Transitdauer und -zeit ändern sich, Transits verschwinden. Impact-Parameter-Änderung ca. 0,16 pro Jahr laut Abstract. Gemeinsame Modellierung von Transitzeit-/Dauervariationen und NEID-Radialgeschwindigkeiten spricht für geneigten planetaren Störkörper (gegenseitige Neigung >5 Grad laut Abstract), Knotenpräzession; Begleiter nicht direkt bestätigt, Parameter nicht eindeutig. Erneute Transits in ca. 30–50 Jahren laut UCLA-Modellprognose, keine Garantie. Der Planet existiert weiterhin. Vergleich TOI-1355 b: https://doi.org/10.1093/pasj/psag103 (andere Fallstudie, nicht gleichsetzen).
+## Bisherige Erkenntnisse gesichert
+- Merkur/BepiColombo: KG #158, NOXIA #1521. MPO/Mio komplementäre Messungen; MESSENGER als Baseline. Merkur analog Venus nur anzeigen, Bespielbarkeit zurückgestellt.
+- Niedrigbeschleunigungsgravitation: KG #427; widersprüchliche Doppelsternstudien, keine Änderung kanonischer Gravitation. MOND und Newton als getrennte Modelle.
+- Geminiden/Phaethon: KG #440, OTA #246, Research #18, NOXIA #1539. Natriumfluoreszenz nicht mit Staubstrom verwechseln; katastrophaler Ursprung Hypothese. https://doi.org/10.3847/PSJ/acc866 .
+- IMAP: KG #407, https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/ . Filament, zusätzliche Schweifstruktur, Ribbon/Belt und lokale Wolken; ENA-Fernerkundung indirekt, keine exakte 3D-Tomografie oder Lebensnachweise.
+## Ableitungen
+Ereigniskalender NOXIA #1539 / PR #1540: periodisch, berechenbar, dynamisch; vorhergesagt, bevorstehend, aktiv, abgeschlossen, archiviert. Prognosen können korrigiert/ausfallen. Physisches Ereignis, beobachterabhängige Sichtbarkeit und Wissensstand separat führen. Transitfenster abhängig von Beobachter und Bahnebene, nicht nur Umlaufperiode. NPCs können aus Messresiduen unsichtbare Körper erschließen; Hypothesen konkurrieren. Kein globaler N-Körper-Dauerlauf, keine neue Tick-DB-Last. Bestehende Zeitbasen 2086/2077 nicht vermischen. Kalenderkern im Draft, Tests/UI noch offen.
+## Ablageprinzip (Nutzerentscheidung 13.12.)
+Erkenntnisse, Entscheidungen, Hypothesen und Folgeideen möglichst im selben Arbeitsgang als versionierte Datei sichern, Issues zusätzlich als Umsetzungsspur; Quellen, Datum, Evidenzstatus, offene Fragen und projektübergreifende Referenzen dokumentieren. Bei fehlender Bestätigung als Intake sichern, nicht verwerfen. Vor kanonischer Übernahme deduplizieren und prüfen. Merge-Status ausdrücklich melden.
