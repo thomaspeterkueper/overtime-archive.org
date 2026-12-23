@@ -1,6 +1,7 @@
 # OTA-REQ-20261218-002 – OTA-SCI-0088-2026-DE (Auf einem Raumfrachter geboren): Evidenzstatus um MHU-8 und Geburt nach Raumflug ergänzen
 
-Status: open
+Status: done
+Erledigt: 2026-12-23
 Datum: 2026-12-18
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-18-OTA-SCI-0088-2026-DE.md`
@@ -34,3 +35,7 @@ Die Aussagen in §14 sind weiter zutreffend. Es fehlen zwei Punkte:
 ## Wirkung
 
 `kueper.com`: Mausgeburten als Ergänzung in EXT-OTA-KUE-20261216-001 (KUE-SCI-0187).
+
+## Umsetzung
+
+- 2026-12-23 (Claude, Begutachtung nach ECO-ARC-0038 §3b): Punkte 1–4 umgesetzt in OTA-SCI-0088-2026-DE v1.3, Wortlaut wie vorgeschlagen; Voraussetzung KUE-SCI-0187 v0.5 (MHU-8 dort [R]) in `kueper.com/main` erfüllt. §1–§13 und §15 unverändert.
