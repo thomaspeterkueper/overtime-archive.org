@@ -1,6 +1,6 @@
 # OTA-REQ-20261218-001 – OTA-SCI-0097-2026-DE (Iterius Prime, Standortanalyse): Utopia-Eiswert korrigieren, neue Eisbefunde und Quellen ergänzen
 
-Status: open
+Status: open (Punkt A umgesetzt, Punkt B wartet auf Thomas)
 Datum: 2026-12-18
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-18-OTA-SCI-0097-2026-DE.md`
@@ -40,3 +40,8 @@ Die Aussagen zu Arsia Mons (§6) und Candor Chaos (§7) wurden am 2026-12-18 nic
 ## Wirkung
 
 Nur OTA-intern; KUE-SCI-0233 enthält die Utopia-Werte bereits.
+
+## Bearbeitungsstand
+
+- 2026-12-23 (Claude, Begutachtung nach ECO-ARC-0038 §3b): **Punkt A (1–5) umgesetzt** in OTA-SCI-0097-2026-DE v1.2, Wortlaut wie vorgeschlagen; Autorenliste der JGR-Planets-Arbeit 2025 nach USGS-Publikationsseite ergänzt (Luzzi, Heldmann, Williams, Nodjoumi, Deutsch, Sehlke). Revisionsvermerk als eigener Abschnitt am Dokumentende, weil das Dokument keinen hatte. §1–§2, §6–§12 unverändert.
+- **Punkt B** bleibt offen (wartet auf Thomas: Prospektionsoption Reliktgletscher).
