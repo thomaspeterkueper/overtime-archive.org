@@ -1,6 +1,7 @@
 # OTA-REQ-20261221-001 – OTA-TEC-0004-2087-DE (GD-9 Seeker): Evidenznotiz zum Stand der Quanten-Gravimetrie, Antrieb als Setzung kennzeichnen
 
-Status: open
+Status: done
+Erledigt: 2026-12-25
 Datum: 2026-12-21
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-21-OTA-TEC-0004-2087-DE.md`
@@ -36,3 +37,7 @@ Version v1.2; Revisionsvermerk: „v1.2 (<Datum>): Evidenznotiz zum Stand der Qu
 ## Wirkung
 
 Nur OTA-intern. OTA-TEC-0015 und OTA-NAR-0001 verweisen auf die GD-9, stützen sich aber nicht auf Antrieb oder Auflösung.
+
+## Umsetzung
+
+- 2026-12-25 (Claude, Begutachtung nach ECO-ARC-0038 §3b): Punkte A und B umgesetzt in OTA-TEC-0004-2087-DE v1.2 (Frontmatter und Kopfzeile), Wortlaut wie vorgeschlagen; KN-01 bis KN-05, Feldbericht und AVI-Abschnitt unverändert. `npm run verify` grün.

@@ -1,6 +1,6 @@
 # OTA-REQ-20261218-003 – OTA-TEC-0003-2087-DE (Surveyor-9 „Spider“): Evidenznotiz zur Tiefentemperatur, Marker der Curatorial Note
 
-Status: open
+Status: open (Punkt A umgesetzt, Punkt B wartet auf Thomas)
 Datum: 2026-12-18
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-18-OTA-TEC-0003-2087-DE.md`
@@ -34,3 +34,7 @@ B. **Claude-Status: wartet auf Thomas** – „CURATORIAL NOTE [R]“ → „CUR
 ## Wirkung
 
 Nur OTA-intern.
+
+## Umsetzung
+
+- 2026-12-25 (Claude, Begutachtung nach ECO-ARC-0038 §3b): **Punkt A umgesetzt** in OTA-TEC-0003-2087-DE v1.2, Wortlaut wie vorgeschlagen; Spezifikation, Feldnotiz und CURATORIAL NOTE unverändert. Offen bleibt B (**Claude-Status: wartet auf Thomas**, gilt auch für OTA-TEC-0015-2082-DE).
