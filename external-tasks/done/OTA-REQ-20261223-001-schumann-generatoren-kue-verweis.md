@@ -1,6 +1,7 @@
 # OTA-REQ-20261223-001 – OTA-TEC-0019-2095-DE (Künstliche Schumann-Generatoren): Verweis auf das KUE-Gegenstück ergänzen
 
-Status: open
+Status: done
+Erledigt: 2026-12-28 (Claude, Begutachtung nach ECO-ARC-0038 §3b)
 Datum: 2026-12-23
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-23-OTA-TEC-0019-2095-DE.md`
@@ -24,3 +25,7 @@ Voraussetzung: sofort umsetzbar (nur Tabelle „Verwandte Dokumente“, kein Ein
 ## Wirkung
 
 Nur OTA-intern.
+
+## Erledigung
+
+- 2026-12-28 (Claude, Begutachtung nach ECO-ARC-0038 §3b): alle Punkte umgesetzt, Wortlaut wie vorgeschlagen; übrige Abschnitte und Kuratornotizen unverändert.

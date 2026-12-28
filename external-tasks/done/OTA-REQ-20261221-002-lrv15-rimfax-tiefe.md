@@ -1,6 +1,7 @@
 # OTA-REQ-20261221-002 – OTA-TEC-0015-2082-DE (LRV-15 „Dust-Walker“): RIMFAX-Tiefe in §3 und KN-01 an den Stand 2026 angleichen
 
-Status: open
+Status: done
+Erledigt: 2026-12-28 (Claude, Begutachtung nach ECO-ARC-0038 §3b)
 Datum: 2026-12-21
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-21-OTA-TEC-0015-2082-DE.md`
@@ -32,3 +33,7 @@ Version v1.5; Revisionsvermerk: „v1.5 (<Datum>): RIMFAX-Tiefe in §3 an KN-01 
 ## Wirkung
 
 Nur OTA-intern.
+
+## Erledigung
+
+- 2026-12-28 (Claude, Begutachtung nach ECO-ARC-0038 §3b): alle Punkte umgesetzt, Wortlaut wie vorgeschlagen; übrige Abschnitte und Kuratornotizen unverändert.
