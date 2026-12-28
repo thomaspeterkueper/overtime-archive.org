@@ -1,6 +1,6 @@
 # OTA-WATCH 2026-12-27 – Hoyle-Zustand und generative Information
 
-Version 0.1.1 · Erstfassung / letzte Überarbeitung 2026-12-27 · **reale Wissenschaftsgeschichte / interne Watch-Notiz, keine OTA-Kanonsignatur, keine Fiktion, keine Publikationsfreigabe**.
+Version 0.1.2 · Erstfassung 2026-12-27 · letzte Überarbeitung 2026-12-29 · **reale Wissenschaftsgeschichte / interne Watch-Notiz, keine OTA-Kanonsignatur, keine Fiktion, keine Publikationsfreigabe**.
 
 ## Anlass
 Otto Wöhrbach, Tagesspiegel, 26.12.2026, [Artikel zur stellaren Kohlenstoffentstehung](https://www.tagesspiegel.de/wissen/das-grosste-geschenk-kam-von-den-sternen-warum-unser-leben-an-einem-seltsamen-zufall-hangt-16438573.html), abgerufen 27.12.2026. Der Artikel beschreibt eine durch Hoyle vorausgesagte Resonanz, ihre Bestätigung und daraus erwachsene kosmologische bzw. weltanschauliche Fragen. Er nennt Ward Whaling in der berichtigten Namensfassung. Eigene Paraphrase, keine Artikelkopie.
@@ -31,3 +31,7 @@ Quellenprüfung: Artikelabschnitte, Fachabstracts und einzelne Auszüge gelesen,
 - **27.12.2026:** [KG-Dossier v0.1.1](https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/523) ergänzt Mehr-Epochen-Bedingungen und analytischen Festtemperatur-Sensitivitätstest; [OMNI-MGI v0.1.1](https://github.com/thomaspeterkueper/omnizedenz.org/pull/23) entwickelt die hypothetische Weitergabe kompatibler generativer Übergangsregeln statt bloßer Einzelwerte. Getrennte epistemische Kategorien; keine empirische Bestätigung neuer Omnizedenzen.
 
 Archivstatus: Quellen-/Modellstand, keine fiktionale Kanonänderung, kein neuer wissenschaftlicher Befund aus eigener Sternsimulation. Kein Fremdtext oder fremde Grafik übernommen. Nicht alle Volltexte geprüft; neue Detailprüfung auf Grundlage der Fachquellen bleibt offen.
+
+## Nachtrag v0.1.2 – Relationale Vererbung (29.12.2026)
+
+28.12.2026: Forschungslauf formuliert MGI-03, die hypothetische Weitergabe von Bedingungen verträglicher Veränderungen. 29.12.2026: [OMNI-Arbeitsnotiz v0.1.2](https://github.com/thomaspeterkueper/omnizedenz.org/pull/23) und [KG-Quellendossier v0.1.2](https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/523) ergänzen formale Sensitivitätsstruktur und einen rein synthetischen vollständigen Gittervergleich. Gegenbefund: Die Stabilisierung einer Zielgröße kann eine andere verschlechtern; Erfolgsanteile sind keine universellen Wahrscheinlichkeiten. Das Experiment ist Modellarbeit, keine Kernphysik-Simulation und keine neue empirische Beobachtung. Historische Quelle und bisherige Evidenzgrenzen unverändert. Kein Eingriff in fiktionalen Kanon oder Freigabestatus.
