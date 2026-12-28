@@ -5,7 +5,7 @@ series: "ARC"
 seriesNumber: 2
 year: 2026
 language: "DE"
-version: "v1.0"
+version: "v1.1"
 status: "AKTIV"
 accessLevel: 0
 epistemicStatus: ["R", "S", "F", "W"]
@@ -40,7 +40,7 @@ knowledge:
 **Dokumenttyp:** Akustische Architektur  
 **Signatur:** OTA-ARC-0002-MULTI-DE  
 **Temporaler Marker:** MULTI (60.000 BCE â€“ 2091 CE)  
-**Version:** 1.0  
+**Version:** 1.1  
 **Status:** Kanonisch  
 
 **Epistemologische Legende:**  
@@ -350,7 +350,7 @@ Bauwerke, deren primäre Funktion die Modulation, Verstärkung oder Fokussierung
 - AVI-Feld aktiviert sich (Gravitations-Interferenz)
 
 **Reaktion:**
-- Kasumi Nakahara: "Wir haben ihn geweckt."
+- Eri Shirakawa: "Wir haben ihn geweckt."
 - Marek Kowalski: "Das war kein Experiment. Das war ein Ritual."
 
 **Erkenntnis:**
@@ -430,3 +430,7 @@ Akustische Architektur ist keine tote Wissenschaft. Sie ist lebendige Technologi
 **Signatur: OTA-ARC-0002-MULTI-DE**
 
 **áƒ**
+
+## Revisionsvermerk
+
+- v1.1 (2026-12-28): Kasumi Nakahara heißt jetzt Eri Shirakawa (Entscheidung Thomas Peter Küper). Nur der Name ist geändert, der Inhalt ist unverändert.

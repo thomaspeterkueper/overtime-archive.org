@@ -5,7 +5,7 @@ series: "META"
 seriesNumber: 2
 year: 2026
 language: "DE"
-version: "v4.5"
+version: "v4.6"
 status: "AKTIV"
 accessLevel: 0
 epistemicStatus: ["F", "W"]
@@ -27,7 +27,7 @@ kg:
 # OTA-TIMELINE-ABGLEICH
 ## Kanonische Master-Timeline NOXIA / Generation Mars
 
-**Version:** 4.5  
+**Version:** 4.6  
 **Stand:** 14. September 2026  
 **Status:** Aktive Kanon-Referenz und Konfliktregister
 
@@ -180,7 +180,7 @@ Für Kaiwu wird 2091 derzeit nur eine **provisionale Größenordnung** geführt.
 
 Die Januar/Februar-Fassung aus OTA-HIS-0003 v3.1 ist aufgrund der expliziten Kanonrevision vom 19.07.2026 verbindlich. Ältere April- und Juni/Juli-Chronologien sind für Datierung/Kausalität **[D]**.
 
-Weiter offen bleiben insbesondere Verhältnis der Sektorbezeichnungen, Rolle Kowalski/Nakahara, 802 m vs. 864 m, Entstehung der Bezeichnung AXIS, Global Array und öffentliche Deklassifizierung.
+Weiter offen bleiben insbesondere Verhältnis der Sektorbezeichnungen, Rolle Kowalski/Shirakawa, 802 m vs. 864 m, Entstehung der Bezeichnung AXIS, Global Array und öffentliche Deklassifizierung.
 
 ---
 
@@ -286,6 +286,7 @@ Kanonische OTA-ID: `DOC:OTA:OTA-META-0002-2026-DE`.
 | 2026-09-08 | v4.3 | Mars-/Iterius-Audit: Proposed Site Alpha-7 (2040), Mars-Kinder 2069 und Iterius Prime 2091 mit ca. 5.000 Einwohnern als Werkfixpunkte aufgenommen; ~30.000 und `Iteratio Prime Alpha` verworfen; frühe Besiedlungsdaten bewusst offen gehalten; SSF-Marsbüro gestrichen |
 | 2026-09-14 | v4.4 | Kaiwu/Utopia-Strang aus META-0004/HIS-0004-2021 integriert; Mars-Council-Anschluss ergänzt; offene Mars-Siedlungsfragen an den neuen Kanon angepasst; fortbestehende SSF-Widersprüche in ORG-0007 explizit als Quelldokument-Nacharbeit markiert |
 | **2026-09-14** | **v4.5** | SSF-Reconciliation abgeschlossen: aktive Organisationsfassung auf `OTA-ORG-0007-2045-DE` gelegt; `OTA-ORG-0007-2031-DE` als Legacy-/Provenienzfassung erhalten; 2031/2043- und feste Luna-/Mars-Büroangaben endgültig als [D] eingeordnet; offene Gründer-/Sitz-/Governance-Details nicht erfunden. |
+| **2026-12-28** | **v4.6** | Kasumi Nakahara heißt jetzt Eri Shirakawa (Entscheidung Thomas Peter Küper). Nur der Name ist geändert, der Inhalt ist unverändert. |
 
 ---
 
