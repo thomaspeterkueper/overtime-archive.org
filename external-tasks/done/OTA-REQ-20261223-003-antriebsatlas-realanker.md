@@ -1,6 +1,7 @@
 # OTA-REQ-20261223-003 – OTA-TEC-0022-2025-DE (Solare Antriebssysteme): Raptor-3-Werte, Treibstoffmassen-Tabelle und kaputte Werkverweise korrigieren, Evidenznotiz zum nuklearen Antrieb
 
-Status: open
+Status: done
+Erledigt: 2026-12-30
 Datum: 2026-12-23
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-23-OTA-TEC-0022-2025-DE.md`
@@ -49,3 +50,7 @@ Tier II–V, HERMES-Abschnitt, Δv-Karte, ISRU-Tabellen, Timeline, Narrative Con
 ## Wirkung
 
 `kueper.com`: Nachtrag in EXT-OTA-KUE-20261221-001 (KUE-SCI-0242: Raptor-3-Kennwerte, Stand nuklearer Antrieb).
+
+## Bearbeitungsstand
+
+- 2026-12-30 (Claude, Begutachtung nach ECO-ARC-0038 §3b): **Punkte A–E umgesetzt** in OTA-TEC-0022-2025-DE v1.2 (Frontmatter, Kopfzeile, Schlusszeile), Wortlaut und Werte wie vorgeschlagen. Hinweis: Die 9.195 t (Chemie, 20 km/s) folgen mit g₀ = 9,80665 m/s²; mit 9,81 m/s² ergäbe sich ≈ 9.181 t – ohne Einfluss auf die Aussage von [KN-02]. Tier II–V, HERMES, Timeline, Narrative Constraints und übrige Kuratornotizen unverändert.
