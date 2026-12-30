@@ -1,6 +1,6 @@
 # OTA-REQ-20261223-002 – OTA-TEC-0020-2091-DE (Tribologie & Staub-Ökonomie): Marsstaub-Parameter in I an den Feldbefund 2026 angleichen
 
-Status: open
+Status: open (Punkt A umgesetzt, Punkt B wartet auf KUE-Merge)
 Datum: 2026-12-23
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-23-OTA-TEC-0020-2091-DE.md`
@@ -35,3 +35,7 @@ II–VIII (Eintrittspfade, Materialien, Wechselintervalle, Massenbudget, Flotten
 ## Wirkung
 
 `kueper.com`: EXT-OTA-KUE-20261223-001 (KUE-SCI-0185 §2.1).
+
+## Bearbeitungsstand
+
+- 2026-12-30 (Claude, Begutachtung nach ECO-ARC-0038 §3b): **Punkt A umgesetzt** in OTA-TEC-0020-2091-DE v1.1 (Frontmatter und Kopfzeile), Wortlaut wie vorgeschlagen; II–VIII und [KN-01] unverändert. **Punkt B** bleibt offen, bis EXT-OTA-KUE-20261223-001 in `kueper.com/main` liegt – Request bleibt deshalb offen.
