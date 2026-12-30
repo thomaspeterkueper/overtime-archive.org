@@ -1,0 +1,11 @@
+{
+  "target": "KUE",
+  "title": "Grundlagendokument: Geophysikalische und spektroskopische Verfahren der planetaren Prospektion",
+  "reason": "OTA-Issue #1 verlangt Referenzanker für planetare Prospektion. Raman und Sensorfusion stehen in KUE-SCI-0184-2026-DE; für Radar/Bodenradar, Magnetometrie, Seismik, Neutronenspektrometrie und Infrarotspektroskopie gibt es in kueper.com keine Methodengrundlage. Nach ECO-ARC-0038 gehört sie nach KUE, nicht nach OTA.",
+  "requested_change": "Prüfen, ob ein neues KUE-SCI-Dokument oder eine Ergänzung von KUE-SCI-0184-2026-DE passt. Je Verfahren: Messgröße, Beobachtung, zulässige Deutung, Mehrdeutigkeit, Auflösung/Eindringtiefe/Nachweisgrenze, planetare Beispiele, Primärquellen. Ausgangspunkt mit 21 geprüften Literaturangaben: overtime-archive.org/docs/research/OTA-EVIDENCE-PROSPEKTION-SENSORIK-2026-12.md. Dort wurden Zusammenfassungen, keine Volltexte ausgewertet; vor Übernahme nachholen. Keine Spielwerte, keine Lernziele.",
+  "expected_result": "Ein KUE-Dokument oder eine Ergänzung mit Signatur, auf die OTA, KG (Issue #1) und SSF (Issue #1) verweisen können.",
+  "priority": "medium",
+  "parent_task": "https://github.com/thomaspeterkueper/overtime-archive.org/issues/1",
+  "depth": 1,
+  "affects": ["KUE", "OTA", "KG", "SSF"]
+}
