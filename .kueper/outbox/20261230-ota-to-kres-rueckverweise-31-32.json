@@ -1,0 +1,11 @@
+{
+  "target": "KRES",
+  "title": "Rückverweise in KRES #31 und #32: Chronologien im OTA liegen als Entwurf vor",
+  "reason": "EXT-KRES-OTA-20261226-001 und -002 verlangen Links in KRES #31 und #32. kueper-research war im bearbeitenden Lauf nicht zugänglich.",
+  "requested_change": "In KRES #31 auf https://github.com/thomaspeterkueper/overtime-archive.org/blob/master/docs/research/OTA-HIS-DM-ANOMALIEN-CHRONOLOGIE-2026-12.md und in KRES #32 auf https://github.com/thomaspeterkueper/overtime-archive.org/blob/master/docs/research/OTA-HIS-GAN-CHRONOLOGIE-2026-12.md verweisen. Beide sind Entwürfe nach Abstracts, nicht veröffentlicht. Zu #31 vermerken: Die Kennung LZ230616 wurde schon in arXiv 2609.10504 verwendet, nicht erst in 2612.13677; das Messdatum 16.06.2023 ist weiter unbestätigt.",
+  "expected_result": "KRES #31 und #32 enthalten die Links und den Prüfstand.",
+  "priority": "low",
+  "parent_task": "EXT-KRES-OTA-20261226-001",
+  "depth": 1,
+  "affects": ["KRES", "OTA"]
+}
