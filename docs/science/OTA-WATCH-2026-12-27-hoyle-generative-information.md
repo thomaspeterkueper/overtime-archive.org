@@ -1,6 +1,6 @@
 # OTA-WATCH 2026-12-27 – Hoyle-Zustand und generative Information
 
-Version 0.1.2 · Erstfassung 2026-12-27 · letzte Überarbeitung 2026-12-29 · **reale Wissenschaftsgeschichte / interne Watch-Notiz, keine OTA-Kanonsignatur, keine Fiktion, keine Publikationsfreigabe**.
+Version 0.1.3 · Erstfassung 2026-12-27 · letzte Überarbeitung 2026-12-30 · **reale Wissenschaftsgeschichte / interne Watch-Notiz, keine OTA-Kanonsignatur, keine Fiktion, keine Publikationsfreigabe**.
 
 ## Anlass
 Otto Wöhrbach, Tagesspiegel, 26.12.2026, [Artikel zur stellaren Kohlenstoffentstehung](https://www.tagesspiegel.de/wissen/das-grosste-geschenk-kam-von-den-sternen-warum-unser-leben-an-einem-seltsamen-zufall-hangt-16438573.html), abgerufen 27.12.2026. Der Artikel beschreibt eine durch Hoyle vorausgesagte Resonanz, ihre Bestätigung und daraus erwachsene kosmologische bzw. weltanschauliche Fragen. Er nennt Ward Whaling in der berichtigten Namensfassung. Eigene Paraphrase, keine Artikelkopie.
@@ -35,3 +35,8 @@ Archivstatus: Quellen-/Modellstand, keine fiktionale Kanonänderung, kein neuer 
 ## Nachtrag v0.1.2 – Relationale Vererbung (29.12.2026)
 
 28.12.2026: Forschungslauf formuliert MGI-03, die hypothetische Weitergabe von Bedingungen verträglicher Veränderungen. 29.12.2026: [OMNI-Arbeitsnotiz v0.1.2](https://github.com/thomaspeterkueper/omnizedenz.org/pull/23) und [KG-Quellendossier v0.1.2](https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/523) ergänzen formale Sensitivitätsstruktur und einen rein synthetischen vollständigen Gittervergleich. Gegenbefund: Die Stabilisierung einer Zielgröße kann eine andere verschlechtern; Erfolgsanteile sind keine universellen Wahrscheinlichkeiten. Das Experiment ist Modellarbeit, keine Kernphysik-Simulation und keine neue empirische Beobachtung. Historische Quelle und bisherige Evidenzgrenzen unverändert. Kein Eingriff in fiktionalen Kanon oder Freigabestatus.
+
+
+## Nachtrag v0.1.3 – Messdiskrepanz und G1-W (30.12.2026)
+
+2020: [Kibédi et al.](https://doi.org/10.1103/PhysRevLett.125.182701); 2024: [Rana et al.](https://doi.org/10.1016/j.physletb.2024.139083); 2025: [Rana et al.](https://doi.org/10.1016/j.nuclphysa.2025.123133). Abstractprüfung am 30.12.2026: abweichende Breitenwerte 5,1 und 3,75 meV, mögliche Datenüberlappung der Rana-Arbeiten offen. G1-W analytische Kontrolle in [OMNI #23](https://github.com/thomaspeterkueper/omnizedenz.org/pull/23): Kompensation von Breite und Resonanzenergie temperaturabhängig. Keine neue Messung, keine Fiktion, keine Freigabe. Eigene Paraphrase; Supplementrechte offen.
