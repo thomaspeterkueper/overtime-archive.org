@@ -58,8 +58,9 @@ Nicht durchsucht: Drive-Inhalte jenseits des Spiegels, Chatverläufe, private No
 | `docs/economy/2026-11-20-myzel-baustoffe-bestandsaufnahme.md` | NOXIA | Bestandsaufnahme/Entscheidungsvorlage | E0 (Spielmodell) | Abbildbarkeit einer Myzel-Prozesskette; Parameter bei ENG angefragt |
 | `spaces/baumeister/worldbuilding/naturverbundenes-bauen-myzelsysteme.md` | NXU | Worldbuilding-Hypothese, „kein bestätigter historischer Befund“ | E0 | Myzelbau der Uralten |
 | `OTA-SCI-0018-60000BCE-DE` (v1.1, `[R, S, F]`), `OTA-FND-0009-2026-DE` (v1.0, `[R, T, S, F]`), `OTA-CUL-0002-60000BCE-DE` (v1.0) | OTA | kanonisch im Archiv, aber werkbezogen | E0 für Living Infrastructure | Pilz-/Myzel-Biotechnologie der fiktiven Uralten; keine Mars- oder Siedlungsaussage |
+| `OTA-SCI-0126-2026-DE` (v0.2, `[R, H, OFFEN]`) | OTA | Entwurf; Realteil-Prüfung und Auslagerung nach KUE offen (`OTA-REQ-20261210-003`) | E2 (Laborbefunde und Simulanten) / E1 (Ecopoiesis-Stufen) | Mykologie, Substratentwicklung und Ecopoiesis unter Siedlungsbedingungen; ISS-Versuch mit *Cladosporium sphaerospermum*; Kaiserling als unbestätigter Fall |
 
-**Nicht gefunden:** ein OTA-Dossier zu Mykologie/Bodenökologie unter Siedlungsbedingungen (offen als `EXT-NOXIA-OTA-20260925-mycology-soil-ecopoiesis-dossier`); Belege zu radiotrophen/melaninreichen Pilzen und Strahlungsversuchen außerhalb des KG-Candidates (dort nur Melanin bei *R. similis*); die im Request genannte Kaiserling-Beobachtung (*Amanita caesarea*, Sauerland) – in keinem durchsuchten Bestand.
+**Nicht gefunden (Stand 27.11.2026, ergänzt 30.12.2026):** ein Fundbeleg zur Kaiserling-Beobachtung (*Amanita caesarea*, Sauerland). Das damals fehlende OTA-Dossier und der Verweis auf den ISS-Strahlungsversuch liegen inzwischen mit `OTA-SCI-0126-2026-DE` vor.
 
 ### 4.2 Geschlossene Lebenserhaltung (ECLSS)
 
@@ -138,7 +139,7 @@ Die Programmregistrierung warnt, dass Repository-Suchen vom 25.09.2026 nichts fa
 
 ## 7. Nächste Schritte (ohne Kanonisierung)
 
-- Das Mykologie-Dossier (`EXT-NOXIA-OTA-20260925-mycology-soil-ecopoiesis-dossier`) baut auf §4.1, §4.6 und §5 auf, statt neu zu suchen.
+- Mykologie-Dossier: erledigt mit `OTA-SCI-0126-2026-DE`; offen ist die Auslagerung des Realteils nach KUE (`OTA-REQ-20261210-003`).
 - `OTA-SCI-0113` (PR #222) nach Review in §4.5 eintragen.
 - Realwissenschaftliche Inhalte gehören nach KUE (Foundation-Mining-Regel, `kueper-ecosystem/docs/cross-repository-workflow.md` Beispiel D), nicht in diesen Index.
 - Die Verknüpfung dieses Profils in der Programmregistrierung ist bei ECO angefragt (Umschlag `.kueper/outbox/20261127-living-infrastructure-evidenzprofil-an-eco.json`).
@@ -147,4 +148,5 @@ Die Programmregistrierung warnt, dass Repository-Suchen vom 25.09.2026 nichts fa
 
 | Datum | Version | Änderung |
 |---|---|---|
+| 2026-12-30 | 1.1 | `OTA-SCI-0126-2026-DE` in §4.1 eingetragen, §7 angepasst (`EXT-NOXIA-OTA-20260925-mycology-soil-ecopoiesis-dossier` geschlossen) |
 | 2026-11-27 | 1.0 | Erstfassung nach `EXT-ECO-OTA-20261114-001` (Ökosystem-Kreislauf, Claude) |
