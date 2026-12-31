@@ -80,7 +80,7 @@ const archiveSelection = [...allDocs].sort((a, b) => a.data.signature.localeComp
     <div class="catalog-header"><div class="catalog-title">Archivauswahl</div><a href="/katalog">Alle Dokumente →</a></div>
     <div class="document-grid active">
       {archiveSelection.map(doc => (
-        <DocumentCard signature={doc.data.signature} title={doc.data.title} summary={doc.data.summary} series={doc.data.series} year={doc.data.year} language={doc.data.language} epistemicStatus={doc.data.epistemicStatus} accessLevel={doc.data.accessLevel} status={doc.data.status} slug={doc.id} redacted={doc.data.redacted ?? false} />
+        <DocumentCard signature={doc.data.signature} title={doc.data.title} summary={doc.data.summary} series={doc.data.series} year={doc.data.year} language={doc.data.language} epistemicStatus={doc.data.epistemicStatus} accessLevel={doc.data.accessLevel} status={doc.data.publicationStatus === 'RESERVED' ? 'VORGEMERKT' : doc.data.status} slug={doc.id} redacted={doc.data.redacted ?? false} />
       ))}
     </div>
   </section>

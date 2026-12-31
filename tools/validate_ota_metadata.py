@@ -96,6 +96,13 @@ def validate(path: pathlib.Path) -> list[str]:
             if language and language != sig_language:
                 errors.append(f"language/signature mismatch: {language} != {sig_language}")
 
+    if scalar(meta, "publicationStatus") == "RESERVED":
+        parts = text.split("\\n---", 1) if text.startswith("---\\n") else []
+        if len(parts) != 2 or parts[1].strip():
+            errors.append("RESERVED document must have empty body; keep full content private")
+        if scalar(meta, "accessLevel") != "0" or scalar(meta, "redacted") == "true":
+            errors.append("RESERVED catalog metadata must be public and not redacted")
+
     if LOCAL_DOMAINS.search(meta):
         errors.append("local knowledgeDomains definition is not allowed")
     if PRIMARY_KNOW.search(meta):

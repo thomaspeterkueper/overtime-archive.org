@@ -169,6 +169,7 @@ const visibleRelations = relatedDocs.slice(0, 6);
           <span class="document-v3-chip">{series}</span>
           <span class="document-v3-chip">TIER {accessLevel}</span>
           <span class="document-v3-chip status">{statusLabel}</span>
+          {doc.data.publicationStatus === 'RESERVED' && <span class="document-v3-chip">Vorgemerkt</span>}
           {epistemicStatus.map(es => <span class="document-v3-chip epistemic">[{es}]</span>)}
         </div>
         <div class="document-v3-idline">{signature} · {version}</div>
@@ -192,7 +193,9 @@ const visibleRelations = relatedDocs.slice(0, 6);
       </header>
 
       <div class="doc-body">
-        <slot />
+        {doc.data.publicationStatus === 'RESERVED' ? (
+          <p>Dieses Dokument ist im Archiv vorgemerkt. Der Inhalt wurde noch nicht zur Veröffentlichung freigegeben.</p>
+        ) : <slot />}
       </div>
 
       <section class="epistemic-note" aria-label="Epistemische Fußnote">
