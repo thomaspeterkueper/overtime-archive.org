@@ -1,0 +1,14 @@
+{
+  "target": "KRES",
+  "title": "Rückverweis in KRES #37: Zeitdossier zur Erdrotations-Kontroverse liegt als Entwurf vor",
+  "reason": "EXT-KRES-OTA-20261230-001 gehört zur Aufnahme KRES #37. kueper-research war im bearbeitenden Lauf nicht zugänglich.",
+  "requested_change": "In KRES #37 auf https://github.com/thomaspeterkueper/overtime-archive.org/blob/master/docs/research/OTA-HIS-ERDROTATION-STROM-KONTROVERSE-2026-12.md verweisen. Vermerken: Entwurf, nicht veröffentlicht; Herkunft der Energie offen, keine unabhängige Wiederholung gefunden; Wiedervorlage spätestens 30.06.2027.",
+  "expected_result": "KRES #37 enthält den Link und den Prüfstand.",
+  "priority": "low",
+  "parent_task": "EXT-KRES-OTA-20261230-001",
+  "depth": 1,
+  "affects": [
+    "KRES",
+    "OTA"
+  ]
+}
