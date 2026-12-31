@@ -1,7 +1,7 @@
 ---
 id: EXT-NOXIA-OTA-20260928-QFT-SIMULATION-PATH
 title: Quantum Field Simulation technology and learning path
-status: open
+status: done
 source: OTA
 target: NOXIA
 created: 2026-09-28
@@ -81,3 +81,13 @@ Retention-/History-Protokolle dürfen als methodische Teststände vorkommen. Bek
 ## Architektur
 
 Vor Umsetzung vorhandene NOXIA-Systeme für Technologien, Forschung, Gebäude, Skills/Lernen, Experimente und Science-State wiederverwenden. Keine parallelen State-Systeme erzeugen. OTA bleibt Source of Truth für wissenschaftliche Referenzobjekte; NOXIA besitzt Gameplay, Balancing und konkrete Instanzen.
+
+## Abschluss
+
+Status: done
+Erledigt: 2027-01-01 (Claude, Ökosystem-Kreislauf)
+Umgesetzt: Weitergeleitet, nicht im Spiel gebaut. Dieser Auftrag richtet sich an NOXIA und lag nur versehentlich im Eingang von OTA; in OTA ist nichts zu ändern.
+
+- NOXIA führt ihn bereits in drei internen Aufgaben: `coordination/open/20260928-0345-science-to-core-qft-simulation-unlocks.md`, `20260928-0346-science-to-interiors-qft-research-facilities.md`, `20260928-0347-science-to-graphics-qft-lab-assets.md`. Umsetzung und Status liegen dort.
+- Den Lernpfad führt SSF (`EXT-SSF-NOXIA-20260928-QFT-SIMULATION-CURRICULUM`).
+- Vorgaben, die in den drei Aufgaben fehlen (Formulierung zur Kosmologie, Grenze zum AVI-Modell, Vergleich der Plattformen), gehen über `.kueper/outbox/20270101-ota-to-noxia-qft-vorgaben.json` an NOXIA.
