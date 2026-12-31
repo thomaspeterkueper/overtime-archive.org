@@ -1,0 +1,11 @@
+{
+  "target": "NOXIA",
+  "title": "QFT-Simulationspfad: fehlende inhaltliche Vorgaben in die drei Koordinationsaufgaben übernehmen",
+  "reason": "EXT-NOXIA-OTA-20260928-QFT-SIMULATION-PATH richtete sich an NOXIA, lag aber im Eingang von OTA. Die Aufgaben 20260928-0345, -0346 und -0347 unter coordination/open/ decken Freischaltungen, Gebäude und Grafik ab, nicht aber alle inhaltlichen Vorgaben.",
+  "requested_change": "In coordination/open/20260928-0345 und -0346 ergänzen: (1) Kosmologische Anwendungen nur als Modell einzelner Vorgänge beschreiben, nie als Simulation eines Universums. (2) Hysterese, Umgebungs- und Korrelationsspeicher sind bekannte Physik; Gedächtnis-Experimente liefern keinen Beleg für das AVI-Modell und führen keine Größen xi, X oder Phi ein. (3) Keine Plattform pauschal überlegen; Vergleich über unterstützte Freiheitsgrade, Skalierung, Fidelity, Kohärenz, Messzugriff und Fehlerbudget. (4) Als Lernquelle das SSF-Curriculum docs/QFT-SIMULATION-CURRICULUM.md verwenden.",
+  "expected_result": "Die drei bestehenden Aufgaben enthalten die Vorgaben. Keine neue Parallelaufgabe, kein Bau durch diesen Request.",
+  "priority": "low",
+  "parent_task": "EXT-NOXIA-OTA-20260928-QFT-SIMULATION-PATH",
+  "depth": 1,
+  "affects": ["NOXIA", "OTA", "SSF"]
+}
