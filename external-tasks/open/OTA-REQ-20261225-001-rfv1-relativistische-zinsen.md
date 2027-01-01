@@ -6,6 +6,7 @@ Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-25-OTA-TEC-0024-2150-DE.md`
 Zuordnung: bleibt OTA – Omnizedenz-kompatibles Werkdokument; der Realteil (Lorentz-Faktor, Eigenzeit) ist dienend und zeitloses Lehrbuchwissen. Kein KUE-Gegenstück nötig.
 Voraussetzung: Punkte A und B sofort umsetzbar – A nach Thomas' Regel „Modellrechnung“ vom 02.12.2026 (Zahlenfehler korrigieren, Aussage „praktisch identisch“ bleibt), B als neue Notiz am Dokumentende (kein Eingriff in Text, Formeln oder Kuratornotizen). Punkt C: **Claude-Status: wartet auf Thomas** (kuratorische Notiz KN-04, Omnizedenz).
+Teilweise erledigt: 2027-01-01 (Claude, Begutachtung nach ECO-ARC-0038 §3b) – A (1–3) und B umgesetzt in OTA-TEC-0024-2150-DE v1.1; Rechenwerte nachgeprüft (e³ ≈ 20,09; e^2,985 ≈ 19,79; (γ−1)-Verhältnis ≈ 30,7). Formeln, Setzung, KN-01–KN-05 und Motto unverändert. Offen: C (wartet auf Thomas).
 
 ## Anlass
 
