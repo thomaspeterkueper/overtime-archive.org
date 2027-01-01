@@ -1,6 +1,7 @@
 # OTA-REQ-20261225-002 – OTA-TEC-0025-2050-DE (Cislunares Transportsystem): Status-Kopf, Mars-Signallaufzeit, Marsstaub-Gesundheit, Evidenznotiz
 
-Status: open
+Status: done
+Erledigt: 2027-01-01 (Claude, Begutachtung nach ECO-ARC-0038 §3b) – A1–A4 und B wörtlich umgesetzt in OTA-TEC-0025-2050-DE v1.4; Wang u. a. (2025) am Original geprüft (Justin L. Wang u. a., „Potential Health Impacts, Treatments, and Countermeasures of Martian Dust on Future Human Space Exploration“, GeoHealth 9(2), Feb. 2025, DOI 10.1029/2024GH001213 – Titel und Erstautor stimmen; die Studie nennt „silica“, die 3-µm-Angabe stammt aus der CU-Boulder-Mitteilung). Fahrzeugwerte, Setzung und Kuratornotizen unverändert.
 Datum: 2026-12-25
 Quelle: Begutachtung nach ECO-ARC-0037, Zuordnung nach ECO-ARC-0038 §2 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-12-25-OTA-TEC-0025-2050-DE.md`
