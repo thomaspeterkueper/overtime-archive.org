@@ -1,0 +1,15 @@
+{
+  "target": "KUE",
+  "title": "Grundlagendokument: Photophoretischer Flug und Betriebsfenster in dünner Atmosphäre",
+  "reason": "OTA-TEC-0133-2026-DE nennt nur kurze Realanker. Nach ECO-ARC-0038 gehört die ausführliche Realgrundlage nach kueper.com; dort gibt es noch kein Dokument dazu. Der Research Candidate RES-20261003-DB910392 im Knowledge Graph empfiehlt ausdrücklich eine KUE-SCI-Publikation.",
+  "requested_change": "Neues KUE-SCI-Dokument (Entwurf) auf Grundlage von RES-20261003-DB910392 prüfen: Mechanismen, Knudsen-Zahl und Druckabhängigkeit, Laborbefunde, Modellrechnungen, Grenzen. Laborbefund, Modell und Programmziel getrennt kennzeichnen; Übertragung auf Mars, Venus und Titan nur als Extrapolation. Primärquellen am Volltext prüfen. Keine Spielwerte, keine Weltbau-Annahmen.",
+  "expected_result": "KUE-Dokument mit Signatur, auf das OTA-TEC-0133 verweist und seine Abschnitte 2 und 3 kürzt, oder eine begründete Ablehnung.",
+  "priority": "low",
+  "parent_task": "2026-09-29-photophoretic-flight-archive-entry",
+  "depth": 1,
+  "affects": [
+    "KUE",
+    "OTA",
+    "KG"
+  ]
+}
