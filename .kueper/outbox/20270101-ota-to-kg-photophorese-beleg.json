@@ -1,0 +1,14 @@
+{
+  "target": "KG",
+  "title": "Photophoretischer Flug: Einstufung von EVID:PHOTO:CELENZA-2024-3D prüfen, IDs für Mesosphäre und Marsatmosphäre",
+  "reason": "Beim Anlegen von OTA-TEC-0133-2026-DE fiel auf: EVID:PHOTO:CELENZA-2024-3D steht als MODEL_VALIDATED_AGAINST_EXPERIMENT. Die Zusammenfassung (DOI 10.1103/PhysRevApplied.22.054081) nennt eine theoretische Arbeit, deren Auftriebsformel an Finite-Elemente-Simulationen geprüft wurde, kein Experiment. Der Claim im selben Eintrag spricht ebenfalls nur von Finite-Elemente-CFD. Außerdem fehlen IDs, auf die Anwendungen in der Erdmesosphäre und der Marsatmosphäre verweisen können.",
+  "requested_change": "(1) In exports/ontology-photophoretic-flight-0.1.json die Klasse von EVID:PHOTO:CELENZA-2024-3D am Volltext prüfen; bestätigt sich der Befund, auf MODEL_PREDICTION ändern oder eine Klasse für simulationsgeprüfte Modelle einführen. (2) Entscheiden, ob Erdmesosphäre und Marsatmosphäre eigene IDs bekommen; vorher auf vorhandene Einträge prüfen.",
+  "expected_result": "Evidenzklasse bestätigt oder berichtigt; IDs für beide Atmosphärenbereiche oder eine begründete Ablehnung, auf die OTA-TEC-0133 verweisen kann.",
+  "priority": "medium",
+  "parent_task": "2026-09-29-photophoretic-flight-archive-entry",
+  "depth": 1,
+  "affects": [
+    "KG",
+    "OTA"
+  ]
+}
