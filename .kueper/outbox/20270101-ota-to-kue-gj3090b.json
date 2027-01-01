@@ -1,0 +1,14 @@
+{
+  "target": "KUE",
+  "title": "Grundlagendokument: GJ 3090 b – rückläufige Umlaufbahn, Spin-Bahn-Geometrie und Entstehungshypothesen",
+  "reason": "OTA-PR #224 enthält zu GJ 3090 b ein Brückendokument (OTA-SCI-0127-2026-DE), dessen Realteil nach ECO-ARC-0038 zuerst in kueper.com entstehen muss. Der dafür geschriebene Antrag EXT-OTA-KUE-20261214-001 liegt nur im PR im OTA-Ordner und hat KUE nie erreicht. Deshalb hängen der PR und der Task EXT-NOXIA-OTA-20260925-gj3090b-retrograde-orbit fest.",
+  "requested_change": "Neues KUE-SCI-Dokument (Entwurf) nach dem Antrag external-tasks/open/EXT-OTA-KUE-20261214-001.md im Branch feat/gj3090b-retrograde-orbit-dossier von overtime-archive.org. Langfassung v1.0 als Vorlage: Commit e5cff9146e6245d707b4095d3fc9d4d4062c4458, src/content/documents/OTA-SCI-0114-2026-DE.md. Primärquelle: Carteret u. a. 2026, A&A 713, L15, DOI 10.1051/0004-6361/202661989. Am Volltext prüfen: projizierter Winkel (rund 208 Grad) und Ausschluss einer polaren Bahn mit 2,5 Sigma; beides steht nicht in der Zusammenfassung. Messung, abgeleitete 3D-Geometrie und Entstehungshypothesen getrennt kennzeichnen. Keine NOXIA-Regeln, keine Lernziele.",
+  "expected_result": "KUE-Dokument mit Signatur auf main und Rückmeldung der Signatur an OTA. Danach ersetzt OTA den Platzhalter KUE-SCI-NNNN in PR #224 und kann ihn mergen.",
+  "priority": "medium",
+  "parent_task": "EXT-NOXIA-OTA-20260925-gj3090b-retrograde-orbit",
+  "depth": 1,
+  "affects": [
+    "KUE",
+    "OTA"
+  ]
+}
